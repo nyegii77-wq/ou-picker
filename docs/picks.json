@@ -1,8 +1,8 @@
 {
  "date": "11월 29일 (일) 경기",
- "generated_at": "2026-11-29 02:02 KST",
+ "generated_at": "2026-11-28 23:50 KST",
  "total_matches": 271,
- "analysed": 160,
+ "analysed": 186,
  "sports": [
   "농구",
   "미식축구",
@@ -257,7 +257,7 @@
    "odds_over": 1.87,
    "odds_under": 1.95,
    "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401862843",
    "sport_code": "football",
    "league_code": "college-football",
@@ -288,11 +288,42 @@
    "odds_over": 1.88,
    "odds_under": 1.94,
    "pick_odds": 1.88,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401921245",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "rank": 5
+  },
+  {
+   "sport": "미식축구",
+   "league": "NCAA 풋볼",
+   "kickoff": "11/29 02:00",
+   "kickoff_unix": 1795885200,
+   "home": "Ohio State",
+   "away": "Michigan",
+   "home_n": 6,
+   "away_n": 3,
+   "home_scored": "43.0",
+   "home_conceded": "16.83",
+   "home_total": "59.8",
+   "away_scored": "16.33",
+   "away_conceded": "24.0",
+   "away_total": "40.3",
+   "home_diff": 22.33,
+   "away_diff": 2.83,
+   "line": 37.5,
+   "side": "OVER",
+   "score": 1.48,
+   "min_gap": 0.27,
+   "min_ok": false,
+   "odds_over": 1.91,
+   "odds_under": 1.91,
+   "pick_odds": 1.91,
+   "provider": "DraftKings",
+   "event_id": "401858540",
+   "sport_code": "football",
+   "league_code": "college-football",
+   "rank": 6
   },
   {
    "sport": "축구",
@@ -323,7 +354,7 @@
    "event_id": "401875530",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 6
+   "rank": 7
   },
   {
    "sport": "미식축구",
@@ -350,11 +381,73 @@
    "odds_over": 1.85,
    "odds_under": 1.98,
    "pick_odds": 1.85,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401860929",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 7
+   "rank": 8
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 05:00",
+   "kickoff_unix": 1795896000,
+   "home": "E Illinois",
+   "away": "N Illinois",
+   "home_n": 3,
+   "away_n": 7,
+   "home_scored": "86.3",
+   "home_conceded": "65.3",
+   "home_total": "151.7",
+   "away_scored": "76.3",
+   "away_conceded": "76.4",
+   "away_total": "152.7",
+   "home_diff": 13.17,
+   "away_diff": 14.21,
+   "line": 138.5,
+   "side": "OVER",
+   "score": 1.44,
+   "min_gap": 1.11,
+   "min_ok": true,
+   "odds_over": 1.9,
+   "odds_under": 1.92,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
+   "event_id": "401920917",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 9
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 08:00",
+   "kickoff_unix": 1795906800,
+   "home": "S Dakota St",
+   "away": "South Alabama",
+   "home_n": 4,
+   "away_n": 3,
+   "home_scored": "88.5",
+   "home_conceded": "71.5",
+   "home_total": "160.0",
+   "away_scored": "63.0",
+   "away_conceded": "81.0",
+   "away_total": "144.0",
+   "home_diff": 21.5,
+   "away_diff": 5.5,
+   "line": 138.5,
+   "side": "OVER",
+   "score": 1.42,
+   "min_gap": 0.46,
+   "min_ok": false,
+   "odds_over": 1.95,
+   "odds_under": 1.87,
+   "pick_odds": 1.95,
+   "provider": "DraftKings",
+   "event_id": "401929413",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 10
   },
   {
    "sport": "축구",
@@ -385,7 +478,7 @@
    "event_id": "401900876",
    "sport_code": "soccer",
    "league_code": "ksa.1",
-   "rank": 8
+   "rank": 11
   },
   {
    "sport": "축구",
@@ -416,7 +509,7 @@
    "event_id": "401879224",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 9
+   "rank": 12
   },
   {
    "sport": "축구",
@@ -447,7 +540,7 @@
    "event_id": "401875031",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "rank": 10
+   "rank": 13
   },
   {
    "sport": "축구",
@@ -478,7 +571,38 @@
    "event_id": "401874992",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "rank": 11
+   "rank": 14
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 09:00",
+   "kickoff_unix": 1795910400,
+   "home": "Army",
+   "away": "Rider",
+   "home_n": 3,
+   "away_n": 5,
+   "home_scored": "88.3",
+   "home_conceded": "63.7",
+   "home_total": "152.0",
+   "away_scored": "56.8",
+   "away_conceded": "87.0",
+   "away_total": "143.8",
+   "home_diff": 16.5,
+   "away_diff": 8.3,
+   "line": 135.5,
+   "side": "OVER",
+   "score": 1.31,
+   "min_gap": 0.7,
+   "min_ok": false,
+   "odds_over": 1.92,
+   "odds_under": 1.9,
+   "pick_odds": 1.92,
+   "provider": "DraftKings",
+   "event_id": "401912232",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 15
   },
   {
    "sport": "축구",
@@ -509,7 +633,7 @@
    "event_id": "401842897",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 12
+   "rank": 16
   },
   {
    "sport": "농구",
@@ -536,11 +660,11 @@
    "odds_over": 1.89,
    "odds_under": 1.93,
    "pick_odds": 1.89,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401910046",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 13
+   "rank": 17
   },
   {
    "sport": "축구",
@@ -571,7 +695,38 @@
    "event_id": "401842895",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 14
+   "rank": 18
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 06:00",
+   "kickoff_unix": 1795899600,
+   "home": "Stony Brook",
+   "away": "Delaware",
+   "home_n": 3,
+   "away_n": 3,
+   "home_scored": "90.0",
+   "home_conceded": "52.3",
+   "home_total": "142.3",
+   "away_scored": "69.7",
+   "away_conceded": "83.3",
+   "away_total": "153.0",
+   "home_diff": 5.83,
+   "away_diff": 16.5,
+   "line": 136.5,
+   "side": "OVER",
+   "score": 1.18,
+   "min_gap": 0.49,
+   "min_ok": false,
+   "odds_over": 1.88,
+   "odds_under": 1.94,
+   "pick_odds": 1.88,
+   "provider": "DraftKings",
+   "event_id": "401920906",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 19
   },
   {
    "sport": "축구",
@@ -602,7 +757,7 @@
    "event_id": "401880128",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 15
+   "rank": 20
   },
   {
    "sport": "농구",
@@ -629,11 +784,11 @@
    "odds_over": 1.93,
    "odds_under": 1.89,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401910047",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 16
+   "rank": 21
   },
   {
    "sport": "미식축구",
@@ -660,11 +815,11 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.95,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401858315",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 17
+   "rank": 22
   },
   {
    "sport": "축구",
@@ -695,7 +850,7 @@
    "event_id": "401876391",
    "sport_code": "soccer",
    "league_code": "fra.1",
-   "rank": 18
+   "rank": 23
   },
   {
    "sport": "축구",
@@ -726,7 +881,7 @@
    "event_id": "401881741",
    "sport_code": "soccer",
    "league_code": "aut.1",
-   "rank": 19
+   "rank": 24
   },
   {
    "sport": "축구",
@@ -757,7 +912,7 @@
    "event_id": "401874725",
    "sport_code": "soccer",
    "league_code": "den.1",
-   "rank": 20
+   "rank": 25
   },
   {
    "sport": "축구",
@@ -788,7 +943,38 @@
    "event_id": "401879228",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 21
+   "rank": 26
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 04:00",
+   "kickoff_unix": 1795892400,
+   "home": "S Indiana",
+   "away": "Ball State",
+   "home_n": 3,
+   "away_n": 3,
+   "home_scored": "86.0",
+   "home_conceded": "67.7",
+   "home_total": "153.7",
+   "away_scored": "63.7",
+   "away_conceded": "80.7",
+   "away_total": "144.3",
+   "home_diff": 15.17,
+   "away_diff": 5.83,
+   "line": 138.5,
+   "side": "OVER",
+   "score": 1.11,
+   "min_gap": 0.49,
+   "min_ok": false,
+   "odds_over": 1.9,
+   "odds_under": 1.93,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
+   "event_id": "401911031",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 27
   },
   {
    "sport": "축구",
@@ -819,7 +1005,7 @@
    "event_id": "401883100",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "rank": 22
+   "rank": 28
   },
   {
    "sport": "농구",
@@ -846,11 +1032,104 @@
    "odds_over": 1.93,
    "odds_under": 1.88,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401923305",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 23
+   "rank": 29
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 03:30",
+   "kickoff_unix": 1795890600,
+   "home": "Pepperdine",
+   "away": "Lehigh",
+   "home_n": 6,
+   "away_n": 3,
+   "home_scored": "100.2",
+   "home_conceded": "63.5",
+   "home_total": "163.7",
+   "away_scored": "69.7",
+   "away_conceded": "77.3",
+   "away_total": "147.0",
+   "home_diff": 18.17,
+   "away_diff": 1.5,
+   "line": 145.5,
+   "side": "OVER",
+   "score": 1.04,
+   "min_gap": 0.13,
+   "min_ok": false,
+   "odds_over": 1.9,
+   "odds_under": 1.92,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
+   "event_id": "401926757",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 30
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 04:00",
+   "kickoff_unix": 1795892400,
+   "home": "Columbia",
+   "away": "North Florida",
+   "home_n": 4,
+   "away_n": 3,
+   "home_scored": "82.8",
+   "home_conceded": "60.2",
+   "home_total": "143.0",
+   "away_scored": "61.7",
+   "away_conceded": "88.7",
+   "away_total": "150.3",
+   "home_diff": -13.5,
+   "away_diff": -6.17,
+   "line": 156.5,
+   "side": "UNDER",
+   "score": 1.04,
+   "min_gap": 0.52,
+   "min_ok": false,
+   "odds_over": 1.95,
+   "odds_under": 1.87,
+   "pick_odds": 1.87,
+   "provider": "DraftKings",
+   "event_id": "401922224",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 31
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 05:00",
+   "kickoff_unix": 1795896000,
+   "home": "Kansas City",
+   "away": "SE Missouri",
+   "home_n": 3,
+   "away_n": 3,
+   "home_scored": "80.0",
+   "home_conceded": "78.0",
+   "home_total": "158.0",
+   "away_scored": "68.0",
+   "away_conceded": "86.3",
+   "away_total": "154.3",
+   "home_diff": 11.5,
+   "away_diff": 7.83,
+   "line": 146.5,
+   "side": "OVER",
+   "score": 1.02,
+   "min_gap": 0.66,
+   "min_ok": false,
+   "odds_over": 1.92,
+   "odds_under": 1.9,
+   "pick_odds": 1.92,
+   "provider": "DraftKings",
+   "event_id": "401921009",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 32
   },
   {
    "sport": "미식축구",
@@ -877,11 +1156,11 @@
    "odds_over": 1.93,
    "odds_under": 1.89,
    "pick_odds": 1.89,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401871063",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 24
+   "rank": 33
   },
   {
    "sport": "미식축구",
@@ -908,11 +1187,11 @@
    "odds_over": 1.98,
    "odds_under": 1.85,
    "pick_odds": 1.85,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401871062",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 25
+   "rank": 34
   },
   {
    "sport": "축구",
@@ -943,7 +1222,38 @@
    "event_id": "401877523",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 26
+   "rank": 35
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 06:00",
+   "kickoff_unix": 1795899600,
+   "home": "San Diego",
+   "away": "N Colorado",
+   "home_n": 5,
+   "away_n": 3,
+   "home_scored": "82.6",
+   "home_conceded": "67.8",
+   "home_total": "150.4",
+   "away_scored": "70.0",
+   "away_conceded": "90.3",
+   "away_total": "160.3",
+   "home_diff": 3.9,
+   "away_diff": 13.83,
+   "line": 146.5,
+   "side": "OVER",
+   "score": 0.93,
+   "min_gap": 0.33,
+   "min_ok": false,
+   "odds_over": 1.91,
+   "odds_under": 1.91,
+   "pick_odds": 1.91,
+   "provider": "DraftKings",
+   "event_id": "401917549",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 36
   },
   {
    "sport": "축구",
@@ -974,7 +1284,7 @@
    "event_id": "401875531",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 27
+   "rank": 37
   },
   {
    "sport": "미식축구",
@@ -1001,11 +1311,11 @@
    "odds_over": 1.89,
    "odds_under": 1.93,
    "pick_odds": 1.89,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401856875",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 28
+   "rank": 38
   },
   {
    "sport": "농구",
@@ -1032,11 +1342,11 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.95,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401910048",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 29
+   "rank": 39
   },
   {
    "sport": "하키",
@@ -1063,11 +1373,11 @@
    "odds_over": 2.05,
    "odds_under": 1.8,
    "pick_odds": 2.05,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892811",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 30
+   "rank": 40
   },
   {
    "sport": "축구",
@@ -1098,7 +1408,38 @@
    "event_id": "401841336",
    "sport_code": "soccer",
    "league_code": "bra.1",
-   "rank": 31
+   "rank": 41
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 04:00",
+   "kickoff_unix": 1795892400,
+   "home": "UNC Asheville",
+   "away": "GA Southern",
+   "home_n": 3,
+   "away_n": 5,
+   "home_scored": "84.3",
+   "home_conceded": "85.0",
+   "home_total": "169.3",
+   "away_scored": "78.0",
+   "away_conceded": "83.8",
+   "away_total": "161.8",
+   "home_diff": 11.83,
+   "away_diff": 4.3,
+   "line": 157.5,
+   "side": "OVER",
+   "score": 0.85,
+   "min_gap": 0.36,
+   "min_ok": false,
+   "odds_over": 1.93,
+   "odds_under": 1.9,
+   "pick_odds": 1.93,
+   "provider": "DraftKings",
+   "event_id": "401921031",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 42
   },
   {
    "sport": "미식축구",
@@ -1125,11 +1466,73 @@
    "odds_over": 1.87,
    "odds_under": 1.95,
    "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401856765",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 32
+   "rank": 43
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 05:30",
+   "kickoff_unix": 1795897800,
+   "home": "Buffalo",
+   "away": "Towson",
+   "home_n": 3,
+   "away_n": 4,
+   "home_scored": "93.0",
+   "home_conceded": "55.7",
+   "home_total": "148.7",
+   "away_scored": "68.5",
+   "away_conceded": "75.8",
+   "away_total": "144.2",
+   "home_diff": 10.17,
+   "away_diff": 5.75,
+   "line": 138.5,
+   "side": "OVER",
+   "score": 0.84,
+   "min_gap": 0.48,
+   "min_ok": false,
+   "odds_over": 1.93,
+   "odds_under": 1.9,
+   "pick_odds": 1.93,
+   "provider": "DraftKings",
+   "event_id": "401911032",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 44
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 08:00",
+   "kickoff_unix": 1795906800,
+   "home": "Richmond",
+   "away": "VMI",
+   "home_n": 4,
+   "away_n": 3,
+   "home_scored": "90.2",
+   "home_conceded": "71.0",
+   "home_total": "161.2",
+   "away_scored": "71.3",
+   "away_conceded": "82.3",
+   "away_total": "153.7",
+   "home_diff": 11.75,
+   "away_diff": 4.17,
+   "line": 149.5,
+   "side": "OVER",
+   "score": 0.84,
+   "min_gap": 0.35,
+   "min_ok": false,
+   "odds_over": 1.92,
+   "odds_under": 1.9,
+   "pick_odds": 1.92,
+   "provider": "DraftKings",
+   "event_id": "401911242",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 45
   },
   {
    "sport": "축구",
@@ -1160,7 +1563,7 @@
    "event_id": "401874826",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "rank": 33
+   "rank": 46
   },
   {
    "sport": "미식축구",
@@ -1187,11 +1590,42 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401858316",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 34
+   "rank": 47
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 06:00",
+   "kickoff_unix": 1795899600,
+   "home": "Mount St Marys",
+   "away": "Drexel",
+   "home_n": 3,
+   "away_n": 3,
+   "home_scored": "66.7",
+   "home_conceded": "76.3",
+   "home_total": "143.0",
+   "away_scored": "66.7",
+   "away_conceded": "80.7",
+   "away_total": "147.3",
+   "home_diff": 5.5,
+   "away_diff": 9.83,
+   "line": 137.5,
+   "side": "OVER",
+   "score": 0.81,
+   "min_gap": 0.46,
+   "min_ok": false,
+   "odds_over": 1.9,
+   "odds_under": 1.93,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
+   "event_id": "401920924",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 48
   },
   {
    "sport": "축구",
@@ -1216,13 +1650,13 @@
    "min_gap": 0.1,
    "min_ok": false,
    "odds_over": 1.61,
-   "odds_under": 2.3,
+   "odds_under": 2.35,
    "pick_odds": 1.61,
    "provider": "DraftKings",
    "event_id": "401878752",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 35
+   "rank": 49
   },
   {
    "sport": "축구",
@@ -1253,7 +1687,7 @@
    "event_id": "401878926",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "rank": 36
+   "rank": 50
   },
   {
    "sport": "농구",
@@ -1280,11 +1714,11 @@
    "odds_over": 1.93,
    "odds_under": 1.88,
    "pick_odds": 1.88,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401912214",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 37
+   "rank": 51
   },
   {
    "sport": "미식축구",
@@ -1311,11 +1745,42 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.95,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401860927",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 38
+   "rank": 52
+  },
+  {
+   "sport": "축구",
+   "league": "노르웨이 1부",
+   "kickoff": "11/29 02:00",
+   "kickoff_unix": 1795885200,
+   "home": "Rosenborg",
+   "away": "Molde",
+   "home_n": 13,
+   "away_n": 13,
+   "home_scored": "2.46",
+   "home_conceded": "1.15",
+   "home_total": "3.62",
+   "away_scored": "2.23",
+   "away_conceded": "2.23",
+   "away_total": "4.46",
+   "home_diff": 0.12,
+   "away_diff": 0.96,
+   "line": 3.5,
+   "side": "OVER",
+   "score": 0.67,
+   "min_gap": 0.12,
+   "min_ok": false,
+   "odds_over": 1.74,
+   "odds_under": 2.0,
+   "pick_odds": 1.74,
+   "provider": "DraftKings",
+   "event_id": "401843497",
+   "sport_code": "soccer",
+   "league_code": "nor.1",
+   "rank": 53
   },
   {
    "sport": "축구",
@@ -1346,7 +1811,7 @@
    "event_id": "401843495",
    "sport_code": "soccer",
    "league_code": "nor.1",
-   "rank": 39
+   "rank": 54
   },
   {
    "sport": "농구",
@@ -1373,11 +1838,11 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401920310",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 40
+   "rank": 55
   },
   {
    "sport": "하키",
@@ -1404,11 +1869,11 @@
    "odds_over": 1.77,
    "odds_under": 2.1,
    "pick_odds": 1.77,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892818",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 41
+   "rank": 56
   },
   {
    "sport": "축구",
@@ -1439,7 +1904,7 @@
    "event_id": "401875535",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 42
+   "rank": 57
   },
   {
    "sport": "축구",
@@ -1470,7 +1935,7 @@
    "event_id": "401884724",
    "sport_code": "soccer",
    "league_code": "ger.1",
-   "rank": 43
+   "rank": 58
   },
   {
    "sport": "농구",
@@ -1497,11 +1962,11 @@
    "odds_over": 1.92,
    "odds_under": 1.9,
    "pick_odds": 1.92,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401920728",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 44
+   "rank": 59
   },
   {
    "sport": "축구",
@@ -1532,7 +1997,38 @@
    "event_id": "401877524",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 45
+   "rank": 60
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 05:30",
+   "kickoff_unix": 1795897800,
+   "home": "Hofstra",
+   "away": "Merrimack",
+   "home_n": 3,
+   "away_n": 4,
+   "home_scored": "69.3",
+   "home_conceded": "61.7",
+   "home_total": "131.0",
+   "away_scored": "62.8",
+   "away_conceded": "65.8",
+   "away_total": "128.5",
+   "home_diff": 6.5,
+   "away_diff": 4.0,
+   "line": 124.5,
+   "side": "OVER",
+   "score": 0.55,
+   "min_gap": 0.34,
+   "min_ok": false,
+   "odds_over": 1.93,
+   "odds_under": 1.88,
+   "pick_odds": 1.93,
+   "provider": "DraftKings",
+   "event_id": "401924811",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 61
   },
   {
    "sport": "미식축구",
@@ -1559,11 +2055,11 @@
    "odds_over": 1.93,
    "odds_under": 1.89,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401871102",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 46
+   "rank": 62
   },
   {
    "sport": "미식축구",
@@ -1590,11 +2086,11 @@
    "odds_over": 1.89,
    "odds_under": 1.93,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401858541",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 47
+   "rank": 63
   },
   {
    "sport": "축구",
@@ -1625,7 +2121,7 @@
    "event_id": "401881738",
    "sport_code": "soccer",
    "league_code": "aut.1",
-   "rank": 48
+   "rank": 64
   },
   {
    "sport": "농구",
@@ -1652,11 +2148,11 @@
    "odds_over": 1.9,
    "odds_under": 1.93,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401920954",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 49
+   "rank": 65
   },
   {
    "sport": "축구",
@@ -1687,7 +2183,7 @@
    "event_id": "401885393",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "rank": 50
+   "rank": 66
   },
   {
    "sport": "축구",
@@ -1718,38 +2214,7 @@
    "event_id": "401882793",
    "sport_code": "soccer",
    "league_code": "esp.1",
-   "rank": 51
-  },
-  {
-   "sport": "미식축구",
-   "league": "NCAA 풋볼",
-   "kickoff": "11/29 02:00",
-   "kickoff_unix": 1795885200,
-   "home": "Kentucky",
-   "away": "Louisville",
-   "home_n": 6,
-   "away_n": 5,
-   "home_scored": "31.7",
-   "home_conceded": "25.2",
-   "home_total": "56.8",
-   "away_scored": "32.0",
-   "away_conceded": "25.8",
-   "away_total": "57.8",
-   "home_diff": 3.33,
-   "away_diff": 4.3,
-   "line": 53.5,
-   "side": "OVER",
-   "score": 0.45,
-   "min_gap": 0.31,
-   "min_ok": false,
-   "odds_over": 1.91,
-   "odds_under": 1.91,
-   "pick_odds": 1.91,
-   "provider": "Draft Kings",
-   "event_id": "401856761",
-   "sport_code": "football",
-   "league_code": "college-football",
-   "rank": 52
+   "rank": 67
   },
   {
    "sport": "미식축구",
@@ -1776,11 +2241,42 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401869954",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 53
+   "rank": 68
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 04:00",
+   "kickoff_unix": 1795892400,
+   "home": "Chattanooga",
+   "away": "Troy",
+   "home_n": 3,
+   "away_n": 3,
+   "home_scored": "80.3",
+   "home_conceded": "68.7",
+   "home_total": "149.0",
+   "away_scored": "69.3",
+   "away_conceded": "83.0",
+   "away_total": "152.3",
+   "home_diff": 2.5,
+   "away_diff": 5.83,
+   "line": 146.5,
+   "side": "OVER",
+   "score": 0.44,
+   "min_gap": 0.21,
+   "min_ok": false,
+   "odds_over": 1.93,
+   "odds_under": 1.89,
+   "pick_odds": 1.93,
+   "provider": "DraftKings",
+   "event_id": "401920977",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 69
   },
   {
    "sport": "축구",
@@ -1811,7 +2307,7 @@
    "event_id": "401885039",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "rank": 54
+   "rank": 70
   },
   {
    "sport": "축구",
@@ -1842,7 +2338,7 @@
    "event_id": "401876394",
    "sport_code": "soccer",
    "league_code": "fra.1",
-   "rank": 55
+   "rank": 71
   },
   {
    "sport": "농구",
@@ -1869,11 +2365,11 @@
    "odds_over": 1.87,
    "odds_under": 1.95,
    "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401910050",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 56
+   "rank": 72
   },
   {
    "sport": "농구",
@@ -1900,11 +2396,11 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401929048",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "rank": 57
+   "rank": 73
   },
   {
    "sport": "하키",
@@ -1931,11 +2427,11 @@
    "odds_over": 1.8,
    "odds_under": 2.05,
    "pick_odds": 1.8,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892814",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 58
+   "rank": 74
   },
   {
    "sport": "미식축구",
@@ -1962,11 +2458,11 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401858537",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 59
+   "rank": 75
   },
   {
    "sport": "하키",
@@ -1993,11 +2489,11 @@
    "odds_over": 1.68,
    "odds_under": 2.24,
    "pick_odds": 1.68,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892817",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 60
+   "rank": 76
   },
   {
    "sport": "축구",
@@ -2028,7 +2524,69 @@
    "event_id": "401879231",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 61
+   "rank": 77
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 04:00",
+   "kickoff_unix": 1795892400,
+   "home": "High Point",
+   "away": "The Citadel",
+   "home_n": 6,
+   "away_n": 3,
+   "home_scored": "77.7",
+   "home_conceded": "63.3",
+   "home_total": "141.0",
+   "away_scored": "60.0",
+   "away_conceded": "79.3",
+   "away_total": "139.3",
+   "home_diff": -2.5,
+   "away_diff": -4.17,
+   "line": 143.5,
+   "side": "UNDER",
+   "score": 0.35,
+   "min_gap": 0.21,
+   "min_ok": false,
+   "odds_over": 1.92,
+   "odds_under": 1.9,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
+   "event_id": "401920415",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 78
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 06:00",
+   "kickoff_unix": 1795899600,
+   "home": "E Kentucky",
+   "away": "Tennessee Tech",
+   "home_n": 5,
+   "away_n": 3,
+   "home_scored": "101.4",
+   "home_conceded": "69.0",
+   "home_total": "170.4",
+   "away_scored": "84.0",
+   "away_conceded": "91.0",
+   "away_total": "175.0",
+   "home_diff": 0.9,
+   "away_diff": 5.5,
+   "line": 169.5,
+   "side": "OVER",
+   "score": 0.34,
+   "min_gap": 0.08,
+   "min_ok": false,
+   "odds_over": 1.95,
+   "odds_under": 1.87,
+   "pick_odds": 1.95,
+   "provider": "DraftKings",
+   "event_id": "401926218",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 79
   },
   {
    "sport": "하키",
@@ -2055,11 +2613,11 @@
    "odds_over": 1.77,
    "odds_under": 2.1,
    "pick_odds": 1.77,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892812",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 62
+   "rank": 80
   },
   {
    "sport": "하키",
@@ -2086,11 +2644,11 @@
    "odds_over": 1.93,
    "odds_under": 1.89,
    "pick_odds": 1.93,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892820",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 63
+   "rank": 81
   },
   {
    "sport": "미식축구",
@@ -2117,11 +2675,42 @@
    "odds_over": 1.98,
    "odds_under": 1.85,
    "pick_odds": 1.98,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401866475",
    "sport_code": "football",
    "league_code": "college-football",
-   "rank": 64
+   "rank": 82
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 09:00",
+   "kickoff_unix": 1795910400,
+   "home": "Charleston So",
+   "away": "Morehead St",
+   "home_n": 3,
+   "away_n": 4,
+   "home_scored": "85.0",
+   "home_conceded": "65.3",
+   "home_total": "150.3",
+   "away_scored": "63.2",
+   "away_conceded": "91.2",
+   "away_total": "154.5",
+   "home_diff": 0.83,
+   "away_diff": 5.0,
+   "line": 149.5,
+   "side": "OVER",
+   "score": 0.31,
+   "min_gap": 0.07,
+   "min_ok": false,
+   "odds_over": 1.88,
+   "odds_under": 1.94,
+   "pick_odds": 1.88,
+   "provider": "DraftKings",
+   "event_id": "401911381",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 83
   },
   {
    "sport": "하키",
@@ -2148,11 +2737,11 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401892816",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 65
+   "rank": 84
   },
   {
    "sport": "축구",
@@ -2183,7 +2772,7 @@
    "event_id": "401842892",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 66
+   "rank": 85
   },
   {
    "sport": "축구",
@@ -2214,7 +2803,7 @@
    "event_id": "401877538",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 67
+   "rank": 86
   },
   {
    "sport": "축구",
@@ -2245,7 +2834,7 @@
    "event_id": "401879229",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 68
+   "rank": 87
   },
   {
    "sport": "축구",
@@ -2276,7 +2865,7 @@
    "event_id": "401885392",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "rank": 69
+   "rank": 88
   },
   {
    "sport": "축구",
@@ -2300,14 +2889,14 @@
    "score": 0.24,
    "min_gap": 0.17,
    "min_ok": false,
-   "odds_over": 2.15,
+   "odds_over": 2.1,
    "odds_under": 1.67,
-   "pick_odds": 2.15,
+   "pick_odds": 2.1,
    "provider": "DraftKings",
    "event_id": "401883104",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "rank": 70
+   "rank": 89
   },
   {
    "sport": "축구",
@@ -2338,7 +2927,38 @@
    "event_id": "401877541",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 71
+   "rank": 90
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "11/29 05:00",
+   "kickoff_unix": 1795896000,
+   "home": "Valparaiso",
+   "away": "Toledo",
+   "home_n": 3,
+   "away_n": 4,
+   "home_scored": "91.7",
+   "home_conceded": "64.0",
+   "home_total": "155.7",
+   "away_scored": "74.2",
+   "away_conceded": "77.5",
+   "away_total": "151.8",
+   "home_diff": 4.17,
+   "away_diff": 0.25,
+   "line": 151.5,
+   "side": "OVER",
+   "score": 0.23,
+   "min_gap": 0.02,
+   "min_ok": false,
+   "odds_over": 1.87,
+   "odds_under": 1.95,
+   "pick_odds": 1.87,
+   "provider": "DraftKings",
+   "event_id": "401928848",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "rank": 91
   },
   {
    "sport": "농구",
@@ -2365,11 +2985,11 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401910049",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 72
+   "rank": 92
   }
  ]
 }
