@@ -5,6 +5,11 @@ on:
     - cron: "37 13 * * *"  # 매일 22:37 (한국시간) — 다음 날 경기 전체 분석
     - cron: "7 14 * * *"   # 23:07 한 번 더 (GitHub 예약 지연 대비, 23:30 전 완료)
   workflow_dispatch:        # Actions 탭에서 수동 실행 가능
+    inputs:
+      force_notify:
+        description: "알림 다시 보내기 (1)"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -26,6 +31,7 @@ jobs:
       - name: Phone notification
         env:
           NTFY_TOPIC: oupick-3ycve7z32o1g
+          FORCE_NOTIFY: ${{ github.event.inputs.force_notify || '0' }}
         run: python scripts/notify.py || true
       - name: Commit
         run: |
