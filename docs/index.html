@@ -122,15 +122,14 @@ function row(m) {
 }
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  const meta = `${d.date} · ${(d.sports || []).join("·")} ${d.total_matches}경기 중 ${d.analysed}경기 분석 · 갱신 ${d.generated_at}`;
+  const meta = `${d.date} · ${(d.sports || []).join("·")} 두 팀 방향 일치 ${d.all.filter(m => m.side).length}경기 · 갱신 ${d.generated_at}`;
   document.getElementById("meta").textContent = meta;
   document.getElementById("meta2").textContent = meta;
   document.getElementById("picks").innerHTML = d.picks.length
     ? d.picks.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
-  const ranked = d.all.filter(m => m.side), mixed = d.all.filter(m => !m.side);
-  document.getElementById("all").innerHTML =
-    `<div class="sec">두 팀 방향 일치 · 순위순 (${ranked.length})</div>` + ranked.map(row).join("") +
-    (mixed.length ? `<div class="sec">방향 엇갈림 · 제외 (${mixed.length})</div>` + mixed.map(row).join("") : "");
+  const ranked = d.all.filter(m => m.side);
+  document.getElementById("all").innerHTML = ranked.length
+    ? ranked.map(row).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
 }).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
 
 let histLoaded = false;

@@ -335,7 +335,7 @@ def main():
         "sports": sorted({r["sport"] for r in rows}),
         "date_key": date_key,
         "picks": picks,
-        "all": ranked + mixed,
+        "all": ranked,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
