@@ -14,6 +14,10 @@ on:
         description: "대상 날짜 YYYY-MM-DD (비우면 자동)"
         required: false
         default: ""
+      rewrite_history:
+        description: "그날 지난 기록 다시 쓰기 (1)"
+        required: false
+        default: "0"
       as_of:
         description: "기준 시각 예: 2026-11-28T23:50:00+09:00 (비우면 지금)"
         required: false
@@ -37,6 +41,7 @@ jobs:
           MIN_PLAYED: ${{ vars.MIN_PLAYED || '3' }}
           TARGET_DATE: ${{ github.event.inputs.target_date || '' }}
           AS_OF: ${{ github.event.inputs.as_of || '' }}
+          REWRITE_HISTORY: ${{ github.event.inputs.rewrite_history || '0' }}
         run: python scripts/update.py
       - name: Phone notification
         env:

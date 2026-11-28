@@ -425,7 +425,8 @@ def save_history(date_key, out):
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             old = json.load(f)
-        if any(p.get("result") for p in old.get("picks", []) + old.get("picks_min", [])):
+        if os.environ.get("REWRITE_HISTORY") != "1" and \
+                any(p.get("result") for p in old.get("picks", []) + old.get("picks_min", [])):
             return
     rec = {"date_key": date_key, "date": out["date"], "picks": out["picks"],
            "picks_min": out.get("picks_min", [])}
