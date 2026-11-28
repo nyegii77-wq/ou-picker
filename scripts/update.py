@@ -128,6 +128,93 @@ def fmt(x):
     return f"{x:.2f}" if abs(x) < 20 else f"{x:.1f}"
 
 
+HIST = os.path.join(os.path.dirname(__file__), "..", "docs", "history")
+
+
+def save_history(date_key, out):
+    """그날 TOP 픽을 기록. 이미 결과가 나온 날은 덮어쓰지 않는다."""
+    os.makedirs(HIST, exist_ok=True)
+    path = os.path.join(HIST, f"{date_key}.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            old = json.load(f)
+        if any(p.get("result") for p in old.get("picks", [])):
+            return
+    rec = {"date_key": date_key, "date": out["date"], "picks": out["picks"]}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(rec, f, ensure_ascii=False, indent=1)
+
+
+def final_total(p):
+    """ESPN 경기 결과 → (상태, 총점). 상태: done / void / wait"""
+    k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
+    for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
+        url = f"{SITE}/{p['sport_code']}/{p['league_code']}/scoreboard?dates={day}&limit=400"
+        if p["league_code"] == "mens-college-basketball":
+            url += "&groups=50"
+        if p["league_code"] == "college-football":
+            url += "&groups=80"
+        d = get_json(url, f"score_{p['league_code']}_{day}")
+        for ev in (d or {}).get("events") or []:
+            if str(ev.get("id")) != str(p.get("event_id")):
+                continue
+            st = ((ev.get("status") or {}).get("type") or {})
+            name = st.get("name", "")
+            if "POSTPONED" in name or "CANCEL" in name or "ABANDON" in name:
+                return "void", None
+            if not st.get("completed"):
+                return "wait", None
+            comp = (ev.get("competitions") or [{}])[0]
+            try:
+                total = sum(float(c.get("score") or 0) for c in comp.get("competitors") or [])
+            except (TypeError, ValueError):
+                return "wait", None
+            return "done", total
+    return "wait", None
+
+
+def grade_history(now):
+    """지난 픽 채점 + 전체 기록 목록(index.json) 갱신"""
+    if not os.path.isdir(HIST):
+        return
+    index = []
+    for fn in sorted(os.listdir(HIST), reverse=True):
+        if not fn.endswith(".json") or fn == "index.json":
+            continue
+        path = os.path.join(HIST, fn)
+        with open(path, encoding="utf-8") as f:
+            rec = json.load(f)
+        changed = False
+        for p in rec.get("picks", []):
+            if p.get("result") or not p.get("event_id"):
+                continue
+            if now.timestamp() < p["kickoff_unix"] + 2 * 3600:
+                continue
+            state, total = final_total(p)
+            if state == "void":
+                p["result"] = "취소"
+                changed = True
+            elif state == "done":
+                p["final_total"] = int(total) if total == int(total) else total
+                if total == p["line"]:
+                    p["result"] = "적특"
+                elif (p["side"] == "OVER") == (total > p["line"]):
+                    p["result"] = "적중"
+                else:
+                    p["result"] = "미적중"
+                changed = True
+        if changed:
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(rec, f, ensure_ascii=False, indent=1)
+        res = [p.get("result") for p in rec.get("picks", [])]
+        index.append({"date_key": rec["date_key"], "date": rec["date"],
+                      "hit": res.count("적중"), "miss": res.count("미적중"),
+                      "push": res.count("적특") + res.count("취소"),
+                      "wait": sum(1 for r in res if not r), "picks": rec.get("picks", [])})
+    with open(os.path.join(HIST, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+
+
 def main():
     now = datetime.now(KST)
     if os.environ.get("TARGET_DATE"):
@@ -200,21 +287,30 @@ def main():
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
                 "line": line, "side": side, "score": round(score, 2),
                 "provider": ((odds[0].get("provider") or {}).get("name", "")) if odds else "",
+                "event_id": str(ev.get("id")), "sport_code": sport, "league_code": league,
             })
         print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)}")
 
-    picks = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])[:TOP_N]
+    ranked = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])
+    for i, r in enumerate(ranked, 1):
+        r["rank"] = i
+    mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
+    picks = ranked[:TOP_N]
+    date_key = start.strftime("%Y-%m-%d")
     out = {
         "date": f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기",
         "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
         "total_matches": total, "analysed": len(rows),
         "sports": sorted({r["sport"] for r in rows}),
+        "date_key": date_key,
         "picks": picks,
-        "all": sorted(rows, key=lambda r: (-r["score"], r["kickoff_unix"])),
+        "all": ranked + mixed,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
+    save_history(date_key, out)
+    grade_history(now)
     print(f"{out['date']}: 경기 {total}개 중 기준점 있는 {len(rows)}개 분석, 픽 {len(picks)}개")
 
 

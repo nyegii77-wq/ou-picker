@@ -3,60 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오늘의 오버/언더 픽</title>
+<title>오버/언더 TOP 2 픽</title>
 <style>
   :root { --bg:#0f1115; --card:#171a21; --line:#262b35; --text:#e8eaed; --sub:#8b93a1;
-          --over:#ff6b4a; --under:#3fa7ff; }
+          --over:#ff6b4a; --under:#3fa7ff; --hit:#2ecc71; --miss:#e5484d; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text);
          font:15px/1.5 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:20px 14px 60px; }
-  h1 { font-size:22px; margin:0 0 4px; }
-  .meta { color:var(--sub); font-size:13px; margin-bottom:22px; }
-  h2 { font-size:15px; margin:26px 0 10px; display:flex; align-items:center; gap:8px; }
-  .tag { font-size:12px; font-weight:700; padding:2px 8px; border-radius:6px; color:#fff; }
+  main { max-width:760px; margin:0 auto; padding:16px 14px 60px; }
+  h1 { font-size:21px; margin:0 0 12px; }
+  .tabs { display:flex; gap:6px; margin-bottom:14px; position:sticky; top:0; background:var(--bg); padding:6px 0; z-index:2; }
+  .tabs button { flex:1; padding:10px; border-radius:10px; border:1px solid var(--line); background:var(--card);
+                 color:var(--sub); font:600 14px inherit; font-family:inherit; }
+  .tabs button.on { color:var(--text); border-color:var(--text); }
+  .meta { color:var(--sub); font-size:12px; margin-bottom:16px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:6px; color:#fff; white-space:nowrap; }
   .tag.OVER { background:var(--over); } .tag.UNDER { background:var(--under); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px;
-          padding:14px; margin-bottom:10px; }
+  .tag.hit { background:var(--hit); } .tag.miss { background:var(--miss); }
+  .tag.push, .tag.wait { background:#4a5160; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:10px; }
   .top { display:flex; justify-content:space-between; color:var(--sub); font-size:12px; }
-  .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex;
-           justify-content:space-between; align-items:center; gap:10px; }
+  .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
   .pick { white-space:nowrap; font-size:15px; font-weight:800; }
   .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
-  .grid { display:grid; grid-template-columns:1fr auto auto auto; gap:4px 12px;
-          font-size:13px; font-variant-numeric:tabular-nums; }
+  .grid { display:grid; grid-template-columns:1fr auto auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
   .pos { color:var(--over); } .neg { color:var(--under); }
   .score { margin-top:10px; font-size:13px; color:var(--sub); }
   .score b { color:var(--text); font-size:15px; }
   .empty { color:var(--sub); font-size:14px; padding:10px 0; }
-  details { margin-top:30px; }
-  summary { cursor:pointer; color:var(--sub); }
-  table { width:100%; border-collapse:collapse; font-size:12px; margin-top:10px;
-          font-variant-numeric:tabular-nums; }
-  td, th { padding:6px 4px; border-bottom:1px solid var(--line); text-align:right; }
-  td:first-child, th:first-child { text-align:left; }
-  .rule { color:var(--sub); font-size:12px; margin-top:28px; line-height:1.7; }
+  .list .row { display:grid; grid-template-columns:28px 1fr auto; gap:8px; align-items:center;
+               padding:10px 2px; border-bottom:1px solid var(--line); font-size:13px; }
+  .list .no { color:var(--sub); font-weight:700; text-align:center; }
+  .list .m { line-height:1.35; } .list .m small { color:var(--sub); display:block; font-size:11px; }
+  .list .r { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .list .r small { color:var(--sub); display:block; font-size:11px; }
+  .sec { color:var(--sub); font-size:12px; margin:18px 0 4px; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; text-align:center; }
+  .stat b { display:block; font-size:22px; } .stat span { color:var(--sub); font-size:12px; }
+  .day { margin-bottom:14px; }
+  .day h3 { font-size:14px; margin:0 0 6px; display:flex; justify-content:space-between; }
+  .day h3 span { color:var(--sub); font-weight:500; font-size:12px; }
+  .hp { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 12px;
+        background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:6px; font-size:13px; }
+  .hp small { color:var(--sub); display:block; font-size:11px; }
+  .hp .rt { text-align:right; white-space:nowrap; }
 </style>
 </head>
 <body>
 <main>
   <h1>오버/언더 TOP 2 픽</h1>
-  <div class="meta" id="meta">불러오는 중…</div>
-  <h2 id="ttl">TOP 픽</h2>
-  <div id="picks"></div>
-  <details>
-    <summary>분석한 전체 경기 보기</summary>
-    <table id="all"></table>
-  </details>
+  <div class="tabs">
+    <button id="t-today" class="on" onclick="show('today')">오늘 픽</button>
+    <button id="t-all" onclick="show('all')">전체 순위</button>
+    <button id="t-hist" onclick="show('hist')">지난 기록</button>
+  </div>
+
+  <section id="v-today">
+    <div class="meta" id="meta">불러오는 중…</div>
+    <div id="picks"></div>
+  </section>
+
+  <section id="v-all" hidden>
+    <div class="meta" id="meta2"></div>
+    <div class="list" id="all"></div>
+  </section>
+
+  <section id="v-hist" hidden>
+    <div class="stats" id="stats"></div>
+    <div id="hist"><div class="empty">불러오는 중…</div></div>
+  </section>
 </main>
 <script>
 const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
 const cls = n => n > 0 ? "pos" : "neg";
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-
 const kr = s => s === "OVER" ? "오버" : "언더";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const resTag = r => !r ? `<span class="tag wait">대기</span>`
+  : r === "적중" ? `<span class="tag hit">적중</span>`
+  : r === "미적중" ? `<span class="tag miss">미적중</span>`
+  : `<span class="tag push">${esc(r)}</span>`;
+
+function show(v) {
+  for (const k of ["today", "all", "hist"]) {
+    document.getElementById("v-" + k).hidden = k !== v;
+    document.getElementById("t-" + k).classList.toggle("on", k === v);
+  }
+  if (v === "hist") loadHist();
+}
+
 function card(m, i) {
   return `<div class="card">
     <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}</span><span>${m.kickoff} KST</span></div>
@@ -67,22 +105,53 @@ function card(m, i) {
       <span>${esc(m.home)}</span><span>${m.home_scored} + ${m.home_conceded}</span><span>${m.home_total}</span><span class="${cls(m.home_diff)}">${f(m.home_diff)}</span>
       <span>${esc(m.away)}</span><span>${m.away_scored} + ${m.away_conceded}</span><span>${m.away_total}</span><span class="${cls(m.away_diff)}">${f(m.away_diff)}</span>
     </div>
-    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b>${m.provider ? ` · 기준점 출처 ${esc(m.provider)}` : ""}</div>
+    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b></div>
+  </div>`;
+}
+
+function row(m) {
+  return `<div class="row">
+    <span class="no">${m.rank ?? "–"}</span>
+    <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}</small></span>
+    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line} ${kr(m.side)}</span><small>강도 ${m.score.toFixed(2)}</small>`
+      : `<span style="color:var(--sub)">${m.line}</span><small>홈 ${m.home_total} · 원정 ${m.away_total}</small>`}</span>
   </div>`;
 }
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  document.getElementById("meta").textContent =
-    `${d.date} · ${(d.sports||[]).join("·")} 경기 ${d.total_matches}개 중 기준점 있는 ${d.analysed}개 분석 · 갱신 ${d.generated_at}`;
-  document.getElementById("ttl").textContent = `${d.date} TOP ${d.picks.length || 2}`;
+  const meta = `${d.date} · ${(d.sports || []).join("·")} ${d.total_matches}경기 중 ${d.analysed}경기 분석 · 갱신 ${d.generated_at}`;
+  document.getElementById("meta").textContent = meta;
+  document.getElementById("meta2").textContent = meta;
   document.getElementById("picks").innerHTML = d.picks.length
     ? d.picks.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+  const ranked = d.all.filter(m => m.side), mixed = d.all.filter(m => !m.side);
   document.getElementById("all").innerHTML =
-    `<tr><th>경기</th><th>기준</th><th>홈</th><th>원정</th><th>방향</th><th>차이</th></tr>` +
-    d.all.map(m => `<tr><td>${esc(m.sport)} ${m.kickoff} ${esc(m.home)} - ${esc(m.away)}</td>
-      <td>${m.line}</td><td class="${cls(m.home_diff)}">${m.home_total}</td><td class="${cls(m.away_diff)}">${m.away_total}</td>
-      <td>${m.side ? `<span class="tag ${m.side}">${kr(m.side)}</span>` : "–"}</td><td>${m.score ? m.score.toFixed(2) : "–"}</td></tr>`).join("");
-}).catch(() => document.getElementById("meta").textContent = "아직 오늘 데이터가 없어요.");
+    `<div class="sec">두 팀 방향 일치 · 순위순 (${ranked.length})</div>` + ranked.map(row).join("") +
+    (mixed.length ? `<div class="sec">방향 엇갈림 · 제외 (${mixed.length})</div>` + mixed.map(row).join("") : "");
+}).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
+
+let histLoaded = false;
+function loadHist() {
+  if (histLoaded) return;
+  histLoaded = true;
+  fetch("history/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
+    let hit = 0, miss = 0;
+    list.forEach(d => { hit += d.hit; miss += d.miss; });
+    const rate = hit + miss ? Math.round(hit / (hit + miss) * 100) + "%" : "–";
+    document.getElementById("stats").innerHTML =
+      `<div class="stat"><b>${rate}</b><span>적중률</span></div>` +
+      `<div class="stat"><b style="color:var(--hit)">${hit}</b><span>적중</span></div>` +
+      `<div class="stat"><b style="color:var(--miss)">${miss}</b><span>미적중</span></div>`;
+    document.getElementById("hist").innerHTML = list.length ? list.map(d => `
+      <div class="day"><h3>${esc(d.date)}<span>${d.hit}적중 ${d.miss}미적중${d.wait ? ` · ${d.wait}대기` : ""}</span></h3>
+      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp">
+        <span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)} · ${p.kickoff}</small></span>
+        <span class="rt"><span class="pick ${p.side}">${p.line} ${kr(p.side)}</span> ${resTag(p.result)}
+          <small>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</small></span>
+      </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
+      : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
+  }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
+}
 </script>
 </body>
 </html>
