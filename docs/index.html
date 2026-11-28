@@ -16,6 +16,10 @@
   .tabs button { flex:1; padding:10px; border-radius:10px; border:1px solid var(--line); background:var(--card);
                  color:var(--sub); font:600 14px inherit; font-family:inherit; }
   .tabs button.on { color:var(--text); border-color:var(--text); }
+  .seg { display:flex; gap:6px; margin-bottom:12px; }
+  .seg button { flex:1; padding:8px; border-radius:20px; border:1px solid var(--line); background:transparent;
+                color:var(--sub); font:600 13px inherit; font-family:inherit; }
+  .seg button.on { background:var(--text); color:var(--bg); border-color:var(--text); }
   .meta { color:var(--sub); font-size:12px; margin-bottom:16px; }
   h2 { font-size:15px; margin:22px 0 10px; }
   .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:6px; color:#fff; white-space:nowrap; }
@@ -75,11 +79,13 @@
 
   <section id="v-all" hidden>
     <div class="meta" id="meta2"></div>
+    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소률 기준</button></div>
     <div class="list" id="all"></div>
   </section>
 
   <section id="v-hist" hidden>
-    <div class="stats" id="stats"></div>
+    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소률 기준</button></div>
+    <div id="stats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
 </main>
@@ -134,36 +140,52 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
     ? list.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   put("picks", d.picks);
   put("picks_min", d.picks_min);
-  const ranked = d.all.filter(m => m.side);
-  document.getElementById("all").innerHTML = ranked.length
-    ? ranked.map(row).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+  DATA = d;
+  renderAll();
 }).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
 
 let histLoaded = false;
 function loadHist() {
   if (histLoaded) return;
   histLoaded = true;
-  fetch("history/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
-    const sum = key => { let h = 0, m = 0; list.forEach(d => { const x = d[key] || {}; h += x.hit || 0; m += x.miss || 0; }); return [h, m]; };
-    const statRow = (label, [h, m]) => `<div class="sec">${label}</div><div class="stats">
-      <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
-      <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
-      <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>`;
-    document.getElementById("stats").innerHTML = statRow("합산 기준", sum("picks")) + statRow("최소률 기준", sum("picks_min"));
-    document.getElementById("stats").className = "";
-    const block = (label, x) => {
-      x = x || {list: []};
-      const head = `<div class="sec">${label} · ${x.hit || 0}적중 ${x.miss || 0}미적중${x.wait ? ` · ${x.wait}대기` : ""}</div>`;
-      return head + ((x.list || []).length ? x.list.map((p, i) => `<div class="hp">
+  fetch("history/index.json?t=" + Date.now()).then(r => r.json()).then(list => { HIST = list; renderHist(); })
+    .catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
+}
+
+let MODE = "sum", DATA = null, HIST = null;
+function setMode(m) {
+  MODE = m;
+  document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+  renderAll(); renderHist();
+}
+
+function renderAll() {
+  if (!DATA) return;
+  const ranked = DATA.all.filter(m => m.side);
+  const list = MODE === "sum" ? ranked : ranked.filter(m => m.min_ok);
+  document.getElementById("all").innerHTML =
+    `<div class="sec">${MODE === "sum" ? "두 팀 차이 합 순위" : "두 팀 모두 차이 1 이상 · 합산 순위"} (${list.length})</div>` +
+    (list.length ? list.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
+}
+
+function renderHist() {
+  if (!HIST) return;
+  const key = MODE === "sum" ? "picks" : "picks_min";
+  let h = 0, m = 0;
+  HIST.forEach(d => { const x = d[key] || {}; h += x.hit || 0; m += x.miss || 0; });
+  document.getElementById("stats").innerHTML = `<div class="stats">
+    <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
+    <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
+    <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>`;
+  document.getElementById("hist").innerHTML = HIST.length ? HIST.map(d => {
+    const x = d[key] || {list: []}, lst = x.list || [];
+    return `<div class="day"><h3>${esc(d.date)}<span>${x.hit || 0}적중 ${x.miss || 0}미적중${x.wait ? ` · ${x.wait}대기` : ""}</span></h3>
+      ${lst.length ? lst.map((p, i) => `<div class="hp">
         <span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)} · ${p.kickoff}</small></span>
         <span class="rt"><span class="pick ${p.side}">${p.line} ${kr(p.side)}${od(p, p.side)}</span> ${resTag(p.result)}
           <small>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</small></span>
-      </div>`).join("") : `<div class="empty">픽 없음</div>`);
-    };
-    document.getElementById("hist").innerHTML = list.length ? list.map(d => `
-      <div class="day"><h3>${esc(d.date)}</h3>${block("합산 기준", d.picks)}${block("최소률 기준", d.picks_min)}</div>`).join("")
-      : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
-  }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
+      </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`;
+  }).join("") : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
 }
 </script>
 </body>
