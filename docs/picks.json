@@ -1,6 +1,6 @@
 {
  "date": "11월 29일 (일) 경기",
- "generated_at": "2026-11-28 23:24 KST",
+ "generated_at": "2026-11-28 23:49 KST",
  "total_matches": 271,
  "analysed": 142,
  "sports": [
@@ -90,9 +90,9 @@
    "score": 1.54,
    "min_gap": 1.12,
    "min_ok": true,
-   "odds_over": 1.71,
-   "odds_under": 2.05,
-   "pick_odds": 1.71,
+   "odds_over": 1.67,
+   "odds_under": 2.15,
+   "pick_odds": 1.67,
    "provider": "DraftKings",
    "event_id": "401875537",
    "sport_code": "soccer",
@@ -208,9 +208,9 @@
    "score": 1.54,
    "min_gap": 1.12,
    "min_ok": true,
-   "odds_over": 1.71,
-   "odds_under": 2.05,
-   "pick_odds": 1.71,
+   "odds_over": 1.67,
+   "odds_under": 2.15,
+   "pick_odds": 1.67,
    "provider": "DraftKings",
    "event_id": "401875537",
    "sport_code": "soccer",
@@ -441,7 +441,7 @@
    "min_gap": 0.68,
    "min_ok": false,
    "odds_over": 1.77,
-   "odds_under": 1.95,
+   "odds_under": 2.0,
    "pick_odds": 1.77,
    "provider": "DraftKings",
    "event_id": "401931996",
@@ -498,9 +498,9 @@
    "score": 1.08,
    "min_gap": 0.63,
    "min_ok": false,
-   "odds_over": 2.3,
-   "odds_under": 1.57,
-   "pick_odds": 1.57,
+   "odds_over": 2.25,
+   "odds_under": 1.61,
+   "pick_odds": 1.61,
    "provider": "DraftKings",
    "event_id": "401880730",
    "sport_code": "soccer",
@@ -538,6 +538,35 @@
   },
   {
    "sport": "축구",
+   "league": "세리에A",
+   "kickoff": "11/29 23:00",
+   "kickoff_unix": 1795960800,
+   "home": "Sassuolo",
+   "away": "Napoli",
+   "home_scored": "1.33",
+   "home_conceded": "2.58",
+   "home_total": "3.92",
+   "away_scored": "1.58",
+   "away_conceded": "1.17",
+   "away_total": "2.75",
+   "home_diff": 1.42,
+   "away_diff": 0.25,
+   "line": 2.5,
+   "side": "OVER",
+   "score": 1.04,
+   "min_gap": 0.25,
+   "min_ok": false,
+   "odds_over": 1.57,
+   "odds_under": 2.35,
+   "pick_odds": 1.57,
+   "provider": "DraftKings",
+   "event_id": "401874992",
+   "sport_code": "soccer",
+   "league_code": "ita.1",
+   "rank": 15
+  },
+  {
+   "sport": "축구",
    "league": "벨기에 1부",
    "kickoff": "11/29 04:45",
    "kickoff_unix": 1795895100,
@@ -563,7 +592,7 @@
    "event_id": "401878933",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "rank": 15
+   "rank": 16
   },
   {
    "sport": "축구",
@@ -585,14 +614,14 @@
    "score": 1.03,
    "min_gap": 0.68,
    "min_ok": false,
-   "odds_over": 1.65,
-   "odds_under": 2.2,
-   "pick_odds": 1.65,
+   "odds_over": 1.57,
+   "odds_under": 2.35,
+   "pick_odds": 1.57,
    "provider": "DraftKings",
    "event_id": "401880132",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 16
+   "rank": 17
   },
   {
    "sport": "축구",
@@ -614,14 +643,14 @@
    "score": 1.03,
    "min_gap": 0.79,
    "min_ok": false,
-   "odds_over": 1.87,
-   "odds_under": 1.87,
-   "pick_odds": 1.87,
+   "odds_over": 1.95,
+   "odds_under": 1.77,
+   "pick_odds": 1.77,
    "provider": "DraftKings",
    "event_id": "401878328",
    "sport_code": "soccer",
    "league_code": "sco.1",
-   "rank": 17
+   "rank": 18
   },
   {
    "sport": "축구",
@@ -650,7 +679,7 @@
    "event_id": "401875531",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 18
+   "rank": 19
   },
   {
    "sport": "축구",
@@ -679,7 +708,7 @@
    "event_id": "401841336",
    "sport_code": "soccer",
    "league_code": "bra.1",
-   "rank": 19
+   "rank": 20
   },
   {
    "sport": "축구",
@@ -701,14 +730,14 @@
    "score": 0.88,
    "min_gap": 0.21,
    "min_ok": false,
-   "odds_over": 1.74,
-   "odds_under": 2.05,
-   "pick_odds": 1.74,
+   "odds_over": 1.69,
+   "odds_under": 2.1,
+   "pick_odds": 1.69,
    "provider": "DraftKings",
    "event_id": "401880126",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 20
+   "rank": 21
   },
   {
    "sport": "축구",
@@ -730,14 +759,14 @@
    "score": 0.87,
    "min_gap": 0.62,
    "min_ok": false,
-   "odds_over": 1.71,
+   "odds_over": 1.74,
    "odds_under": 2.05,
-   "pick_odds": 1.71,
+   "pick_odds": 1.74,
    "provider": "DraftKings",
    "event_id": "401880729",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "rank": 21
+   "rank": 22
   },
   {
    "sport": "농구",
@@ -762,11 +791,11 @@
    "odds_over": 1.87,
    "odds_under": 1.95,
    "pick_odds": 1.87,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401910050",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 22
+   "rank": 23
   },
   {
    "sport": "축구",
@@ -795,7 +824,7 @@
    "event_id": "401880721",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "rank": 23
+   "rank": 24
   },
   {
    "sport": "축구",
@@ -817,14 +846,14 @@
    "score": 0.83,
    "min_gap": 0.56,
    "min_ok": false,
-   "odds_over": 1.54,
+   "odds_over": 1.56,
    "odds_under": 2.35,
-   "pick_odds": 1.54,
+   "pick_odds": 1.56,
    "provider": "DraftKings",
    "event_id": "401881246",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "rank": 24
+   "rank": 25
   },
   {
    "sport": "축구",
@@ -853,7 +882,7 @@
    "event_id": "401878932",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "rank": 25
+   "rank": 26
   },
   {
    "sport": "축구",
@@ -882,7 +911,7 @@
    "event_id": "401888242",
    "sport_code": "soccer",
    "league_code": "tur.1",
-   "rank": 26
+   "rank": 27
   },
   {
    "sport": "축구",
@@ -911,7 +940,7 @@
    "event_id": "401899522",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "rank": 27
+   "rank": 28
   },
   {
    "sport": "축구",
@@ -940,7 +969,7 @@
    "event_id": "401875535",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 28
+   "rank": 29
   },
   {
    "sport": "축구",
@@ -969,7 +998,7 @@
    "event_id": "401881743",
    "sport_code": "soccer",
    "league_code": "aut.1",
-   "rank": 29
+   "rank": 30
   },
   {
    "sport": "축구",
@@ -998,7 +1027,7 @@
    "event_id": "401896808",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "rank": 30
+   "rank": 31
   },
   {
    "sport": "축구",
@@ -1027,7 +1056,36 @@
    "event_id": "401842891",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 31
+   "rank": 32
+  },
+  {
+   "sport": "축구",
+   "league": "잉글랜드 리그1",
+   "kickoff": "11/29 00:00",
+   "kickoff_unix": 1795878000,
+   "home": "Luton",
+   "away": "Oxford Utd",
+   "home_scored": "1.93",
+   "home_conceded": "1.47",
+   "home_total": "3.40",
+   "away_scored": "1.86",
+   "away_conceded": "1.00",
+   "away_total": "2.86",
+   "home_diff": 0.9,
+   "away_diff": 0.36,
+   "line": 2.5,
+   "side": "OVER",
+   "score": 0.79,
+   "min_gap": 0.36,
+   "min_ok": false,
+   "odds_over": 1.56,
+   "odds_under": 2.35,
+   "pick_odds": 1.56,
+   "provider": "DraftKings",
+   "event_id": "401880726",
+   "sport_code": "soccer",
+   "league_code": "eng.3",
+   "rank": 33
   },
   {
    "sport": "축구",
@@ -1050,13 +1108,13 @@
    "min_gap": 0.57,
    "min_ok": false,
    "odds_over": 1.95,
-   "odds_under": 1.77,
-   "pick_odds": 1.77,
+   "odds_under": 1.8,
+   "pick_odds": 1.8,
    "provider": "DraftKings",
    "event_id": "401880727",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "rank": 32
+   "rank": 34
   },
   {
    "sport": "축구",
@@ -1085,7 +1143,7 @@
    "event_id": "401878331",
    "sport_code": "soccer",
    "league_code": "sco.1",
-   "rank": 33
+   "rank": 35
   },
   {
    "sport": "축구",
@@ -1114,7 +1172,7 @@
    "event_id": "401878327",
    "sport_code": "soccer",
    "league_code": "sco.1",
-   "rank": 34
+   "rank": 36
   },
   {
    "sport": "축구",
@@ -1143,7 +1201,7 @@
    "event_id": "401842893",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 35
+   "rank": 37
   },
   {
    "sport": "축구",
@@ -1165,14 +1223,14 @@
    "score": 0.74,
    "min_gap": 0.32,
    "min_ok": false,
-   "odds_over": 1.59,
-   "odds_under": 2.35,
-   "pick_odds": 1.59,
+   "odds_over": 1.57,
+   "odds_under": 2.4,
+   "pick_odds": 1.57,
    "provider": "DraftKings",
    "event_id": "401879226",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 36
+   "rank": 38
   },
   {
    "sport": "축구",
@@ -1201,7 +1259,7 @@
    "event_id": "401881243",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "rank": 37
+   "rank": 39
   },
   {
    "sport": "축구",
@@ -1230,7 +1288,7 @@
    "event_id": "401842897",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 38
+   "rank": 40
   },
   {
    "sport": "축구",
@@ -1259,36 +1317,7 @@
    "event_id": "401842896",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 39
-  },
-  {
-   "sport": "축구",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "11/29 00:00",
-   "kickoff_unix": 1795878000,
-   "home": "Birmingham",
-   "away": "Bolton",
-   "home_scored": "1.76",
-   "home_conceded": "0.88",
-   "home_total": "2.65",
-   "away_scored": "1.29",
-   "away_conceded": "1.94",
-   "away_total": "3.24",
-   "home_diff": -0.85,
-   "away_diff": -0.26,
-   "line": 3.5,
-   "side": "UNDER",
-   "score": 0.7,
-   "min_gap": 0.26,
-   "min_ok": false,
-   "odds_over": 2.35,
-   "odds_under": 1.57,
-   "pick_odds": 1.57,
-   "provider": "DraftKings",
-   "event_id": "401880136",
-   "sport_code": "soccer",
-   "league_code": "eng.2",
-   "rank": 40
+   "rank": 41
   },
   {
    "sport": "축구",
@@ -1310,14 +1339,14 @@
    "score": 0.67,
    "min_gap": 0.43,
    "min_ok": false,
-   "odds_over": 1.67,
-   "odds_under": 2.15,
-   "pick_odds": 1.67,
+   "odds_over": 1.71,
+   "odds_under": 2.05,
+   "pick_odds": 1.71,
    "provider": "DraftKings",
    "event_id": "401878332",
    "sport_code": "soccer",
    "league_code": "sco.1",
-   "rank": 41
+   "rank": 42
   },
   {
    "sport": "축구",
@@ -1346,7 +1375,7 @@
    "event_id": "401874725",
    "sport_code": "soccer",
    "league_code": "den.1",
-   "rank": 42
+   "rank": 43
   },
   {
    "sport": "축구",
@@ -1375,7 +1404,7 @@
    "event_id": "401885040",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "rank": 43
+   "rank": 44
   },
   {
    "sport": "축구",
@@ -1397,14 +1426,14 @@
    "score": 0.62,
    "min_gap": 0.41,
    "min_ok": false,
-   "odds_over": 1.69,
-   "odds_under": 2.15,
-   "pick_odds": 1.69,
+   "odds_over": 1.74,
+   "odds_under": 2.1,
+   "pick_odds": 1.74,
    "provider": "DraftKings",
    "event_id": "401876394",
    "sport_code": "soccer",
    "league_code": "fra.1",
-   "rank": 44
+   "rank": 45
   },
   {
    "sport": "축구",
@@ -1433,7 +1462,7 @@
    "event_id": "401883100",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "rank": 45
+   "rank": 46
   },
   {
    "sport": "축구",
@@ -1462,7 +1491,7 @@
    "event_id": "401899524",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "rank": 46
+   "rank": 47
   },
   {
    "sport": "축구",
@@ -1491,7 +1520,36 @@
    "event_id": "401881241",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "rank": 47
+   "rank": 48
+  },
+  {
+   "sport": "축구",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/29 00:00",
+   "kickoff_unix": 1795878000,
+   "home": "Birmingham",
+   "away": "Bolton",
+   "home_scored": "1.76",
+   "home_conceded": "0.88",
+   "home_total": "2.65",
+   "away_scored": "1.29",
+   "away_conceded": "1.94",
+   "away_total": "3.24",
+   "home_diff": 0.15,
+   "away_diff": 0.74,
+   "line": 2.5,
+   "side": "OVER",
+   "score": 0.55,
+   "min_gap": 0.15,
+   "min_ok": false,
+   "odds_over": 1.56,
+   "odds_under": 2.4,
+   "pick_odds": 1.56,
+   "provider": "DraftKings",
+   "event_id": "401880136",
+   "sport_code": "soccer",
+   "league_code": "eng.2",
+   "rank": 49
   },
   {
    "sport": "축구",
@@ -1513,14 +1571,14 @@
    "score": 0.53,
    "min_gap": 0.12,
    "min_ok": false,
-   "odds_over": 1.8,
-   "odds_under": 2.0,
-   "pick_odds": 2.0,
+   "odds_over": 1.83,
+   "odds_under": 1.95,
+   "pick_odds": 1.95,
    "provider": "DraftKings",
    "event_id": "401882789",
    "sport_code": "soccer",
    "league_code": "esp.1",
-   "rank": 48
+   "rank": 50
   },
   {
    "sport": "축구",
@@ -1549,7 +1607,7 @@
    "event_id": "401933726",
    "sport_code": "soccer",
    "league_code": "usa.1",
-   "rank": 49
+   "rank": 51
   },
   {
    "sport": "축구",
@@ -1578,7 +1636,7 @@
    "event_id": "401874826",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "rank": 50
+   "rank": 52
   },
   {
    "sport": "축구",
@@ -1607,7 +1665,7 @@
    "event_id": "401878752",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 51
+   "rank": 53
   },
   {
    "sport": "축구",
@@ -1636,7 +1694,7 @@
    "event_id": "401879231",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 52
+   "rank": 54
   },
   {
    "sport": "축구",
@@ -1665,7 +1723,7 @@
    "event_id": "401883103",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "rank": 53
+   "rank": 55
   },
   {
    "sport": "하키",
@@ -1690,40 +1748,11 @@
    "odds_over": 1.77,
    "odds_under": 2.1,
    "pick_odds": 1.77,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892818",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 54
-  },
-  {
-   "sport": "축구",
-   "league": "잉글랜드 리그1",
-   "kickoff": "11/29 00:00",
-   "kickoff_unix": 1795878000,
-   "home": "Luton",
-   "away": "Oxford Utd",
-   "home_scored": "1.93",
-   "home_conceded": "1.47",
-   "home_total": "3.40",
-   "away_scored": "1.86",
-   "away_conceded": "1.00",
-   "away_total": "2.86",
-   "home_diff": -0.1,
-   "away_diff": -0.64,
-   "line": 3.5,
-   "side": "UNDER",
-   "score": 0.46,
-   "min_gap": 0.1,
-   "min_ok": false,
-   "odds_over": 2.2,
-   "odds_under": 1.62,
-   "pick_odds": 1.62,
-   "provider": "DraftKings",
-   "event_id": "401880726",
-   "sport_code": "soccer",
-   "league_code": "eng.3",
-   "rank": 55
+   "rank": 56
   },
   {
    "sport": "축구",
@@ -1752,7 +1781,7 @@
    "event_id": "401933724",
    "sport_code": "soccer",
    "league_code": "usa.1",
-   "rank": 56
+   "rank": 57
   },
   {
    "sport": "하키",
@@ -1777,11 +1806,11 @@
    "odds_over": 1.68,
    "odds_under": 2.24,
    "pick_odds": 1.68,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892817",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 57
+   "rank": 58
   },
   {
    "sport": "축구",
@@ -1810,7 +1839,7 @@
    "event_id": "401881250",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "rank": 58
+   "rank": 59
   },
   {
    "sport": "축구",
@@ -1832,14 +1861,14 @@
    "score": 0.43,
    "min_gap": 0.25,
    "min_ok": false,
-   "odds_over": 1.65,
-   "odds_under": 2.15,
-   "pick_odds": 1.65,
+   "odds_over": 1.67,
+   "odds_under": 2.1,
+   "pick_odds": 1.67,
    "provider": "DraftKings",
    "event_id": "401881244",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "rank": 59
+   "rank": 60
   },
   {
    "sport": "축구",
@@ -1868,7 +1897,7 @@
    "event_id": "401877523",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 60
+   "rank": 61
   },
   {
    "sport": "축구",
@@ -1890,14 +1919,14 @@
    "score": 0.42,
    "min_gap": 0.08,
    "min_ok": false,
-   "odds_over": 1.59,
-   "odds_under": 2.3,
-   "pick_odds": 1.59,
+   "odds_over": 1.65,
+   "odds_under": 2.2,
+   "pick_odds": 1.65,
    "provider": "DraftKings",
    "event_id": "401878931",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "rank": 61
+   "rank": 62
   },
   {
    "sport": "농구",
@@ -1922,11 +1951,11 @@
    "odds_over": 1.87,
    "odds_under": 1.95,
    "pick_odds": 1.87,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401910046",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 62
+   "rank": 63
   },
   {
    "sport": "축구",
@@ -1955,7 +1984,7 @@
    "event_id": "401879224",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "rank": 63
+   "rank": 64
   },
   {
    "sport": "축구",
@@ -1984,7 +2013,7 @@
    "event_id": "401896807",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "rank": 64
+   "rank": 65
   },
   {
    "sport": "축구",
@@ -2013,7 +2042,7 @@
    "event_id": "401878329",
    "sport_code": "soccer",
    "league_code": "sco.1",
-   "rank": 65
+   "rank": 66
   },
   {
    "sport": "축구",
@@ -2035,14 +2064,14 @@
    "score": 0.34,
    "min_gap": 0.27,
    "min_ok": false,
-   "odds_over": 1.69,
-   "odds_under": 2.15,
-   "pick_odds": 1.69,
+   "odds_over": 1.71,
+   "odds_under": 2.1,
+   "pick_odds": 1.71,
    "provider": "DraftKings",
    "event_id": "401882793",
    "sport_code": "soccer",
    "league_code": "esp.1",
-   "rank": 66
+   "rank": 67
   },
   {
    "sport": "축구",
@@ -2071,7 +2100,7 @@
    "event_id": "401881740",
    "sport_code": "soccer",
    "league_code": "aut.1",
-   "rank": 67
+   "rank": 68
   },
   {
    "sport": "축구",
@@ -2100,7 +2129,7 @@
    "event_id": "401933723",
    "sport_code": "soccer",
    "league_code": "usa.1",
-   "rank": 68
+   "rank": 69
   },
   {
    "sport": "하키",
@@ -2125,11 +2154,11 @@
    "odds_over": 1.77,
    "odds_under": 2.1,
    "pick_odds": 1.77,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892812",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 69
+   "rank": 70
   },
   {
    "sport": "하키",
@@ -2154,11 +2183,11 @@
    "odds_over": 1.8,
    "odds_under": 2.05,
    "pick_odds": 1.8,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892814",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 70
+   "rank": 71
   },
   {
    "sport": "축구",
@@ -2187,7 +2216,7 @@
    "event_id": "401875534",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "rank": 71
+   "rank": 72
   },
   {
    "sport": "축구",
@@ -2210,13 +2239,13 @@
    "min_gap": 0.04,
    "min_ok": false,
    "odds_over": 2.05,
-   "odds_under": 1.74,
+   "odds_under": 1.71,
    "pick_odds": 2.05,
    "provider": "DraftKings",
    "event_id": "401881738",
    "sport_code": "soccer",
    "league_code": "aut.1",
-   "rank": 72
+   "rank": 73
   },
   {
    "sport": "농구",
@@ -2241,11 +2270,11 @@
    "odds_over": 1.91,
    "odds_under": 1.91,
    "pick_odds": 1.91,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401910049",
    "sport_code": "basketball",
    "league_code": "nba",
-   "rank": 73
+   "rank": 74
   },
   {
    "sport": "축구",
@@ -2274,7 +2303,7 @@
    "event_id": "401876388",
    "sport_code": "soccer",
    "league_code": "fra.1",
-   "rank": 74
+   "rank": 75
   },
   {
    "sport": "축구",
@@ -2296,14 +2325,14 @@
    "score": 0.27,
    "min_gap": 0.12,
    "min_ok": false,
-   "odds_over": 1.67,
-   "odds_under": 2.15,
-   "pick_odds": 1.67,
+   "odds_over": 1.65,
+   "odds_under": 2.2,
+   "pick_odds": 1.65,
    "provider": "DraftKings",
    "event_id": "401880723",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "rank": 75
+   "rank": 76
   },
   {
    "sport": "축구",
@@ -2332,7 +2361,7 @@
    "event_id": "401885039",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "rank": 76
+   "rank": 77
   },
   {
    "sport": "축구",
@@ -2361,7 +2390,7 @@
    "event_id": "401883104",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "rank": 77
+   "rank": 78
   },
   {
    "sport": "하키",
@@ -2386,11 +2415,11 @@
    "odds_over": 1.95,
    "odds_under": 1.87,
    "pick_odds": 1.87,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892810",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 78
+   "rank": 79
   },
   {
    "sport": "축구",
@@ -2412,14 +2441,14 @@
    "score": 0.22,
    "min_gap": 0.15,
    "min_ok": false,
-   "odds_over": 1.83,
-   "odds_under": 1.95,
-   "pick_odds": 1.83,
+   "odds_over": 1.87,
+   "odds_under": 1.91,
+   "pick_odds": 1.87,
    "provider": "DraftKings",
    "event_id": "401880130",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 79
+   "rank": 80
   },
   {
    "sport": "하키",
@@ -2444,11 +2473,11 @@
    "odds_over": 1.89,
    "odds_under": 1.93,
    "pick_odds": 1.89,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892822",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 80
+   "rank": 81
   },
   {
    "sport": "축구",
@@ -2470,14 +2499,14 @@
    "score": 0.18,
    "min_gap": 0.09,
    "min_ok": false,
-   "odds_over": 1.83,
-   "odds_under": 1.95,
-   "pick_odds": 1.83,
+   "odds_over": 1.87,
+   "odds_under": 1.91,
+   "pick_odds": 1.87,
    "provider": "DraftKings",
    "event_id": "401880127",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 81
+   "rank": 82
   },
   {
    "sport": "하키",
@@ -2502,11 +2531,11 @@
    "odds_over": 2.05,
    "odds_under": 1.8,
    "pick_odds": 1.8,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892816",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 82
+   "rank": 83
   },
   {
    "sport": "축구",
@@ -2535,7 +2564,7 @@
    "event_id": "401877541",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 83
+   "rank": 84
   },
   {
    "sport": "축구",
@@ -2564,7 +2593,7 @@
    "event_id": "401877538",
    "sport_code": "soccer",
    "league_code": "jpn.1",
-   "rank": 84
+   "rank": 85
   },
   {
    "sport": "축구",
@@ -2593,7 +2622,7 @@
    "event_id": "401880125",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "rank": 85
+   "rank": 86
   },
   {
    "sport": "축구",
@@ -2622,7 +2651,7 @@
    "event_id": "401885393",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "rank": 86
+   "rank": 87
   },
   {
    "sport": "축구",
@@ -2651,7 +2680,7 @@
    "event_id": "401842894",
    "sport_code": "soccer",
    "league_code": "swe.1",
-   "rank": 87
+   "rank": 88
   },
   {
    "sport": "하키",
@@ -2676,11 +2705,11 @@
    "odds_over": 1.74,
    "odds_under": 2.14,
    "pick_odds": 1.74,
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "event_id": "401892815",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "rank": 88
+   "rank": 89
   },
   {
    "sport": "축구",
@@ -2709,7 +2738,7 @@
    "event_id": "401933737",
    "sport_code": "soccer",
    "league_code": "usa.1",
-   "rank": 89
+   "rank": 90
   }
  ]
 }
