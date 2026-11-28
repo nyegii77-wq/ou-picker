@@ -73,18 +73,18 @@
     <div class="meta" id="meta">불러오는 중…</div>
     <h2>합산 기준 TOP 2 <small class="hint">두 팀 차이 합이 가장 큰 경기</small></h2>
     <div id="picks"></div>
-    <h2>최소률 기준 TOP 2 <small class="hint">두 팀 모두 차이 1 이상 중 합산 상위</small></h2>
+    <h2>최소율 기준 TOP 2 <small class="hint">두 팀 모두 차이 1 이상 중 합산 상위</small></h2>
     <div id="picks_min"></div>
   </section>
 
   <section id="v-all" hidden>
     <div class="meta" id="meta2"></div>
-    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소률 기준</button></div>
+    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소율 기준</button></div>
     <div class="list" id="all"></div>
   </section>
 
   <section id="v-hist" hidden>
-    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소률 기준</button></div>
+    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소율 기준</button></div>
     <div id="stats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
@@ -127,7 +127,7 @@ function row(m) {
   return `<div class="row">
     <span class="no">${m.rank ?? "–"}</span>
     <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}</small></span>
-    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}${m.min_ok ? `<span class="mintag">최소률</span>` : ""}</small>`
+    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}${m.min_ok ? `<span class="mintag">최소율</span>` : ""}</small>`
       : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>홈 ${m.home_total} · 원정 ${m.away_total}</small>`}</span>
   </div>`;
 }

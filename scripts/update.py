@@ -12,7 +12,7 @@
   2) 경기마다 기준점 = 북메이커 언더오버 라인 (예: 축구 2.5/3.5, 농구 222.5)
   3) 팀별 (평균득점 + 평균실점) 을 기준점과 비교.
   4) 두 팀 모두 위면 오버, 모두 아래면 언더 (엇갈리면 제외).
-  6) 최소률 기준: 홈·원정 두 팀 차이가 각각 1 이상(축구 1골 기준, 다른 종목은
+  6) 최소율 기준: 홈·원정 두 팀 차이가 각각 1 이상(축구 1골 기준, 다른 종목은
      같은 비율로 환산)인 경기 중 합산 강도 상위 TOP N 을 따로 고른다.
   5) 종목마다 점수 단위가 달라서(축구 1골 ≠ 농구 1점) 차이를
      그 종목 총점의 보통 흔들림 폭(표준편차)으로 나눠 '차이 강도'로 환산하고,
@@ -26,7 +26,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 TOP_N = int(os.environ.get("TOP_N", "2"))
-MIN_GAP = float(os.environ.get("MIN_GAP", "1"))   # 최소률 기준: 두 팀 각각 이 값 이상 (축구 골 단위)
+MIN_GAP = float(os.environ.get("MIN_GAP", "1"))   # 최소율 기준: 두 팀 각각 이 값 이상 (축구 골 단위)
 MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "4"))
 KST = timezone(timedelta(hours=9))
 MOCK_DIR = os.environ.get("MOCK_DIR")
@@ -313,7 +313,7 @@ def main():
             odds_over, odds_under = ou_odds(o_src)
             sd = SPREAD.get(league) or SPREAD.get(sport) or SPREAD.get("nfl")
             score = (abs(h_diff) + abs(a_diff)) / sd if side else 0
-            # 축구 골 단위로 환산한 두 팀 중 작은 쪽 차이 (최소률 기준용)
+            # 축구 골 단위로 환산한 두 팀 중 작은 쪽 차이 (최소율 기준용)
             min_gap = min(abs(h_diff), abs(a_diff)) / sd * SPREAD["soccer"] if side else 0
             name = lambda c: c["team"].get("shortDisplayName") or c["team"].get("displayName")  # noqa: E731
             rows.append({
