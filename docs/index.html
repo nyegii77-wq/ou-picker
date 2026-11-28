@@ -28,6 +28,8 @@
   .pick { white-space:nowrap; font-size:15px; font-weight:800; }
   .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
   .odds { color:var(--text); font-weight:700; font-size:.85em; background:#262b35; padding:1px 6px; border-radius:6px; margin-left:4px; }
+  .hint { color:var(--sub); font-weight:400; font-size:11px; margin-left:4px; }
+  .mintag { font-size:10px; font-weight:700; color:#ffd166; border:1px solid #ffd166; border-radius:5px; padding:0 4px; margin-left:4px; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:1fr auto auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -65,7 +67,10 @@
 
   <section id="v-today">
     <div class="meta" id="meta">불러오는 중…</div>
+    <h2>합산 기준 TOP 2 <small class="hint">두 팀 차이 합이 가장 큰 경기</small></h2>
     <div id="picks"></div>
+    <h2>최소률 기준 TOP 2 <small class="hint">두 팀 모두 차이 1 이상 중 합산 상위</small></h2>
+    <div id="picks_min"></div>
   </section>
 
   <section id="v-all" hidden>
@@ -108,7 +113,7 @@ function card(m, i) {
       <span>${esc(m.home)}</span><span>${m.home_scored} + ${m.home_conceded}</span><span>${m.home_total}</span><span class="${cls(m.home_diff)}">${f(m.home_diff)}</span>
       <span>${esc(m.away)}</span><span>${m.away_scored} + ${m.away_conceded}</span><span>${m.away_total}</span><span class="${cls(m.away_diff)}">${f(m.away_diff)}</span>
     </div>
-    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b>${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
+    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b> · 최소 차 ${m.min_gap != null ? m.min_gap.toFixed(2) : "–"}${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
   </div>`;
 }
 
@@ -116,7 +121,7 @@ function row(m) {
   return `<div class="row">
     <span class="no">${m.rank ?? "–"}</span>
     <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}</small></span>
-    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}</small>`
+    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}${m.min_ok ? `<span class="mintag">최소률</span>` : ""}</small>`
       : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>홈 ${m.home_total} · 원정 ${m.away_total}</small>`}</span>
   </div>`;
 }
@@ -125,8 +130,10 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   const meta = `${d.date} · ${(d.sports || []).join("·")} 두 팀 방향 일치 ${d.all.filter(m => m.side).length}경기 · 갱신 ${d.generated_at}`;
   document.getElementById("meta").textContent = meta;
   document.getElementById("meta2").textContent = meta;
-  document.getElementById("picks").innerHTML = d.picks.length
-    ? d.picks.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+  const put = (id, list) => document.getElementById(id).innerHTML = (list && list.length)
+    ? list.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+  put("picks", d.picks);
+  put("picks_min", d.picks_min);
   const ranked = d.all.filter(m => m.side);
   document.getElementById("all").innerHTML = ranked.length
     ? ranked.map(row).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
@@ -137,20 +144,24 @@ function loadHist() {
   if (histLoaded) return;
   histLoaded = true;
   fetch("history/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
-    let hit = 0, miss = 0;
-    list.forEach(d => { hit += d.hit; miss += d.miss; });
-    const rate = hit + miss ? Math.round(hit / (hit + miss) * 100) + "%" : "–";
-    document.getElementById("stats").innerHTML =
-      `<div class="stat"><b>${rate}</b><span>적중률</span></div>` +
-      `<div class="stat"><b style="color:var(--hit)">${hit}</b><span>적중</span></div>` +
-      `<div class="stat"><b style="color:var(--miss)">${miss}</b><span>미적중</span></div>`;
-    document.getElementById("hist").innerHTML = list.length ? list.map(d => `
-      <div class="day"><h3>${esc(d.date)}<span>${d.hit}적중 ${d.miss}미적중${d.wait ? ` · ${d.wait}대기` : ""}</span></h3>
-      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp">
+    const sum = key => { let h = 0, m = 0; list.forEach(d => { const x = d[key] || {}; h += x.hit || 0; m += x.miss || 0; }); return [h, m]; };
+    const statRow = (label, [h, m]) => `<div class="sec">${label}</div><div class="stats">
+      <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
+      <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
+      <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>`;
+    document.getElementById("stats").innerHTML = statRow("합산 기준", sum("picks")) + statRow("최소률 기준", sum("picks_min"));
+    document.getElementById("stats").className = "";
+    const block = (label, x) => {
+      x = x || {list: []};
+      const head = `<div class="sec">${label} · ${x.hit || 0}적중 ${x.miss || 0}미적중${x.wait ? ` · ${x.wait}대기` : ""}</div>`;
+      return head + ((x.list || []).length ? x.list.map((p, i) => `<div class="hp">
         <span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)} · ${p.kickoff}</small></span>
         <span class="rt"><span class="pick ${p.side}">${p.line} ${kr(p.side)}${od(p, p.side)}</span> ${resTag(p.result)}
           <small>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</small></span>
-      </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
+      </div>`).join("") : `<div class="empty">픽 없음</div>`);
+    };
+    document.getElementById("hist").innerHTML = list.length ? list.map(d => `
+      <div class="day"><h3>${esc(d.date)}</h3>${block("합산 기준", d.picks)}${block("최소률 기준", d.picks_min)}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
