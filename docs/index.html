@@ -43,7 +43,7 @@
   .hint { color:var(--sub); font-weight:400; font-size:11px; margin-left:4px; }
   .mintag { font-size:10px; font-weight:700; color:#ffd166; border:1px solid #ffd166; border-radius:5px; padding:0 4px; margin-left:4px; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
-  .grid { display:grid; grid-template-columns:1fr auto auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
+  .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
   .pos { color:var(--over); } .neg { color:var(--under); }
   .score { margin-top:10px; font-size:13px; color:var(--sub); }
@@ -79,9 +79,9 @@
 
   <section id="v-today">
     <div class="meta" id="meta">불러오는 중…</div>
-    <h2>합산 기준 TOP 2 <small class="hint">두 팀 차이 합이 가장 큰 경기</small></h2>
+    <h2>합산 기준 TOP 2 <small class="hint">득점·실점 차이 합이 가장 큰 경기</small></h2>
     <div id="picks"></div>
-    <h2>최소율 기준 TOP 2 <small class="hint">두 팀 모두 차이 1 이상 중 합산 상위</small></h2>
+    <h2>최소율 기준 TOP 2 <small class="hint">득점·실점 모두 차이 1 이상 중 합산 상위</small></h2>
     <div id="picks_min"></div>
   </section>
 
@@ -124,9 +124,9 @@ function card(m, i) {
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
       <span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span></div>
     <div class="grid">
-      <span class="h">팀 (홈/원정 기록)</span><span class="h">득점+실점</span><span class="h">합계</span><span class="h">기준 ${m.line} 대비</span>
-      <span>${esc(m.home)} <small style="color:var(--sub)">홈${m.home_n ? " " + m.home_n + "경기" : ""}</small></span><span>${m.home_scored} + ${m.home_conceded}</span><span>${m.home_total}</span><span class="${cls(m.home_diff)}">${f(m.home_diff)}</span>
-      <span>${esc(m.away)} <small style="color:var(--sub)">원정${m.away_n ? " " + m.away_n + "경기" : ""}</small></span><span>${m.away_scored} + ${m.away_conceded}</span><span>${m.away_total}</span><span class="${cls(m.away_diff)}">${f(m.away_diff)}</span>
+      <span class="h"></span><span class="h">홈 ${esc(m.home)}${m.home_n ? ` (${m.home_n})` : ""} + 원정 ${esc(m.away)}${m.away_n ? ` (${m.away_n})` : ""}</span><span class="h">합</span><span class="h">기준 ${m.line} 대비</span>
+      <span>득점</span><span>${m.home_scored} + ${m.away_scored}</span><span>${m.goal_sum ?? m.home_total}</span><span class="${cls(m.goal_diff ?? m.home_diff)}">${f(m.goal_diff ?? m.home_diff)}</span>
+      <span>실점</span><span>${m.home_conceded} + ${m.away_conceded}</span><span>${m.concede_sum ?? m.away_total}</span><span class="${cls(m.concede_diff ?? m.away_diff)}">${f(m.concede_diff ?? m.away_diff)}</span>
     </div>
     <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b> · 최소 차 ${m.min_gap != null ? m.min_gap.toFixed(2) : "–"}${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
   </div>`;
@@ -137,12 +137,12 @@ function row(m) {
     <span class="no">${m.rank ?? "–"}</span>
     <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}</small></span>
     <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}${m.min_ok ? `<span class="mintag">최소율</span>` : ""}</small>`
-      : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>홈 ${m.home_total} · 원정 ${m.away_total}</small>`}</span>
+      : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>득점합 ${m.home_total} · 실점합 ${m.away_total}</small>`}</span>
   </div>`;
 }
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  const meta = `${d.date} · ${(d.sports || []).join("·")} 두 팀 방향 일치 ${d.all.filter(m => m.side).length}경기 · 갱신 ${d.generated_at}`;
+  const meta = `${d.date} · ${(d.sports || []).join("·")} 득점·실점 방향 일치 ${d.all.filter(m => m.side).length}경기 · 갱신 ${d.generated_at}`;
   document.getElementById("meta").textContent = meta;
   document.getElementById("meta2").textContent = meta;
   const put = (id, list) => document.getElementById(id).innerHTML = (list && list.length)
@@ -173,7 +173,7 @@ function renderAll() {
   const ranked = DATA.all.filter(m => m.side);
   const list = MODE === "sum" ? ranked : ranked.filter(m => m.min_ok);
   document.getElementById("all").innerHTML =
-    `<div class="sec">${MODE === "sum" ? "두 팀 차이 합 순위" : "두 팀 모두 차이 1 이상 · 합산 순위"} (${list.length})</div>` +
+    `<div class="sec">${MODE === "sum" ? "득점·실점 차이 합 순위" : "득점·실점 모두 차이 1 이상 · 합산 순위"} (${list.length})</div>` +
     (list.length ? list.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
 }
 

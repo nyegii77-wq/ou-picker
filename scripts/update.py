@@ -10,8 +10,9 @@
   1) 대상 날짜(한국시간 하루 00:00~23:59)의 모든 종목·리그 경기를 모은다.
      18시 이후 실행하면 다음 날, 그 전이면 오늘. (매일 23시쯤 실행 → 다음 날 픽)
   2) 경기마다 기준점 = 북메이커 언더오버 라인 (예: 축구 2.5/3.5, 농구 222.5)
-  3) 이번 시즌 그 리그 경기만으로 홈팀은 홈경기, 원정팀은 원정경기의
-     (평균득점 + 평균실점) 을 계산해 기준점과 비교.
+  3) 이번 시즌 그 리그 경기만으로 홈팀은 홈경기, 원정팀은 원정경기 평균을 구해
+     득점 합(홈 평균득점 + 원정 평균득점), 실점 합(홈 평균실점 + 원정 평균실점)을
+     각각 기준점과 비교. 둘 다 위면 오버, 둘 다 아래면 언더.
   4) 두 팀 모두 위면 오버, 모두 아래면 언더 (엇갈리면 제외).
   6) 최소율 기준: 홈·원정 두 팀 차이가 각각 1 이상(축구 1골 기준, 다른 종목은
      같은 비율로 환산)인 경기 중 합산 강도 상위 TOP N 을 따로 고른다.
@@ -578,7 +579,8 @@ def main():
             a = (table.get(a_id) or {}).get("away")   # 원정팀은 원정경기 기록
             if not h or not a or min(h[2], a[2]) < MIN_PLAYED:
                 continue
-            h_total, a_total = h[0] + h[1], a[0] + a[1]
+            # 득점 합 = 홈팀 평균득점 + 원정팀 평균득점 / 실점 합 = 홈팀 평균실점 + 원정팀 평균실점
+            h_total, a_total = h[0] + a[0], h[1] + a[1]
             h_diff, a_diff = h_total - line, a_total - line
             side = "OVER" if h_diff > 0 and a_diff > 0 else "UNDER" if h_diff < 0 and a_diff < 0 else None
             o_src = next((o for o in odds if o.get("overUnder")), {})
@@ -596,6 +598,8 @@ def main():
                 "home_scored": fmt(h[0]), "home_conceded": fmt(h[1]), "home_total": fmt(h_total),
                 "away_scored": fmt(a[0]), "away_conceded": fmt(a[1]), "away_total": fmt(a_total),
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
+                "goal_sum": fmt(h_total), "concede_sum": fmt(a_total),
+                "goal_diff": round(h_diff, 2), "concede_diff": round(a_diff, 2),
                 "line": line, "line_src": line_src, "side": side, "score": round(score, 2),
                 "min_gap": round(min_gap, 2), "min_ok": bool(side) and min_gap >= MIN_GAP,
                 "odds_over": odds_over, "odds_under": odds_under,
