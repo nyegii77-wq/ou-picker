@@ -36,40 +36,107 @@ SITE = "https://site.api.espn.com/apis/site/v2/sports"
 STAND = "https://site.api.espn.com/apis/v2/sports"
 
 # (종목, 리그 코드, 표시 이름, 종목 한글)
+# (종목, 리그 코드, 표시 이름, 종목 한글) — ESPN에 없는 코드는 자동으로 건너뜀
 LEAGUES = [
-    # 축구
-    ("soccer", "eng.1", "EPL", "축구"), ("soccer", "eng.2", "잉글랜드 챔피언십", "축구"),
-    ("soccer", "eng.3", "잉글랜드 리그1", "축구"), ("soccer", "eng.4", "잉글랜드 리그2", "축구"),
-    ("soccer", "esp.1", "라리가", "축구"), ("soccer", "esp.2", "스페인 2부", "축구"),
-    ("soccer", "ger.1", "분데스리가", "축구"), ("soccer", "ger.2", "독일 2부", "축구"),
-    ("soccer", "ita.1", "세리에A", "축구"), ("soccer", "ita.2", "세리에B", "축구"),
-    ("soccer", "fra.1", "리그1", "축구"), ("soccer", "fra.2", "프랑스 2부", "축구"),
-    ("soccer", "ned.1", "에레디비시", "축구"), ("soccer", "por.1", "포르투갈 1부", "축구"),
-    ("soccer", "bel.1", "벨기에 1부", "축구"), ("soccer", "tur.1", "튀르키예 1부", "축구"),
-    ("soccer", "sco.1", "스코틀랜드 1부", "축구"), ("soccer", "gre.1", "그리스 1부", "축구"),
-    ("soccer", "aut.1", "오스트리아 1부", "축구"), ("soccer", "sui.1", "스위스 1부", "축구"),
-    ("soccer", "den.1", "덴마크 1부", "축구"), ("soccer", "nor.1", "노르웨이 1부", "축구"),
-    ("soccer", "swe.1", "스웨덴 1부", "축구"), ("soccer", "usa.1", "MLS", "축구"),
-    ("soccer", "mex.1", "멕시코 1부", "축구"), ("soccer", "bra.1", "브라질 1부", "축구"),
-    ("soccer", "arg.1", "아르헨티나 1부", "축구"), ("soccer", "jpn.1", "J리그", "축구"),
-    ("soccer", "kor.1", "K리그1", "축구"), ("soccer", "chn.1", "중국 슈퍼리그", "축구"),
-    ("soccer", "aus.1", "A리그", "축구"), ("soccer", "ksa.1", "사우디 1부", "축구"),
-    ("soccer", "uefa.champions", "챔피언스리그", "축구"), ("soccer", "uefa.europa", "유로파리그", "축구"),
+    ("soccer", "eng.1", "EPL", "축구"),
+    ("soccer", "eng.2", "잉글랜드 챔피언십", "축구"),
+    ("soccer", "eng.3", "잉글랜드 리그1", "축구"),
+    ("soccer", "eng.4", "잉글랜드 리그2", "축구"),
+    ("soccer", "eng.5", "잉글랜드 내셔널리그", "축구"),
+    ("soccer", "eng.fa", "FA컵", "축구"),
+    ("soccer", "eng.league_cup", "EFL컵", "축구"),
+    ("soccer", "sco.1", "스코틀랜드 1부", "축구"),
+    ("soccer", "sco.2", "스코틀랜드 2부", "축구"),
+    ("soccer", "sco.3", "스코틀랜드 3부", "축구"),
+    ("soccer", "sco.4", "스코틀랜드 4부", "축구"),
+    ("soccer", "esp.1", "라리가", "축구"),
+    ("soccer", "esp.2", "스페인 2부", "축구"),
+    ("soccer", "esp.copa_del_rey", "코파델레이", "축구"),
+    ("soccer", "ger.1", "분데스리가", "축구"),
+    ("soccer", "ger.2", "독일 2부", "축구"),
+    ("soccer", "ger.3", "독일 3부", "축구"),
+    ("soccer", "ger.dfb_pokal", "DFB포칼", "축구"),
+    ("soccer", "ita.1", "세리에A", "축구"),
+    ("soccer", "ita.2", "세리에B", "축구"),
+    ("soccer", "ita.coppa_italia", "코파이탈리아", "축구"),
+    ("soccer", "fra.1", "리그1", "축구"),
+    ("soccer", "fra.2", "프랑스 2부", "축구"),
+    ("soccer", "fra.coupe_de_france", "쿠프드프랑스", "축구"),
+    ("soccer", "ned.1", "에레디비시", "축구"),
+    ("soccer", "ned.2", "네덜란드 2부", "축구"),
+    ("soccer", "por.1", "포르투갈 1부", "축구"),
+    ("soccer", "por.2", "포르투갈 2부", "축구"),
+    ("soccer", "bel.1", "벨기에 1부", "축구"),
+    ("soccer", "tur.1", "튀르키예 1부", "축구"),
+    ("soccer", "gre.1", "그리스 1부", "축구"),
+    ("soccer", "aut.1", "오스트리아 1부", "축구"),
+    ("soccer", "sui.1", "스위스 1부", "축구"),
+    ("soccer", "den.1", "덴마크 1부", "축구"),
+    ("soccer", "nor.1", "노르웨이 1부", "축구"),
+    ("soccer", "swe.1", "스웨덴 1부", "축구"),
+    ("soccer", "fin.1", "핀란드 1부", "축구"),
+    ("soccer", "irl.1", "아일랜드 1부", "축구"),
+    ("soccer", "pol.1", "폴란드 1부", "축구"),
+    ("soccer", "cze.1", "체코 1부", "축구"),
+    ("soccer", "cro.1", "크로아티아 1부", "축구"),
+    ("soccer", "srb.1", "세르비아 1부", "축구"),
+    ("soccer", "rou.1", "루마니아 1부", "축구"),
+    ("soccer", "rus.1", "러시아 1부", "축구"),
+    ("soccer", "ukr.1", "우크라이나 1부", "축구"),
+    ("soccer", "isr.1", "이스라엘 1부", "축구"),
+    ("soccer", "cyp.1", "키프로스 1부", "축구"),
+    ("soccer", "usa.1", "MLS", "축구"),
+    ("soccer", "usa.usl.1", "USL 챔피언십", "축구"),
+    ("soccer", "mex.1", "멕시코 1부", "축구"),
+    ("soccer", "mex.2", "멕시코 2부", "축구"),
+    ("soccer", "crc.1", "코스타리카 1부", "축구"),
+    ("soccer", "bra.1", "브라질 1부", "축구"),
+    ("soccer", "bra.2", "브라질 2부", "축구"),
+    ("soccer", "arg.1", "아르헨티나 1부", "축구"),
+    ("soccer", "chi.1", "칠레 1부", "축구"),
+    ("soccer", "col.1", "콜롬비아 1부", "축구"),
+    ("soccer", "per.1", "페루 1부", "축구"),
+    ("soccer", "ecu.1", "에콰도르 1부", "축구"),
+    ("soccer", "uru.1", "우루과이 1부", "축구"),
+    ("soccer", "par.1", "파라과이 1부", "축구"),
+    ("soccer", "jpn.1", "J리그", "축구"),
+    ("soccer", "jpn.2", "J2리그", "축구"),
+    ("soccer", "kor.1", "K리그1", "축구"),
+    ("soccer", "kor.2", "K리그2", "축구"),
+    ("soccer", "chn.1", "중국 슈퍼리그", "축구"),
+    ("soccer", "aus.1", "A리그", "축구"),
+    ("soccer", "ksa.1", "사우디 1부", "축구"),
+    ("soccer", "uae.1", "UAE 1부", "축구"),
+    ("soccer", "qat.1", "카타르 1부", "축구"),
+    ("soccer", "tha.1", "태국 1부", "축구"),
+    ("soccer", "ind.1", "인도 1부", "축구"),
+    ("soccer", "rsa.1", "남아공 1부", "축구"),
+    ("soccer", "egy.1", "이집트 1부", "축구"),
+    ("soccer", "uefa.champions", "챔피언스리그", "축구"),
+    ("soccer", "uefa.europa", "유로파리그", "축구"),
     ("soccer", "uefa.europa.conf", "컨퍼런스리그", "축구"),
-    # 농구
+    ("soccer", "conmebol.libertadores", "코파 리베르타도레스", "축구"),
+    ("soccer", "conmebol.sudamericana", "코파 수다메리카나", "축구"),
+    ("soccer", "concacaf.champions", "CONCACAF 챔피언스컵", "축구"),
+    ("soccer", "afc.champions", "AFC 챔피언스리그", "축구"),
+    ("soccer", "fifa.worldq.uefa", "월드컵 예선(유럽)", "축구"),
+    ("soccer", "uefa.nations", "UEFA 네이션스리그", "축구"),
+    ("soccer", "fifa.friendly", "A매치 친선", "축구"),
+    ("soccer", "eng.w.1", "잉글랜드 여자 WSL", "축구"),
+    ("soccer", "usa.nwsl", "미국 여자 NWSL", "축구"),
     ("basketball", "nba", "NBA", "농구"), ("basketball", "wnba", "WNBA", "농구"),
     ("basketball", "mens-college-basketball", "NCAA 남자농구", "농구"),
-    # 야구
-    ("baseball", "mlb", "MLB", "야구"),
-    # 하키
-    ("hockey", "nhl", "NHL", "하키"),
-    # 미식축구
+    ("basketball", "womens-college-basketball", "NCAA 여자농구", "농구"),
+    ("baseball", "mlb", "MLB", "야구"), ("baseball", "college-baseball", "NCAA 야구", "야구"),
+    ("hockey", "nhl", "NHL", "하키"), ("hockey", "mens-college-hockey", "NCAA 하키", "하키"),
     ("football", "nfl", "NFL", "미식축구"), ("football", "college-football", "NCAA 풋볼", "미식축구"),
+    ("football", "cfl", "CFL", "미식축구"), ("football", "ufl", "UFL", "미식축구"),
 ]
 
 
 # 경기 총점의 대략적인 표준편차 (종목 간 비교용)
 SPREAD = {"soccer": 1.6, "basketball": 18.0, "mens-college-basketball": 19.0, "wnba": 15.0,
+          "womens-college-basketball": 17.0, "college-baseball": 5.5, "cfl": 15.0, "ufl": 13.5,
           "baseball": 4.4, "hockey": 2.3, "nfl": 13.5, "college-football": 17.0}
 
 
@@ -223,6 +290,97 @@ def team_table(sport, league):
             continue
         table[tid] = (float(pf), float(pa), int(gp or 0))
     return table
+
+
+# ---------- ESPN에 배당이 없을 때: football-data.co.uk 2.5 배당으로 메인 라인 추정 ----------
+FD_DIV = {"eng.1": "E0", "eng.2": "E1", "eng.3": "E2", "eng.4": "E3", "eng.5": "EC",
+          "sco.1": "SC0", "sco.2": "SC1", "sco.3": "SC2", "sco.4": "SC3", "ger.1": "D1", "ger.2": "D2",
+          "ita.1": "I1", "ita.2": "I2", "esp.1": "SP1", "esp.2": "SP2", "fra.1": "F1", "fra.2": "F2",
+          "ned.1": "N1", "bel.1": "B1", "por.1": "P1", "tur.1": "T1", "gre.1": "G1"}
+_fd = None
+
+
+def fd_fixtures():
+    global _fd
+    if _fd is not None:
+        return _fd
+    _fd = []
+    import csv
+    import io
+    from zoneinfo import ZoneInfo
+    try:
+        if MOCK_DIR:
+            text = open(os.path.join(MOCK_DIR, "fixtures.csv"), encoding="utf-8").read()
+        else:
+            req = urllib.request.Request("https://www.football-data.co.uk/fixtures.csv",
+                                         headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                text = r.read().decode("utf-8-sig", errors="replace")
+    except Exception as e:  # noqa: BLE001
+        print(f"[warn] football-data fixtures: {e}", file=sys.stderr)
+        return _fd
+    uk = ZoneInfo("Europe/London")
+    for row in csv.DictReader(io.StringIO(text)):
+        try:
+            k = datetime.strptime(f"{row['Date']} {row.get('Time') or '15:00'}", "%d/%m/%Y %H:%M").replace(tzinfo=uk)
+        except (KeyError, ValueError):
+            continue
+        row["_ts"] = k.timestamp()
+        _fd.append(row)
+    return _fd
+
+
+def _norm(n):
+    import re
+    import unicodedata
+    n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+    n = re.sub(r"\b(fc|afc|cf|sc|ac|as|sv|vfb|vfl|fk|kv|kvc|krc|rsc|royal|club|de|the|cd|ud|sd|rc|ss|us|calcio|1\.)\b", " ", n)
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
+def _sim(a, b):
+    import difflib
+    a, b = _norm(a), _norm(b)
+    if not a or not b:
+        return 0
+    if a in b or b in a:
+        return 1.0
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def fd_lookup(league, ts, home_names, away_names):
+    div = FD_DIV.get(league)
+    if not div:
+        return None
+    best, best_s = None, 0
+    for row in fd_fixtures():
+        if row.get("Div") != div or abs(row["_ts"] - ts) > 4 * 3600:
+            continue
+        sh = max(_sim(n, row.get("HomeTeam", "")) for n in home_names)
+        sa = max(_sim(n, row.get("AwayTeam", "")) for n in away_names)
+        sc = min(sh, sa)
+        if sc > best_s:
+            best, best_s = row, sc
+    if not best or best_s < 0.6:
+        return None
+    o = next((float(best[k]) for k in ("BFE>2.5", "P>2.5", "Avg>2.5", "B365>2.5", "Max>2.5")
+              if (best.get(k) or "").replace(".", "", 1).isdigit()), None)
+    u = next((float(best[k]) for k in ("BFE<2.5", "P<2.5", "Avg<2.5", "B365<2.5", "Max<2.5")
+              if (best.get(k) or "").replace(".", "", 1).isdigit()), None)
+    if not o or not u or o <= 1 or u <= 1:
+        return None
+    import math
+
+    def p_over(lam, line):
+        return 1 - sum(math.exp(-lam) * lam ** k / math.factorial(k) for k in range(int(line) + 1))
+    target = (1 / o) / (1 / o + 1 / u)
+    lo, hi = 0.05, 8.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if p_over(mid, 2.5) < target else (lo, mid)
+    lam = (lo + hi) / 2
+    line = min((0.5, 1.5, 2.5, 3.5, 4.5), key=lambda L: abs(p_over(lam, L) - 0.5))
+    return line, (o, u) if line == 2.5 else (None, None)
 
 
 def to_decimal(v):
@@ -392,11 +550,18 @@ def main():
             comp = (ev.get("competitions") or [{}])[0] or {}
             odds = [o for o in (comp.get("odds") or []) if isinstance(o, dict)]
             line = next((o.get("overUnder") for o in odds if o.get("overUnder")), None)
-            if not line:
-                continue
             teams = {c.get("homeAway"): c for c in comp.get("competitors") or []
                      if isinstance(c, dict) and isinstance(c.get("team"), dict)}
             if "home" not in teams or "away" not in teams:
+                continue
+            line_src, fd_odds = "book", None
+            if not line and sport == "soccer":
+                names = lambda t: [t.get(x) for x in ("displayName", "shortDisplayName", "name", "location") if t.get(x)]  # noqa: E731
+                got = fd_lookup(league, k.timestamp(), names(teams["home"]["team"]), names(teams["away"]["team"]))
+                if got:
+                    line, fd_odds = got
+                    line_src = "est"
+            if not line:
                 continue
             try:
                 line = float(line)
@@ -417,7 +582,7 @@ def main():
             h_diff, a_diff = h_total - line, a_total - line
             side = "OVER" if h_diff > 0 and a_diff > 0 else "UNDER" if h_diff < 0 and a_diff < 0 else None
             o_src = next((o for o in odds if o.get("overUnder")), {})
-            odds_over, odds_under = ou_odds(o_src)
+            odds_over, odds_under = ou_odds(o_src) if line_src == "book" else fd_odds
             sd = SPREAD.get(league) or SPREAD.get(sport) or SPREAD.get("nfl")
             score = (abs(h_diff) + abs(a_diff)) / sd if side else 0
             # 축구 골 단위로 환산한 두 팀 중 작은 쪽 차이 (최소율 기준용)
@@ -431,11 +596,11 @@ def main():
                 "home_scored": fmt(h[0]), "home_conceded": fmt(h[1]), "home_total": fmt(h_total),
                 "away_scored": fmt(a[0]), "away_conceded": fmt(a[1]), "away_total": fmt(a_total),
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
-                "line": line, "side": side, "score": round(score, 2),
+                "line": line, "line_src": line_src, "side": side, "score": round(score, 2),
                 "min_gap": round(min_gap, 2), "min_ok": bool(side) and min_gap >= MIN_GAP,
                 "odds_over": odds_over, "odds_under": odds_under,
                 "pick_odds": (odds_over if side == "OVER" else odds_under) if side else None,
-                "provider": ((odds[0].get("provider") or {}).get("name", "")) if odds else "",
+                "provider": (((odds[0].get("provider") or {}).get("name", "")) if odds else "") if line_src == "book" else "football-data 2.5배당 추정",
                 "event_id": str(ev.get("id")), "sport_code": sport, "league_code": league,
             })
         print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)} ({src})")
