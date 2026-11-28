@@ -124,6 +124,33 @@ def team_table(sport, league):
     return table
 
 
+def to_decimal(v):
+    """미국식 배당(-113, +120) → 소수 배당(1.88, 2.20)"""
+    try:
+        v = str(v).strip().upper()
+        if v in ("EVEN", "EV"):
+            return 2.0
+        a = float(v.replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+    if a == 0:
+        return None
+    if abs(a) < 30:            # 이미 소수 배당
+        return round(a, 2)
+    return round(1 + a / 100, 2) if a > 0 else round(1 + 100 / abs(a), 2)
+
+
+def ou_odds(o):
+    tot = o.get("total") or {}
+    res = []
+    for side, legacy in (("over", "overOdds"), ("under", "underOdds")):
+        node = tot.get(side) or {}
+        val = ((node.get("close") or {}).get("odds") or (node.get("current") or {}).get("odds")
+               or (node.get("open") or {}).get("odds") or o.get(legacy))
+        res.append(to_decimal(val))
+    return res
+
+
 def fmt(x):
     return f"{x:.2f}" if abs(x) < 20 else f"{x:.1f}"
 
@@ -275,6 +302,8 @@ def main():
             h_total, a_total = h[0] + h[1], a[0] + a[1]
             h_diff, a_diff = h_total - line, a_total - line
             side = "OVER" if h_diff > 0 and a_diff > 0 else "UNDER" if h_diff < 0 and a_diff < 0 else None
+            o_src = next((o for o in odds if o.get("overUnder")), {})
+            odds_over, odds_under = ou_odds(o_src)
             sd = SPREAD.get(league) or SPREAD.get(sport) or SPREAD.get("nfl")
             score = (abs(h_diff) + abs(a_diff)) / sd if side else 0
             name = lambda c: c["team"].get("shortDisplayName") or c["team"].get("displayName")  # noqa: E731
@@ -286,6 +315,8 @@ def main():
                 "away_scored": fmt(a[0]), "away_conceded": fmt(a[1]), "away_total": fmt(a_total),
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
                 "line": line, "side": side, "score": round(score, 2),
+                "odds_over": odds_over, "odds_under": odds_under,
+                "pick_odds": (odds_over if side == "OVER" else odds_under) if side else None,
                 "provider": ((odds[0].get("provider") or {}).get("name", "")) if odds else "",
                 "event_id": str(ev.get("id")), "sport_code": sport, "league_code": league,
             })
