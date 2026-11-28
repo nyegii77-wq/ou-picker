@@ -42,12 +42,12 @@
 </head>
 <body>
 <main>
-  <h1>오늘의 오버/언더 픽</h1>
+  <h1>오버/언더 TOP 2 픽</h1>
   <div class="meta" id="meta">불러오는 중…</div>
-  <h2>오늘의 TOP 픽</h2>
+  <h2 id="ttl">TOP 픽</h2>
   <div id="picks"></div>
   <details>
-    <summary>오늘 분석한 전체 경기 보기</summary>
+    <summary>분석한 전체 경기 보기</summary>
     <table id="all"></table>
   </details>
   <div class="rule" id="rule"></div>
@@ -75,6 +75,7 @@ function card(m, i) {
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   document.getElementById("meta").textContent =
     `${d.date} · ${(d.sports||[]).join("·")} 경기 ${d.total_matches}개 중 기준점 있는 ${d.analysed}개 분석 · 갱신 ${d.generated_at}`;
+  document.getElementById("ttl").textContent = `${d.date} TOP ${d.picks.length || 2}`;
   document.getElementById("picks").innerHTML = d.picks.length
     ? d.picks.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   document.getElementById("all").innerHTML =

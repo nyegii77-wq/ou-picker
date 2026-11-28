@@ -2,7 +2,8 @@ name: Daily O/U picks
 
 on:
   schedule:
-    - cron: "7 22 * * *"   # 매일 07:07 (한국시간) — 이후 24시간 경기 분석
+    - cron: "37 13 * * *"  # 매일 22:37 (한국시간) — 다음 날 경기 전체 분석
+    - cron: "7 14 * * *"   # 23:07 한 번 더 (GitHub 예약 지연 대비, 23:30 전 완료)
   workflow_dispatch:        # Actions 탭에서 수동 실행 가능
 
 permissions:

@@ -7,7 +7,8 @@
   - standings  : 팀별 시즌 득점/실점/경기수
 
 로직
-  1) 실행 시점부터 24시간 안에 시작하는 모든 종목·리그 경기를 모은다.
+  1) 대상 날짜(한국시간 하루 00:00~23:59)의 모든 종목·리그 경기를 모은다.
+     18시 이후 실행하면 다음 날, 그 전이면 오늘. (매일 23시쯤 실행 → 다음 날 픽)
   2) 경기마다 기준점 = 북메이커 언더오버 라인 (예: 축구 2.5/3.5, 농구 222.5)
   3) 팀별 (평균득점 + 평균실점) 을 기준점과 비교.
   4) 두 팀 모두 위면 오버, 모두 아래면 언더 (엇갈리면 제외).
@@ -24,7 +25,6 @@ from datetime import datetime, timedelta, timezone
 
 TOP_N = int(os.environ.get("TOP_N", "2"))
 MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "4"))
-WINDOW_H = int(os.environ.get("WINDOW_HOURS", "24"))
 KST = timezone(timedelta(hours=9))
 MOCK_DIR = os.environ.get("MOCK_DIR")
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "picks.json")
@@ -130,9 +130,15 @@ def fmt(x):
 
 def main():
     now = datetime.now(KST)
-    end = now + timedelta(hours=WINDOW_H)
-    utc_days = sorted({(now + timedelta(hours=h)).astimezone(timezone.utc).strftime("%Y%m%d")
-                       for h in range(-12, WINDOW_H + 13, 6)})
+    if os.environ.get("TARGET_DATE"):
+        start = datetime.strptime(os.environ["TARGET_DATE"], "%Y-%m-%d").replace(tzinfo=KST)
+    else:
+        start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+        if now.hour >= 18:
+            start += timedelta(days=1)
+    end = start + timedelta(days=1)
+    utc_days = sorted({(start + timedelta(hours=h)).astimezone(timezone.utc).strftime("%Y%m%d")
+                       for h in range(-12, 37, 6)})
     rows, total = [], 0
     for sport, league, lname, kind in LEAGUES:
         events = {}
@@ -152,7 +158,7 @@ def main():
                     k = datetime.strptime(ev["date"].replace("Z", ""), "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
                 except (KeyError, ValueError):
                     continue
-            if now <= k.astimezone(KST) < end:
+            if start <= k.astimezone(KST) < end:
                 todays.append((k.astimezone(KST), ev))
         if not todays:
             continue
@@ -199,7 +205,7 @@ def main():
 
     picks = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])[:TOP_N]
     out = {
-        "date": f"{now:%m/%d %H:%M} ~ {end:%m/%d %H:%M} KST",
+        "date": f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기",
         "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
         "total_matches": total, "analysed": len(rows),
         "sports": sorted({r["sport"] for r in rows}),
