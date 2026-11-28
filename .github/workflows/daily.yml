@@ -10,6 +10,14 @@ on:
         description: "알림 다시 보내기 (1)"
         required: false
         default: "0"
+      target_date:
+        description: "대상 날짜 YYYY-MM-DD (비우면 자동)"
+        required: false
+        default: ""
+      as_of:
+        description: "기준 시각 예: 2026-11-28T23:50:00+09:00 (비우면 지금)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -26,7 +34,9 @@ jobs:
         env:
           TOP_N: ${{ vars.TOP_N || '2' }}
           SPLIT: ${{ vars.SPLIT || 'overall' }}
-          MIN_PLAYED: ${{ vars.MIN_PLAYED || '4' }}
+          MIN_PLAYED: ${{ vars.MIN_PLAYED || '3' }}
+          TARGET_DATE: ${{ github.event.inputs.target_date || '' }}
+          AS_OF: ${{ github.event.inputs.as_of || '' }}
         run: python scripts/update.py
       - name: Phone notification
         env:

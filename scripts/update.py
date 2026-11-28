@@ -160,6 +160,16 @@ def _score(c):
 
 
 _sched = {}
+# 기준 시각: 이 시각 이전에 시작한 경기만 팀 기록에 반영 (과거 시점 재계산용)
+AS_OF = os.environ.get("AS_OF", "")
+AS_OF_TS = datetime.fromisoformat(AS_OF).timestamp() if AS_OF else None
+
+
+def ev_ts(ev):
+    try:
+        return datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).timestamp()
+    except (KeyError, ValueError, TypeError):
+        return None
 
 
 def team_venue(sport, league, tid, stype):
@@ -170,6 +180,8 @@ def team_venue(sport, league, tid, stype):
     d = get_json(f"{SITE}/{sport}/{league}/teams/{tid}/schedule", f"sched_{league}_{tid}")
     acc = {"home": [0, 0, 0], "away": [0, 0, 0]}
     for ev in (d or {}).get("events") or []:
+        if AS_OF_TS and (ev_ts(ev) or 0) >= AS_OF_TS:
+            continue
         comp = (ev.get("competitions") or [{}])[0] or {}
         st = (((comp.get("status") or ev.get("status") or {}).get("type")) or {})
         if not st.get("completed"):
@@ -372,7 +384,7 @@ def main():
         if not todays:
             continue
         total += len(todays)
-        table = venue_table(sport, league, season, now)
+        table = {} if AS_OF_TS else venue_table(sport, league, season, now)
         stype = ((season or {}).get("type") or {}).get("type")
         src = "range" if table else "schedule"
         n_before = len(rows)
@@ -437,7 +449,7 @@ def main():
     date_key = start.strftime("%Y-%m-%d")
     out = {
         "date": f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기",
-        "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
+        "generated_at": (datetime.fromtimestamp(AS_OF_TS, KST) if AS_OF_TS else now).strftime("%Y-%m-%d %H:%M KST"),
         "total_matches": total, "analysed": len(rows),
         "sports": sorted({r["sport"] for r in rows}),
         "date_key": date_key,
