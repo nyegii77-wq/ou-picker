@@ -1,13 +1,15 @@
 {
   "name": "오버/언더 TOP 2 픽",
   "short_name": "오버언더픽",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/ou-picker/",
+  "start_url": "/ou-picker/",
+  "scope": "/ou-picker/",
   "display": "standalone",
   "background_color": "#0f1115",
   "theme_color": "#0f1115",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

@@ -195,6 +195,7 @@ function renderHist() {
       </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`;
   }).join("") : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
 }
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
 </html>
