@@ -19,7 +19,11 @@
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px;
           padding:14px; margin-bottom:10px; }
   .top { display:flex; justify-content:space-between; color:var(--sub); font-size:12px; }
-  .teams { font-size:16px; font-weight:600; margin:6px 0 10px; }
+  .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex;
+           justify-content:space-between; align-items:center; gap:10px; }
+  .pick { white-space:nowrap; font-size:15px; font-weight:800; }
+  .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
+  .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:1fr auto auto auto; gap:4px 12px;
           font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -40,10 +44,8 @@
 <main>
   <h1>오늘의 오버/언더 픽</h1>
   <div class="meta" id="meta">불러오는 중…</div>
-  <h2><span class="tag OVER">OVER</span> 차이 큰 경기 TOP</h2>
-  <div id="over"></div>
-  <h2><span class="tag UNDER">UNDER</span> 차이 큰 경기 TOP</h2>
-  <div id="under"></div>
+  <h2>오늘의 TOP 픽</h2>
+  <div id="picks"></div>
   <details>
     <summary>오늘 분석한 전체 경기 보기</summary>
     <table id="all"></table>
@@ -55,13 +57,15 @@ const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
 const cls = n => n > 0 ? "pos" : "neg";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-function card(m) {
+const kr = s => s === "OVER" ? "오버" : "언더";
+function card(m, i) {
   const odds = m.side === "OVER" ? m.odds_over : m.odds_under;
   return `<div class="card">
     <div class="top"><span>${esc(m.league)}</span><span>${m.kickoff} KST</span></div>
-    <div class="teams">${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</div>
+    <div class="teams"><span><span class="rank">${i + 1}</span>${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
+      <span class="pick ${m.side}">${m.line} ${kr(m.side)}</span></div>
     <div class="grid">
-      <span class="h">팀</span><span class="h">득점+실점</span><span class="h">합계</span><span class="h">기준 대비</span>
+      <span class="h">팀</span><span class="h">득점+실점</span><span class="h">합계</span><span class="h">기준 ${m.line} 대비</span>
       <span>${esc(m.home)}</span><span>${m.home_scored} + ${m.home_conceded}</span><span>${m.home_total.toFixed(2)}</span><span class="${cls(m.home_diff)}">${f(m.home_diff)}</span>
       <span>${esc(m.away)}</span><span>${m.away_scored} + ${m.away_conceded}</span><span>${m.away_total.toFixed(2)}</span><span class="${cls(m.away_diff)}">${f(m.away_diff)}</span>
     </div>
@@ -71,19 +75,18 @@ function card(m) {
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   document.getElementById("meta").textContent =
-    `${d.date} · 기준점 ${d.line} · 경기 ${d.total_matches}개 중 ${d.analysed}개 분석 · 갱신 ${d.generated_at}`;
-  const put = (id, list) => document.getElementById(id).innerHTML =
-    list.length ? list.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
-  put("over", d.over_picks);
-  put("under", d.under_picks);
+    `${d.date} · 경기 ${d.total_matches}개 중 ${d.analysed}개 분석 · 갱신 ${d.generated_at}`;
+  document.getElementById("picks").innerHTML = d.picks.length
+    ? d.picks.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   document.getElementById("all").innerHTML =
-    `<tr><th>경기</th><th>홈</th><th>원정</th><th>방향</th><th>차이</th></tr>` +
+    `<tr><th>경기</th><th>기준</th><th>홈</th><th>원정</th><th>방향</th><th>차이</th></tr>` +
     d.all.map(m => `<tr><td>${m.kickoff} ${esc(m.home)} - ${esc(m.away)}</td>
-      <td class="${cls(m.home_diff)}">${m.home_total}</td><td class="${cls(m.away_diff)}">${m.away_total}</td>
-      <td>${m.side ? `<span class="tag ${m.side}">${m.side}</span>` : "–"}</td><td>${m.score ? m.score.toFixed(2) : "–"}</td></tr>`).join("");
+      <td>${m.line}</td><td class="${cls(m.home_diff)}">${m.home_total}</td><td class="${cls(m.away_diff)}">${m.away_total}</td>
+      <td>${m.side ? `<span class="tag ${m.side}">${kr(m.side)}</span>` : "–"}</td><td>${m.score ? m.score.toFixed(2) : "–"}</td></tr>`).join("");
   document.getElementById("rule").innerHTML =
-    `계산 방식: 팀별 (평균득점 + 평균실점)을 기준점 ${d.line}과 비교 → 두 팀이 모두 위면 OVER, 모두 아래면 UNDER → ` +
-    `두 팀 차이의 합이 큰 순서대로 선정. 평균은 ${d.split === "venue" ? "홈팀은 홈경기, 원정팀은 원정경기 기준" : "시즌 전체 기준"}. ` +
+    `계산 방식: 경기마다 북메이커 메인 라인(오버·언더 배당이 가장 비슷한 라인)을 기준점으로 사용 → ` +
+    `팀별 (평균득점 + 평균실점)을 기준점과 비교 → 두 팀이 모두 위면 오버, 모두 아래면 언더 → ` +
+    `오버·언더 구분 없이 두 팀 차이의 합이 큰 순서대로 TOP 선정. 평균은 ${d.split === "venue" ? "홈팀은 홈경기, 원정팀은 원정경기 기준" : "시즌 전체 기준"}. ` +
     `데이터: FootyStats. 통계 참고용이며 결과를 보장하지 않습니다.`;
 }).catch(() => document.getElementById("meta").textContent = "아직 오늘 데이터가 없어요.");
 </script>
