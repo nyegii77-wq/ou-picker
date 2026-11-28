@@ -50,7 +50,6 @@
     <summary>분석한 전체 경기 보기</summary>
     <table id="all"></table>
   </details>
-  <div class="rule" id="rule"></div>
 </main>
 <script>
 const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
@@ -83,10 +82,6 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
     d.all.map(m => `<tr><td>${esc(m.sport)} ${m.kickoff} ${esc(m.home)} - ${esc(m.away)}</td>
       <td>${m.line}</td><td class="${cls(m.home_diff)}">${m.home_total}</td><td class="${cls(m.away_diff)}">${m.away_total}</td>
       <td>${m.side ? `<span class="tag ${m.side}">${kr(m.side)}</span>` : "–"}</td><td>${m.score ? m.score.toFixed(2) : "–"}</td></tr>`).join("");
-  document.getElementById("rule").innerHTML =
-    `계산 방식: 경기마다 북메이커 언더오버 기준점 사용 → 팀별 (평균득점 + 평균실점)을 기준점과 비교 → ` +
-    `두 팀이 모두 위면 오버, 모두 아래면 언더 → 종목마다 점수 단위가 달라(축구 1골 ≠ 농구 1점) ` +
-    `두 팀 차이 합을 그 종목 총점의 보통 흔들림 폭(표준편차)으로 나눈 '차이 강도'가 큰 순서대로 TOP 선정. 데이터: ESPN (축구·농구·야구·하키·미식축구). 통계 참고용이며 결과를 보장하지 않습니다.`;
 }).catch(() => document.getElementById("meta").textContent = "아직 오늘 데이터가 없어요.");
 </script>
 </body>
