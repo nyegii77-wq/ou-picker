@@ -158,17 +158,24 @@ def main():
             continue
         total += len(todays)
         table = team_table(sport, league)
+        n_before = len(rows)
         for k, ev in todays:
-            comp = (ev.get("competitions") or [{}])[0]
-            odds = comp.get("odds") or []
+            comp = (ev.get("competitions") or [{}])[0] or {}
+            odds = [o for o in (comp.get("odds") or []) if isinstance(o, dict)]
             line = next((o.get("overUnder") for o in odds if o.get("overUnder")), None)
             if not line:
                 continue
-            line = float(line)
-            teams = {c.get("homeAway"): c for c in comp.get("competitors") or []}
+            teams = {c.get("homeAway"): c for c in comp.get("competitors") or []
+                     if isinstance(c, dict) and isinstance(c.get("team"), dict)}
             if "home" not in teams or "away" not in teams:
                 continue
-            h_id, a_id = str(teams["home"]["team"]["id"]), str(teams["away"]["team"]["id"])
+            try:
+                line = float(line)
+            except (TypeError, ValueError):
+                continue
+            if line <= 0:
+                continue
+            h_id, a_id = str(teams["home"]["team"].get("id")), str(teams["away"]["team"].get("id"))
             h, a = table.get(h_id), table.get(a_id)
             if not h or not a or min(h[2], a[2]) < MIN_PLAYED:
                 continue
@@ -186,8 +193,9 @@ def main():
                 "away_scored": fmt(a[0]), "away_conceded": fmt(a[1]), "away_total": fmt(a_total),
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
                 "line": line, "side": side, "score": round(score, 2),
-                "provider": (odds[0].get("provider") or {}).get("name", ""),
+                "provider": ((odds[0].get("provider") or {}).get("name", "")) if odds else "",
             })
+        print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)}")
 
     picks = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])[:TOP_N]
     out = {
