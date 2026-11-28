@@ -59,7 +59,6 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 
 const kr = s => s === "OVER" ? "오버" : "언더";
 function card(m, i) {
-  const odds = m.side === "OVER" ? m.odds_over : m.odds_under;
   return `<div class="card">
     <div class="top"><span>${esc(m.league)}</span><span>${m.kickoff} KST</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
@@ -69,7 +68,7 @@ function card(m, i) {
       <span>${esc(m.home)}</span><span>${m.home_scored} + ${m.home_conceded}</span><span>${m.home_total.toFixed(2)}</span><span class="${cls(m.home_diff)}">${f(m.home_diff)}</span>
       <span>${esc(m.away)}</span><span>${m.away_scored} + ${m.away_conceded}</span><span>${m.away_total.toFixed(2)}</span><span class="${cls(m.away_diff)}">${f(m.away_diff)}</span>
     </div>
-    <div class="score">차이 합계 <b>${m.score.toFixed(2)}</b>${odds ? ` · 배당 ${odds}` : ""}</div>
+    <div class="score">차이 합계 <b>${m.score.toFixed(2)}</b> · 시장 기대골 ${m.market_xg}</div>
   </div>`;
 }
 
@@ -84,10 +83,10 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
       <td>${m.line}</td><td class="${cls(m.home_diff)}">${m.home_total}</td><td class="${cls(m.away_diff)}">${m.away_total}</td>
       <td>${m.side ? `<span class="tag ${m.side}">${kr(m.side)}</span>` : "–"}</td><td>${m.score ? m.score.toFixed(2) : "–"}</td></tr>`).join("");
   document.getElementById("rule").innerHTML =
-    `계산 방식: 경기마다 북메이커 메인 라인(오버·언더 배당이 가장 비슷한 라인)을 기준점으로 사용 → ` +
+    `계산 방식: 경기마다 메인 라인을 기준점으로 사용 (오버/언더 2.5 배당으로 시장 기대골을 역산해 50:50에 가장 가까운 라인) → ` +
     `팀별 (평균득점 + 평균실점)을 기준점과 비교 → 두 팀이 모두 위면 오버, 모두 아래면 언더 → ` +
     `오버·언더 구분 없이 두 팀 차이의 합이 큰 순서대로 TOP 선정. 평균은 ${d.split === "venue" ? "홈팀은 홈경기, 원정팀은 원정경기 기준" : "시즌 전체 기준"}. ` +
-    `데이터: FootyStats. 통계 참고용이며 결과를 보장하지 않습니다.`;
+    `데이터: football-data.co.uk (유럽 주요 20개 리그). 통계 참고용이며 결과를 보장하지 않습니다.`;
 }).catch(() => document.getElementById("meta").textContent = "아직 오늘 데이터가 없어요.");
 </script>
 </body>

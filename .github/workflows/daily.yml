@@ -19,8 +19,6 @@ jobs:
           python-version: "3.12"
       - name: Build picks
         env:
-          FOOTYSTATS_KEY: ${{ secrets.FOOTYSTATS_KEY }}
-          OU_LINE: ${{ vars.OU_LINE || '' }}
           TOP_N: ${{ vars.TOP_N || '2' }}
           SPLIT: ${{ vars.SPLIT || 'overall' }}
           MIN_PLAYED: ${{ vars.MIN_PLAYED || '4' }}

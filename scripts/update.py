@@ -1,206 +1,210 @@
 #!/usr/bin/env python3
 """
-FootyStats 오버/언더 픽 자동 생성기
+무료 오버/언더 픽 자동 생성기 (가입·API 키 불필요)
+
+데이터: football-data.co.uk (무료 CSV)
+  - fixtures.csv          : 이번 주 유럽 주요 리그 경기 + 배당
+  - mmz4281/<시즌>/<리그>.csv : 이번 시즌 경기 결과 (팀 평균 득·실점 계산용)
 
 로직
-  1) 오늘(한국시간) 경기 전체를 FootyStats API에서 가져온다.
-  2) 경기마다 기준점 = 북메이커 메인 라인
-     (0.5~4.5 중 오버/언더 배당이 가장 비슷한 라인, 예: 2.5 / 3.5)
-  3) 각 팀의 (평균득점 + 평균실점) = 그 팀 경기의 평균 총골수
-  4) 홈팀, 원정팀 각각 이 값과 그 경기 기준점의 차이를 구한다.
-  5) 두 팀 모두 기준점보다 높으면 오버, 둘 다 낮으면 언더 (엇갈리면 제외)
-  6) 오버/언더 구분 없이 두 팀 차이의 합이 가장 큰 경기 TOP 2를 뽑는다.
-결과는 docs/picks.json 으로 저장되고 docs/index.html 이 읽어서 보여준다.
+  1) 오늘 밤 경기(한국시간 오늘 12:00 ~ 내일 11:59 킥오프)를 고른다.
+  2) 경기마다 기준점 = 메인 라인
+     오버/언더 2.5 배당에서 마진을 뺀 확률로 경기 기대골을 역산(포아송)하고,
+     0.5~4.5 중 오버 확률이 50%에 가장 가까운 라인을 메인 라인으로 쓴다.
+  3) 팀별 (평균득점 + 평균실점) 을 이번 시즌 결과로 계산한다.
+  4) 홈·원정 팀 각각 이 값과 기준점의 차이를 구해
+     둘 다 위면 오버, 둘 다 아래면 언더 (엇갈리면 제외).
+  5) 오버/언더 구분 없이 두 팀 차이 합이 가장 큰 경기 TOP N.
 
-표준 라이브러리만 사용 (설치할 패키지 없음).
+표준 라이브러리만 사용.
 """
+import csv
+import io
 import json
+import math
 import os
 import sys
 import time
-import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
-API = "https://api.football-data-api.com"
-KEY = os.environ.get("FOOTYSTATS_KEY", "example")
-FALLBACK_LINE = os.environ.get("OU_LINE", "")           # 배당 없을 때 쓸 기준점 (빈칸이면 그 경기 제외)
+BASE = "https://www.football-data.co.uk"
 TOP_N = int(os.environ.get("TOP_N", "2"))
-LINES = [("05", 0.5), ("15", 1.5), ("25", 2.5), ("35", 3.5), ("45", 4.5)]
-MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "4"))     # 시즌 경기수가 이보다 적으면 제외
-# overall: 시즌 전체 평균 / venue: 홈팀은 홈경기 평균, 원정팀은 원정경기 평균
-SPLIT = os.environ.get("SPLIT", "overall")
-TZ_NAME = "Asia/Seoul"
+MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "4"))
+SPLIT = os.environ.get("SPLIT", "overall")   # overall | venue
 KST = timezone(timedelta(hours=9))
-MOCK_DIR = os.environ.get("FOOTY_MOCK_DIR")              # 테스트용
-
+UK = ZoneInfo("Europe/London")
+MOCK_DIR = os.environ.get("MOCK_DIR")        # 테스트용
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "picks.json")
 
+LEAGUES = {
+    "E0": "잉글랜드 프리미어리그", "E1": "잉글랜드 챔피언십", "E2": "잉글랜드 리그1",
+    "E3": "잉글랜드 리그2", "EC": "잉글랜드 내셔널리그", "SC0": "스코틀랜드 프리미어십",
+    "SC1": "스코틀랜드 챔피언십", "D1": "독일 분데스리가", "D2": "독일 2.분데스리가",
+    "I1": "이탈리아 세리에A", "I2": "이탈리아 세리에B", "SP1": "스페인 라리가",
+    "SP2": "스페인 세군다", "F1": "프랑스 리그1", "F2": "프랑스 리그2",
+    "N1": "네덜란드 에레디비시", "B1": "벨기에 프로리그", "P1": "포르투갈 프리메이라리가",
+    "T1": "튀르키예 쉬페르리그", "G1": "그리스 슈퍼리그",
+}
 
-def get(endpoint, **params):
+
+def fetch_csv(path):
     if MOCK_DIR:
-        name = endpoint + ("_" + str(params.get("season_id")) if "season_id" in params else "")
-        with open(os.path.join(MOCK_DIR, name + ".json"), encoding="utf-8") as f:
-            return json.load(f)
-    params["key"] = KEY
-    url = f"{API}/{endpoint}?{urllib.parse.urlencode(params)}"
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(url, timeout=30) as r:
-                return json.loads(r.read().decode("utf-8"))
-        except Exception as e:  # noqa: BLE001
-            print(f"[warn] {endpoint} 실패 ({e}), 재시도 {attempt + 1}/3", file=sys.stderr)
-            time.sleep(3 * (attempt + 1))
-    raise RuntimeError(f"API 호출 실패: {endpoint}")
-
-
-def todays_matches(date_str):
-    matches, page = [], 1
-    while True:
-        res = get("todays-matches", date=date_str, timezone=TZ_NAME, page=page)
-        matches += res.get("data") or []
-        pager = res.get("pager") or {}
-        if page >= int(pager.get("max_page", 1) or 1):
-            break
-        page += 1
-    return matches
-
-
-def league_names():
-    """season_id -> '국가 리그명'"""
-    names = {}
-    try:
-        res = get("league-list", chosen_leagues_only="true")
-    except Exception:  # noqa: BLE001
-        return names
-    for lg in res.get("data") or []:
-        label = lg.get("name") or lg.get("league_name") or ""
-        for s in lg.get("season") or []:
-            names[s.get("id")] = label
-    return names
-
-
-_team_cache = {}
-
-
-def season_teams(season_id):
-    """season_id -> {team_id: stats}"""
-    if season_id in _team_cache:
-        return _team_cache[season_id]
-    res = get("league-teams", season_id=season_id, include="stats")
-    teams = {}
-    for t in res.get("data") or []:
-        teams[t.get("id")] = t
-    _team_cache[season_id] = teams
-    return teams
-
-
-def num(d, *keys):
-    for k in keys:
-        v = d.get(k)
-        if v not in (None, "", -1):
+        with open(os.path.join(MOCK_DIR, path.replace("/", "_")), encoding="utf-8") as f:
+            text = f.read()
+    else:
+        text = None
+        for attempt in range(3):
             try:
-                return float(v)
-            except (TypeError, ValueError):
-                pass
+                req = urllib.request.Request(f"{BASE}/{path}", headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    text = r.read().decode("utf-8-sig", errors="replace")
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] {path}: {e} ({attempt + 1}/3)", file=sys.stderr)
+                time.sleep(3 * (attempt + 1))
+        if text is None:
+            raise RuntimeError(path)
+    return [r for r in csv.DictReader(io.StringIO(text)) if r.get("HomeTeam")]
+
+
+def fnum(row, *keys):
+    for k in keys:
+        try:
+            v = float(row.get(k) or "")
+            if v > 1.0:
+                return v
+        except ValueError:
+            pass
     return None
 
 
-def team_avg(team, venue):
-    """(평균득점, 평균실점, 경기수) 반환. venue: 'home' | 'away' | 'overall'"""
-    s = team.get("stats") or {}
-    sfx = venue if SPLIT == "venue" else "overall"
-    scored = num(s, f"seasonScoredAVG_{sfx}", "seasonScoredAVG_overall")
-    conceded = num(s, f"seasonConcededAVG_{sfx}", "seasonConcededAVG_overall")
-    played = num(s, f"seasonMatchesPlayed_{sfx}", "seasonMatchesPlayed_overall") or 0
-    return scored, conceded, int(played)
-
-
-def main_line(m):
-    """오버/언더 배당이 가장 비슷한 라인 = 메인 라인. (line, over배당, under배당)"""
-    best = None
-    for code, line in LINES:
-        o, u = num(m, f"odds_ft_over{code}"), num(m, f"odds_ft_under{code}")
-        if not o or not u or o <= 1.0 or u <= 1.0:
-            continue
-        gap = abs(o - u)
-        if best is None or gap < best[0]:
-            best = (gap, line, o, u)
-    if best:
-        return best[1], best[2], best[3]
-    if FALLBACK_LINE:
-        return float(FALLBACK_LINE), None, None
-    return None, None, None
-
-
-def analyse(matches, leagues):
-    rows = []
-    for m in matches:
-        sid = m.get("competition_id")
-        if sid is None:
-            continue
+def kickoff_kst(row):
+    d = row.get("Date", "")
+    t = row.get("Time") or "15:00"
+    for fmt in ("%d/%m/%Y %H:%M", "%d/%m/%y %H:%M"):
         try:
-            teams = season_teams(sid)
-        except Exception as e:  # noqa: BLE001
-            print(f"[warn] 시즌 {sid} 팀 데이터 없음: {e}", file=sys.stderr)
+            return datetime.strptime(f"{d} {t}", fmt).replace(tzinfo=UK).astimezone(KST)
+        except ValueError:
             continue
-        home, away = teams.get(m.get("homeID")), teams.get(m.get("awayID"))
-        if not home or not away:
-            continue
-        hs, hc, hp = team_avg(home, "home")
-        as_, ac, ap = team_avg(away, "away")
-        if None in (hs, hc, as_, ac) or min(hp, ap) < MIN_PLAYED:
-            continue
-        line, odds_o, odds_u = main_line(m)
-        if line is None:
-            continue
-        h_total, a_total = hs + hc, as_ + ac
-        h_diff, a_diff = h_total - line, a_total - line
-        if h_diff > 0 and a_diff > 0:
-            side = "OVER"
-        elif h_diff < 0 and a_diff < 0:
-            side = "UNDER"
+    return None
+
+
+# ---------- 메인 라인 추정 ----------
+def p_over(lam, line):
+    """포아송(lam)에서 총골 > line 확률"""
+    k_max = int(line)  # line=2.5 -> 0,1,2 골이면 언더
+    under = sum(math.exp(-lam) * lam ** k / math.factorial(k) for k in range(k_max + 1))
+    return 1 - under
+
+
+def main_line(row):
+    o = fnum(row, "BFE>2.5", "P>2.5", "Avg>2.5", "B365>2.5", "Max>2.5")
+    u = fnum(row, "BFE<2.5", "P<2.5", "Avg<2.5", "B365<2.5", "Max<2.5")
+    if not o or not u:
+        return None, None, None
+    target = (1 / o) / (1 / o + 1 / u)          # 마진 제거한 오버2.5 확률
+    lo, hi = 0.05, 8.0
+    for _ in range(60):                          # 기대골 역산 (이분법)
+        mid = (lo + hi) / 2
+        if p_over(mid, 2.5) < target:
+            lo = mid
         else:
-            side = None
-        rows.append({
-            "id": m.get("id"),
-            "league": leagues.get(sid, ""),
-            "kickoff": datetime.fromtimestamp(int(m.get("date_unix", 0)), KST).strftime("%H:%M"),
-            "kickoff_unix": int(m.get("date_unix", 0)),
-            "home": m.get("home_name") or home.get("name") or home.get("cleanName"),
-            "away": m.get("away_name") or away.get("name") or away.get("cleanName"),
-            "home_scored": round(hs, 2), "home_conceded": round(hc, 2), "home_total": round(h_total, 2),
-            "away_scored": round(as_, 2), "away_conceded": round(ac, 2), "away_total": round(a_total, 2),
-            "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
-            "line": line,
-            "side": side,
-            "score": round(abs(h_diff) + abs(a_diff), 2) if side else 0,
-            "odds_over": odds_o, "odds_under": odds_u,
-        })
-    return rows
+            hi = mid
+    lam = (lo + hi) / 2
+    line = min((0.5, 1.5, 2.5, 3.5, 4.5), key=lambda L: abs(p_over(lam, L) - 0.5))
+    return line, round(lam, 2), (o, u)
+
+
+# ---------- 팀 평균 ----------
+def season_code(now):
+    y = now.year % 100
+    return f"{y:02d}{y + 1:02d}" if now.month >= 7 else f"{y - 1:02d}{y:02d}"
+
+
+def team_table(results):
+    t = {}
+    for r in results:
+        try:
+            hg, ag = int(r["FTHG"]), int(r["FTAG"])
+        except (KeyError, ValueError):
+            continue
+        for team, gf, ga, venue in ((r["HomeTeam"], hg, ag, "home"), (r["AwayTeam"], ag, hg, "away")):
+            s = t.setdefault(team, {"overall": [0, 0, 0], "home": [0, 0, 0], "away": [0, 0, 0]})
+            for key in ("overall", venue):
+                s[key][0] += 1
+                s[key][1] += gf
+                s[key][2] += ga
+    return t
+
+
+def team_avg(table, team, venue):
+    s = table.get(team)
+    if not s:
+        return None
+    n, gf, ga = s[venue if SPLIT == "venue" else "overall"]
+    if n == 0:
+        return None
+    return gf / n, ga / n, n
 
 
 def main():
-    date_str = os.environ.get("TARGET_DATE") or datetime.now(KST).strftime("%Y-%m-%d")
-    leagues = league_names()
-    matches = todays_matches(date_str)
-    rows = analyse(matches, leagues)
+    now = datetime.now(KST)
+    start = now.replace(hour=12, minute=0, second=0, microsecond=0)
+    if now.hour < 6:                     # 새벽 실행이면 전날 밤 경기
+        start -= timedelta(days=1)
+    end = start + timedelta(days=1)
 
+    fixtures = fetch_csv("fixtures.csv")
+    todays = []
+    for r in fixtures:
+        k = kickoff_kst(r)
+        if k and start <= k < end:
+            todays.append((k, r))
+
+    tables, rows = {}, []
+    season = season_code(now)
+    for k, r in todays:
+        div = r.get("Div")
+        if div not in tables:
+            try:
+                tables[div] = team_table(fetch_csv(f"mmz4281/{season}/{div}.csv"))
+            except Exception:  # noqa: BLE001
+                tables[div] = {}
+        h = team_avg(tables[div], r["HomeTeam"], "home")
+        a = team_avg(tables[div], r["AwayTeam"], "away")
+        line, xg, odds = main_line(r)
+        if not h or not a or line is None or min(h[2], a[2]) < MIN_PLAYED:
+            continue
+        h_total, a_total = h[0] + h[1], a[0] + a[1]
+        h_diff, a_diff = h_total - line, a_total - line
+        side = "OVER" if h_diff > 0 and a_diff > 0 else "UNDER" if h_diff < 0 and a_diff < 0 else None
+        rows.append({
+            "league": LEAGUES.get(div, div),
+            "kickoff": k.strftime("%m/%d %H:%M"), "kickoff_unix": int(k.timestamp()),
+            "home": r["HomeTeam"], "away": r["AwayTeam"],
+            "home_scored": round(h[0], 2), "home_conceded": round(h[1], 2), "home_total": round(h_total, 2),
+            "away_scored": round(a[0], 2), "away_conceded": round(a[1], 2), "away_total": round(a_total, 2),
+            "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
+            "line": line, "market_xg": xg, "side": side,
+            "score": round(abs(h_diff) + abs(a_diff), 2) if side else 0,
+            "odds_over25": odds[0], "odds_under25": odds[1],
+        })
 
     out = {
-        "date": date_str,
-        "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"),
+        "date": f"{start:%m/%d} 12:00 ~ {end:%m/%d} 11:59 KST",
+        "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
         "split": SPLIT,
-        "total_matches": len(matches),
+        "total_matches": len(todays),
         "analysed": len(rows),
-        "picks": sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])[:TOP_N],
-        "all": sorted(rows, key=lambda r: (-r["score"], r["kickoff_unix"])),
+        "picks": sorted([x for x in rows if x["side"]], key=lambda x: -x["score"])[:TOP_N],
+        "all": sorted(rows, key=lambda x: (-x["score"], x["kickoff_unix"])),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"{date_str}: 경기 {len(matches)}개 중 {len(rows)}개 분석, "
-          f"픽 {len(out['picks'])}개")
+    print(f"{out['date']}: 경기 {len(todays)}개 중 {len(rows)}개 분석, 픽 {len(out['picks'])}개")
 
 
 if __name__ == "__main__":
