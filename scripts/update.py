@@ -10,7 +10,8 @@
   1) 대상 날짜(한국시간 하루 00:00~23:59)의 모든 종목·리그 경기를 모은다.
      18시 이후 실행하면 다음 날, 그 전이면 오늘. (매일 23시쯤 실행 → 다음 날 픽)
   2) 경기마다 기준점 = 북메이커 언더오버 라인 (예: 축구 2.5/3.5, 농구 222.5)
-  3) 팀별 (평균득점 + 평균실점) 을 기준점과 비교.
+  3) 이번 시즌 그 리그 경기만으로 홈팀은 홈경기, 원정팀은 원정경기의
+     (평균득점 + 평균실점) 을 계산해 기준점과 비교.
   4) 두 팀 모두 위면 오버, 모두 아래면 언더 (엇갈리면 제외).
   6) 최소율 기준: 홈·원정 두 팀 차이가 각각 1 이상(축구 1골 기준, 다른 종목은
      같은 비율로 환산)인 경기 중 합산 강도 상위 TOP N 을 따로 고른다.
@@ -27,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 TOP_N = int(os.environ.get("TOP_N", "2"))
 MIN_GAP = float(os.environ.get("MIN_GAP", "1"))   # 최소율 기준: 두 팀 각각 이 값 이상 (축구 골 단위)
-MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "4"))
+MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "3"))   # 홈팀 홈경기수 / 원정팀 원정경기수 최소
 KST = timezone(timedelta(hours=9))
 MOCK_DIR = os.environ.get("MOCK_DIR")
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "picks.json")
@@ -106,6 +107,91 @@ def walk_entries(node, out):
     elif isinstance(node, list):
         for v in node:
             walk_entries(v, out)
+
+
+def venue_table(sport, league, season, today):
+    """이번 시즌 이 리그 경기 결과로 팀별 홈/원정 평균 득·실점 계산.
+    반환: {team_id: {"home": (득점평균, 실점평균, 경기수), "away": (...)}}"""
+    start = (season or {}).get("startDate", "")[:10].replace("-", "")
+    stype = ((season or {}).get("type") or {}).get("type")
+    if not start:
+        return {}
+    end = (today - timedelta(days=1)).strftime("%Y%m%d")
+    if end < start:
+        return {}
+    url = f"{SITE}/{sport}/{league}/scoreboard?dates={start}-{end}&limit=1000"
+    if league == "mens-college-basketball":
+        url += "&groups=50"
+    if league == "college-football":
+        url += "&groups=80"
+    d = get_json(url, f"range_{league}")
+    acc = {}
+    for ev in (d or {}).get("events") or []:
+        st = ((ev.get("status") or {}).get("type") or {})
+        if not st.get("completed"):
+            continue
+        if stype is not None and ((ev.get("season") or {}).get("type")) not in (None, stype):
+            continue                      # 프리시즌/플레이오프 등 다른 시즌 구간 제외
+        comp = (ev.get("competitions") or [{}])[0] or {}
+        cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+        if "home" not in cs or "away" not in cs:
+            continue
+        try:
+            hs, as_ = float(cs["home"].get("score")), float(cs["away"].get("score"))
+        except (TypeError, ValueError):
+            continue
+        for side, me, opp in (("home", hs, as_), ("away", as_, hs)):
+            tid = str((cs[side].get("team") or {}).get("id"))
+            a = acc.setdefault(tid, {"home": [0, 0, 0], "away": [0, 0, 0]})
+            a[side][0] += me
+            a[side][1] += opp
+            a[side][2] += 1
+    out = {}
+    for tid, a in acc.items():
+        out[tid] = {k: ((v[0] / v[2], v[1] / v[2], v[2]) if v[2] else None) for k, v in a.items()}
+    return out
+
+
+def _score(c):
+    v = c.get("score")
+    if isinstance(v, dict):
+        v = v.get("value", v.get("displayValue"))
+    return float(v)
+
+
+_sched = {}
+
+
+def team_venue(sport, league, tid, stype):
+    """예비 방법: 팀 시즌 일정에서 홈/원정 평균 득·실점"""
+    key = (league, tid)
+    if key in _sched:
+        return _sched[key]
+    d = get_json(f"{SITE}/{sport}/{league}/teams/{tid}/schedule", f"sched_{league}_{tid}")
+    acc = {"home": [0, 0, 0], "away": [0, 0, 0]}
+    for ev in (d or {}).get("events") or []:
+        comp = (ev.get("competitions") or [{}])[0] or {}
+        st = (((comp.get("status") or ev.get("status") or {}).get("type")) or {})
+        if not st.get("completed"):
+            continue
+        et = (ev.get("seasonType") or ev.get("season") or {}).get("type")
+        if stype is not None and et not in (None, stype):
+            continue
+        cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+        if "home" not in cs or "away" not in cs:
+            continue
+        try:
+            hs, as_ = _score(cs["home"]), _score(cs["away"])
+        except (TypeError, ValueError):
+            continue
+        side = "home" if str((cs["home"].get("team") or {}).get("id")) == str(tid) else "away"
+        me, opp = (hs, as_) if side == "home" else (as_, hs)
+        acc[side][0] += me
+        acc[side][1] += opp
+        acc[side][2] += 1
+    res = {k: ((v[0] / v[2], v[1] / v[2], v[2]) if v[2] else None) for k, v in acc.items()}
+    _sched[key] = res
+    return res
 
 
 def team_table(sport, league):
@@ -262,7 +348,7 @@ def main():
                        for h in range(-12, 37, 6)})
     rows, total = [], 0
     for sport, league, lname, kind in LEAGUES:
-        events = {}
+        events, season = {}, None
         for day in utc_days:
             url = f"{SITE}/{sport}/{league}/scoreboard?dates={day}&limit=400"
             if league == "mens-college-basketball" or league == "college-football":
@@ -270,6 +356,8 @@ def main():
             d = get_json(url, f"score_{league}_{day}")
             for ev in (d or {}).get("events") or []:
                 events[ev.get("id")] = ev
+            if season is None and (d or {}).get("leagues"):
+                season = (d["leagues"][0] or {}).get("season")
         todays = []
         for ev in events.values():
             try:
@@ -284,7 +372,9 @@ def main():
         if not todays:
             continue
         total += len(todays)
-        table = team_table(sport, league)
+        table = venue_table(sport, league, season, now)
+        stype = ((season or {}).get("type") or {}).get("type")
+        src = "range" if table else "schedule"
         n_before = len(rows)
         for k, ev in todays:
             comp = (ev.get("competitions") or [{}])[0] or {}
@@ -303,7 +393,12 @@ def main():
             if line <= 0:
                 continue
             h_id, a_id = str(teams["home"]["team"].get("id")), str(teams["away"]["team"].get("id"))
-            h, a = table.get(h_id), table.get(a_id)
+            if h_id not in table:
+                table[h_id] = team_venue(sport, league, h_id, stype)
+            if a_id not in table:
+                table[a_id] = team_venue(sport, league, a_id, stype)
+            h = (table.get(h_id) or {}).get("home")   # 홈팀은 홈경기 기록
+            a = (table.get(a_id) or {}).get("away")   # 원정팀은 원정경기 기록
             if not h or not a or min(h[2], a[2]) < MIN_PLAYED:
                 continue
             h_total, a_total = h[0] + h[1], a[0] + a[1]
@@ -320,6 +415,7 @@ def main():
                 "sport": kind, "league": lname,
                 "kickoff": k.strftime("%m/%d %H:%M"), "kickoff_unix": int(k.timestamp()),
                 "home": name(teams["home"]), "away": name(teams["away"]),
+                "home_n": h[2], "away_n": a[2],
                 "home_scored": fmt(h[0]), "home_conceded": fmt(h[1]), "home_total": fmt(h_total),
                 "away_scored": fmt(a[0]), "away_conceded": fmt(a[1]), "away_total": fmt(a_total),
                 "home_diff": round(h_diff, 2), "away_diff": round(a_diff, 2),
@@ -330,7 +426,7 @@ def main():
                 "provider": ((odds[0].get("provider") or {}).get("name", "")) if odds else "",
                 "event_id": str(ev.get("id")), "sport_code": sport, "league_code": league,
             })
-        print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)}")
+        print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)} ({src})")
 
     ranked = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])
     for i, r in enumerate(ranked, 1):
