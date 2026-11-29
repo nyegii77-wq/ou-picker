@@ -101,7 +101,6 @@
 
 
   <section id="v-all">
-    <div class="meta" id="meta2"></div>
     <div id="all"></div>
   </section>
 
@@ -174,11 +173,9 @@ function row(m) {
 
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  const meta = (d.date || "").replace(/ 경기$/, "");
-  document.getElementById("meta2").textContent = meta;
   DATA = d;
   renderAll();
-}).catch(() => document.getElementById("meta2").textContent = "아직 데이터가 없어요.");
+}).catch(() => document.getElementById("all").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
 
 let valLoaded = false;
 const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
