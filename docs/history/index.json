@@ -42,7 +42,8 @@
      "sport_code": "soccer",
      "league_code": "nor.1",
      "favorite": true,
-     "rank": 1
+     "rank": 1,
+     "p_hit": 0.613
     },
     {
      "sport": "축구",
@@ -78,7 +79,8 @@
      "sport_code": "soccer",
      "league_code": "chi.1",
      "favorite": true,
-     "rank": 2
+     "rank": 2,
+     "p_hit": 0.584
     }
    ]
   }
@@ -128,7 +130,8 @@
      "favorite": true,
      "rank": 1,
      "final_total": 1,
-     "result": "적중"
+     "result": "적중",
+     "p_hit": 0.662
     },
     {
      "sport": "축구",
@@ -166,7 +169,8 @@
      "favorite": true,
      "rank": 2,
      "final_total": 2,
-     "result": "적중"
+     "result": "적중",
+     "p_hit": 0.672
     }
    ]
   }
