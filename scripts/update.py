@@ -808,8 +808,6 @@ def main():
     for i, r in enumerate(ranked, 1):
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
-    for r in ranked:
-        apply_alt(r)
     picks = ranked[:TOP_N]
     date_key = start.strftime("%Y-%m-%d")
     out = {
