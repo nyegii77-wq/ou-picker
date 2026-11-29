@@ -1,12 +1,7 @@
-name: Backtest min-gap threshold
+name: Backtest
 
 on:
   workflow_dispatch:
-    inputs:
-      seasons:
-        description: "시즌 목록 (쉼표)"
-        required: false
-        default: "1718,1819,1920,2021,2122,2223,2324,2425,2526"
 
 permissions:
   contents: write
@@ -19,14 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run backtest
-        env:
-          SEASONS: ${{ github.event.inputs.seasons }}
-        run: python scripts/backtest.py
-      - name: Commit result
+      - run: python scripts/backtest.py
+      - name: Commit
         run: |
           git config user.name "picks-bot"
           git config user.email "picks-bot@users.noreply.github.com"
-          git add backtest/result.json
-          git diff --cached --quiet || git commit -m "backtest result"
-          git pull --rebase -q && git push
+          git add docs/backtest.json
+          git diff --cached --quiet || git commit -m "backtest"
+          git pull --rebase -q || true
+          git push
