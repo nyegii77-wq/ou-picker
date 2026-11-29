@@ -509,7 +509,7 @@ def grade_history(now):
         for p in rec.get("picks", []):
             if p.get("result") or not p.get("event_id"):
                 continue
-            if now.timestamp() < p["kickoff_unix"] + 2 * 3600:
+            if now.timestamp() < p["kickoff_unix"] + 100 * 60:   # 시작 100분 후부터 확인 (끝났는지는 ESPN 상태로 판단)
                 continue
             state, total = final_total(p)
             if state == "void":

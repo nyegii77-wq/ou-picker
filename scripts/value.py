@@ -266,7 +266,7 @@ def grade(now):
                     changed = changed or bool(p.get("event_id"))
                 except Exception:  # noqa: BLE001
                     pass
-            if p.get("result") or now.timestamp() < p["kickoff_unix"] + 3 * 3600:
+            if p.get("result") or now.timestamp() < p["kickoff_unix"] + 100 * 60:
                 continue
             es = espn_score(p)
             if es == "void":

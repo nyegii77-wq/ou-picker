@@ -210,7 +210,7 @@ function loadPnl() {
       <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
       ${pnlChart(d.days)}
-      <div class="meta">누적 수익 그래프 · 매시간 자동 채점 · 갱신 ${d.updated_at}</div>`;
+      <div class="meta">누적 수익 그래프 · 20분마다 자동 채점 · 갱신 ${d.updated_at}</div>`;
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i) {
