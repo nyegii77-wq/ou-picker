@@ -169,6 +169,13 @@ def main():
             picks += ok
         days = sum(1 for d, lst in by_date.items() if any(c["min_gap"] >= x for c in lst))
         res["top2"].append({"x": x, "days": days, **stats(picks)})
+        # 2폴더: 그날 픽이 2개인 날만, 둘 다 맞아야 적중. 배당은 두 배당의 곱
+        pairs = []
+        for d, lst in by_date.items():
+            ok = sorted([c for c in lst if c["min_gap"] >= x], key=lambda c: -c["score"])[:2]
+            if len(ok) == 2:
+                pairs.append({"hit": ok[0]["hit"] and ok[1]["hit"], "odds": ok[0]["odds"] * ok[1]["odds"]})
+        res.setdefault("pair", []).append({"x": x, **stats(pairs)})
     edges = [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 99]
     for lo, hi in zip(edges, edges[1:]):
         q = [c for c in cands if lo <= c["min_gap"] < hi]
@@ -181,8 +188,8 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=1)
-    for row in res["top2"]:
-        print("TOP2", row)
+    for row in res["pair"]:
+        print("PAIR", row)
 
 
 if __name__ == "__main__":
