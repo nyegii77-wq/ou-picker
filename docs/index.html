@@ -80,7 +80,7 @@
   .sec { color:var(--sub); font-size:12px; margin:18px 0 4px; }
   .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:16px; }
   .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; text-align:center; }
-  .stat b { display:block; font-size:22px; } .stat span { color:var(--sub); font-size:12px; white-space:nowrap; letter-spacing:-0.4px; }
+  .stat b { display:block; font-size:22px; white-space:nowrap; overflow:hidden; } .stat span { color:var(--sub); font-size:12px; white-space:nowrap; letter-spacing:-0.4px; }
   .stat { padding:12px 6px; min-width:0; }
   .day { margin-bottom:14px; }
   .day h3 { font-size:14px; margin:0 0 6px; display:flex; justify-content:space-between; }
@@ -207,6 +207,7 @@ function loadPnl() {
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
       ${pnlChart(d.days)}
       <div class="meta">누적 수익 그래프 · 20분마다 자동 채점 · 갱신 ${d.updated_at}</div>`;
+    setTimeout(fitNames, 30);
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i) {
@@ -304,9 +305,10 @@ function renderHist() {
 }
 // ---- 팀명 한 줄 맞추기: 넘치면 글자 크기를 줄임 (최소 11px) ----
 function fitNames() {
-  document.querySelectorAll(".tm1").forEach(el => {
+  document.querySelectorAll(".tm1, .stat b").forEach(el => {
     if (!el.offsetParent) return;
-    let fs = 16; el.style.fontSize = fs + "px";
+    const base = el.dataset.fs ? +el.dataset.fs : (el.dataset.fs = parseFloat(getComputedStyle(el).fontSize));
+    let fs = base; el.style.fontSize = fs + "px";
     while (el.scrollWidth > el.clientWidth && fs > 10) { fs -= 0.5; el.style.fontSize = fs + "px"; }
   });
 }
