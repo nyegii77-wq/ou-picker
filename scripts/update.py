@@ -647,15 +647,9 @@ def main():
             })
         print(f"  {lname} ({round(prog[0] * 100)}%): 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)} ({src})")
 
-    # 1순위: 시즌 진행률 기준 이상 리그 (차이 강도순)
-    # 2순위(보충): 기준 미만 리그 — 진행률 높은 리그부터, 같은 리그 안에서는 강도순
     thr = MIN_PROGRESS * 100
-    main_rows = sorted([r for r in rows if r["side"] and r["progress"] >= thr], key=lambda r: -r["score"])
-    fill_rows = sorted([r for r in rows if r["side"] and r["progress"] < thr],
-                       key=lambda r: (-r["progress"], -r["score"]))
-    for r in fill_rows:
-        r["fill"] = True
-    ranked = main_rows + fill_rows
+    # 시즌 진행률 기준 미만 리그는 제외 (보충 없음 — 부족하면 픽이 2개 미만)
+    ranked = sorted([r for r in rows if r["side"] and r["progress"] >= thr], key=lambda r: -r["score"])
     for i, r in enumerate(ranked, 1):
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])

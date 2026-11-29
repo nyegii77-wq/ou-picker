@@ -178,10 +178,8 @@ function renderAll() {
   const thr = DATA.min_progress ?? 50;
   const main = list.filter(m => !m.fill), fill = list.filter(m => m.fill);
   const title = MODE === "sum" ? "득점·실점 차이 합 순위" : "득점·실점 모두 차이 1 이상 · 합산 순위";
-  let html = `<div class="sec">시즌 ${thr}% 이상 리그 · ${title} (${main.length})</div>` +
-    (main.length ? main.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">해당 경기 없음</div>`);
-  if (fill.length) html += `<div class="sec">${thr}% 미만 리그 · 진행률 높은 리그 순 (${fill.length})</div>` +
-    fill.map((m, i) => row({...m, rank: main.length + i + 1})).join("");
+  const html = `<div class="sec">시즌 ${thr}% 이상 리그 · ${title} (${main.length})</div>` +
+    (main.length ? main.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
   document.getElementById("all").innerHTML = html;
 }
 
