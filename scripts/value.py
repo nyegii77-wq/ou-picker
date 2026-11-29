@@ -176,7 +176,8 @@ def settle(p, hg, ag):
     p["pnl"] = round(pnl, 4)
     stake = p.get("stake", STAKE)
     p["profit"] = round(stake * pnl)
-    p["result"] = "적중" if pnl > 0.5 * (o - 1) else "반적중" if pnl > 0 else "적특" if pnl == 0 else "반미적중" if pnl > -1 else "미적중"
+    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중
+    p["result"] = "적중" if pnl > 0 else "적특" if pnl == 0 else "미적중"
 
 
 def save_history(date_key, date_label, picks):

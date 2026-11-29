@@ -607,7 +607,8 @@ def settle_ou(side, line, total):
     for L in parts:
         sc.append(0 if total == L else 1 if (side == "OVER") == (total > L) else -1)
     v = sum(sc) / len(sc)
-    return "적중" if v == 1 else "미적중" if v == -1 else "적특" if v == 0 else "반적중" if v > 0 else "반미적중"
+    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중
+    return "적중" if v > 0 else "적특" if v == 0 else "미적중"
 
 
 def grade_pick(p, now):
