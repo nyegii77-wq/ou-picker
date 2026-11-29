@@ -198,7 +198,7 @@ function showVDay(key) {
     pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`, odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
     foot: `${resTag(p.result)} <span>${p.result ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${p.fold || "단폴더"} ${won(p.stake || 100000)} · 경기 전/진행 중`}</span>`
   })).join("") : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
-  setTimeout(fitNames, 50);
+  setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
 function pnlChart(days) {
@@ -283,7 +283,7 @@ function showDay(key) {
       badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
       home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), result: p.result,
       foot: resLine(p)})).join("") : `<div class="empty">이 날은 조건에 맞는 경기가 없었어요.</div>`;
-    setTimeout(fitNames, 50);
+    setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">기록을 불러오지 못했어요.</div>`);
 }
 
@@ -326,10 +326,17 @@ function fitNames() {
     while (el.scrollWidth > el.clientWidth && fs > 10) { fs -= 0.5; el.style.fontSize = fs + "px"; }
   });
 }
-new MutationObserver(() => requestAnimationFrame(fitNames)).observe(document.querySelector("main"), {childList: true, subtree: true});
+new MutationObserver(() => requestAnimationFrame(() => { fitNames(); applyLive(); })).observe(document.querySelector("main"), {childList: true, subtree: true});
 window.addEventListener("resize", fitNames);
 
 // ---- 실시간 스코어 (ESPN, 30초마다) ----
+const LIVE = {};   // 경기 ID → 마지막으로 받은 상태 (새로 그린 박스에 바로 적용)
+function applyLive() {
+  document.querySelectorAll(".live[data-ev]").forEach(e => {
+    const v = LIVE[e.dataset.ev];
+    if (v && (e.className !== v.c || e.textContent !== v.t)) { e.className = v.c; e.textContent = v.t; }
+  });
+}
 async function liveUpdate() {
   const els = [...document.querySelectorAll(".live[data-ev]")];
   if (!els.length) return;
@@ -354,13 +361,14 @@ async function liveUpdate() {
         const sc = cs.home && cs.away ? `${cs.home.score ?? 0}-${cs.away.score ?? 0}` : "";
         if (st.state === "in") {
           const clk = st.shortDetail || ev.status.displayClock || "";
-          e.className = "live in"; e.textContent = `경기중 ${sc} · ${clk}`;
+          LIVE[e.dataset.ev] = {c: "live in", t: `경기중 ${sc} · ${clk}`};
         } else if (st.state === "post") {
-          e.className = "live post"; e.textContent = `종료 ${sc}`;
-        } else { e.className = "live"; e.textContent = ""; }
+          LIVE[e.dataset.ev] = {c: "live post", t: `종료 ${sc}`};
+        } else { LIVE[e.dataset.ev] = {c: "live", t: ""}; }
       });
     } catch (err) { /* 네트워크 실패 시 다음 주기에 재시도 */ }
   }
+  applyLive();
 }
 setTimeout(liveUpdate, 1500);
 setInterval(() => { if (!document.hidden) liveUpdate(); }, 30000);
