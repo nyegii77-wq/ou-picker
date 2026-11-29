@@ -152,7 +152,7 @@ function show(v) {
 // 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
 function box(o) {
   const rc = (o.result || "").startsWith("적중") ? " hitc" : (o.result || "").startsWith("미적중") ? " missc" : "";
-  return `<div class="card${rc}">
+  return `<div class="card${rc}"${o.result ? "" : (o.calc || "")}>
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
       <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
@@ -161,17 +161,19 @@ function box(o) {
     ${o.foot ? `<div class="foot">${o.foot}</div>` : ""}
   </div>`;
 }
+const ouCalc = m => ` data-k="ou" data-side="${m.side}" data-line="${m.line}"`;
+const vCalc = p => ` data-k="v" data-key="${p.key}" data-line="${p.line ?? ""}" data-odds="${p.best_odds}" data-stake="${p.stake || 100000}"`;
 const ouPick = m => `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}</span>`;
 const resLine = p => `${resTag(p.result)} <span>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</span>`;
 function card(m, i) {
   return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), rank: i + 1,
-              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side)});
+              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), calc: ouCalc(m)});
 }
 
 
 function row(m) {
   return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), rank: m.rank,
-              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side)});
+              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), calc: ouCalc(m)});
 }
 
 
@@ -194,7 +196,7 @@ function showVDay(key) {
     <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>
     <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
   document.getElementById("vhist").innerHTML = ps.length ? ps.map((p, i) => box({ badge: ev10(p), sport: "축구", league: p.league,
-    kickoff: p.kickoff, live: lv(p), rank: i + 1, home: p.home, away: p.away, result: p.result,
+    kickoff: p.kickoff, live: lv(p), rank: i + 1, home: p.home, away: p.away, result: p.result, calc: vCalc(p),
     pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`, odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
     foot: `${resTag(p.result)} <span>${p.result ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${p.fold || "단폴더"} ${won(p.stake || 100000)} · 경기 전/진행 중`}</span>`
   })).join("") : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
@@ -226,14 +228,14 @@ function loadPnl() {
       <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
       ${pnlChart(d.days)}
-      <div class="meta">누적 수익 그래프 · 20분마다 자동 채점 · 갱신 ${d.updated_at}</div>`;
+      <div class="meta">누적 수익 그래프 · 5분마다 자동 채점 · 갱신 ${d.updated_at}</div>`;
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i) {
   return box({badge: ev10(p), sport: "축구", league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
-              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result,
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: (p.result ? `${resTag(p.result)} <span>결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}</span><div style="margin-top:4px"></div>` : "") + `<span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))}`});
 }
 
@@ -281,7 +283,7 @@ function showDay(key) {
       <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""}</div>`;
     document.getElementById("hist").innerHTML = ps.length ? ps.map((p, i) => box({
       badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
-      home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), result: p.result,
+      home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), result: p.result, calc: ouCalc(p),
       foot: resLine(p)})).join("") : `<div class="empty">이 날은 조건에 맞는 경기가 없었어요.</div>`;
     setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">기록을 불러오지 못했어요.</div>`);
@@ -332,10 +334,42 @@ window.addEventListener("resize", fitNames);
 // ---- 실시간 스코어 (ESPN, 30초마다) ----
 const todayKST = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const LIVE = {};   // 경기 ID → 마지막으로 받은 상태 (새로 그린 박스에 바로 적용)
+// 경기가 끝나면 서버 채점 전이라도 화면에서 바로 적중/미적중 계산
+function settleLine(margin) { return margin > 0 ? 1 : margin === 0 ? 0 : -1; }
+function quickSettle(card, hs, as) {
+  const k = card.dataset.k, line = parseFloat(card.dataset.line);
+  const parts = L => (Math.abs(L * 4) % 2 === 0) ? [L] : [L - 0.25, L + 0.25];
+  let v;
+  if (k === "ou") {
+    const tot = hs + as, sgn = card.dataset.side === "OVER" ? 1 : -1;
+    const ps = parts(line).map(L => settleLine(sgn * (tot - L))); v = ps.reduce((a, b) => a + b, 0) / ps.length;
+  } else {
+    const key = card.dataset.key;
+    if (key === "H") v = hs > as ? 1 : -1; else if (key === "A") v = as > hs ? 1 : -1; else if (key === "D") v = hs === as ? 1 : -1;
+    else if (key === "O" || key === "U") v = settleLine((key === "O" ? 1 : -1) * (hs + as - 2.5));
+    else { const mg = key === "AHH" ? hs - as : as - hs; const ps = parts(line).map(L => settleLine(mg + L)); v = ps.reduce((a, b) => a + b, 0) / ps.length; }
+  }
+  const lab = v === 1 ? "적중" : v > 0 ? "적중(반)" : v === 0 ? "적특" : v === -1 ? "미적중" : "미적중(반)";
+  card.classList.remove("hitc", "missc");
+  if (lab.startsWith("적중")) card.classList.add("hitc"); else if (lab.startsWith("미적중")) card.classList.add("missc");
+  const foot = card.querySelector(".foot");
+  if (foot) {
+    let money = "";
+    if (k === "v") {
+      const o = +card.dataset.odds, st = +card.dataset.stake;
+      const pnl = v === 1 ? o - 1 : v === 0.5 ? (o - 1) / 2 : v === 0 ? 0 : v === -0.5 ? -0.5 : -1;
+      money = ` · ${pnl >= 0 ? "+" : ""}${won(Math.round(st * pnl))}`;
+    }
+    foot.innerHTML = `${resTag(lab)} <span>결과 ${hs}-${as}${money}</span>`;
+  }
+  card.dataset.done = "1";
+}
 function applyLive() {
   document.querySelectorAll(".live[data-ev]").forEach(e => {
     const v = LIVE[e.dataset.ev];
     if (v && (e.className !== v.c || e.textContent !== v.t)) { e.className = v.c; e.textContent = v.t; }
+    const card = e.closest(".card");
+    if (v && v.hs != null && card && card.dataset.k && !card.dataset.done) quickSettle(card, v.hs, v.as);
   });
 }
 async function liveUpdate() {
@@ -364,7 +398,7 @@ async function liveUpdate() {
           const clk = st.shortDetail || ev.status.displayClock || "";
           LIVE[e.dataset.ev] = {c: "live in", t: `경기중 ${sc} · ${clk}`};
         } else if (st.state === "post") {
-          LIVE[e.dataset.ev] = {c: "live post", t: `종료 ${sc}`};
+          LIVE[e.dataset.ev] = {c: "live post", t: `종료 ${sc}`, hs: +(cs.home.score ?? 0), as: +(cs.away.score ?? 0)};
         } else { LIVE[e.dataset.ev] = {c: "live", t: ""}; }
       });
     } catch (err) { /* 네트워크 실패 시 다음 주기에 재시도 */ }

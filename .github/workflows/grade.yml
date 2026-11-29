@@ -2,7 +2,7 @@ name: Hourly grading
 
 on:
   schedule:
-    - cron: "7,27,47 * * * *"   # 20분마다: 끝난 경기 적중/미적중 채점 + 수익 현황 갱신
+    - cron: "*/5 * * * *"   # 5분마다(GitHub 최소 간격): 끝난 경기 채점 + 수익 현황 갱신
   workflow_dispatch:
 
 permissions:
