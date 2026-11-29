@@ -58,6 +58,11 @@
   .pk .odds { display:inline-block; margin:2px 0 0; }
   .foot { margin-top:10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.6; }
   .s10 { display:inline-block; min-width:46px; text-align:center; }
+  .days { display:flex; gap:6px; margin:4px 0 12px; overflow-x:auto; }
+  .days button { flex:1; min-width:58px; padding:8px 4px; border-radius:20px; border:1px solid var(--line); background:var(--card);
+                 color:var(--sub); font:600 13px inherit; font-family:inherit; }
+  .days button.on { background:var(--accent); color:#000; border-color:var(--accent); }
+  .toptag { font-size:10px; font-weight:800; color:#000; background:#fff; border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -91,7 +96,7 @@
   <div class="tabs">
     <button id="t-today" class="on" onclick="show('today')">추천픽</button>
     <button id="t-all" onclick="show('all')">전체픽</button>
-    <button id="t-hist" onclick="show('hist')">지난 기록</button>
+    <button id="t-hist" onclick="show('hist')">지난기록</button>
     <button id="t-val" onclick="show('val')">가치 픽</button>
   </div>
 
@@ -117,7 +122,8 @@
   </section>
 
   <section id="v-hist" hidden>
-    <div id="stats"></div>
+    <div class="days" id="days"></div>
+    <div id="dstats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
 </main>
@@ -248,9 +254,36 @@ let histLoaded = false;
 function loadHist() {
   if (histLoaded) return;
   histLoaded = true;
-  fetch("history/index.json?t=" + Date.now()).then(r => r.json()).then(list => { HIST = list; renderHist(); })
-    .catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
+  fetch("daily/index.json?t=" + Date.now()).then(r => r.json()).then(days => {
+    DAYS = days.slice(-5);
+    if (!DAYS.length) { document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`; return; }
+    const md = k => `${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
+    document.getElementById("days").innerHTML = DAYS.map(d => `<button data-d="${d.date_key}" onclick="showDay('${d.date_key}')">${md(d.date_key)}</button>`).join("");
+    const done = [...DAYS].reverse().find(d => d.hit + d.miss + d.push > 0);
+    showDay((done || DAYS[DAYS.length - 1]).date_key);
+  }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
+let DAYS = [];
+function showDay(key) {
+  document.querySelectorAll("#days button").forEach(b => b.classList.toggle("on", b.dataset.d === key));
+  document.getElementById("hist").innerHTML = `<div class="empty">불러오는 중…</div>`;
+  fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(d => {
+    const ps = d.picks || [];
+    const h = ps.filter(p => p.result === "적중").length, m = ps.filter(p => p.result === "미적중").length,
+          pu = ps.filter(p => p.result === "적특" || p.result === "취소").length, w = ps.filter(p => !p.result).length;
+    document.getElementById("dstats").innerHTML = `<div class="stats">
+      <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
+      <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
+      <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>
+      <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""}</div>`;
+    document.getElementById("hist").innerHTML = ps.length ? ps.map((p, i) => box({
+      badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
+      home: p.home, away: p.away, pick: ouPick(p) + (p.top ? `<span class="toptag">추천</span>` : ""), odds: od(p, p.side),
+      foot: resLine(p)})).join("") : `<div class="empty">이 날은 조건에 맞는 경기가 없었어요.</div>`;
+    setTimeout(fitNames, 50);
+  }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">기록을 불러오지 못했어요.</div>`);
+}
+
 
 let DATA = null, HIST = null;
 

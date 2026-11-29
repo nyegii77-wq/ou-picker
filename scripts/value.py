@@ -344,6 +344,10 @@ def main():
     if not KEY:
         print("PINNWIRE_KEY 없음 — 가치 픽 건너뜀")
         return
+    if os.environ.get("AS_OF") or (os.environ.get("TARGET_DATE") and os.environ["TARGET_DATE"] < now.strftime("%Y-%m-%d")):
+        print("과거 날짜 — 가치 픽 건너뜀")
+        grade(now)
+        return
     start, cands, n_pin, matched = build(now)
     picks = cands[:TOP_N]
     for p in picks:

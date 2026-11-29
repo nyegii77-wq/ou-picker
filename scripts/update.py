@@ -494,6 +494,90 @@ def final_total(p):
     return "wait", None
 
 
+def grade_pick(p, now):
+    """오버/언더 픽 하나 채점. 바뀌었으면 True"""
+    if p.get("result") or not p.get("event_id"):
+        return False
+    if now.timestamp() < p["kickoff_unix"] + 100 * 60:   # 시작 100분 후부터 확인 (끝났는지는 ESPN 상태로 판단)
+        return False
+    state, total = final_total(p)
+    if state == "void":
+        p["result"] = "취소"
+        return True
+    if state == "done":
+        p["final_total"] = int(total) if total == int(total) else total
+        if total == p["line"]:
+            p["result"] = "적특"
+        elif (p["side"] == "OVER") == (total > p["line"]):
+            p["result"] = "적중"
+        else:
+            p["result"] = "미적중"
+        return True
+    return False
+
+
+DAILY = os.path.join(os.path.dirname(__file__), "..", "docs", "daily")
+KEEP_DAYS = 5
+
+
+def save_daily(date_key, out):
+    """그날 전체픽 저장 (이미 채점된 경기는 결과 유지). 최근 5일만 보관"""
+    os.makedirs(DAILY, exist_ok=True)
+    path = os.path.join(DAILY, f"{date_key}.json")
+    old = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for p in json.load(f).get("picks", []):
+                if p.get("result"):
+                    old[p.get("event_id")] = p
+    picks = []
+    for i, p in enumerate(out["all"], 1):
+        q = dict(p)
+        q["rank"] = i
+        q["top"] = i <= TOP_N
+        if q.get("event_id") in old:
+            for k in ("result", "final_total"):
+                q[k] = old[q["event_id"]].get(k)
+        picks.append(q)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"date_key": date_key, "date": out["date"], "picks": picks}, f, ensure_ascii=False, indent=1)
+    prune_daily()
+
+
+def prune_daily():
+    files = sorted(fn for fn in os.listdir(DAILY) if fn.endswith(".json") and fn != "index.json")
+    for fn in files[:-KEEP_DAYS]:
+        os.remove(os.path.join(DAILY, fn))
+    days = []
+    for fn in sorted(fn for fn in os.listdir(DAILY) if fn.endswith(".json") and fn != "index.json"):
+        with open(os.path.join(DAILY, fn), encoding="utf-8") as f:
+            d = json.load(f)
+        res = [p.get("result") for p in d["picks"]]
+        days.append({"date_key": d["date_key"], "date": d["date"], "n": len(res),
+                     "hit": res.count("적중"), "miss": res.count("미적중"),
+                     "push": res.count("적특") + res.count("취소"), "wait": sum(1 for r in res if not r)})
+    with open(os.path.join(DAILY, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(days, f, ensure_ascii=False, indent=1)
+
+
+def grade_daily(now):
+    if not os.path.isdir(DAILY):
+        return
+    for fn in os.listdir(DAILY):
+        if not fn.endswith(".json") or fn == "index.json":
+            continue
+        path = os.path.join(DAILY, fn)
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+        changed = False
+        for p in d["picks"]:
+            changed = grade_pick(p, now) or changed
+        if changed:
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(d, f, ensure_ascii=False, indent=1)
+    prune_daily()
+
+
 def grade_history(now):
     """지난 픽 채점 + 전체 기록 목록(index.json) 갱신"""
     if not os.path.isdir(HIST):
@@ -507,23 +591,7 @@ def grade_history(now):
             rec = json.load(f)
         changed = False
         for p in rec.get("picks", []):
-            if p.get("result") or not p.get("event_id"):
-                continue
-            if now.timestamp() < p["kickoff_unix"] + 100 * 60:   # 시작 100분 후부터 확인 (끝났는지는 ESPN 상태로 판단)
-                continue
-            state, total = final_total(p)
-            if state == "void":
-                p["result"] = "취소"
-                changed = True
-            elif state == "done":
-                p["final_total"] = int(total) if total == int(total) else total
-                if total == p["line"]:
-                    p["result"] = "적특"
-                elif (p["side"] == "OVER") == (total > p["line"]):
-                    p["result"] = "적중"
-                else:
-                    p["result"] = "미적중"
-                changed = True
+            changed = grade_pick(p, now) or changed
         if changed:
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(rec, f, ensure_ascii=False, indent=1)
@@ -671,7 +739,9 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     save_history(date_key, out)
+    save_daily(date_key, out)
     grade_history(now)
+    grade_daily(now)
     print(f"{out['date']}: 경기 {total}개 중 기준점 있는 {len(rows)}개 분석, 픽 {len(picks)}개")
 
 

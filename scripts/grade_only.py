@@ -11,5 +11,6 @@ import value  # noqa: E402
 
 now = datetime.now(update.KST)
 update.grade_history(now)
+update.grade_daily(now)
 value.grade(now)
 print("채점 완료", now)
