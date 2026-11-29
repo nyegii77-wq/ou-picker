@@ -138,7 +138,7 @@ function show(v) {
 
 function card(m, i) {
   return `<div class="card">
-    <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}${m.progress ? ` · 시즌 ${m.progress}%` : ""} <b style="color:var(--accent);font-size:14px;margin-left:4px">${s10(m)}</b></span><span>${m.kickoff} KST${lv(m)}</span></div>
+    <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)} <b style="color:var(--accent);font-size:14px;margin-left:4px">${s10(m)}</b></span><span>${m.kickoff} KST${lv(m)}</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${fillTag(m)} ${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
       <span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span></div>
   </div>`;
@@ -147,7 +147,7 @@ function card(m, i) {
 function row(m) {
   return `<div class="row">
     <span class="no">${m.rank ?? "–"}</span>
-    <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)}${m.progress != null ? ` (시즌 ${m.progress}%)` : ""} · ${m.kickoff}${lv(m)}</small><small>${gc(m)}</small></span>
+    <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}${lv(m)}</small><small>${gc(m)}</small></span>
     <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>${s10(m)}</small>`
       : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>득점합 ${m.home_total} · 실점합 ${m.away_total}</small>`}</span>
   </div>`;
@@ -259,7 +259,7 @@ function renderHist() {
     const x = d[key] || {list: []}, lst = x.list || [];
     return `<div class="day"><h3>${esc(d.date)}<span>${x.hit || 0}적중 ${x.miss || 0}미적중${x.wait ? ` · ${x.wait}대기` : ""}</span></h3>
       ${lst.length ? lst.map((p, i) => `<div class="hp">
-        <span>${i + 1}. ${fillTag(p)} ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)}${p.progress != null ? ` (시즌 ${p.progress}%)` : ""} · ${p.kickoff}${lv(p)}</small><small>${gc(p)}</small></span>
+        <span>${i + 1}. ${fillTag(p)} ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)} · ${p.kickoff}${lv(p)}</small><small>${gc(p)}</small></span>
         <span class="rt"><span class="pick ${p.side}">${p.line}${est(p)} ${kr(p.side)}${od(p, p.side)}</span> ${resTag(p.result)}
           <small>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</small></span>
       </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`;
