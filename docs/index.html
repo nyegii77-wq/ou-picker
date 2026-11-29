@@ -78,6 +78,7 @@
   .days button.on { background:var(--accent); color:#000; border-color:var(--accent); }
   .toptag { font-size:10px; font-weight:800; color:#000; background:#fff; border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
   .card[data-url] { cursor:pointer; } .card[data-url]:active { opacity:.8; }
+  .foldtag { font-size:11px; font-weight:700; color:#fff; background:#333; border-radius:5px; padding:1px 6px; margin-left:4px; }
   .card.bet { padding:12px 14px; }
   .betrow { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:14px; flex-wrap:wrap; }
   .betamt { white-space:nowrap; color:var(--sub); font-size:13px; }
@@ -188,7 +189,7 @@ function box(o) {
   const rc = (o.result || "").startsWith("적중") ? " hitc" : (o.result || "").startsWith("미적중") ? " missc" : "";
   const url = gameUrl(o.sp, o.lg, o.ev);
   return `<div class="card${rc}"${o.result ? "" : (o.calc || "")}${url ? ` data-url="${url}"` : ""}>
-    <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
+    <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}${o.tag ? ` <span class="foldtag">${o.tag}</span>` : ""}</span>
       <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
       <span class="tm"><div class="tm1">${esc(o.home)} <span class="vs">vs</span> ${esc(o.away)}</div></span>
@@ -214,7 +215,7 @@ function row(m) {
 
 // 오늘의픽 탭: 가치 픽도 함께
 fetch("value.json?t=" + Date.now()).then(r => r.json()).then(v => {
-  document.getElementById("vtoday").innerHTML = (v.picks || []).length ? v.picks.map(vcard).join("") + betsBlock(v)
+  document.getElementById("vtoday").innerHTML = (v.picks || []).length ? vlist(v) + betsBlock(v)
     : `<div class="empty">오늘은 가치 픽이 없어요.</div>`;
 }).catch(() => document.getElementById("vtoday").innerHTML = `<div class="empty">가치 픽 데이터가 없어요.</div>`);
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
@@ -260,7 +261,7 @@ function showVDay(key) {
     <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>
     <div class="meta">${esc(d.date)} · ${d.bets ? `${d.bets[0]?.fold || ""} ${d.bets.length}개` : `단폴더 ${ps.length}개`}${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
-  document.getElementById("vhist").innerHTML = ps.length ? ps.map(vcard).join("") + betsBlock(d) : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
+  document.getElementById("vhist").innerHTML = ps.length ? vlist(d) + betsBlock(d) : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
@@ -296,12 +297,16 @@ function loadPnl() {
 function vcard(p, i) {
   const legacy = !!p.stake;
   const res = p.result ? `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>` : "";
-  return box({badge: ev10(p), sport: "축구", league: p.league, kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({badge: ev10(p), sport: "축구", league: p.league, tag: p._fold || (legacy ? "단폴더" : ""), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
-              foot: legacy ? res + (res ? `<div style="margin-top:4px"></div>` : "") + `<span class="tag" style="background:#333;color:#fff">단폴더</span> <b style="color:var(--accent)">${won(p.stake)}</b> → 적중 시 ${won(Math.round(p.stake * p.best_odds))}` : res});
+              foot: legacy ? res + (res ? `<div style="margin-top:4px"></div>` : "") + `<b style="color:var(--accent)">${won(p.stake)}</b> → 적중 시 ${won(Math.round(p.stake * p.best_odds))}` : res});
 }
 // 베팅 구성 (2폴더 × 3 등)
+function vlist(rec) {   // 다리 카드 목록 (리그 옆에 단폴더/2폴더 표시)
+  const f = (rec.bets && rec.bets.length) ? rec.bets[0].fold : "단폴더";
+  return (rec.picks || []).map((p, i) => vcard({...p, _fold: p.stake ? "단폴더" : f}, i)).join("");
+}
 function betsBlock(rec) {
   const bets = rec.bets || [];
   if (!bets.length) return "";
@@ -321,7 +326,7 @@ function loadVal() {
   if (valLoaded) return; valLoaded = true;
   loadPnl();
   fetch("value.json?t=" + Date.now()).then(r => r.json()).then(d => {
-    document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") + betsBlock(d) : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+    document.getElementById("vpicks").innerHTML = d.picks.length ? vlist(d) + betsBlock(d) : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   }).catch(() => document.getElementById("vpicks").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
   fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
     VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
@@ -354,7 +359,7 @@ function renderHVal(key) {
   if (!v || !(v.picks || []).length) { el.innerHTML = ""; return; }
   const prof = dayProfit(v), done = dayUnits(v).some(u => u.result);
   el.innerHTML = `<h2>💰 가치 픽 <small class="hint">${done ? `이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}` : "결과 대기"}</small></h2>`
-    + v.picks.map(vcard).join("") + betsBlock(v);
+    + vlist(v) + betsBlock(v);
 }
 function showDay(key) {
   document.querySelectorAll("#days button").forEach(b => b.classList.toggle("on", b.dataset.d === key));
