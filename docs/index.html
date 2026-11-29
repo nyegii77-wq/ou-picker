@@ -35,7 +35,7 @@
   .tag.hit { background:var(--hit); color:#000; } .tag.miss { background:#333; color:#fff; }
   .tag.push, .tag.wait { background:transparent; color:var(--sub); border:1px solid #444; }
   .card { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:12px; padding:14px; margin-bottom:10px; }
-  .top { display:flex; justify-content:space-between; color:var(--sub); font-size:12px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--sub); font-size:12px; }
   .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
   .pick { white-space:nowrap; font-size:15px; font-weight:800; }
   .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
@@ -46,6 +46,15 @@
   .live.in { color:#ff3b30; } .live.in::before { content:"●"; margin-right:3px; animation:blink 1.2s infinite; }
   .live.post { color:var(--sub); }
   @keyframes blink { 50% { opacity:.2; } }
+  .top .lg { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
+  .top .when { white-space:nowrap; flex-shrink:0; }
+  .when:has(.live.in) .kt, .when:has(.live.post) .kt { display:none; }
+  .s10 { color:#000; background:var(--accent); font-weight:800; border-radius:6px; padding:0 6px; margin-right:6px; font-size:12px; }
+  .body { display:grid; grid-template-columns:24px 1fr auto; align-items:center; gap:10px; margin-top:10px; }
+  .rk { font-size:20px; font-weight:800; color:var(--sub); text-align:center; }
+  .tm { min-width:0; } .tm div { font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.4; }
+  .pk { text-align:right; white-space:nowrap; } .pk .pick { display:block; font-size:16px; font-weight:800; line-height:1.4; }
+  .pk .odds { display:inline-block; margin:2px 0 0; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -138,9 +147,11 @@ function show(v) {
 
 function card(m, i) {
   return `<div class="card">
-    <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)} <b style="color:var(--accent);font-size:14px;margin-left:4px">${s10(m)}</b></span><span>${m.kickoff} KST${lv(m)}</span></div>
-    <div class="teams"><span><span class="rank">${i + 1}</span>${fillTag(m)} ${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
-      <span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span></div>
+    <div class="top"><span class="lg"><span class="s10">${s10(m)}</span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}</span>
+      <span class="when"><span class="kt">${m.kickoff}</span>${lv(m)}</span></div>
+    <div class="body"><span class="rk">${i + 1}</span>
+      <span class="tm"><div>${esc(m.home)}</div><div>${esc(m.away)}</div></span>
+      <span class="pk"><span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}</span>${od(m, m.side)}</span></div>
   </div>`;
 }
 
@@ -196,10 +207,12 @@ function loadPnl() {
 }
 function vcard(p, i) {
   return `<div class="card">
-    <div class="top"><span><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span><span>${p.kickoff} KST${lv(p)}</span></div>
-    <div class="teams"><span><span class="rank">${i + 1}</span>${esc(p.home)} <span style="color:var(--sub)">vs</span> ${esc(p.away)}</span>
-      <span class="pick" style="color:var(--accent)">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
-    <div class="score"><span class="tag" style="background:#333">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
+    <div class="top"><span class="lg"><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span>
+      <span class="when"><span class="kt">${p.kickoff}</span>${lv(p)}</span></div>
+    <div class="body"><span class="rk">${i + 1}</span>
+      <span class="tm"><div>${esc(p.home)}</div><div>${esc(p.away)}</div></span>
+      <span class="pk"><span class="pick" style="color:var(--accent)">${esc(p.pick)}</span><span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
+    <div class="score"><span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
     <div class="score">최고 배당 <b>${p.best_odds}</b> · 평균 배당 <b>${p.avg_odds ?? "–"}</b> · 공정 배당 ${p.fair_odds} (피나클 ${p.pin_odds})</div>
     <div class="score">기대값 최고 배당 기준 <b>+${p.ev}%</b>${p.avg_odds ? ` · 평균 배당 기준 ${((p.avg_odds / p.fair_odds - 1) * 100 >= 0 ? "+" : "")}${((p.avg_odds / p.fair_odds - 1) * 100).toFixed(1)}%` : ""}</div>
   </div>`;
@@ -290,9 +303,9 @@ async function liveUpdate() {
         const sc = cs.home && cs.away ? `${cs.home.score ?? 0}-${cs.away.score ?? 0}` : "";
         if (st.state === "in") {
           const clk = st.shortDetail || ev.status.displayClock || "";
-          e.className = "live in"; e.textContent = ` 경기중 ${sc} · ${clk}`;
+          e.className = "live in"; e.textContent = `경기중 ${sc} · ${clk}`;
         } else if (st.state === "post") {
-          e.className = "live post"; e.textContent = ` 종료 ${sc}`;
+          e.className = "live post"; e.textContent = `종료 ${sc}`;
         } else { e.className = "live"; e.textContent = ""; }
       });
     } catch (err) { /* 네트워크 실패 시 다음 주기에 재시도 */ }
