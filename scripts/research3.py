@@ -25,19 +25,20 @@ def main():
             seasons_real[r["season"]] += 1
     print("피나클 실제 배당 경기 수:", dict(seasons_real))
     res = []
+    BOOK = os.environ.get("BOOK", "max")
     for cap in (2.0, 2.5, 3.0, 4.0):
         base = []
         for r in recs:
             best = None
             for b in r["bets"]:
-                if not b.get("real") or b["max"] > cap:
+                if not b.get("real") or b[BOOK] > cap:
                     continue
-                ev = b["pin"] * b["max"] - 1
+                ev = b["pin"] * b[BOOK] - 1
                 if best is None or ev > best[0]:
-                    best = (ev, b["pnl_max"], b["max"])
+                    best = (ev, b["pnl_" + BOOK], b[BOOK])
             if best:
                 base.append((r["date"], r["season"], best[0], best[1], best[2]))
-        for edge in (0.0, 0.01, 0.02, 0.03, 0.04, 0.06):
+        for edge in (-0.03, -0.02, -0.01, 0.0, 0.01, 0.02, 0.03, 0.04, 0.06):
             by = defaultdict(list)
             for d, se, ev, pnl, o in base:
                 if ev >= edge:
@@ -73,13 +74,16 @@ def main():
                     row["seasons"] = {s: {"bets": v[0], "roi": round(v[1] / v[0] * 100, 1) if v[0] else None}
                                       for s, v in sorted(per_season.items())}
                     res.append(row)
+    for r in res:
+        r["book"] = BOOK
     robust = [r for r in res if r["train"]["bets"] >= 150 and r["test"]["bets"] >= 150
               and r["train"]["roi"] > 0 and r["test"]["roi"] > 0
               and all((v["roi"] or -1) > 0 for v in r["seasons"].values() if v["bets"] >= 30)]
     robust.sort(key=lambda r: -min(r["train"]["roi"], r["test"]["roi"]))
-    out = {"generated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "real_pin": dict(seasons_real),
+    OUT2 = OUT.replace(".json", f"_{BOOK}.json")
+    out = {"book": BOOK, "generated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "real_pin": dict(seasons_real),
            "robust": robust[:40], "all": res}
-    json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(out, open(OUT2, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for r in robust[:15]:
         print(r)
 
