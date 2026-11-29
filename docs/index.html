@@ -78,6 +78,9 @@
   .days button.on { background:var(--accent); color:#000; border-color:var(--accent); }
   .toptag { font-size:10px; font-weight:800; color:#000; background:#fff; border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
   .card[data-url] { cursor:pointer; } .card[data-url]:active { opacity:.8; }
+  .card.bet { padding:12px 14px; }
+  .betrow { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:14px; flex-wrap:wrap; }
+  .betamt { white-space:nowrap; color:var(--sub); font-size:13px; }
   .card.hitc { border-left-color:#22c55e; } .card.missc { border-left-color:#ef4444; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
@@ -117,14 +120,14 @@
 
 
   <section id="v-all">
-    <h2>💰 가치 픽 <small class="hint">단폴더 × 10만원</small></h2>
+    <h2>💰 가치 픽 <small class="hint">2폴더 × 3 · 10만원씩</small></h2>
     <div id="vtoday"><div class="empty">불러오는 중…</div></div>
     <h2>오버/언더</h2>
     <div id="all"></div>
   </section>
 
   <section id="v-val" hidden>
-    <h2>💰 수익 현황 <small class="hint">모의 운용 · 하루 최대 30만원 (단폴더 3경기 × 10만원)</small></h2>
+    <h2>💰 수익 현황 <small class="hint">모의 운용 · 하루 30만원 (상위 3경기 2폴더 × 3, 10만원씩)</small></h2>
     <div id="pnl"></div>
     <h2>오늘의 가치 픽</h2>
     <div id="vpicks"></div>
@@ -192,7 +195,7 @@ function box(o) {
   </div>`;
 }
 const ouCalc = m => ` data-k="ou" data-side="${m.side}" data-line="${m.line}"`;
-const vCalc = p => ` data-k="v" data-key="${p.key}" data-line="${p.line ?? ""}" data-odds="${p.best_odds}" data-stake="${p.stake || 100000}"`;
+const vCalc = p => ` data-k="v" data-key="${p.key}" data-line="${p.line ?? ""}" data-odds="${p.best_odds}" data-stake="${p.stake || 0}"`;
 const ouPick = m => `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}</span>`;
 const resLine = p => `${resTag(p.result)} <span>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</span>`;
 function card(m, i) {
@@ -209,7 +212,7 @@ function row(m) {
 
 // 오늘의픽 탭: 가치 픽도 함께
 fetch("value.json?t=" + Date.now()).then(r => r.json()).then(v => {
-  document.getElementById("vtoday").innerHTML = (v.picks || []).length ? v.picks.map(vcard).join("")
+  document.getElementById("vtoday").innerHTML = (v.picks || []).length ? v.picks.map(vcard).join("") + betsBlock(v)
     : `<div class="empty">오늘은 가치 픽이 없어요.</div>`;
 }).catch(() => document.getElementById("vtoday").innerHTML = `<div class="empty">가치 픽 데이터가 없어요.</div>`);
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
@@ -218,7 +221,8 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
 }).catch(() => document.getElementById("all").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
 
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
-function dayProfit(d) { return (d.picks || []).reduce((a, p) => a + (p.result ? (p.profit ?? 0) : 0), 0); }
+function dayUnits(d) { return d.bets ? d.bets : (d.picks || []).map(p => ({result: p.result, profit: p.profit})); }
+function dayProfit(d) { return dayUnits(d).reduce((a, u) => a + (u.result ? (u.profit ?? 0) : 0), 0); }
 function toggleCal() {
   const el = document.getElementById("vcal");
   if (el.innerHTML) { el.innerHTML = ""; return; }
@@ -245,20 +249,16 @@ function showVDay(key) {
   VSEL = key;
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = VH.find(x => x.date_key === key); if (!d) return;
-  const ps = d.picks || [];
-  const h = ps.filter(p => (p.result || "").startsWith("적중")).length, m = ps.filter(p => (p.result || "").startsWith("미적중")).length,
-        pu = ps.filter(p => p.result === "적특" || p.result === "취소").length, w = ps.filter(p => !p.result).length;
-  const prof = ps.reduce((a, p) => a + (p.result ? (p.profit ?? 0) : 0), 0);
+  const ps = d.picks || [], us = dayUnits(d);
+  const h = us.filter(u => (u.result || "").startsWith("적중")).length, m = us.filter(u => (u.result || "").startsWith("미적중")).length,
+        pu = us.filter(u => u.result === "적특" || u.result === "취소").length, w = us.filter(u => !u.result).length;
+  const prof = dayProfit(d);
   document.getElementById("vstats").innerHTML = `<div class="stats">
-    <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
+    <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>베팅 적중률</span></div>
     <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>
-    <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
-  document.getElementById("vhist").innerHTML = ps.length ? ps.map((p, i) => box({ badge: ev10(p), sport: "축구", league: p.league,
-    kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1, home: p.home, away: p.away, result: p.result, calc: vCalc(p),
-    pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`, odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
-    foot: `${resTag(p.result)} <span>${p.result ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${p.fold || "단폴더"} ${won(p.stake || 100000)} · 경기 전/진행 중`}</span>`
-  })).join("") : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
+    <div class="meta">${esc(d.date)} · ${d.bets ? `${d.bets[0]?.fold || ""} ${d.bets.length}개` : `단폴더 ${ps.length}개`}${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
+  document.getElementById("vhist").innerHTML = ps.length ? ps.map(vcard).join("") + betsBlock(d) : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
@@ -292,17 +292,34 @@ function loadPnl() {
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i) {
+  const legacy = !!p.stake;
+  const res = p.result ? `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>` : "";
   return box({badge: ev10(p), sport: "축구", league: p.league, kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
-              foot: (p.result ? `${resTag(p.result)} <span>결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}</span><div style="margin-top:4px"></div>` : "") + `<span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))}`});
+              foot: legacy ? res + (res ? `<div style="margin-top:4px"></div>` : "") + `<span class="tag" style="background:#333;color:#fff">단폴더</span> <b style="color:var(--accent)">${won(p.stake)}</b> → 적중 시 ${won(Math.round(p.stake * p.best_odds))}` : res});
 }
+// 베팅 구성 (2폴더 × 3 등)
+function betsBlock(rec) {
+  const bets = rec.bets || [];
+  if (!bets.length) return "";
+  const rows = bets.map(b => {
+    const rc = (b.result || "").startsWith("적중") ? " hitc" : (b.result || "").startsWith("미적중") ? " missc" : "";
+    return `<div class="card bet${rc}"><div class="betrow">
+      <span><span class="tag" style="background:#333;color:#fff">${b.fold}</span> <b>${b.legs.map(x => x + 1).join(" + ")}</b> <span class="odds">@${b.odds.toFixed(2)}</span></span>
+      <span class="betamt"><b style="color:var(--accent)">${won(b.stake)}</b> → ${won(Math.round(b.stake * b.odds))}</span></div>
+      ${b.result ? `<div class="foot" style="margin-top:8px;padding-top:8px">${resTag(b.result)} <span>회수 ${won(b.return)} · ${b.profit >= 0 ? "+" : ""}${won(b.profit)}</span></div>` : ""}</div>`;
+  }).join("");
+  const tot = bets.reduce((a, b) => a + b.stake, 0);
+  return `<h3 style="font-size:14px;margin:16px 0 8px">베팅 구성 <small class="hint">총 ${won(tot)}</small></h3>${rows}`;
+}
+
 
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
   loadPnl();
   fetch("value.json?t=" + Date.now()).then(r => r.json()).then(d => {
-    document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+    document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") + betsBlock(d) : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   }).catch(() => document.getElementById("vpicks").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
   fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
     VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
@@ -420,7 +437,7 @@ function quickSettle(card, hs, as) {
   const foot = card.querySelector(".foot");
   if (foot) {
     let money = "";
-    if (k === "v") {
+    if (k === "v" && +card.dataset.stake) {
       const o = +card.dataset.odds, st = +card.dataset.stake;
       const pnl = v === 1 ? o - 1 : v === 0.5 ? (o - 1) / 2 : v === 0 ? 0 : v === -0.5 ? -0.5 : -1;
       money = ` · ${pnl >= 0 ? "+" : ""}${won(Math.round(st * pnl))}`;

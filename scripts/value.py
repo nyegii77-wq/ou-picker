@@ -27,7 +27,49 @@ KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
 CAP = float(os.environ.get("VALUE_CAP", "2.5"))
 TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 백테스트 최적: 단폴 하루 3경기
-STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # 경기당 10만원 → 하루 최대 30만원 (모의 운용)
+STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # (예전 단폴 기록용)
+BUDGET = int(os.environ.get("VALUE_BUDGET", "300000"))  # 하루 예산 30만원 (모의 운용)
+# 백테스트 최적: 상위 3경기로 2폴더 3개(A+B, A+C, B+C) × 10만원. 2경기면 2폴더 1개, 1경기면 단폴더 1개
+
+
+def make_bets(n):
+    """픽 개수 → 베팅 구성 [(다리 인덱스들), ...]"""
+    if n >= 3:
+        return [(0, 1), (0, 2), (1, 2)]
+    if n == 2:
+        return [(0, 1)]
+    if n == 1:
+        return [(0,)]
+    return []
+
+
+def fold_name(k):
+    return "단폴더" if k == 1 else f"{k}폴더"
+
+
+def settle_bets(rec):
+    """다리 결과로 베팅(폴더) 정산. 다리가 다 끝나야 결과 확정"""
+    picks = rec.get("picks", [])
+    for b in rec.get("bets", []):
+        legs = [picks[i] for i in b["legs"]]
+        b["odds"] = round(prod_(lg["best_odds"] for lg in legs), 2)
+        if b.get("result"):
+            continue
+        if any(lg.get("result") == "취소" for lg in legs):   # 취소된 다리는 배당 1로 처리
+            legs = [lg for lg in legs if lg.get("result") != "취소"]
+        if not all(lg.get("result") for lg in legs):
+            continue
+        ret = prod_(1 + lg.get("pnl", 0) for lg in legs)
+        b["return"] = round(b["stake"] * ret)
+        b["profit"] = b["return"] - b["stake"]
+        b["result"] = "적중" if b["profit"] > 0 else "적특" if b["profit"] == 0 else "미적중"
+
+
+def prod_(it):
+    r = 1.0
+    for x in it:
+        r *= x
+    return r
 DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
 HIST = os.path.join(DOCS, "history_value")
 LEAGUE_KO = {"E0": "EPL", "E1": "잉글랜드 챔피언십", "E2": "잉글랜드 리그1", "E3": "잉글랜드 리그2", "EC": "잉글랜드 내셔널리그",
@@ -174,22 +216,24 @@ def settle(p, hg, ag):
         pnl = ah_pnl((hg - ag) if k == "AHH" else (ag - hg), p["line"], o)
     p["score"] = f"{hg}-{ag}"
     p["pnl"] = round(pnl, 4)
-    stake = p.get("stake", STAKE)
-    p["profit"] = round(stake * pnl)
+    if p.get("stake"):
+        p["profit"] = round(p["stake"] * pnl)
     # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중 (쿼터 라인 절반 결과는 '(반)')
     full_win = (o - 1) * 0.999
     p["result"] = ("적중" if pnl >= full_win else "적중(반)") if pnl > 0 else "적특" if pnl == 0 else ("미적중" if pnl <= -0.999 else "미적중(반)")
 
 
-def save_history(date_key, date_label, picks):
+def save_history(date_key, date_label, picks, bets=None):
     os.makedirs(HIST, exist_ok=True)
     path = os.path.join(HIST, f"{date_key}.json")
     if os.path.exists(path):
         old = json.load(open(path, encoding="utf-8"))
         if any(p.get("result") for p in old.get("picks", [])) and os.environ.get("REWRITE_HISTORY") != "1":
             return
-    json.dump({"date_key": date_key, "date": date_label, "picks": picks}, open(path, "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
+    rec = {"date_key": date_key, "date": date_label, "picks": picks}
+    if bets is not None:
+        rec["bets"] = bets
+    json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 from update import FD_DIV, SITE, get_json  # noqa: E402
@@ -294,6 +338,10 @@ def grade(now):
                 continue
             settle(p, int(float(row["FTHG"])), int(float(row["FTAG"])))
             changed = True
+        if rec.get("bets"):
+            before = json.dumps(rec["bets"], ensure_ascii=False)
+            settle_bets(rec)
+            changed = changed or json.dumps(rec["bets"], ensure_ascii=False) != before
         if changed:
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
@@ -312,24 +360,31 @@ def grade(now):
                 if src.get(k) is not None and p.get(k) != src.get(k):
                     p[k] = src[k]
                     hit = True
+        src_rec = next((r for r in index if r.get("date_key") == v.get("date_key")), None)
+        if src_rec and src_rec.get("bets") and v.get("bets") != src_rec["bets"]:
+            v["bets"] = src_rec["bets"]
+            hit = True
         if hit:
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # 수익 현황 (모의 운용)
     days, cum, rows = [], 0, {"staked": 0, "returned": 0, "hit": 0, "miss": 0, "push": 0, "wait": 0, "bets": 0}
     for rec in sorted(index, key=lambda r: r["date_key"]):
         day_profit, day_staked, done = 0, 0, False
-        for p in rec["picks"]:
-            st = p.get("stake", STAKE)
+        if rec.get("bets") is not None:
+            units = [(b["stake"], b.get("result"), b.get("profit")) for b in rec["bets"]]
+        else:
+            units = [(p.get("stake", STAKE), p.get("result"), p.get("profit", round(p.get("stake", STAKE) * p.get("pnl", 0))))
+                     for p in rec["picks"]]
+        for st, r, pf in units:
             rows["bets"] += 1
-            if not p.get("result"):
+            if not r:
                 rows["wait"] += 1
                 continue
             done = True
             rows["staked"] += st
-            rows["returned"] += st + p.get("profit", round(st * p.get("pnl", 0)))
+            rows["returned"] += st + (pf or 0)
             day_staked += st
-            day_profit += p.get("profit", round(st * p.get("pnl", 0)))
-            r = p["result"]
+            day_profit += (pf or 0)
             rows["hit" if r.startswith("적중") else "push" if r in ("적특", "취소") else "miss"] += 1
         if done:
             cum += day_profit
@@ -355,9 +410,10 @@ def main():
         return
     start, cands, n_pin, matched = build(now)
     picks = cands[:TOP_N]
+    combos = make_bets(len(picks))
+    bets = [{"legs": list(c), "fold": fold_name(len(c)), "stake": BUDGET // len(combos),
+             "odds": round(prod_(picks[i]["best_odds"] for i in c), 2)} for c in combos]
     for p in picks:
-        p["stake"] = STAKE
-        p["fold"] = "단폴더"
         try:
             attach_espn(p)
         except Exception:  # noqa: BLE001
@@ -366,9 +422,9 @@ def main():
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
            "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
-           "picks": picks, "all": cands}
+           "picks": picks, "bets": bets, "all": cands}
     json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    save_history(date_key, label, picks)
+    save_history(date_key, label, picks, bets)
     grade(now)
     print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 
