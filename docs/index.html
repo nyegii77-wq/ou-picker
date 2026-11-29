@@ -248,8 +248,8 @@ function loadVal() {
     if (!VH.length) { document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`; return; }
     const md = k => `${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
     document.getElementById("vdays").innerHTML = VH.map(d => `<button data-d="${d.date_key}" onclick="showVDay('${d.date_key}')">${md(d.date_key)}</button>`).join("");
-    const done = [...VH].reverse().find(d => d.picks.some(p => p.result));
-    showVDay((done || VH[VH.length - 1]).date_key);
+    const t = VH.find(d => d.date_key === todayKST());
+    showVDay((t || VH[VH.length - 1]).date_key);
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 
@@ -262,8 +262,8 @@ function loadHist() {
     if (!DAYS.length) { document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`; return; }
     const md = k => `${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
     document.getElementById("days").innerHTML = DAYS.map(d => `<button data-d="${d.date_key}" onclick="showDay('${d.date_key}')">${md(d.date_key)}</button>`).join("");
-    const done = [...DAYS].reverse().find(d => d.hit + d.miss + d.push > 0);
-    showDay((done || DAYS[DAYS.length - 1]).date_key);
+    const t = DAYS.find(d => d.date_key === todayKST());   // 오늘 날짜를 먼저, 없으면 가장 최근 날짜
+    showDay((t || DAYS[DAYS.length - 1]).date_key);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 let DAYS = [];
@@ -330,6 +330,7 @@ new MutationObserver(() => requestAnimationFrame(() => { fitNames(); applyLive()
 window.addEventListener("resize", fitNames);
 
 // ---- 실시간 스코어 (ESPN, 30초마다) ----
+const todayKST = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const LIVE = {};   // 경기 ID → 마지막으로 받은 상태 (새로 그린 박스에 바로 적용)
 function applyLive() {
   document.querySelectorAll(".live[data-ev]").forEach(e => {
