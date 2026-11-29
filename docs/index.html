@@ -212,8 +212,8 @@ function loadPnl() {
 function vcard(p, i) {
   return box({badge: ev10(p), sport: "축구", league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
-              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
-              foot: `<span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))}
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result,
+              foot: (p.result ? `${resTag(p.result)} <span>결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}</span><div style="margin-top:4px"></div>` : "") + `<span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))}
                 <div>평균 배당 ${p.avg_odds ?? "–"} · 공정 배당 ${p.fair_odds} · 기대값 +${p.ev}%</div>`});
 }
 

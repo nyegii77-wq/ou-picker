@@ -300,13 +300,16 @@ def grade(now):
     vp = os.path.join(DOCS, "value.json")
     if os.path.exists(vp):
         v = json.load(open(vp, encoding="utf-8"))
-        ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in index for p in rec["picks"] if p.get("event_id")}
+        ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in index for p in rec["picks"]}
         hit = False
         for p in v.get("picks", []):
             src = ids.get((p["home"], p["away"], p["kickoff_unix"]))
-            if src and not p.get("event_id"):
-                p.update({k: src[k] for k in ("event_id", "sport_code", "league_code")})
-                hit = True
+            if not src:
+                continue
+            for k in ("event_id", "sport_code", "league_code", "result", "score", "pnl", "profit"):
+                if src.get(k) is not None and p.get(k) != src.get(k):
+                    p[k] = src[k]
+                    hit = True
         if hit:
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # 수익 현황 (모의 운용)
