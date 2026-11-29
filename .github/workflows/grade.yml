@@ -1,31 +1,46 @@
-name: Hourly grading
+name: Grading loop
 
+# 5분마다 채점. GitHub 예약 실행은 자주 밀려서, 한 번 시작하면 5시간 50분 동안
+# 계속 돌면서 5분마다 채점하고, 끝날 때 스스로 다시 시작한다.
+# 혹시 멈춰 있으면 1시간마다 예약 실행이 다시 살린다.
 on:
   schedule:
-    - cron: "*/5 * * * *"   # 5분마다(GitHub 최소 간격): 끝난 경기 채점 + 수익 현황 갱신
+    - cron: "41 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: repo-write
+  group: grade-loop
   cancel-in-progress: false
 
 jobs:
-  grade:
+  loop:
     runs-on: ubuntu-latest
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/grade_only.py
-      - name: Commit
+      - name: Grade every 5 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "picks-bot"
           git config user.email "picks-bot@users.noreply.github.com"
-          git add -A docs
-          git diff --cached --quiet || git commit -m "grade $(TZ=Asia/Seoul date +%F_%H%M)"
-          git pull --rebase -q || true
-          git push
+          end=$(( $(date +%s) + 350*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull --rebase -q || { git rebase --abort; git reset -q --hard origin/main; }
+            python scripts/grade_only.py || true
+            git add -A docs
+            if ! git diff --cached --quiet; then
+              git commit -q -m "grade $(TZ=Asia/Seoul date +%F_%H%M)"
+              for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            fi
+            sleep 300
+          done
+          # 다음 루프 시작
+          gh workflow run grade.yml --ref main || true
