@@ -157,6 +157,7 @@ def collect():
                     M = [f(r, "MaxH", "BbMxH"), f(r, "MaxD", "BbMxD"), f(r, "MaxA", "BbMxA")]
                     A = [f(r, "AvgH", "BbAvH"), f(r, "AvgD", "BbAvD"), f(r, "AvgA", "BbAvA")]
                     Bx = [f(r, "BFEH"), f(r, "BFED"), f(r, "BFEA")]
+                    real1 = all(P)
                     if not all(P) and all(Bx):
                         P = Bx
                     if all(P) and all(M) and all(A):
@@ -164,7 +165,7 @@ def collect():
                         bfe = novig(*Bx) if all(Bx) else None
                         res = 0 if hg > ag else 1 if hg == ag else 2
                         for k, (lab, pm) in enumerate((("홈승", pH), ("무", pD), ("원정승", pA))):
-                            rec["bets"].append({"mkt": "1X2", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None,
+                            rec["bets"].append({"mkt": "1X2", "lab": lab, "real": real1, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None,
                                                 "max": M[k], "avg": A[k], "pnl_max": (M[k] - 1) if res == k else -1,
                                                 "pnl_avg": (A[k] - 1) if res == k else -1})
                     # --- O/U 2.5
@@ -172,6 +173,7 @@ def collect():
                     Mo, Mu = f(r, "Max>2.5", "BbMx>2.5"), f(r, "Max<2.5", "BbMx<2.5")
                     Ao, Au = f(r, "Avg>2.5", "BbAv>2.5"), f(r, "Avg<2.5", "BbAv<2.5")
                     Bo, Bu = f(r, "BFE>2.5"), f(r, "BFE<2.5")
+                    real2 = bool(Po and Pu)
                     if not (Po and Pu) and Bo and Bu:
                         Po, Pu = Bo, Bu
                     if Po and Pu and Mo and Mu and Ao and Au:
@@ -179,7 +181,7 @@ def collect():
                         bfe = novig(Bo, Bu) if Bo and Bu else None
                         over = hg + ag > 2.5
                         for k, (lab, pm, mo, ao, win) in enumerate((("오버2.5", pO, Mo, Ao, over), ("언더2.5", 1 - pO, Mu, Au, not over))):
-                            rec["bets"].append({"mkt": "OU", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
+                            rec["bets"].append({"mkt": "OU", "lab": lab, "real": real2, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
                                                 "pnl_max": (mo - 1) if win else -1, "pnl_avg": (ao - 1) if win else -1})
                     # --- 아시안 핸디캡
                     line = fl(r, "AHh") if r.get("AHh") not in (None, "") else fl(r, "BbAHh")
@@ -187,6 +189,7 @@ def collect():
                     Mh, Ma = f(r, "MaxAHH", "BbMxAHH"), f(r, "MaxAHA", "BbMxAHA")
                     Ah, Aa = f(r, "AvgAHH", "BbAvAHH"), f(r, "AvgAHA", "BbAvAHA")
                     Bh, Ba = f(r, "BFEAHH"), f(r, "BFEAHA")
+                    real3 = bool(Ph and Pa_)
                     if not (Ph and Pa_) and Bh and Ba:
                         Ph, Pa_ = Bh, Ba
                     if line is not None and Ph and Pa_ and Mh and Ma and Ah and Aa:
@@ -198,7 +201,7 @@ def collect():
                             ev2 = sum(p * ah_pnl(sign * m, L, 2.0) for m, p in margins.items())
                             pm = (ev2 + 1) / 2
                             mg = sign * (hg - ag)
-                            rec["bets"].append({"mkt": "AH", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
+                            rec["bets"].append({"mkt": "AH", "lab": lab, "real": real3, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
                                                 "pnl_max": ah_pnl(mg, L, mo), "pnl_avg": ah_pnl(mg, L, ao)})
                     if rec["bets"]:
                         recs.append(rec)
