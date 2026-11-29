@@ -1,0 +1,3276 @@
+{
+ "generated_at": "2026-11-29 18:35 UTC",
+ "budget": 300000,
+ "ranked": [
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 344,
+    "profit": 41330749,
+    "roi": 40.05,
+    "win_days": 32.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 18183159,
+    "roi": 20.27,
+    "win_days": 34.4
+   },
+   "test_mdd": -4419030,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 344,
+    "profit": 24360445,
+    "roi": 23.61,
+    "win_days": 48.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 15946128,
+    "roi": 17.78,
+    "win_days": 47.8
+   },
+   "test_mdd": -2177220,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 361,
+    "profit": 41103048,
+    "roi": 37.95,
+    "win_days": 29.4
+   },
+   "test": {
+    "days": 325,
+    "profit": 14925082,
+    "roi": 15.31,
+    "win_days": 28.9
+   },
+   "test_mdd": -8115000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 157,
+    "profit": 7058945,
+    "roi": 14.99,
+    "win_days": 54.1
+   },
+   "test": {
+    "days": 133,
+    "profit": 5902499,
+    "roi": 14.79,
+    "win_days": 53.4
+   },
+   "test_mdd": -1567726,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴3",
+   "train": {
+    "days": 157,
+    "profit": 6800000,
+    "roi": 14.44,
+    "win_days": 53.5
+   },
+   "test": {
+    "days": 133,
+    "profit": 6060000,
+    "roi": 15.19,
+    "win_days": 54.9
+   },
+   "test_mdd": -1509500,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 344,
+    "profit": 15840930,
+    "roi": 15.35,
+    "win_days": 45.9
+   },
+   "test": {
+    "days": 299,
+    "profit": 12591248,
+    "roi": 14.04,
+    "win_days": 42.8
+   },
+   "test_mdd": -2692110,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴1",
+   "train": {
+    "days": 344,
+    "profit": 22116525,
+    "roi": 21.43,
+    "win_days": 37.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 12374542,
+    "roi": 13.8,
+    "win_days": 39.1
+   },
+   "test_mdd": -3629160,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴2",
+   "train": {
+    "days": 157,
+    "profit": 6538500,
+    "roi": 13.88,
+    "win_days": 54.1
+   },
+   "test": {
+    "days": 133,
+    "profit": 5356500,
+    "roi": 13.42,
+    "win_days": 53.4
+   },
+   "test_mdd": -1923000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 157,
+    "profit": 7625372,
+    "roi": 16.19,
+    "win_days": 45.2
+   },
+   "test": {
+    "days": 133,
+    "profit": 5265718,
+    "roi": 13.2,
+    "win_days": 45.9
+   },
+   "test_mdd": -2164000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴5",
+   "train": {
+    "days": 157,
+    "profit": 6129775,
+    "roi": 13.01,
+    "win_days": 52.9
+   },
+   "test": {
+    "days": 133,
+    "profit": 6065300,
+    "roi": 15.2,
+    "win_days": 54.1
+   },
+   "test_mdd": -1370700,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴전부",
+   "train": {
+    "days": 157,
+    "profit": 5694100,
+    "roi": 12.09,
+    "win_days": 51.6
+   },
+   "test": {
+    "days": 133,
+    "profit": 5990700,
+    "roi": 15.01,
+    "win_days": 54.1
+   },
+   "test_mdd": -1455500,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 157,
+    "profit": 11181925,
+    "roi": 23.74,
+    "win_days": 47.8
+   },
+   "test": {
+    "days": 133,
+    "profit": 4770395,
+    "roi": 11.96,
+    "win_days": 48.1
+   },
+   "test_mdd": -3003750,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 344,
+    "profit": 13308386,
+    "roi": 12.9,
+    "win_days": 44.2
+   },
+   "test": {
+    "days": 299,
+    "profit": 10632940,
+    "roi": 11.85,
+    "win_days": 44.1
+   },
+   "test_mdd": -1971902,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 157,
+    "profit": 8591100,
+    "roi": 18.24,
+    "win_days": 43.3
+   },
+   "test": {
+    "days": 133,
+    "profit": 4712355,
+    "roi": 11.81,
+    "win_days": 45.9
+   },
+   "test_mdd": -3100500,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 270,
+    "profit": 12559431,
+    "roi": 15.51,
+    "win_days": 36.7
+   },
+   "test": {
+    "days": 204,
+    "profit": 7072833,
+    "roi": 11.56,
+    "win_days": 42.2
+   },
+   "test_mdd": -4085625,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴1",
+   "train": {
+    "days": 157,
+    "profit": 7308000,
+    "roi": 15.52,
+    "win_days": 51.0
+   },
+   "test": {
+    "days": 133,
+    "profit": 4257000,
+    "roi": 10.67,
+    "win_days": 51.1
+   },
+   "test_mdd": -2017500,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 361,
+    "profit": 22320412,
+    "roi": 20.61,
+    "win_days": 43.2
+   },
+   "test": {
+    "days": 325,
+    "profit": 10261688,
+    "roi": 10.52,
+    "win_days": 40.0
+   },
+   "test_mdd": -4051575,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴전부",
+   "train": {
+    "days": 181,
+    "profit": 8109904,
+    "roi": 14.94,
+    "win_days": 50.3
+   },
+   "test": {
+    "days": 158,
+    "profit": 4942300,
+    "roi": 10.43,
+    "win_days": 51.3
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴5",
+   "train": {
+    "days": 181,
+    "profit": 8360925,
+    "roi": 15.4,
+    "win_days": 51.4
+   },
+   "test": {
+    "days": 158,
+    "profit": 4903600,
+    "roi": 10.35,
+    "win_days": 51.3
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴3",
+   "train": {
+    "days": 181,
+    "profit": 7927500,
+    "roi": 14.6,
+    "win_days": 49.7
+   },
+   "test": {
+    "days": 158,
+    "profit": 4888000,
+    "roi": 10.31,
+    "win_days": 50.6
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 181,
+    "profit": 8427449,
+    "roi": 15.52,
+    "win_days": 50.8
+   },
+   "test": {
+    "days": 158,
+    "profit": 4719241,
+    "roi": 9.96,
+    "win_days": 48.7
+   },
+   "test_mdd": -2054043,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 344,
+    "profit": 11381492,
+    "roi": 11.03,
+    "win_days": 56.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 8825346,
+    "roi": 9.84,
+    "win_days": 53.8
+   },
+   "test_mdd": -2104906,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴2",
+   "train": {
+    "days": 344,
+    "profit": 10089750,
+    "roi": 9.78,
+    "win_days": 53.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 8704500,
+    "roi": 9.7,
+    "win_days": 53.5
+   },
+   "test_mdd": -2258250,
+   "test_losing_months": 20
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴3",
+   "train": {
+    "days": 344,
+    "profit": 10012250,
+    "roi": 9.7,
+    "win_days": 54.7
+   },
+   "test": {
+    "days": 299,
+    "profit": 9658500,
+    "roi": 10.77,
+    "win_days": 52.8
+   },
+   "test_mdd": -1788750,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 181,
+    "profit": 14367120,
+    "roi": 26.46,
+    "win_days": 42.0
+   },
+   "test": {
+    "days": 158,
+    "profit": 4595685,
+    "roi": 9.7,
+    "win_days": 41.1
+   },
+   "test_mdd": -3291000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 270,
+    "profit": 15099045,
+    "roi": 18.64,
+    "win_days": 51.1
+   },
+   "test": {
+    "days": 204,
+    "profit": 5825715,
+    "roi": 9.52,
+    "win_days": 45.1
+   },
+   "test_mdd": -3797625,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 361,
+    "profit": 24704605,
+    "roi": 22.81,
+    "win_days": 45.7
+   },
+   "test": {
+    "days": 325,
+    "profit": 9235918,
+    "roi": 9.47,
+    "win_days": 42.5
+   },
+   "test_mdd": -3782290,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 252,
+    "profit": 18226250,
+    "roi": 24.11,
+    "win_days": 50.4
+   },
+   "test": {
+    "days": 206,
+    "profit": 5765250,
+    "roi": 9.33,
+    "win_days": 45.1
+   },
+   "test_mdd": -2809900,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 181,
+    "profit": 9886782,
+    "roi": 18.21,
+    "win_days": 43.1
+   },
+   "test": {
+    "days": 158,
+    "profit": 4306762,
+    "roi": 9.09,
+    "win_days": 39.9
+   },
+   "test_mdd": -2106250,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴1",
+   "train": {
+    "days": 361,
+    "profit": 28987095,
+    "roi": 26.77,
+    "win_days": 36.0
+   },
+   "test": {
+    "days": 325,
+    "profit": 8693730,
+    "roi": 8.92,
+    "win_days": 34.2
+   },
+   "test_mdd": -4844160,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "3폴1",
+   "train": {
+    "days": 157,
+    "profit": 21099901,
+    "roi": 44.8,
+    "win_days": 39.5
+   },
+   "test": {
+    "days": 133,
+    "profit": 3550439,
+    "roi": 8.9,
+    "win_days": 43.6
+   },
+   "test_mdd": -3784500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴1",
+   "train": {
+    "days": 168,
+    "profit": 6826500,
+    "roi": 13.54,
+    "win_days": 57.1
+   },
+   "test": {
+    "days": 116,
+    "profit": 3081000,
+    "roi": 8.85,
+    "win_days": 56.0
+   },
+   "test_mdd": -2410500,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "3폴1",
+   "train": {
+    "days": 181,
+    "profit": 24186952,
+    "roi": 44.54,
+    "win_days": 37.0
+   },
+   "test": {
+    "days": 158,
+    "profit": 4139954,
+    "roi": 8.73,
+    "win_days": 36.7
+   },
+   "test_mdd": -3618000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴3",
+   "train": {
+    "days": 252,
+    "profit": 10075500,
+    "roi": 13.33,
+    "win_days": 56.0
+   },
+   "test": {
+    "days": 206,
+    "profit": 5318250,
+    "roi": 8.61,
+    "win_days": 50.5
+   },
+   "test_mdd": -2408000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 181,
+    "profit": 14573160,
+    "roi": 26.84,
+    "win_days": 44.2
+   },
+   "test": {
+    "days": 158,
+    "profit": 4064405,
+    "roi": 8.57,
+    "win_days": 41.1
+   },
+   "test_mdd": -3108000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴1",
+   "train": {
+    "days": 157,
+    "profit": 10181370,
+    "roi": 21.62,
+    "win_days": 41.4
+   },
+   "test": {
+    "days": 133,
+    "profit": 3352755,
+    "roi": 8.4,
+    "win_days": 44.4
+   },
+   "test_mdd": -3784500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴5",
+   "train": {
+    "days": 252,
+    "profit": 8779925,
+    "roi": 11.61,
+    "win_days": 57.5
+   },
+   "test": {
+    "days": 206,
+    "profit": 5167000,
+    "roi": 8.36,
+    "win_days": 50.5
+   },
+   "test_mdd": -2433000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴2",
+   "train": {
+    "days": 181,
+    "profit": 9192000,
+    "roi": 16.93,
+    "win_days": 55.8
+   },
+   "test": {
+    "days": 158,
+    "profit": 3961500,
+    "roi": 8.36,
+    "win_days": 49.4
+   },
+   "test_mdd": -1963500,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴전부",
+   "train": {
+    "days": 252,
+    "profit": 7658427,
+    "roi": 10.13,
+    "win_days": 58.3
+   },
+   "test": {
+    "days": 206,
+    "profit": 5148129,
+    "roi": 8.33,
+    "win_days": 51.0
+   },
+   "test_mdd": -2433000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 270,
+    "profit": 11832535,
+    "roi": 14.61,
+    "win_days": 48.5
+   },
+   "test": {
+    "days": 204,
+    "profit": 5069675,
+    "roi": 8.28,
+    "win_days": 46.1
+   },
+   "test_mdd": -2964050,
+   "test_losing_months": 46
+  }
+ ],
+ "all": [
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴1",
+   "train": {
+    "days": 364,
+    "profit": 5722500,
+    "roi": 5.24,
+    "win_days": 53.3
+   },
+   "test": {
+    "days": 310,
+    "profit": 1224000,
+    "roi": 1.32,
+    "win_days": 51.6
+   },
+   "test_mdd": -5430000,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴2",
+   "train": {
+    "days": 364,
+    "profit": 6239250,
+    "roi": 5.71,
+    "win_days": 40.9
+   },
+   "test": {
+    "days": 310,
+    "profit": 1437000,
+    "roi": 1.55,
+    "win_days": 40.3
+   },
+   "test_mdd": -2731500,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴3",
+   "train": {
+    "days": 364,
+    "profit": 6440500,
+    "roi": 5.9,
+    "win_days": 51.4
+   },
+   "test": {
+    "days": 310,
+    "profit": -593250,
+    "roi": -0.64,
+    "win_days": 47.1
+   },
+   "test_mdd": -2460000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴5",
+   "train": {
+    "days": 364,
+    "profit": 6050475,
+    "roi": 5.54,
+    "win_days": 52.5
+   },
+   "test": {
+    "days": 310,
+    "profit": -830000,
+    "roi": -0.89,
+    "win_days": 47.1
+   },
+   "test_mdd": -2619750,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴전부",
+   "train": {
+    "days": 364,
+    "profit": 3507594,
+    "roi": 3.21,
+    "win_days": 47.8
+   },
+   "test": {
+    "days": 310,
+    "profit": -75373,
+    "roi": -0.08,
+    "win_days": 48.7
+   },
+   "test_mdd": -2275286,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 364,
+    "profit": 7031373,
+    "roi": 6.44,
+    "win_days": 56.3
+   },
+   "test": {
+    "days": 310,
+    "profit": 121755,
+    "roi": 0.13,
+    "win_days": 50.3
+   },
+   "test_mdd": -2941556,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "2폴1",
+   "train": {
+    "days": 364,
+    "profit": 11815140,
+    "roi": 10.82,
+    "win_days": 39.0
+   },
+   "test": {
+    "days": 310,
+    "profit": 2827995,
+    "roi": 3.04,
+    "win_days": 38.4
+   },
+   "test_mdd": -4595130,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "3폴1",
+   "train": {
+    "days": 364,
+    "profit": 7619405,
+    "roi": 6.98,
+    "win_days": 30.2
+   },
+   "test": {
+    "days": 310,
+    "profit": 2777977,
+    "roi": 2.99,
+    "win_days": 32.3
+   },
+   "test_mdd": -6473818,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 364,
+    "profit": 7414358,
+    "roi": 6.79,
+    "win_days": 47.8
+   },
+   "test": {
+    "days": 310,
+    "profit": -168183,
+    "roi": -0.18,
+    "win_days": 44.2
+   },
+   "test_mdd": -4334005,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 364,
+    "profit": 7594468,
+    "roi": 6.95,
+    "win_days": 40.7
+   },
+   "test": {
+    "days": 310,
+    "profit": 174839,
+    "roi": 0.19,
+    "win_days": 39.7
+   },
+   "test_mdd": -2937069,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.01,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 364,
+    "profit": 9828011,
+    "roi": 9.0,
+    "win_days": 48.4
+   },
+   "test": {
+    "days": 310,
+    "profit": -4313640,
+    "roi": -4.64,
+    "win_days": 40.3
+   },
+   "test_mdd": -6481170,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴1",
+   "train": {
+    "days": 270,
+    "profit": 5964000,
+    "roi": 7.36,
+    "win_days": 53.7
+   },
+   "test": {
+    "days": 204,
+    "profit": 1855500,
+    "roi": 3.03,
+    "win_days": 52.9
+   },
+   "test_mdd": -4245000,
+   "test_losing_months": 54
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴2",
+   "train": {
+    "days": 270,
+    "profit": 7513500,
+    "roi": 9.28,
+    "win_days": 45.6
+   },
+   "test": {
+    "days": 204,
+    "profit": 4417500,
+    "roi": 7.22,
+    "win_days": 45.1
+   },
+   "test_mdd": -2080500,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴3",
+   "train": {
+    "days": 270,
+    "profit": 7313000,
+    "roi": 9.03,
+    "win_days": 51.9
+   },
+   "test": {
+    "days": 204,
+    "profit": 3998250,
+    "roi": 6.53,
+    "win_days": 47.5
+   },
+   "test_mdd": -1972500,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴5",
+   "train": {
+    "days": 270,
+    "profit": 6870025,
+    "roi": 8.48,
+    "win_days": 53.0
+   },
+   "test": {
+    "days": 204,
+    "profit": 4499600,
+    "roi": 7.35,
+    "win_days": 48.5
+   },
+   "test_mdd": -1777850,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴전부",
+   "train": {
+    "days": 270,
+    "profit": 6631663,
+    "roi": 8.19,
+    "win_days": 52.6
+   },
+   "test": {
+    "days": 204,
+    "profit": 4559029,
+    "roi": 7.45,
+    "win_days": 49.0
+   },
+   "test_mdd": -1717950,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 270,
+    "profit": 7313677,
+    "roi": 9.03,
+    "win_days": 55.9
+   },
+   "test": {
+    "days": 204,
+    "profit": 3641389,
+    "roi": 5.95,
+    "win_days": 51.0
+   },
+   "test_mdd": -2053524,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "2폴1",
+   "train": {
+    "days": 270,
+    "profit": 15952320,
+    "roi": 19.69,
+    "win_days": 43.7
+   },
+   "test": {
+    "days": 204,
+    "profit": 4855650,
+    "roi": 7.93,
+    "win_days": 43.6
+   },
+   "test_mdd": -3509625,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 270,
+    "profit": 12559431,
+    "roi": 15.51,
+    "win_days": 36.7
+   },
+   "test": {
+    "days": 204,
+    "profit": 7072833,
+    "roi": 11.56,
+    "win_days": 42.2
+   },
+   "test_mdd": -4085625,
+   "test_losing_months": 50
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 270,
+    "profit": 11832535,
+    "roi": 14.61,
+    "win_days": 48.5
+   },
+   "test": {
+    "days": 204,
+    "profit": 5069675,
+    "roi": 8.28,
+    "win_days": 46.1
+   },
+   "test_mdd": -2964050,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 270,
+    "profit": 9640888,
+    "roi": 11.9,
+    "win_days": 44.8
+   },
+   "test": {
+    "days": 204,
+    "profit": 4231289,
+    "roi": 6.91,
+    "win_days": 44.6
+   },
+   "test_mdd": -2276625,
+   "test_losing_months": 54
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 270,
+    "profit": 15099045,
+    "roi": 18.64,
+    "win_days": 51.1
+   },
+   "test": {
+    "days": 204,
+    "profit": 5825715,
+    "roi": 9.52,
+    "win_days": 45.1
+   },
+   "test_mdd": -3797625,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴1",
+   "train": {
+    "days": 168,
+    "profit": 6826500,
+    "roi": 13.54,
+    "win_days": 57.1
+   },
+   "test": {
+    "days": 116,
+    "profit": 3081000,
+    "roi": 8.85,
+    "win_days": 56.0
+   },
+   "test_mdd": -2410500,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴2",
+   "train": {
+    "days": 168,
+    "profit": 8396250,
+    "roi": 16.66,
+    "win_days": 51.8
+   },
+   "test": {
+    "days": 116,
+    "profit": 2616750,
+    "roi": 7.52,
+    "win_days": 50.0
+   },
+   "test_mdd": -2038500,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴3",
+   "train": {
+    "days": 168,
+    "profit": 7724000,
+    "roi": 15.33,
+    "win_days": 55.4
+   },
+   "test": {
+    "days": 116,
+    "profit": 2236250,
+    "roi": 6.43,
+    "win_days": 50.0
+   },
+   "test_mdd": -2427000,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴5",
+   "train": {
+    "days": 168,
+    "profit": 8119300,
+    "roi": 16.11,
+    "win_days": 55.4
+   },
+   "test": {
+    "days": 116,
+    "profit": 2350900,
+    "roi": 6.76,
+    "win_days": 50.0
+   },
+   "test_mdd": -2442250,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴전부",
+   "train": {
+    "days": 168,
+    "profit": 8355554,
+    "roi": 16.58,
+    "win_days": 56.0
+   },
+   "test": {
+    "days": 116,
+    "profit": 2302000,
+    "roi": 6.61,
+    "win_days": 50.0
+   },
+   "test_mdd": -2442250,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 168,
+    "profit": 7814815,
+    "roi": 15.51,
+    "win_days": 60.1
+   },
+   "test": {
+    "days": 116,
+    "profit": 2560187,
+    "roi": 7.36,
+    "win_days": 54.3
+   },
+   "test_mdd": -2258006,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "2폴1",
+   "train": {
+    "days": 168,
+    "profit": 11199585,
+    "roi": 22.22,
+    "win_days": 49.4
+   },
+   "test": {
+    "days": 116,
+    "profit": 2199990,
+    "roi": 6.32,
+    "win_days": 49.1
+   },
+   "test_mdd": -2981910,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "3폴1",
+   "train": {
+    "days": 168,
+    "profit": 3549014,
+    "roi": 7.04,
+    "win_days": 41.7
+   },
+   "test": {
+    "days": 116,
+    "profit": 3493064,
+    "roi": 10.04,
+    "win_days": 49.1
+   },
+   "test_mdd": -2850000,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 168,
+    "profit": 6703120,
+    "roi": 13.3,
+    "win_days": 50.6
+   },
+   "test": {
+    "days": 116,
+    "profit": 2276520,
+    "roi": 6.54,
+    "win_days": 50.0
+   },
+   "test_mdd": -2932970,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 168,
+    "profit": 8573344,
+    "roi": 17.01,
+    "win_days": 51.8
+   },
+   "test": {
+    "days": 116,
+    "profit": 2204192,
+    "roi": 6.33,
+    "win_days": 50.0
+   },
+   "test_mdd": -2510852,
+   "test_losing_months": 46
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.03,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 168,
+    "profit": 12081292,
+    "roi": 23.97,
+    "win_days": 53.0
+   },
+   "test": {
+    "days": 116,
+    "profit": 2366340,
+    "roi": 6.8,
+    "win_days": 50.0
+   },
+   "test_mdd": -2981910,
+   "test_losing_months": 42
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴1",
+   "train": {
+    "days": 86,
+    "profit": 274500,
+    "roi": 1.06,
+    "win_days": 50.0
+   },
+   "test": {
+    "days": 60,
+    "profit": 1807500,
+    "roi": 10.04,
+    "win_days": 56.7
+   },
+   "test_mdd": -1872000,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴2",
+   "train": {
+    "days": 86,
+    "profit": 2393250,
+    "roi": 9.28,
+    "win_days": 47.7
+   },
+   "test": {
+    "days": 60,
+    "profit": 2312250,
+    "roi": 12.85,
+    "win_days": 51.7
+   },
+   "test_mdd": -1681500,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴3",
+   "train": {
+    "days": 86,
+    "profit": 2126750,
+    "roi": 8.24,
+    "win_days": 48.8
+   },
+   "test": {
+    "days": 60,
+    "profit": 2133750,
+    "roi": 11.85,
+    "win_days": 51.7
+   },
+   "test_mdd": -1941500,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴5",
+   "train": {
+    "days": 86,
+    "profit": 2354750,
+    "roi": 9.13,
+    "win_days": 48.8
+   },
+   "test": {
+    "days": 60,
+    "profit": 2211250,
+    "roi": 12.28,
+    "win_days": 53.3
+   },
+   "test_mdd": -1941500,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴전부",
+   "train": {
+    "days": 86,
+    "profit": 2354750,
+    "roi": 9.13,
+    "win_days": 48.8
+   },
+   "test": {
+    "days": 60,
+    "profit": 2211250,
+    "roi": 12.28,
+    "win_days": 53.3
+   },
+   "test_mdd": -1941500,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 86,
+    "profit": 1971641,
+    "roi": 7.64,
+    "win_days": 50.0
+   },
+   "test": {
+    "days": 60,
+    "profit": 2183420,
+    "roi": 12.13,
+    "win_days": 56.7
+   },
+   "test_mdd": -1936435,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "2폴1",
+   "train": {
+    "days": 86,
+    "profit": 3073785,
+    "roi": 11.91,
+    "win_days": 46.5
+   },
+   "test": {
+    "days": 60,
+    "profit": 1801440,
+    "roi": 10.01,
+    "win_days": 50.0
+   },
+   "test_mdd": -2532000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "3폴1",
+   "train": {
+    "days": 86,
+    "profit": 674385,
+    "roi": 2.61,
+    "win_days": 43.0
+   },
+   "test": {
+    "days": 60,
+    "profit": 1050675,
+    "roi": 5.84,
+    "win_days": 50.0
+   },
+   "test_mdd": -3552000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 86,
+    "profit": 2314635,
+    "roi": 8.97,
+    "win_days": 46.5
+   },
+   "test": {
+    "days": 60,
+    "profit": 1777430,
+    "roi": 9.87,
+    "win_days": 51.7
+   },
+   "test_mdd": -3212000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 86,
+    "profit": 2470645,
+    "roi": 9.58,
+    "win_days": 47.7
+   },
+   "test": {
+    "days": 60,
+    "profit": 2041855,
+    "roi": 11.34,
+    "win_days": 51.7
+   },
+   "test_mdd": -2180000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 2.0,
+   "edge": 0.04,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 86,
+    "profit": 4208685,
+    "roi": 16.31,
+    "win_days": 48.8
+   },
+   "test": {
+    "days": 60,
+    "profit": 2101440,
+    "roi": 11.67,
+    "win_days": 50.0
+   },
+   "test_mdd": -2532000,
+   "test_losing_months": 43
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴1",
+   "train": {
+    "days": 415,
+    "profit": 9322500,
+    "roi": 7.49,
+    "win_days": 48.7
+   },
+   "test": {
+    "days": 393,
+    "profit": 4728000,
+    "roi": 4.01,
+    "win_days": 48.6
+   },
+   "test_mdd": -4203000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴2",
+   "train": {
+    "days": 415,
+    "profit": 8691000,
+    "roi": 6.98,
+    "win_days": 52.3
+   },
+   "test": {
+    "days": 393,
+    "profit": 7179750,
+    "roi": 6.09,
+    "win_days": 53.9
+   },
+   "test_mdd": -2515500,
+   "test_losing_months": 24
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴3",
+   "train": {
+    "days": 415,
+    "profit": 8735000,
+    "roi": 7.02,
+    "win_days": 52.3
+   },
+   "test": {
+    "days": 393,
+    "profit": 7291250,
+    "roi": 6.18,
+    "win_days": 53.7
+   },
+   "test_mdd": -2467000,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴5",
+   "train": {
+    "days": 415,
+    "profit": 6183600,
+    "roi": 4.97,
+    "win_days": 53.7
+   },
+   "test": {
+    "days": 393,
+    "profit": 5406525,
+    "roi": 4.59,
+    "win_days": 51.9
+   },
+   "test_mdd": -2566700,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴전부",
+   "train": {
+    "days": 415,
+    "profit": 3000569,
+    "roi": 2.41,
+    "win_days": 51.1
+   },
+   "test": {
+    "days": 393,
+    "profit": 5708146,
+    "roi": 4.84,
+    "win_days": 55.0
+   },
+   "test_mdd": -2457793,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 415,
+    "profit": 9860964,
+    "roi": 7.92,
+    "win_days": 54.2
+   },
+   "test": {
+    "days": 393,
+    "profit": 6505611,
+    "roi": 5.52,
+    "win_days": 53.2
+   },
+   "test_mdd": -2815732,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "2폴1",
+   "train": {
+    "days": 415,
+    "profit": 19558245,
+    "roi": 15.71,
+    "win_days": 34.7
+   },
+   "test": {
+    "days": 393,
+    "profit": 6365452,
+    "roi": 5.4,
+    "win_days": 35.1
+   },
+   "test_mdd": -5710500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "3폴1",
+   "train": {
+    "days": 415,
+    "profit": 36909394,
+    "roi": 29.65,
+    "win_days": 26.0
+   },
+   "test": {
+    "days": 393,
+    "profit": 6561375,
+    "roi": 5.57,
+    "win_days": 27.2
+   },
+   "test_mdd": -13439421,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 415,
+    "profit": 17892590,
+    "roi": 14.37,
+    "win_days": 46.3
+   },
+   "test": {
+    "days": 393,
+    "profit": 9213848,
+    "roi": 7.81,
+    "win_days": 44.3
+   },
+   "test_mdd": -4964895,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 415,
+    "profit": 11298804,
+    "roi": 9.08,
+    "win_days": 41.4
+   },
+   "test": {
+    "days": 393,
+    "profit": 7239163,
+    "roi": 6.14,
+    "win_days": 40.2
+   },
+   "test_mdd": -3218502,
+   "test_losing_months": 24
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.01,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 415,
+    "profit": 9473438,
+    "roi": 7.61,
+    "win_days": 43.9
+   },
+   "test": {
+    "days": 393,
+    "profit": 8104178,
+    "roi": 6.87,
+    "win_days": 43.3
+   },
+   "test_mdd": -4536870,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴1",
+   "train": {
+    "days": 344,
+    "profit": 12772500,
+    "roi": 12.38,
+    "win_days": 50.9
+   },
+   "test": {
+    "days": 299,
+    "profit": 4951500,
+    "roi": 5.52,
+    "win_days": 48.8
+   },
+   "test_mdd": -2790000,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴2",
+   "train": {
+    "days": 344,
+    "profit": 10089750,
+    "roi": 9.78,
+    "win_days": 53.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 8704500,
+    "roi": 9.7,
+    "win_days": 53.5
+   },
+   "test_mdd": -2258250,
+   "test_losing_months": 20
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴3",
+   "train": {
+    "days": 344,
+    "profit": 10012250,
+    "roi": 9.7,
+    "win_days": 54.7
+   },
+   "test": {
+    "days": 299,
+    "profit": 9658500,
+    "roi": 10.77,
+    "win_days": 52.8
+   },
+   "test_mdd": -1788750,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴5",
+   "train": {
+    "days": 344,
+    "profit": 8435775,
+    "roi": 8.17,
+    "win_days": 56.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 9035225,
+    "roi": 10.07,
+    "win_days": 52.8
+   },
+   "test_mdd": -1821950,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴전부",
+   "train": {
+    "days": 344,
+    "profit": 7176465,
+    "roi": 6.95,
+    "win_days": 55.2
+   },
+   "test": {
+    "days": 299,
+    "profit": 9302251,
+    "roi": 10.37,
+    "win_days": 53.5
+   },
+   "test_mdd": -1826659,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 344,
+    "profit": 11381492,
+    "roi": 11.03,
+    "win_days": 56.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 8825346,
+    "roi": 9.84,
+    "win_days": 53.8
+   },
+   "test_mdd": -2104906,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴1",
+   "train": {
+    "days": 344,
+    "profit": 22116525,
+    "roi": 21.43,
+    "win_days": 37.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 12374542,
+    "roi": 13.8,
+    "win_days": 39.1
+   },
+   "test_mdd": -3629160,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 344,
+    "profit": 41330749,
+    "roi": 40.05,
+    "win_days": 32.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 18183159,
+    "roi": 20.27,
+    "win_days": 34.4
+   },
+   "test_mdd": -4419030,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 344,
+    "profit": 24360445,
+    "roi": 23.61,
+    "win_days": 48.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 15946128,
+    "roi": 17.78,
+    "win_days": 47.8
+   },
+   "test_mdd": -2177220,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 344,
+    "profit": 13308386,
+    "roi": 12.9,
+    "win_days": 44.2
+   },
+   "test": {
+    "days": 299,
+    "profit": 10632940,
+    "roi": 11.85,
+    "win_days": 44.1
+   },
+   "test_mdd": -1971902,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 344,
+    "profit": 15840930,
+    "roi": 15.35,
+    "win_days": 45.9
+   },
+   "test": {
+    "days": 299,
+    "profit": 12591248,
+    "roi": 14.04,
+    "win_days": 42.8
+   },
+   "test_mdd": -2692110,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴1",
+   "train": {
+    "days": 252,
+    "profit": 13209000,
+    "roi": 17.47,
+    "win_days": 53.6
+   },
+   "test": {
+    "days": 206,
+    "profit": 3378000,
+    "roi": 5.47,
+    "win_days": 49.0
+   },
+   "test_mdd": -2394000,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴2",
+   "train": {
+    "days": 252,
+    "profit": 10242000,
+    "roi": 13.55,
+    "win_days": 56.0
+   },
+   "test": {
+    "days": 206,
+    "profit": 4767750,
+    "roi": 7.71,
+    "win_days": 51.9
+   },
+   "test_mdd": -2488500,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴3",
+   "train": {
+    "days": 252,
+    "profit": 10075500,
+    "roi": 13.33,
+    "win_days": 56.0
+   },
+   "test": {
+    "days": 206,
+    "profit": 5318250,
+    "roi": 8.61,
+    "win_days": 50.5
+   },
+   "test_mdd": -2408000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴5",
+   "train": {
+    "days": 252,
+    "profit": 8779925,
+    "roi": 11.61,
+    "win_days": 57.5
+   },
+   "test": {
+    "days": 206,
+    "profit": 5167000,
+    "roi": 8.36,
+    "win_days": 50.5
+   },
+   "test_mdd": -2433000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴전부",
+   "train": {
+    "days": 252,
+    "profit": 7658427,
+    "roi": 10.13,
+    "win_days": 58.3
+   },
+   "test": {
+    "days": 206,
+    "profit": 5148129,
+    "roi": 8.33,
+    "win_days": 51.0
+   },
+   "test_mdd": -2433000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 252,
+    "profit": 10789806,
+    "roi": 14.27,
+    "win_days": 56.7
+   },
+   "test": {
+    "days": 206,
+    "profit": 4862688,
+    "roi": 7.87,
+    "win_days": 51.0
+   },
+   "test_mdd": -2449022,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "2폴1",
+   "train": {
+    "days": 252,
+    "profit": 18505140,
+    "roi": 24.48,
+    "win_days": 42.1
+   },
+   "test": {
+    "days": 206,
+    "profit": 3391740,
+    "roi": 5.49,
+    "win_days": 39.3
+   },
+   "test_mdd": -3576000,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "3폴1",
+   "train": {
+    "days": 252,
+    "profit": 30103897,
+    "roi": 39.82,
+    "win_days": 37.7
+   },
+   "test": {
+    "days": 206,
+    "profit": 2657418,
+    "roi": 4.3,
+    "win_days": 37.9
+   },
+   "test_mdd": -4065870,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 252,
+    "profit": 18226250,
+    "roi": 24.11,
+    "win_days": 50.4
+   },
+   "test": {
+    "days": 206,
+    "profit": 5765250,
+    "roi": 9.33,
+    "win_days": 45.1
+   },
+   "test_mdd": -2809900,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 252,
+    "profit": 12193102,
+    "roi": 16.13,
+    "win_days": 47.2
+   },
+   "test": {
+    "days": 206,
+    "profit": 4985958,
+    "roi": 8.07,
+    "win_days": 41.7
+   },
+   "test_mdd": -2541352,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.03,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 252,
+    "profit": 15656400,
+    "roi": 20.71,
+    "win_days": 47.6
+   },
+   "test": {
+    "days": 206,
+    "profit": 3995805,
+    "roi": 6.47,
+    "win_days": 40.3
+   },
+   "test_mdd": -3576000,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴1",
+   "train": {
+    "days": 157,
+    "profit": 7308000,
+    "roi": 15.52,
+    "win_days": 51.0
+   },
+   "test": {
+    "days": 133,
+    "profit": 4257000,
+    "roi": 10.67,
+    "win_days": 51.1
+   },
+   "test_mdd": -2017500,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴2",
+   "train": {
+    "days": 157,
+    "profit": 6538500,
+    "roi": 13.88,
+    "win_days": 54.1
+   },
+   "test": {
+    "days": 133,
+    "profit": 5356500,
+    "roi": 13.42,
+    "win_days": 53.4
+   },
+   "test_mdd": -1923000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴3",
+   "train": {
+    "days": 157,
+    "profit": 6800000,
+    "roi": 14.44,
+    "win_days": 53.5
+   },
+   "test": {
+    "days": 133,
+    "profit": 6060000,
+    "roi": 15.19,
+    "win_days": 54.9
+   },
+   "test_mdd": -1509500,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴5",
+   "train": {
+    "days": 157,
+    "profit": 6129775,
+    "roi": 13.01,
+    "win_days": 52.9
+   },
+   "test": {
+    "days": 133,
+    "profit": 6065300,
+    "roi": 15.2,
+    "win_days": 54.1
+   },
+   "test_mdd": -1370700,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴전부",
+   "train": {
+    "days": 157,
+    "profit": 5694100,
+    "roi": 12.09,
+    "win_days": 51.6
+   },
+   "test": {
+    "days": 133,
+    "profit": 5990700,
+    "roi": 15.01,
+    "win_days": 54.1
+   },
+   "test_mdd": -1455500,
+   "test_losing_months": 28
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 157,
+    "profit": 7058945,
+    "roi": 14.99,
+    "win_days": 54.1
+   },
+   "test": {
+    "days": 133,
+    "profit": 5902499,
+    "roi": 14.79,
+    "win_days": 53.4
+   },
+   "test_mdd": -1567726,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴1",
+   "train": {
+    "days": 157,
+    "profit": 10181370,
+    "roi": 21.62,
+    "win_days": 41.4
+   },
+   "test": {
+    "days": 133,
+    "profit": 3352755,
+    "roi": 8.4,
+    "win_days": 44.4
+   },
+   "test_mdd": -3784500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "3폴1",
+   "train": {
+    "days": 157,
+    "profit": 21099901,
+    "roi": 44.8,
+    "win_days": 39.5
+   },
+   "test": {
+    "days": 133,
+    "profit": 3550439,
+    "roi": 8.9,
+    "win_days": 43.6
+   },
+   "test_mdd": -3784500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 157,
+    "profit": 11181925,
+    "roi": 23.74,
+    "win_days": 47.8
+   },
+   "test": {
+    "days": 133,
+    "profit": 4770395,
+    "roi": 11.96,
+    "win_days": 48.1
+   },
+   "test_mdd": -3003750,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 157,
+    "profit": 7625372,
+    "roi": 16.19,
+    "win_days": 45.2
+   },
+   "test": {
+    "days": 133,
+    "profit": 5265718,
+    "roi": 13.2,
+    "win_days": 45.9
+   },
+   "test_mdd": -2164000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 2.5,
+   "edge": 0.04,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 157,
+    "profit": 8591100,
+    "roi": 18.24,
+    "win_days": 43.3
+   },
+   "test": {
+    "days": 133,
+    "profit": 4712355,
+    "roi": 11.81,
+    "win_days": 45.9
+   },
+   "test_mdd": -3100500,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴1",
+   "train": {
+    "days": 423,
+    "profit": 6501000,
+    "roi": 5.12,
+    "win_days": 46.6
+   },
+   "test": {
+    "days": 410,
+    "profit": 454500,
+    "roi": 0.37,
+    "win_days": 44.6
+   },
+   "test_mdd": -5187000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴2",
+   "train": {
+    "days": 423,
+    "profit": 8222250,
+    "roi": 6.48,
+    "win_days": 53.2
+   },
+   "test": {
+    "days": 410,
+    "profit": 2087250,
+    "roi": 1.7,
+    "win_days": 52.9
+   },
+   "test_mdd": -3700500,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴3",
+   "train": {
+    "days": 423,
+    "profit": 6093750,
+    "roi": 4.8,
+    "win_days": 49.6
+   },
+   "test": {
+    "days": 410,
+    "profit": 3131000,
+    "roi": 2.55,
+    "win_days": 49.8
+   },
+   "test_mdd": -3973250,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴5",
+   "train": {
+    "days": 423,
+    "profit": 5632675,
+    "roi": 4.44,
+    "win_days": 52.2
+   },
+   "test": {
+    "days": 410,
+    "profit": 2121150,
+    "roi": 1.72,
+    "win_days": 48.8
+   },
+   "test_mdd": -3173350,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴전부",
+   "train": {
+    "days": 423,
+    "profit": 2454804,
+    "roi": 1.93,
+    "win_days": 50.4
+   },
+   "test": {
+    "days": 410,
+    "profit": 1747851,
+    "roi": 1.42,
+    "win_days": 52.7
+   },
+   "test_mdd": -2919941,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 423,
+    "profit": 8237670,
+    "roi": 6.49,
+    "win_days": 51.3
+   },
+   "test": {
+    "days": 410,
+    "profit": 2239435,
+    "roi": 1.82,
+    "win_days": 49.5
+   },
+   "test_mdd": -3633135,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "2폴1",
+   "train": {
+    "days": 423,
+    "profit": 22240365,
+    "roi": 17.53,
+    "win_days": 32.6
+   },
+   "test": {
+    "days": 410,
+    "profit": 634230,
+    "roi": 0.52,
+    "win_days": 31.2
+   },
+   "test_mdd": -7696920,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "3폴1",
+   "train": {
+    "days": 423,
+    "profit": 27781166,
+    "roi": 21.89,
+    "win_days": 22.5
+   },
+   "test": {
+    "days": 410,
+    "profit": 6513223,
+    "roi": 5.3,
+    "win_days": 24.1
+   },
+   "test_mdd": -11230639,
+   "test_losing_months": 52
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 423,
+    "profit": 13044245,
+    "roi": 10.28,
+    "win_days": 43.5
+   },
+   "test": {
+    "days": 410,
+    "profit": 4626868,
+    "roi": 3.76,
+    "win_days": 40.2
+   },
+   "test_mdd": -6210505,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 423,
+    "profit": 10027471,
+    "roi": 7.9,
+    "win_days": 39.7
+   },
+   "test": {
+    "days": 410,
+    "profit": 2413470,
+    "roi": 1.96,
+    "win_days": 38.3
+   },
+   "test_mdd": -4133115,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.01,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 423,
+    "profit": 8612782,
+    "roi": 6.79,
+    "win_days": 41.4
+   },
+   "test": {
+    "days": 410,
+    "profit": 4861245,
+    "roi": 3.95,
+    "win_days": 40.5
+   },
+   "test_mdd": -6460005,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴1",
+   "train": {
+    "days": 361,
+    "profit": 9724500,
+    "roi": 8.98,
+    "win_days": 48.2
+   },
+   "test": {
+    "days": 325,
+    "profit": 2926500,
+    "roi": 3.0,
+    "win_days": 45.2
+   },
+   "test_mdd": -3816000,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴2",
+   "train": {
+    "days": 361,
+    "profit": 12713250,
+    "roi": 11.74,
+    "win_days": 55.4
+   },
+   "test": {
+    "days": 325,
+    "profit": 5760000,
+    "roi": 5.91,
+    "win_days": 52.3
+   },
+   "test_mdd": -2975250,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴3",
+   "train": {
+    "days": 361,
+    "profit": 9959250,
+    "roi": 9.2,
+    "win_days": 51.5
+   },
+   "test": {
+    "days": 325,
+    "profit": 6152750,
+    "roi": 6.31,
+    "win_days": 50.2
+   },
+   "test_mdd": -2158250,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴5",
+   "train": {
+    "days": 361,
+    "profit": 9829075,
+    "roi": 9.08,
+    "win_days": 54.3
+   },
+   "test": {
+    "days": 325,
+    "profit": 5360575,
+    "roi": 5.5,
+    "win_days": 51.1
+   },
+   "test_mdd": -2136850,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴전부",
+   "train": {
+    "days": 361,
+    "profit": 8872669,
+    "roi": 8.19,
+    "win_days": 54.3
+   },
+   "test": {
+    "days": 325,
+    "profit": 5672658,
+    "roi": 5.82,
+    "win_days": 52.3
+   },
+   "test_mdd": -2031579,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 361,
+    "profit": 11972368,
+    "roi": 11.05,
+    "win_days": 53.7
+   },
+   "test": {
+    "days": 325,
+    "profit": 5274307,
+    "roi": 5.41,
+    "win_days": 50.2
+   },
+   "test_mdd": -2787891,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴1",
+   "train": {
+    "days": 361,
+    "profit": 28987095,
+    "roi": 26.77,
+    "win_days": 36.0
+   },
+   "test": {
+    "days": 325,
+    "profit": 8693730,
+    "roi": 8.92,
+    "win_days": 34.2
+   },
+   "test_mdd": -4844160,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "3폴1",
+   "train": {
+    "days": 361,
+    "profit": 41103048,
+    "roi": 37.95,
+    "win_days": 29.4
+   },
+   "test": {
+    "days": 325,
+    "profit": 14925082,
+    "roi": 15.31,
+    "win_days": 28.9
+   },
+   "test_mdd": -8115000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 361,
+    "profit": 24704605,
+    "roi": 22.81,
+    "win_days": 45.7
+   },
+   "test": {
+    "days": 325,
+    "profit": 9235918,
+    "roi": 9.47,
+    "win_days": 42.5
+   },
+   "test_mdd": -3782290,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 361,
+    "profit": 15151111,
+    "roi": 13.99,
+    "win_days": 42.1
+   },
+   "test": {
+    "days": 325,
+    "profit": 6635960,
+    "roi": 6.81,
+    "win_days": 40.0
+   },
+   "test_mdd": -2536652,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.02,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 361,
+    "profit": 22320412,
+    "roi": 20.61,
+    "win_days": 43.2
+   },
+   "test": {
+    "days": 325,
+    "profit": 10261688,
+    "roi": 10.52,
+    "win_days": 40.0
+   },
+   "test_mdd": -4051575,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴1",
+   "train": {
+    "days": 267,
+    "profit": 10197000,
+    "roi": 12.73,
+    "win_days": 49.8
+   },
+   "test": {
+    "days": 241,
+    "profit": -951000,
+    "roi": -1.32,
+    "win_days": 43.2
+   },
+   "test_mdd": -6696000,
+   "test_losing_months": 52
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴2",
+   "train": {
+    "days": 267,
+    "profit": 13321500,
+    "roi": 16.63,
+    "win_days": 58.4
+   },
+   "test": {
+    "days": 241,
+    "profit": 494250,
+    "roi": 0.68,
+    "win_days": 48.1
+   },
+   "test_mdd": -3251250,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴3",
+   "train": {
+    "days": 267,
+    "profit": 10913000,
+    "roi": 13.62,
+    "win_days": 53.9
+   },
+   "test": {
+    "days": 241,
+    "profit": 997250,
+    "roi": 1.38,
+    "win_days": 45.2
+   },
+   "test_mdd": -3409750,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴5",
+   "train": {
+    "days": 267,
+    "profit": 10735775,
+    "roi": 13.4,
+    "win_days": 56.2
+   },
+   "test": {
+    "days": 241,
+    "profit": 1319200,
+    "roi": 1.82,
+    "win_days": 47.3
+   },
+   "test_mdd": -3128850,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴전부",
+   "train": {
+    "days": 267,
+    "profit": 9969503,
+    "roi": 12.45,
+    "win_days": 56.6
+   },
+   "test": {
+    "days": 241,
+    "profit": 1293761,
+    "roi": 1.79,
+    "win_days": 47.7
+   },
+   "test_mdd": -2998650,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 267,
+    "profit": 11710264,
+    "roi": 14.62,
+    "win_days": 53.9
+   },
+   "test": {
+    "days": 241,
+    "profit": 864723,
+    "roi": 1.2,
+    "win_days": 46.5
+   },
+   "test_mdd": -3383050,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "2폴1",
+   "train": {
+    "days": 267,
+    "profit": 22317750,
+    "roi": 27.86,
+    "win_days": 39.0
+   },
+   "test": {
+    "days": 241,
+    "profit": 1394700,
+    "roi": 1.93,
+    "win_days": 34.0
+   },
+   "test_mdd": -4476000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "3폴1",
+   "train": {
+    "days": 267,
+    "profit": 26393446,
+    "roi": 32.95,
+    "win_days": 33.7
+   },
+   "test": {
+    "days": 241,
+    "profit": 2525943,
+    "roi": 3.49,
+    "win_days": 31.5
+   },
+   "test_mdd": -6543000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 267,
+    "profit": 19402980,
+    "roi": 24.22,
+    "win_days": 47.2
+   },
+   "test": {
+    "days": 241,
+    "profit": 1663290,
+    "roi": 2.3,
+    "win_days": 37.8
+   },
+   "test_mdd": -4606010,
+   "test_losing_months": 52
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 267,
+    "profit": 14087992,
+    "roi": 17.59,
+    "win_days": 44.9
+   },
+   "test": {
+    "days": 241,
+    "profit": 1249995,
+    "roi": 1.73,
+    "win_days": 36.9
+   },
+   "test_mdd": -3385195,
+   "test_losing_months": 40
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.03,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 267,
+    "profit": 17668162,
+    "roi": 22.06,
+    "win_days": 43.8
+   },
+   "test": {
+    "days": 241,
+    "profit": 3154560,
+    "roi": 4.36,
+    "win_days": 36.9
+   },
+   "test_mdd": -4620465,
+   "test_losing_months": 52
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴1",
+   "train": {
+    "days": 181,
+    "profit": 8139000,
+    "roi": 14.99,
+    "win_days": 49.2
+   },
+   "test": {
+    "days": 158,
+    "profit": 2841000,
+    "roi": 5.99,
+    "win_days": 44.9
+   },
+   "test_mdd": -3042000,
+   "test_losing_months": 48
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴2",
+   "train": {
+    "days": 181,
+    "profit": 9192000,
+    "roi": 16.93,
+    "win_days": 55.8
+   },
+   "test": {
+    "days": 158,
+    "profit": 3961500,
+    "roi": 8.36,
+    "win_days": 49.4
+   },
+   "test_mdd": -1963500,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴3",
+   "train": {
+    "days": 181,
+    "profit": 7927500,
+    "roi": 14.6,
+    "win_days": 49.7
+   },
+   "test": {
+    "days": 158,
+    "profit": 4888000,
+    "roi": 10.31,
+    "win_days": 50.6
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 36
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴5",
+   "train": {
+    "days": 181,
+    "profit": 8360925,
+    "roi": 15.4,
+    "win_days": 51.4
+   },
+   "test": {
+    "days": 158,
+    "profit": 4903600,
+    "roi": 10.35,
+    "win_days": 51.3
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴전부",
+   "train": {
+    "days": 181,
+    "profit": 8109904,
+    "roi": 14.94,
+    "win_days": 50.3
+   },
+   "test": {
+    "days": 158,
+    "profit": 4942300,
+    "roi": 10.43,
+    "win_days": 51.3
+   },
+   "test_mdd": -1791000,
+   "test_losing_months": 32
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "기대값비례단폴3",
+   "train": {
+    "days": 181,
+    "profit": 8427449,
+    "roi": 15.52,
+    "win_days": 50.8
+   },
+   "test": {
+    "days": 158,
+    "profit": 4719241,
+    "roi": 9.96,
+    "win_days": 48.7
+   },
+   "test_mdd": -2054043,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "2폴1",
+   "train": {
+    "days": 181,
+    "profit": 14354940,
+    "roi": 26.44,
+    "win_days": 39.2
+   },
+   "test": {
+    "days": 158,
+    "profit": 3032415,
+    "roi": 6.4,
+    "win_days": 38.0
+   },
+   "test_mdd": -3291000,
+   "test_losing_months": 52
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "3폴1",
+   "train": {
+    "days": 181,
+    "profit": 24186952,
+    "roi": 44.54,
+    "win_days": 37.0
+   },
+   "test": {
+    "days": 158,
+    "profit": 4139954,
+    "roi": 8.73,
+    "win_days": 36.7
+   },
+   "test_mdd": -3618000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "2폴x3(상위3)",
+   "train": {
+    "days": 181,
+    "profit": 14573160,
+    "roi": 26.84,
+    "win_days": 44.2
+   },
+   "test": {
+    "days": 158,
+    "profit": 4064405,
+    "roi": 8.57,
+    "win_days": 41.1
+   },
+   "test_mdd": -3108000,
+   "test_losing_months": 56
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "단폴3+2폴1",
+   "train": {
+    "days": 181,
+    "profit": 9886782,
+    "roi": 18.21,
+    "win_days": 43.1
+   },
+   "test": {
+    "days": 158,
+    "profit": 4306762,
+    "roi": 9.09,
+    "win_days": 39.9
+   },
+   "test_mdd": -2106250,
+   "test_losing_months": 44
+  },
+  {
+   "cap": 3.0,
+   "edge": 0.04,
+   "mode": "2폴x2(상위4)",
+   "train": {
+    "days": 181,
+    "profit": 14367120,
+    "roi": 26.46,
+    "win_days": 42.0
+   },
+   "test": {
+    "days": 158,
+    "profit": 4595685,
+    "roi": 9.7,
+    "win_days": 41.1
+   },
+   "test_mdd": -3291000,
+   "test_losing_months": 48
+  }
+ ]
+}
