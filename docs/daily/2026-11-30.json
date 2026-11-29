@@ -155,7 +155,10 @@
    "favorite": true,
    "rank": 4,
    "top": false,
-   "p_hit": 0.581
+   "p_hit": 0.581,
+   "final_total": 3,
+   "final_score": "2-1",
+   "result": "적중"
   },
   {
    "sport": "미식축구",
