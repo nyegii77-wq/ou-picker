@@ -88,7 +88,7 @@
    "hit": 0,
    "miss": 0,
    "push": 0,
-   "wait": 1,
+   "wait": 2,
    "list": [
     {
      "sport": "미식축구",
@@ -126,6 +126,44 @@
      "sport_code": "football",
      "league_code": "nfl",
      "rank": 1
+    },
+    {
+     "sport": "축구",
+     "league": "분데스리가",
+     "progress": 32,
+     "kickoff": "11/30 01:30",
+     "kickoff_unix": 1795969800,
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "home_n": 5,
+     "away_n": 4,
+     "home_scored": "2.20",
+     "home_conceded": "1.60",
+     "home_total": "4.95",
+     "away_scored": "2.75",
+     "away_conceded": "3.25",
+     "away_total": "4.85",
+     "home_diff": 1.45,
+     "away_diff": 1.35,
+     "goal_sum": "4.95",
+     "concede_sum": "4.85",
+     "goal_diff": 1.45,
+     "concede_diff": 1.35,
+     "line": 3.5,
+     "line_src": "book",
+     "side": "OVER",
+     "score": 1.75,
+     "min_gap": 1.35,
+     "min_ok": true,
+     "odds_over": 1.77,
+     "odds_under": 2.0,
+     "pick_odds": 1.77,
+     "provider": "DraftKings",
+     "event_id": "401884725",
+     "sport_code": "soccer",
+     "league_code": "ger.1",
+     "fill": true,
+     "rank": 23
     }
    ]
   }
