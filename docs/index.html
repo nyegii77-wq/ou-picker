@@ -52,7 +52,8 @@
   .s10 { color:#000; background:var(--accent); font-weight:800; border-radius:6px; padding:0 6px; margin-right:6px; font-size:12px; }
   .body { display:grid; grid-template-columns:24px 1fr auto; align-items:center; gap:10px; margin-top:10px; }
   .rk { font-size:20px; font-weight:800; color:var(--sub); text-align:center; }
-  .tm { min-width:0; } .tm div { font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.4; }
+  .tm { min-width:0; } .tm1 { font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.4; }
+  .vs { color:var(--sub); font-weight:500; margin:0 2px; }
   .pk { text-align:right; white-space:nowrap; } .pk .pick { display:block; font-size:16px; font-weight:800; line-height:1.4; }
   .pk .odds { display:inline-block; margin:2px 0 0; }
   .foot { margin-top:10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.6; }
@@ -141,6 +142,7 @@ function show(v) {
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
+  setTimeout(fitNames, 50); setTimeout(fitNames, 600); setTimeout(fitNames, 1500);
   if (v === "hist") loadHist();
   if (v === "val") loadVal();
 }
@@ -151,7 +153,7 @@ function box(o) {
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
       <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
-      <span class="tm"><div>${esc(o.home)}</div><div>${esc(o.away)}</div></span>
+      <span class="tm"><div class="tm1">${esc(o.home)} <span class="vs">vs</span> ${esc(o.away)}</div></span>
       <span class="pk">${o.pick}${o.odds || ""}</span></div>
     ${o.foot ? `<div class="foot">${o.foot}</div>` : ""}
   </div>`;
@@ -278,6 +280,17 @@ function renderHist() {
         rank: i + 1, home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), foot: resLine(p)})).join("") : `<div class="empty">픽 없음</div>`}</div>`;
   }).join("") : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
 }
+// ---- 팀명 한 줄 맞추기: 넘치면 글자 크기를 줄임 (최소 11px) ----
+function fitNames() {
+  document.querySelectorAll(".tm1").forEach(el => {
+    if (!el.offsetParent) return;
+    let fs = 16; el.style.fontSize = fs + "px";
+    while (el.scrollWidth > el.clientWidth && fs > 10) { fs -= 0.5; el.style.fontSize = fs + "px"; }
+  });
+}
+new MutationObserver(() => requestAnimationFrame(fitNames)).observe(document.querySelector("main"), {childList: true, subtree: true});
+window.addEventListener("resize", fitNames);
+
 // ---- 실시간 스코어 (ESPN, 30초마다) ----
 async function liveUpdate() {
   const els = [...document.querySelectorAll(".live[data-ev]")];
