@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오버/언더 TOP 2 픽</title>
+<title>오버/언더 픽</title>
 <link rel="manifest" href="app.webmanifest">
 <link rel="icon" href="gold-192.png">
 <link rel="apple-touch-icon" href="gold-180.png">
@@ -92,21 +92,15 @@
 </head>
 <body>
 <main>
-  <h1>오버/언더 TOP 2 픽</h1>
+  <h1>오버/언더 픽</h1>
   <div class="tabs">
-    <button id="t-today" class="on" onclick="show('today')">추천픽</button>
-    <button id="t-all" onclick="show('all')">전체픽</button>
+    <button id="t-all" class="on" onclick="show('all')">전체픽</button>
     <button id="t-hist" onclick="show('hist')">지난기록</button>
     <button id="t-val" onclick="show('val')">가치 픽</button>
   </div>
 
-  <section id="v-today">
-    <div class="meta" id="meta">불러오는 중…</div>
-    <h2>TOP 2 <small class="hint">득점·실점 차이 합이 가장 큰 경기</small></h2>
-    <div id="picks"></div>
-  </section>
 
-  <section id="v-all" hidden>
+  <section id="v-all">
     <div class="meta" id="meta2"></div>
     <div id="all"></div>
   </section>
@@ -145,7 +139,7 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["today", "all", "hist", "val"]) {
+  for (const k of ["all", "hist", "val"]) {
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
@@ -181,14 +175,10 @@ function row(m) {
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   const meta = (d.date || "").replace(/ 경기$/, "");
-  document.getElementById("meta").textContent = meta;
   document.getElementById("meta2").textContent = meta;
-  const put = (id, list) => document.getElementById(id).innerHTML = (list && list.length)
-    ? list.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
-  put("picks", d.picks);
   DATA = d;
   renderAll();
-}).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
+}).catch(() => document.getElementById("meta2").textContent = "아직 데이터가 없어요.");
 
 let valLoaded = false;
 const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
@@ -278,7 +268,7 @@ function showDay(key) {
       <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""}</div>`;
     document.getElementById("hist").innerHTML = ps.length ? ps.map((p, i) => box({
       badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
-      home: p.home, away: p.away, pick: ouPick(p) + (p.top ? `<span class="toptag">추천</span>` : ""), odds: od(p, p.side),
+      home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side),
       foot: resLine(p)})).join("") : `<div class="empty">이 날은 조건에 맞는 경기가 없었어요.</div>`;
     setTimeout(fitNames, 50);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">기록을 불러오지 못했어요.</div>`);

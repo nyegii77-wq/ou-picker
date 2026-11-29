@@ -29,9 +29,7 @@ def main():
         print("이미 알림 보냄:", key)
         return
     parts = []
-    for title, lst in (("[TOP 2]", d.get("picks", [])),):
-        parts.append(title)
-        parts += [line(i, p) for i, p in enumerate(lst, 1)] or ["조건에 맞는 경기 없음"]
+    # 추천픽(TOP 2)은 없앰 — 가치 픽만 알림
     try:
         v = json.load(open(os.path.join(BASE, "value.json"), encoding="utf-8"))
         if v.get("date_key") == key:
@@ -40,9 +38,11 @@ def main():
                       for i, p in enumerate(v.get("picks", []), 1)] or ["조건에 맞는 경기 없음"]
     except (OSError, ValueError, KeyError):
         pass
+    if not parts:
+        parts = ["가치 픽 없음"]
     body = {
         "topic": TOPIC,
-        "title": f"🎯 {d.get('date', '')} 픽",
+        "title": f"🎯 {d.get('date', '')} 가치 픽",
         "message": "\n".join(parts),
         "click": SITE,
         "tags": ["soccer"],
