@@ -607,8 +607,8 @@ def settle_ou(side, line, total):
     for L in parts:
         sc.append(0 if total == L else 1 if (side == "OVER") == (total > L) else -1)
     v = sum(sc) / len(sc)
-    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중
-    return "적중" if v > 0 else "적특" if v == 0 else "미적중"
+    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중 (쿼터 라인 절반 결과는 '(반)')
+    return "적중" if v == 1 else "적중(반)" if v > 0 else "적특" if v == 0 else "미적중" if v == -1 else "미적중(반)"
 
 
 def grade_pick(p, now):
@@ -666,7 +666,7 @@ def prune_daily():
             d = json.load(f)
         res = [p.get("result") for p in d["picks"]]
         days.append({"date_key": d["date_key"], "date": d["date"], "n": len(res),
-                     "hit": res.count("적중") + res.count("반적중"), "miss": res.count("미적중") + res.count("반미적중"),
+                     "hit": sum(1 for x in res if x and x.startswith("적중")), "miss": sum(1 for x in res if x and x.startswith("미적중")),
                      "push": res.count("적특") + res.count("취소"), "wait": sum(1 for r in res if not r)})
     with open(os.path.join(DAILY, "index.json"), "w", encoding="utf-8") as f:
         json.dump(days, f, ensure_ascii=False, indent=1)
@@ -711,7 +711,7 @@ def grade_history(now):
         for key in ("picks",):
             lst = rec.get(key, [])
             res = [p.get("result") for p in lst]
-            entry[key] = {"hit": res.count("적중") + res.count("반적중"), "miss": res.count("미적중") + res.count("반미적중"),
+            entry[key] = {"hit": sum(1 for x in res if x and x.startswith("적중")), "miss": sum(1 for x in res if x and x.startswith("미적중")),
                           "push": res.count("적특") + res.count("취소"),
                           "wait": sum(1 for r in res if not r), "list": lst}
         index.append(entry)

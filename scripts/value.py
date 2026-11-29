@@ -176,8 +176,9 @@ def settle(p, hg, ag):
     p["pnl"] = round(pnl, 4)
     stake = p.get("stake", STAKE)
     p["profit"] = round(stake * pnl)
-    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중
-    p["result"] = "적중" if pnl > 0 else "적특" if pnl == 0 else "미적중"
+    # 반환금 > 베팅금 → 적중, 같으면 → 적특, 적으면 → 미적중 (쿼터 라인 절반 결과는 '(반)')
+    full_win = (o - 1) * 0.999
+    p["result"] = ("적중" if pnl >= full_win else "적중(반)") if pnl > 0 else "적특" if pnl == 0 else ("미적중" if pnl <= -0.999 else "미적중(반)")
 
 
 def save_history(date_key, date_label, picks):
@@ -329,7 +330,7 @@ def grade(now):
             day_staked += st
             day_profit += p.get("profit", round(st * p.get("pnl", 0)))
             r = p["result"]
-            rows["hit" if r in ("적중", "반적중") else "push" if r in ("적특", "취소") else "miss"] += 1
+            rows["hit" if r.startswith("적중") else "push" if r in ("적특", "취소") else "miss"] += 1
         if done:
             cum += day_profit
             days.append({"date": rec["date_key"], "staked": day_staked, "profit": day_profit, "cum": cum})

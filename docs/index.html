@@ -134,8 +134,8 @@ const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-s
 const s10 = m => m.p_hit != null ? `${Math.max(1, Math.min(10, Math.round(m.p_hit * 10)))}/10` : `${Math.min(10, Math.round(m.score * 10))}/10`;   // 예상 적중 확률 기준
 const ev10 = p => `${Math.max(1, Math.min(10, Math.round(10 / p.fair_odds)))}/10`;   // 피나클 공정 확률 기준 예상 적중 확률
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
-  : r === "적중" || r === "반적중" ? `<span class="tag hit">${r}</span>`
-  : r === "미적중" ? `<span class="tag miss">미적중</span>`
+  : r.startsWith("적중") ? `<span class="tag hit">${r}</span>`
+  : r.startsWith("미적중") ? `<span class="tag miss">${r}</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
@@ -150,7 +150,7 @@ function show(v) {
 
 // 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
 function box(o) {
-  const rc = ["적중", "반적중"].includes(o.result) ? " hitc" : ["미적중", "반미적중"].includes(o.result) ? " missc" : "";
+  const rc = (o.result || "").startsWith("적중") ? " hitc" : (o.result || "").startsWith("미적중") ? " missc" : "";
   return `<div class="card${rc}">
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
       <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
@@ -258,7 +258,7 @@ function showDay(key) {
   document.getElementById("hist").innerHTML = `<div class="empty">불러오는 중…</div>`;
   fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(d => {
     const ps = d.picks || [];
-    const h = ps.filter(p => p.result === "적중" || p.result === "반적중").length, m = ps.filter(p => p.result === "미적중" || p.result === "반미적중").length,
+    const h = ps.filter(p => (p.result || "").startsWith("적중")).length, m = ps.filter(p => (p.result || "").startsWith("미적중")).length,
           pu = ps.filter(p => p.result === "적특" || p.result === "취소").length, w = ps.filter(p => !p.result).length;
     document.getElementById("dstats").innerHTML = `<div class="stats">
       <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>
