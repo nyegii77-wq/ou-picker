@@ -32,6 +32,14 @@ def main():
     for title, lst in (("[합산 기준]", d.get("picks", [])), ("[최소율 기준]", d.get("picks_min", []))):
         parts.append(title)
         parts += [line(i, p) for i, p in enumerate(lst, 1)] or ["조건에 맞는 경기 없음"]
+    try:
+        v = json.load(open(os.path.join(BASE, "value.json"), encoding="utf-8"))
+        if v.get("date_key") == key:
+            parts.append("[가치 픽·실험]")
+            parts += [f"{i}) {p['kickoff'].split(' ')[-1]} {p['home']} vs {p['away']} {p['pick']} @{p['best_odds']:.2f} (+{p['ev']}%)"
+                      for i, p in enumerate(v.get("picks", []), 1)] or ["조건에 맞는 경기 없음"]
+    except (OSError, ValueError, KeyError):
+        pass
     body = {
         "topic": TOPIC,
         "title": f"🎯 {d.get('date', '')} 픽",

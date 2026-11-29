@@ -21,7 +21,7 @@
   main { max-width:760px; margin:0 auto; padding:16px 14px 60px; }
   h1 { font-size:21px; margin:0 0 12px; }
   .tabs { display:flex; gap:6px; margin-bottom:14px; position:sticky; top:0; background:var(--bg); padding:6px 0; z-index:2; }
-  .tabs button { flex:1; padding:10px; border-radius:10px; border:1px solid var(--line); background:var(--card);
+  .tabs button { flex:1; padding:10px 4px; border-radius:10px; border:1px solid var(--line); background:var(--card);
                  color:var(--sub); font:600 14px inherit; font-family:inherit; }
   .tabs button.on { color:var(--text); border-color:var(--text); }
   .seg { display:flex; gap:6px; margin-bottom:12px; }
@@ -75,6 +75,7 @@
     <button id="t-today" class="on" onclick="show('today')">오늘 픽</button>
     <button id="t-all" onclick="show('all')">전체 순위</button>
     <button id="t-hist" onclick="show('hist')">지난 기록</button>
+    <button id="t-val" onclick="show('val')">가치 픽</button>
   </div>
 
   <section id="v-today">
@@ -89,6 +90,16 @@
     <div class="meta" id="meta2"></div>
     <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소율 기준</button></div>
     <div class="list" id="all"></div>
+  </section>
+
+  <section id="v-val" hidden>
+    <div class="meta" id="vmeta">불러오는 중…</div>
+    <div class="sec" style="line-height:1.5">[실험] 피나클 공정 확률보다 업체 최고 배당이 유리한 경기 (기대값 2% 이상, 배당 2.5 이하). 유럽 22개 리그 축구. 백테스트 기반 실험으로 수익을 보장하지 않으며, 최고 배당은 해외 업체 기준입니다.</div>
+    <h2>오늘의 가치 픽</h2>
+    <div id="vpicks"></div>
+    <h2>지난 기록</h2>
+    <div id="vstats"></div>
+    <div id="vhist"></div>
   </section>
 
   <section id="v-hist" hidden>
@@ -114,11 +125,12 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["today", "all", "hist"]) {
+  for (const k of ["today", "all", "hist", "val"]) {
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
   if (v === "hist") loadHist();
+  if (v === "val") loadVal();
 }
 
 function card(m, i) {
@@ -155,6 +167,36 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   DATA = d;
   renderAll();
 }).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
+
+let valLoaded = false;
+function vcard(p, i) {
+  return `<div class="card">
+    <div class="top"><span><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span><span>${p.kickoff} KST</span></div>
+    <div class="teams"><span><span class="rank">${i + 1}</span>${esc(p.home)} <span style="color:var(--sub)">vs</span> ${esc(p.away)}</span>
+      <span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
+    <div class="score">기대값 <b>+${p.ev}%</b> · 피나클 ${p.pin_odds} → 공정 배당 ${p.fair_odds} · 최고 배당 ${p.best_odds}</div>
+  </div>`;
+}
+function loadVal() {
+  if (valLoaded) return; valLoaded = true;
+  fetch("value.json?t=" + Date.now()).then(r => r.json()).then(d => {
+    document.getElementById("vmeta").textContent = `${d.date} · 피나클 ${d.pinnacle_events}경기 중 유럽 22개 리그 ${d.matched}경기 비교 · 후보 ${d.all.length} · 갱신 ${d.generated_at}`;
+    document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
+  }).catch(() => document.getElementById("vmeta").textContent = "아직 데이터가 없어요.");
+  fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
+    let n = 0, h = 0, pnl = 0;
+    list.forEach(d => d.picks.forEach(p => { if (p.result) { n++; if (p.pnl > 0) h++; pnl += p.pnl; } }));
+    document.getElementById("vstats").innerHTML = `<div class="stats">
+      <div class="stat"><b>${n ? Math.round(h / n * 100) + "%" : "–"}</b><span>적중률</span></div>
+      <div class="stat"><b style="color:${pnl >= 0 ? "var(--hit)" : "var(--miss)"}">${n ? (pnl / n * 100 >= 0 ? "+" : "") + (pnl / n * 100).toFixed(1) + "%" : "–"}</b><span>수익률</span></div>
+      <div class="stat"><b>${n}</b><span>결과 나온 픽</span></div></div>`;
+    document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
+      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.league)} · ${p.kickoff} · 기대값 +${p.ev}%</small></span>
+        <span class="rt"><span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
+        <small>${p.score ? `결과 ${p.score}` : "경기 전/진행 중"}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
+      : `<div class="empty">아직 기록이 없어요.</div>`;
+  }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
+}
 
 let histLoaded = false;
 function loadHist() {

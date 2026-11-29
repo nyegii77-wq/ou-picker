@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""
+[실험] 가치 픽: 피나클 공정 확률 vs 업체 최고 배당
+
+  - 피나클 배당(PinnWire)에서 마진을 빼 공정 확률 계산
+  - football-data.co.uk fixtures.csv 의 업체 최고 배당(Max)과 비교
+  - 기대값 = 공정확률 × 최고배당 − 1 ≥ 2%, 배당 ≤ 2.5
+  - 마켓: 승무패 / 오버·언더 2.5 / 아시안 핸디캡(그 경기 기준 라인)
+  - 한 경기에서는 기대값 최고 1개, 하루 기대값 상위 2경기
+백테스트(2021-24 학습 +10.8%, 2024-25 검증 +15.7%, 피나클 기준)를 바탕으로 한 실험이며 수익을 보장하지 않음.
+"""
+import csv
+import io
+import json
+import os
+import sys
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, os.path.dirname(__file__))
+from update import _sim  # noqa: E402  (팀 이름 유사도)
+
+KST = timezone(timedelta(hours=9))
+UK = ZoneInfo("Europe/London")
+KEY = os.environ.get("PINNWIRE_KEY", "")
+EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
+CAP = float(os.environ.get("VALUE_CAP", "2.5"))
+TOP_N = int(os.environ.get("VALUE_TOP_N", "2"))
+DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
+HIST = os.path.join(DOCS, "history_value")
+LEAGUE_KO = {"E0": "EPL", "E1": "잉글랜드 챔피언십", "E2": "잉글랜드 리그1", "E3": "잉글랜드 리그2", "EC": "잉글랜드 내셔널리그",
+             "SC0": "스코틀랜드 1부", "SC1": "스코틀랜드 2부", "SC2": "스코틀랜드 3부", "SC3": "스코틀랜드 4부",
+             "D1": "분데스리가", "D2": "독일 2부", "I1": "세리에A", "I2": "세리에B", "SP1": "라리가", "SP2": "스페인 2부",
+             "F1": "리그1", "F2": "프랑스 2부", "N1": "에레디비시", "B1": "벨기에 1부", "P1": "포르투갈 1부",
+             "T1": "튀르키예 1부", "G1": "그리스 1부"}
+
+
+def http(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 ou-picker"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8-sig", errors="replace")
+
+
+def fnum(row, k):
+    try:
+        v = float(row.get(k) or "")
+        return v if v > 1.0 else None
+    except ValueError:
+        return None
+
+
+def novig(*odds):
+    inv = [1 / o for o in odds]
+    s = sum(inv)
+    return [x / s for x in inv]
+
+
+def ah_pnl(margin, line, odds):
+    parts = [line] if abs(line * 4) % 2 == 0 else [line - 0.25, line + 0.25]
+    tot = 0
+    for L in parts:
+        m = margin + L
+        tot += (odds - 1) if m > 0 else 0 if m == 0 else -1
+    return tot / len(parts)
+
+
+def season_code(d):
+    y = d.year % 100
+    return f"{y:02d}{y + 1:02d}" if d.month >= 7 else f"{y - 1:02d}{y:02d}"
+
+
+def fmt_line(h):
+    return ("+" if h > 0 else "") + (f"{h:g}" if h else "0")
+
+
+def find_pin(events, ts, home, away):
+    best, bs = None, 0
+    for e in events:
+        try:
+            ets = datetime.fromisoformat(e["starts"].replace("Z", "+00:00")).timestamp()
+        except (KeyError, ValueError):
+            continue
+        if abs(ets - ts) > 3 * 3600:
+            continue
+        s = min(_sim(home, e.get("home", "")), _sim(away, e.get("away", "")))
+        if s > bs:
+            best, bs = e, s
+    return best if bs >= 0.6 else None
+
+
+def build(now):
+    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    if now.hour >= 18:
+        start += timedelta(days=1)
+    if os.environ.get("TARGET_DATE"):
+        start = datetime.strptime(os.environ["TARGET_DATE"], "%Y-%m-%d").replace(tzinfo=KST)
+    end = start + timedelta(days=1)
+    events = json.loads(http(f"https://pinnwire.com/kit/v1/prematch/fixtures?sport_id=1&key={KEY}")).get("events") or []
+    fx = list(csv.DictReader(io.StringIO(http("https://www.football-data.co.uk/fixtures.csv"))))
+    cands, matched = [], 0
+    for r in fx:
+        try:
+            k = datetime.strptime(f"{r['Date']} {r.get('Time') or '15:00'}", "%d/%m/%Y %H:%M").replace(tzinfo=UK)
+        except (KeyError, ValueError):
+            continue
+        kk = k.astimezone(KST)
+        if not (start <= kk < end):
+            continue
+        e = find_pin(events, k.timestamp(), r["HomeTeam"], r["AwayTeam"])
+        if not e:
+            continue
+        matched += 1
+        p0 = (e.get("periods") or {}).get("num_0") or {}
+        opts = []
+        ml = p0.get("money_line") or {}
+        if all(ml.get(x) for x in ("home", "draw", "away")):
+            fair = novig(ml["home"], ml["draw"], ml["away"])
+            for lab, mk, pf, po in (("홈승", "1X2", fair[0], ml["home"]), ("무승부", "1X2", fair[1], ml["draw"]),
+                                    ("원정승", "1X2", fair[2], ml["away"])):
+                best = fnum(r, {"홈승": "MaxH", "무승부": "MaxD", "원정승": "MaxA"}[lab])
+                opts.append({"mkt": mk, "pick": lab, "fair": pf, "pin": po, "best": best,
+                             "key": {"홈승": "H", "무승부": "D", "원정승": "A"}[lab]})
+        t25 = (p0.get("totals") or {}).get("2.5") or {}
+        if t25.get("over") and t25.get("under"):
+            fair = novig(t25["over"], t25["under"])
+            opts.append({"mkt": "OU", "pick": "오버 2.5", "fair": fair[0], "pin": t25["over"], "best": fnum(r, "Max>2.5"), "key": "O"})
+            opts.append({"mkt": "OU", "pick": "언더 2.5", "fair": fair[1], "pin": t25["under"], "best": fnum(r, "Max<2.5"), "key": "U"})
+        try:
+            ahh = float(r.get("AHh") or "")
+        except ValueError:
+            ahh = None
+        if ahh is not None:
+            sp = (p0.get("spreads") or {})
+            s = sp.get(f"{ahh:g}") or next((v for v in sp.values() if abs(float(v.get("hdp", 99)) - ahh) < 1e-6), None)
+            if s and s.get("home") and s.get("away"):
+                fair = novig(s["home"], s["away"])
+                opts.append({"mkt": "AH", "pick": f"홈 {fmt_line(ahh)}", "fair": fair[0], "pin": s["home"],
+                             "best": fnum(r, "MaxAHH"), "key": "AHH", "line": ahh})
+                opts.append({"mkt": "AH", "pick": f"원정 {fmt_line(-ahh)}", "fair": fair[1], "pin": s["away"],
+                             "best": fnum(r, "MaxAHA"), "key": "AHA", "line": -ahh})
+        good = []
+        for o in opts:
+            if not o["best"] or o["best"] > CAP:
+                continue
+            o["ev"] = o["fair"] * o["best"] - 1
+            if o["ev"] >= EDGE:
+                good.append(o)
+        if not good:
+            continue
+        o = max(good, key=lambda x: x["ev"])
+        cands.append({
+            "div": r["Div"], "league": LEAGUE_KO.get(r["Div"], r["Div"]), "kickoff": kk.strftime("%m/%d %H:%M"),
+            "kickoff_unix": int(kk.timestamp()), "date_uk": r["Date"], "home": r["HomeTeam"], "away": r["AwayTeam"],
+            "mkt": o["mkt"], "pick": o["pick"], "key": o["key"], "line": o.get("line"),
+            "best_odds": round(o["best"], 2), "pin_odds": round(o["pin"], 3), "fair_odds": round(1 / o["fair"], 2),
+            "ev": round(o["ev"] * 100, 1),
+        })
+    cands.sort(key=lambda c: -c["ev"])
+    return start, cands, len(events), matched
+
+
+def save_history(date_key, date_label, picks):
+    os.makedirs(HIST, exist_ok=True)
+    path = os.path.join(HIST, f"{date_key}.json")
+    if os.path.exists(path):
+        old = json.load(open(path, encoding="utf-8"))
+        if any(p.get("result") for p in old.get("picks", [])) and os.environ.get("REWRITE_HISTORY") != "1":
+            return
+    json.dump({"date_key": date_key, "date": date_label, "picks": picks}, open(path, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+
+def grade(now):
+    if not os.path.isdir(HIST):
+        return
+    cache, index = {}, []
+    for fn in sorted(os.listdir(HIST), reverse=True):
+        if not fn.endswith(".json") or fn == "index.json":
+            continue
+        path = os.path.join(HIST, fn)
+        rec = json.load(open(path, encoding="utf-8"))
+        changed = False
+        for p in rec["picks"]:
+            if p.get("result") or now.timestamp() < p["kickoff_unix"] + 3 * 3600:
+                continue
+            d = datetime.strptime(p["date_uk"], "%d/%m/%Y")
+            ck = (season_code(d), p["div"])
+            if ck not in cache:
+                try:
+                    cache[ck] = list(csv.DictReader(io.StringIO(http(
+                        f"https://www.football-data.co.uk/mmz4281/{ck[0]}/{ck[1]}.csv"))))
+                except Exception:  # noqa: BLE001
+                    cache[ck] = []
+            row = next((x for x in cache[ck] if x.get("Date") == p["date_uk"]
+                        and _sim(x.get("HomeTeam", ""), p["home"]) >= 0.9 and _sim(x.get("AwayTeam", ""), p["away"]) >= 0.9), None)
+            if not row or not (row.get("FTHG") or "").strip():
+                continue
+            hg, ag = int(float(row["FTHG"])), int(float(row["FTAG"]))
+            o = p["best_odds"]
+            k = p["key"]
+            if k in ("H", "D", "A"):
+                win = (k == "H" and hg > ag) or (k == "D" and hg == ag) or (k == "A" and hg < ag)
+                pnl = (o - 1) if win else -1
+            elif k in ("O", "U"):
+                win = (hg + ag > 2.5) if k == "O" else (hg + ag < 2.5)
+                pnl = (o - 1) if win else -1
+            else:
+                pnl = ah_pnl((hg - ag) if k == "AHH" else (ag - hg), p["line"], o)
+            p["score"] = f"{hg}-{ag}"
+            p["pnl"] = round(pnl, 3)
+            p["result"] = "적중" if pnl > 0 else "적특" if pnl == 0 else "미적중"
+            changed = True
+        if changed:
+            json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        index.append(rec)
+    json.dump(index, open(os.path.join(HIST, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def main():
+    now = datetime.now(KST)
+    if not KEY:
+        print("PINNWIRE_KEY 없음 — 가치 픽 건너뜀")
+        return
+    start, cands, n_pin, matched = build(now)
+    picks = cands[:TOP_N]
+    date_key = start.strftime("%Y-%m-%d")
+    label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
+    out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
+           "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
+           "picks": picks, "all": cands}
+    json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    save_history(date_key, label, picks)
+    grade(now)
+    print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
+
+
+if __name__ == "__main__":
+    main()
