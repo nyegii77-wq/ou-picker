@@ -55,6 +55,8 @@
   .tm { min-width:0; } .tm div { font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; line-height:1.4; }
   .pk { text-align:right; white-space:nowrap; } .pk .pick { display:block; font-size:16px; font-weight:800; line-height:1.4; }
   .pk .odds { display:inline-block; margin:2px 0 0; }
+  .foot { margin-top:10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.6; }
+  .s10 { display:inline-block; min-width:46px; text-align:center; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -100,7 +102,7 @@
 
   <section id="v-all" hidden>
     <div class="meta" id="meta2"></div>
-    <div class="list" id="all"></div>
+    <div id="all"></div>
   </section>
 
   <section id="v-val" hidden>
@@ -145,24 +147,30 @@ function show(v) {
   if (v === "val") loadVal();
 }
 
-function card(m, i) {
+// 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
+function box(o) {
   return `<div class="card">
-    <div class="top"><span class="lg"><span class="s10">${s10(m)}</span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}</span>
-      <span class="when"><span class="kt">${m.kickoff}</span>${lv(m)}</span></div>
-    <div class="body"><span class="rk">${i + 1}</span>
-      <span class="tm"><div>${esc(m.home)}</div><div>${esc(m.away)}</div></span>
-      <span class="pk"><span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}</span>${od(m, m.side)}</span></div>
+    <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
+      <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
+    <div class="body"><span class="rk">${o.rank ?? ""}</span>
+      <span class="tm"><div>${esc(o.home)}</div><div>${esc(o.away)}</div></span>
+      <span class="pk">${o.pick}${o.odds || ""}</span></div>
+    ${o.foot ? `<div class="foot">${o.foot}</div>` : ""}
   </div>`;
+}
+const ouPick = m => `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}</span>`;
+const resLine = p => `${resTag(p.result)} <span>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</span>`;
+function card(m, i) {
+  return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), rank: i + 1,
+              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side)});
 }
 
+
 function row(m) {
-  return `<div class="row">
-    <span class="no">${m.rank ?? "–"}</span>
-    <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)} · ${m.kickoff}${lv(m)}</small><small>${gc(m)}</small></span>
-    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>${s10(m)}</small>`
-      : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>득점합 ${m.home_total} · 실점합 ${m.away_total}</small>`}</span>
-  </div>`;
+  return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), rank: m.rank,
+              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side)});
 }
+
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   const meta = (d.date || "").replace(/ 경기$/, "");
@@ -206,17 +214,13 @@ function loadPnl() {
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i) {
-  return `<div class="card">
-    <div class="top"><span class="lg"><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span>
-      <span class="when"><span class="kt">${p.kickoff}</span>${lv(p)}</span></div>
-    <div class="body"><span class="rk">${i + 1}</span>
-      <span class="tm"><div>${esc(p.home)}</div><div>${esc(p.away)}</div></span>
-      <span class="pk"><span class="pick" style="color:var(--accent)">${esc(p.pick)}</span><span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
-    <div class="score"><span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
-    <div class="score">최고 배당 <b>${p.best_odds}</b> · 평균 배당 <b>${p.avg_odds ?? "–"}</b> · 공정 배당 ${p.fair_odds} (피나클 ${p.pin_odds})</div>
-    <div class="score">기대값 최고 배당 기준 <b>+${p.ev}%</b>${p.avg_odds ? ` · 평균 배당 기준 ${((p.avg_odds / p.fair_odds - 1) * 100 >= 0 ? "+" : "")}${((p.avg_odds / p.fair_odds - 1) * 100).toFixed(1)}%` : ""}</div>
-  </div>`;
+  return box({badge: `+${Math.round(p.ev)}%`, sport: "축구", league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
+              home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
+              foot: `<span class="tag" style="background:#333;color:#fff">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))}
+                <div>평균 배당 ${p.avg_odds ?? "–"} · 공정 배당 ${p.fair_odds} · 기대값 +${p.ev}%</div>`});
 }
+
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
   loadPnl();
@@ -231,9 +235,10 @@ function loadVal() {
       <div class="stat"><b style="color:${pnl >= 0 ? "var(--hit)" : "var(--miss)"}">${n ? (pnl / n * 100 >= 0 ? "+" : "") + (pnl / n * 100).toFixed(1) + "%" : "–"}</b><span>수익률</span></div>
       <div class="stat"><b>${n}</b><span>결과 나온 픽</span></div></div>`;
     document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
-      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${p.fold || "단폴더"} · ${esc(p.league)} · ${p.kickoff}${lv(p)} · 최고 ${p.best_odds}${p.avg_odds ? ` / 평균 ${p.avg_odds}` : ""} · 기대값 +${p.ev}%</small></span>
-        <span class="rt"><span class="pick" style="color:var(--accent)">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
-        <small>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${won(p.stake || 100000)} · 경기 전/진행 중`}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
+      ${d.picks.length ? d.picks.map((p, i) => box({badge: `+${Math.round(p.ev)}%`, sport: "축구", league: p.league, kickoff: p.kickoff,
+        live: lv(p), rank: i + 1, home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
+        odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
+        foot: `${resTag(p.result)} <span>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${p.fold || "단폴더"} ${won(p.stake || 100000)} · 경기 전/진행 중`}</span>`})).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요.</div>`;
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
@@ -271,11 +276,8 @@ function renderHist() {
   document.getElementById("hist").innerHTML = HIST.length ? HIST.map(d => {
     const x = d[key] || {list: []}, lst = x.list || [];
     return `<div class="day"><h3>${esc(d.date)}<span>${x.hit || 0}적중 ${x.miss || 0}미적중${x.wait ? ` · ${x.wait}대기` : ""}</span></h3>
-      ${lst.length ? lst.map((p, i) => `<div class="hp">
-        <span>${i + 1}. ${fillTag(p)} ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.sport)} · ${esc(p.league)} · ${p.kickoff}${lv(p)}</small><small>${gc(p)}</small></span>
-        <span class="rt"><span class="pick ${p.side}">${p.line}${est(p)} ${kr(p.side)}${od(p, p.side)}</span> ${resTag(p.result)}
-          <small>${p.final_total != null ? `최종 합계 ${p.final_total}` : "경기 전/진행 중"}</small></span>
-      </div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`;
+      ${lst.length ? lst.map((p, i) => box({badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p),
+        rank: i + 1, home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), foot: resLine(p)})).join("") : `<div class="empty">픽 없음</div>`}</div>`;
   }).join("") : `<div class="empty">아직 기록이 없어요. 내일부터 쌓여요.</div>`;
 }
 // ---- 실시간 스코어 (ESPN, 30초마다) ----
