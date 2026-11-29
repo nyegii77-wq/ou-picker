@@ -167,13 +167,14 @@
      "score": 1.25,
      "min_gap": 0.64,
      "min_ok": false,
-     "odds_over": 2.1,
-     "odds_under": 1.69,
-     "pick_odds": 1.69,
+     "odds_over": 2.15,
+     "odds_under": 1.65,
+     "pick_odds": 1.65,
      "provider": "DraftKings",
      "event_id": "401842897",
      "sport_code": "soccer",
      "league_code": "swe.1",
+     "favorite": true,
      "rank": 1
     },
     {
@@ -211,6 +212,7 @@
      "event_id": "401842895",
      "sport_code": "soccer",
      "league_code": "swe.1",
+     "favorite": true,
      "rank": 2
     }
    ]
