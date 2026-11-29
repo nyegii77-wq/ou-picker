@@ -36,7 +36,9 @@
    "sport_code": "soccer",
    "league_code": "swe.1",
    "favorite": true,
-   "rank": 1
+   "rank": 1,
+   "final_total": 1,
+   "result": "적중"
   },
   {
    "sport": "축구",
@@ -72,7 +74,9 @@
    "sport_code": "soccer",
    "league_code": "swe.1",
    "favorite": true,
-   "rank": 2
+   "rank": 2,
+   "final_total": 2,
+   "result": "적중"
   }
  ]
 }
