@@ -192,7 +192,9 @@
    "favorite": true,
    "rank": 5,
    "top": false,
-   "p_hit": 0.553
+   "p_hit": 0.553,
+   "final_total": 64,
+   "result": "적중"
   },
   {
    "sport": "축구",
