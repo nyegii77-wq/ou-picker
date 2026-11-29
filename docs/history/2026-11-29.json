@@ -38,7 +38,8 @@
    "favorite": true,
    "rank": 1,
    "final_total": 1,
-   "result": "적중"
+   "result": "적중",
+   "p_hit": 0.662
   },
   {
    "sport": "축구",
@@ -76,7 +77,8 @@
    "favorite": true,
    "rank": 2,
    "final_total": 2,
-   "result": "적중"
+   "result": "적중",
+   "p_hit": 0.672
   }
  ]
 }

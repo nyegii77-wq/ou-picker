@@ -488,6 +488,32 @@ def _ou_eff(lam, line, side):
     return sum(res) / len(res)
 
 
+def est_hit(r):
+    """예상 적중 확률 (대략): 팀 기록 모델 50% + 시장(배당, 마진 제거) 50%"""
+    if not r.get("side"):
+        return None
+    try:
+        g, c = float(r["goal_sum"]), float(r["concede_sum"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    sp, line = r.get("sport_code", "soccer"), float(r["line"])
+    mean = (g + c) / 2                      # 예상 총점
+    if sp in ("soccer", "hockey", "baseball"):
+        p_model = _ou_eff(max(mean, 0.05), line, r["side"])
+    else:
+        sd = SPREAD.get(r.get("league_code")) or SPREAD.get(sp) or 13.5
+        po = 1 - _ncdf((line - mean) / sd)
+        p_model = po if r["side"] == "OVER" else 1 - po
+    o, u = r.get("odds_over"), r.get("odds_under")
+    if o and u:
+        pm = (1 / o) / (1 / o + 1 / u)
+        p_mkt = pm if r["side"] == "OVER" else 1 - pm
+        p = 0.5 * p_model + 0.5 * p_mkt
+    else:
+        p = p_model
+    return round(min(max(p, 0.01), 0.99), 3)
+
+
 def apply_alt(r):
     """분석 결과 라인을 한 단계 유리하게 바꾸고, 바뀐 라인의 배당·예상 적중 확률을 추정"""
     if r.get("alt") or not r.get("side"):
@@ -808,6 +834,8 @@ def main():
     for i, r in enumerate(ranked, 1):
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
+    for r in ranked:
+        r["p_hit"] = est_hit(r)
     picks = ranked[:TOP_N]
     date_key = start.strftime("%Y-%m-%d")
     out = {

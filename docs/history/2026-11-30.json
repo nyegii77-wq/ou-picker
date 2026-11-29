@@ -36,7 +36,8 @@
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
-   "rank": 1
+   "rank": 1,
+   "p_hit": 0.613
   },
   {
    "sport": "축구",
@@ -72,7 +73,8 @@
    "sport_code": "soccer",
    "league_code": "chi.1",
    "favorite": true,
-   "rank": 2
+   "rank": 2,
+   "p_hit": 0.584
   }
  ]
 }

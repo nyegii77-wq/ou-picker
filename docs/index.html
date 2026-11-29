@@ -132,7 +132,7 @@ const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
 const s10 = m => m.p_hit != null ? `${Math.max(1, Math.min(10, Math.round(m.p_hit * 10)))}/10` : `${Math.min(10, Math.round(m.score * 10))}/10`;   // 예상 적중 확률 기준
-const ev10 = p => `${Math.max(1, Math.min(10, Math.round(p.ev / 2)))}/10`;   // 기대값 2%당 1점, 20% 이상이면 10/10
+const ev10 = p => `${Math.max(1, Math.min(10, Math.round(10 / p.fair_odds)))}/10`;   // 피나클 공정 확률 기준 예상 적중 확률
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : r === "적중" || r === "반적중" ? `<span class="tag hit">${r}</span>`
   : r === "미적중" ? `<span class="tag miss">미적중</span>`

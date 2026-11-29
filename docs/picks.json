@@ -46,7 +46,8 @@
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
-   "rank": 1
+   "rank": 1,
+   "p_hit": 0.613
   },
   {
    "sport": "축구",
@@ -82,7 +83,8 @@
    "sport_code": "soccer",
    "league_code": "chi.1",
    "favorite": true,
-   "rank": 2
+   "rank": 2,
+   "p_hit": 0.584
   }
  ],
  "all": [
@@ -120,7 +122,8 @@
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
-   "rank": 1
+   "rank": 1,
+   "p_hit": 0.613
   },
   {
    "sport": "축구",
@@ -156,7 +159,8 @@
    "sport_code": "soccer",
    "league_code": "chi.1",
    "favorite": true,
-   "rank": 2
+   "rank": 2,
+   "p_hit": 0.584
   },
   {
    "sport": "축구",
@@ -192,7 +196,8 @@
    "sport_code": "soccer",
    "league_code": "chi.1",
    "favorite": true,
-   "rank": 3
+   "rank": 3,
+   "p_hit": 0.554
   },
   {
    "sport": "축구",
@@ -228,7 +233,8 @@
    "sport_code": "soccer",
    "league_code": "chi.1",
    "favorite": true,
-   "rank": 4
+   "rank": 4,
+   "p_hit": 0.581
   },
   {
    "sport": "미식축구",
@@ -264,7 +270,8 @@
    "sport_code": "football",
    "league_code": "nfl",
    "favorite": true,
-   "rank": 5
+   "rank": 5,
+   "p_hit": 0.553
   },
   {
    "sport": "축구",
@@ -300,7 +307,8 @@
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
-   "rank": 6
+   "rank": 6,
+   "p_hit": 0.608
   },
   {
    "sport": "축구",
@@ -336,7 +344,8 @@
    "sport_code": "soccer",
    "league_code": "bra.1",
    "favorite": true,
-   "rank": 7
+   "rank": 7,
+   "p_hit": 0.513
   }
  ]
 }
