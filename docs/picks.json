@@ -1,10 +1,12 @@
 {
- "date": "11월 26일 (목) 경기",
- "generated_at": "2026-11-25 23:50 KST",
- "total_matches": 126,
- "analysed": 0,
- "sports": [],
- "date_key": "2026-11-26",
+ "date": "11월 27일 (금) 경기",
+ "generated_at": "2026-11-26 23:50 KST",
+ "total_matches": 74,
+ "analysed": 1,
+ "sports": [
+  "축구"
+ ],
+ "date_key": "2026-11-27",
  "min_progress": 50,
  "picks": [],
  "all": []
