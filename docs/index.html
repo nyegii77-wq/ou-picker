@@ -140,6 +140,8 @@
 
   <section id="v-hist" hidden>
     <div class="days" id="days"></div>
+    <div id="hval"></div>
+    <h2 id="houh" style="display:none">오버/언더</h2>
     <div id="dstats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
@@ -336,18 +338,28 @@ const addDays = (k, n) => new Date(Date.parse(k + "T12:00:00Z") + n * 86400000).
 function loadHist() {
   if (histLoaded) return;
   histLoaded = true;
-  fetch("daily/index.json?t=" + Date.now()).then(r => r.json()).then(days => {
-    DAYS = days;
+  Promise.all([fetch("daily/index.json?t=" + Date.now()).then(r => r.json()),
+               fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([days, vals]) => {
+    DAYS = days; HVAL = {}; vals.forEach(v => HVAL[v.date_key] = v);
     const t = todayKST(), keys = [];
     for (let n = -5; n <= 0; n++) keys.push(addDays(t, n));          // 앞 5일 + 오늘 (경기 없어도 버튼)
     const tm = addDays(t, 1); if (days.some(d => d.date_key === tm)) keys.push(tm);   // 밤에 만든 내일 픽
-    document.getElementById("days").innerHTML = keys.map(k => dayBtn(k, days.some(d => d.date_key === k), "showDay")).join("");
+    document.getElementById("days").innerHTML = keys.map(k => dayBtn(k, days.some(d => d.date_key === k) || !!HVAL[k], "showDay")).join("");
     showDay(t);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
-let DAYS = [];
+let DAYS = [], HVAL = {};
+function renderHVal(key) {
+  const v = HVAL[key], el = document.getElementById("hval");
+  if (!v || !(v.picks || []).length) { el.innerHTML = ""; return; }
+  const prof = dayProfit(v), done = dayUnits(v).some(u => u.result);
+  el.innerHTML = `<h2>💰 가치 픽 <small class="hint">${done ? `이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}` : "결과 대기"}</small></h2>`
+    + v.picks.map(vcard).join("") + betsBlock(v);
+}
 function showDay(key) {
   document.querySelectorAll("#days button").forEach(b => b.classList.toggle("on", b.dataset.d === key));
+  renderHVal(key);
+  document.getElementById("houh").style.display = HVAL[key] ? "" : "none";
   if (!DAYS.some(d => d.date_key === key)) {
     document.getElementById("dstats").innerHTML = "";
     document.getElementById("hist").innerHTML = `<div class="empty">${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일은 기록이 없어요.</div>`;
