@@ -3,7 +3,7 @@
 최소율 기준값 백테스트 (football-data.co.uk 과거 시즌, 유럽 22개 리그)
 
 사이트와 같은 규칙으로 과거 경기를 하나씩 재현한다:
-  - 경기 시점까지의 이번 시즌 기록만 사용 (홈팀=홈경기, 원정팀=원정경기)
+  - 경기 전날까지의 이번 시즌 기록만 사용 (홈팀=홈경기, 원정팀=원정경기)
   - 득점 합 = 홈팀 홈 평균득점 + 원정팀 원정 평균득점
     실점 합 = 홈팀 홈 평균실점 + 원정팀 원정 평균실점
   - 기준점 = 경기 전 오버/언더 2.5 배당으로 추정한 메인 라인
@@ -94,40 +94,52 @@ def run():
             rows.sort(key=lambda r: (r["_d"], r.get("Time", "")))
             n = len(rows)
             st = defaultdict(lambda: {"home": [0, 0, 0], "away": [0, 0, 0]})
+            # 날짜별로 묶어서: 그날 경기는 모두 '전날까지' 기록으로 계산한 뒤, 하루가 끝나면 결과 반영
+            days = defaultdict(list)
             for idx, r in enumerate(rows):
-                try:
-                    hg, ag = int(r["FTHG"]), int(r["FTAG"])
-                except ValueError:
-                    continue
-                ht, at = r["HomeTeam"], r["AwayTeam"]
-                h, a = st[ht]["home"], st[at]["away"]
-                progress = idx / n if n else 0
-                o = fnum(r, "Avg>2.5", "B365>2.5", "P>2.5", "Max>2.5", "BbAv>2.5")
-                u = fnum(r, "Avg<2.5", "B365<2.5", "P<2.5", "Max<2.5", "BbAv<2.5")
-                if progress >= MIN_PROGRESS and h[2] >= MIN_VENUE and a[2] >= MIN_VENUE and o and u:
+                r["_idx"] = idx
+                days[r["_d"]].append(r)
+            for day in sorted(days):
+                done = []
+                for r in days[day]:
+                    try:
+                        hg, ag = int(r["FTHG"]), int(r["FTAG"])
+                    except ValueError:
+                        continue
+                    done.append((r["HomeTeam"], r["AwayTeam"], hg, ag))
+                    h, a = st[r["HomeTeam"]]["home"], st[r["AwayTeam"]]["away"]
+                    progress = r["_idx"] / n if n else 0
+                    o = fnum(r, "Avg>2.5", "B365>2.5", "P>2.5", "Max>2.5", "BbAv>2.5")
+                    u = fnum(r, "Avg<2.5", "B365<2.5", "P<2.5", "Max<2.5", "BbAv<2.5")
+                    if not (progress >= MIN_PROGRESS and h[2] >= MIN_VENUE and a[2] >= MIN_VENUE and o and u):
+                        continue
                     line, po = main_line(o, u)
                     gsum = h[0] / h[2] + a[0] / a[2]
                     csum = h[1] / h[2] + a[1] / a[2]
                     gd, cd = gsum - line, csum - line
                     side = "OVER" if gd > 0 and cd > 0 else "UNDER" if gd < 0 and cd < 0 else None
-                    if side:
-                        fav = (po > 0.5) if side == "OVER" else (po < 0.5)
-                        if fav:
-                            total = hg + ag
-                            hit = (total > line) if side == "OVER" else (total < line)
-                            if line == 2.5:
-                                odds = o if side == "OVER" else u
-                            else:   # 2.5 외 라인은 공정 배당에 마진 5% 반영해 근사
-                                p = po if side == "OVER" else 1 - po
-                                odds = 0.95 / p
-                            cands.append({
-                                "date": r["_d"].strftime("%Y-%m-%d"), "season": season, "div": div,
-                                "min_gap": min(abs(gd), abs(cd)), "score": (abs(gd) + abs(cd)) / 1.6,
-                                "hit": hit, "odds": odds, "line": line, "side": side,
-                            })
-                # 경기 후 기록 반영
-                h[0] += hg; h[1] += ag; h[2] += 1  # noqa: E702
-                a[0] += ag; a[1] += hg; a[2] += 1  # noqa: E702
+                    if not side:
+                        continue
+                    fav = (po > 0.5) if side == "OVER" else (po < 0.5)
+                    if not fav:
+                        continue
+                    total = hg + ag
+                    hit = (total > line) if side == "OVER" else (total < line)
+                    if line == 2.5:
+                        odds = o if side == "OVER" else u
+                    else:   # 2.5 외 라인은 공정 배당에 마진 5% 반영해 근사
+                        p = po if side == "OVER" else 1 - po
+                        odds = 0.95 / p
+                    cands.append({
+                        "date": day.strftime("%Y-%m-%d"), "season": season, "div": div,
+                        "min_gap": min(abs(gd), abs(cd)), "score": (abs(gd) + abs(cd)) / 1.6,
+                        "hit": hit, "odds": odds, "line": line, "side": side,
+                    })
+                # 하루가 끝난 뒤 그날 결과를 기록에 반영
+                for ht, at, hg, ag in done:
+                    h, a = st[ht]["home"], st[at]["away"]
+                    h[0] += hg; h[1] += ag; h[2] += 1  # noqa: E702
+                    a[0] += ag; a[1] += hg; a[2] += 1  # noqa: E702
             print(f"{season} {div}: {n}경기, 누적 후보 {len(cands)}")
     return cands
 
