@@ -204,7 +204,8 @@ function vcard(p, i) {
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(p.home)} <span style="color:var(--sub)">vs</span> ${esc(p.away)}</span>
       <span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
     <div class="score"><span class="tag" style="background:#4a5160">${p.fold || "단폴더"}</span> <b style="color:#ffd166">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
-    <div class="score">기대값 <b>+${p.ev}%</b> · 피나클 ${p.pin_odds} → 공정 배당 ${p.fair_odds} · 최고 배당 ${p.best_odds}</div>
+    <div class="score">최고 배당 <b>${p.best_odds}</b> · 평균 배당 <b>${p.avg_odds ?? "–"}</b> · 공정 배당 ${p.fair_odds} (피나클 ${p.pin_odds})</div>
+    <div class="score">기대값 최고 배당 기준 <b>+${p.ev}%</b>${p.avg_odds ? ` · 평균 배당 기준 ${((p.avg_odds / p.fair_odds - 1) * 100 >= 0 ? "+" : "")}${((p.avg_odds / p.fair_odds - 1) * 100).toFixed(1)}%` : ""}</div>
   </div>`;
 }
 function loadVal() {
@@ -221,7 +222,7 @@ function loadVal() {
       <div class="stat"><b style="color:${pnl >= 0 ? "var(--hit)" : "var(--miss)"}">${n ? (pnl / n * 100 >= 0 ? "+" : "") + (pnl / n * 100).toFixed(1) + "%" : "–"}</b><span>수익률</span></div>
       <div class="stat"><b>${n}</b><span>결과 나온 픽</span></div></div>`;
     document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
-      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${p.fold || "단폴더"} · ${esc(p.league)} · ${p.kickoff} · 기대값 +${p.ev}%</small></span>
+      ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${p.fold || "단폴더"} · ${esc(p.league)} · ${p.kickoff} · 최고 ${p.best_odds}${p.avg_odds ? ` / 평균 ${p.avg_odds}` : ""} · 기대값 +${p.ev}%</small></span>
         <span class="rt"><span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
         <small>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${won(p.stake || 100000)} · 경기 전/진행 중`}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요.</div>`;

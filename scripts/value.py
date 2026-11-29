@@ -120,13 +120,14 @@ def build(now):
             for lab, mk, pf, po in (("홈승", "1X2", fair[0], ml["home"]), ("무승부", "1X2", fair[1], ml["draw"]),
                                     ("원정승", "1X2", fair[2], ml["away"])):
                 best = fnum(r, {"홈승": "MaxH", "무승부": "MaxD", "원정승": "MaxA"}[lab])
-                opts.append({"mkt": mk, "pick": lab, "fair": pf, "pin": po, "best": best,
+                avg = fnum(r, {"홈승": "AvgH", "무승부": "AvgD", "원정승": "AvgA"}[lab])
+                opts.append({"mkt": mk, "pick": lab, "fair": pf, "pin": po, "best": best, "avg": avg,
                              "key": {"홈승": "H", "무승부": "D", "원정승": "A"}[lab]})
         t25 = (p0.get("totals") or {}).get("2.5") or {}
         if t25.get("over") and t25.get("under"):
             fair = novig(t25["over"], t25["under"])
-            opts.append({"mkt": "OU", "pick": "오버 2.5", "fair": fair[0], "pin": t25["over"], "best": fnum(r, "Max>2.5"), "key": "O"})
-            opts.append({"mkt": "OU", "pick": "언더 2.5", "fair": fair[1], "pin": t25["under"], "best": fnum(r, "Max<2.5"), "key": "U"})
+            opts.append({"mkt": "OU", "pick": "오버 2.5", "fair": fair[0], "pin": t25["over"], "best": fnum(r, "Max>2.5"), "avg": fnum(r, "Avg>2.5"), "key": "O"})
+            opts.append({"mkt": "OU", "pick": "언더 2.5", "fair": fair[1], "pin": t25["under"], "best": fnum(r, "Max<2.5"), "avg": fnum(r, "Avg<2.5"), "key": "U"})
         try:
             ahh = float(r.get("AHh") or "")
         except ValueError:
@@ -137,9 +138,9 @@ def build(now):
             if s and s.get("home") and s.get("away"):
                 fair = novig(s["home"], s["away"])
                 opts.append({"mkt": "AH", "pick": f"홈 {fmt_line(ahh)}", "fair": fair[0], "pin": s["home"],
-                             "best": fnum(r, "MaxAHH"), "key": "AHH", "line": ahh})
+                             "best": fnum(r, "MaxAHH"), "avg": fnum(r, "AvgAHH"), "key": "AHH", "line": ahh})
                 opts.append({"mkt": "AH", "pick": f"원정 {fmt_line(-ahh)}", "fair": fair[1], "pin": s["away"],
-                             "best": fnum(r, "MaxAHA"), "key": "AHA", "line": -ahh})
+                             "best": fnum(r, "MaxAHA"), "avg": fnum(r, "AvgAHA"), "key": "AHA", "line": -ahh})
         good = []
         for o in opts:
             if not o["best"] or o["best"] > CAP:
@@ -154,7 +155,7 @@ def build(now):
             "div": r["Div"], "league": LEAGUE_KO.get(r["Div"], r["Div"]), "kickoff": kk.strftime("%m/%d %H:%M"),
             "kickoff_unix": int(kk.timestamp()), "date_uk": r["Date"], "home": r["HomeTeam"], "away": r["AwayTeam"],
             "mkt": o["mkt"], "pick": o["pick"], "key": o["key"], "line": o.get("line"),
-            "best_odds": round(o["best"], 2), "pin_odds": round(o["pin"], 3), "fair_odds": round(1 / o["fair"], 2),
+            "best_odds": round(o["best"], 2), "avg_odds": round(o["avg"], 2) if o.get("avg") else None, "pin_odds": round(o["pin"], 3), "fair_odds": round(1 / o["fair"], 2),
             "ev": round(o["ev"] * 100, 1),
         })
     cands.sort(key=lambda c: -c["ev"])
