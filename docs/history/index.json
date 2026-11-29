@@ -9,42 +9,6 @@
    "wait": 2,
    "list": [
     {
-     "sport": "미식축구",
-     "league": "NFL",
-     "progress": 59,
-     "kickoff": "11/30 10:20",
-     "kickoff_unix": 1796001600,
-     "home": "Browns",
-     "away": "Raiders",
-     "home_n": 4,
-     "away_n": 6,
-     "home_scored": "22.0",
-     "home_conceded": "19.00",
-     "home_total": "48.2",
-     "away_scored": "26.2",
-     "away_conceded": "32.5",
-     "away_total": "51.5",
-     "home_diff": 10.67,
-     "away_diff": 14.0,
-     "goal_sum": "48.2",
-     "concede_sum": "51.5",
-     "goal_diff": 10.67,
-     "concede_diff": 14.0,
-     "line": 37.5,
-     "line_src": "book",
-     "side": "OVER",
-     "score": 1.83,
-     "odds_over": 1.88,
-     "odds_under": 1.94,
-     "pick_odds": 1.88,
-     "provider": "DraftKings",
-     "event_id": "401873086",
-     "sport_code": "football",
-     "league_code": "nfl",
-     "favorite": true,
-     "rank": 1
-    },
-    {
      "sport": "축구",
      "league": "노르웨이 1부",
      "progress": 90,
@@ -77,6 +41,42 @@
      "event_id": "401843491",
      "sport_code": "soccer",
      "league_code": "nor.1",
+     "favorite": true,
+     "rank": 1
+    },
+    {
+     "sport": "축구",
+     "league": "칠레 1부",
+     "progress": 93,
+     "kickoff": "11/30 08:30",
+     "kickoff_unix": 1795995000,
+     "home": "Ñublense",
+     "away": "Cobresal",
+     "home_n": 14,
+     "away_n": 14,
+     "home_scored": "1.29",
+     "home_conceded": "1.36",
+     "home_total": "2.57",
+     "away_scored": "1.29",
+     "away_conceded": "2.21",
+     "away_total": "3.57",
+     "home_diff": 0.07,
+     "away_diff": 1.07,
+     "goal_sum": "2.57",
+     "concede_sum": "3.57",
+     "goal_diff": 0.07,
+     "concede_diff": 1.07,
+     "line": 2.5,
+     "line_src": "book",
+     "side": "OVER",
+     "score": 0.71,
+     "odds_over": 1.62,
+     "odds_under": 2.2,
+     "pick_odds": 1.62,
+     "provider": "DraftKings",
+     "event_id": "401850707",
+     "sport_code": "soccer",
+     "league_code": "chi.1",
      "favorite": true,
      "rank": 2
     }
@@ -169,39 +169,6 @@
      "result": "적중"
     }
    ]
-  }
- },
- {
-  "date_key": "2026-11-28",
-  "date": "11월 28일 (토) 경기",
-  "picks": {
-   "hit": 0,
-   "miss": 0,
-   "push": 0,
-   "wait": 0,
-   "list": []
-  }
- },
- {
-  "date_key": "2026-11-27",
-  "date": "11월 27일 (금) 경기",
-  "picks": {
-   "hit": 0,
-   "miss": 0,
-   "push": 0,
-   "wait": 0,
-   "list": []
-  }
- },
- {
-  "date_key": "2026-11-26",
-  "date": "11월 26일 (목) 경기",
-  "picks": {
-   "hit": 0,
-   "miss": 0,
-   "push": 0,
-   "wait": 0,
-   "list": []
   }
  }
 ]
