@@ -314,7 +314,7 @@ function vcard(p, i) {
   return box({badge: ev10(p), sport: "축구", league: p.league, tag: p._fold || (legacy ? "단폴더" : ""), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
-              foot: legacy ? res + (res ? `<div style="margin-top:4px"></div>` : "") + `<b style="color:var(--accent)">${won(p.stake)}</b> → 적중 시 ${won(Math.round(p.stake * p.best_odds))}` : res});
+              foot: res});
 }
 // 베팅 구성 (2폴더 × 3 등)
 function vlist(rec) {   // 다리 카드 목록 (리그 옆에 단폴더/2폴더 표시)
