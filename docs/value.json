@@ -25,7 +25,10 @@
    "fair_odds": 1.76,
    "ev": 7.1,
    "stake": 100000,
-   "fold": "단폴더"
+   "fold": "단폴더",
+   "event_id": "401876386",
+   "sport_code": "soccer",
+   "league_code": "fra.1"
   },
   {
    "div": "SP2",
@@ -45,7 +48,10 @@
    "fair_odds": 1.68,
    "ev": 6.8,
    "stake": 100000,
-   "fold": "단폴더"
+   "fold": "단폴더",
+   "event_id": "401882295",
+   "sport_code": "soccer",
+   "league_code": "esp.2"
   },
   {
    "div": "P1",
@@ -65,7 +71,10 @@
    "fair_odds": 1.74,
    "ev": 6.2,
    "stake": 100000,
-   "fold": "단폴더"
+   "fold": "단폴더",
+   "event_id": "401885390",
+   "sport_code": "soccer",
+   "league_code": "por.1"
   }
  ],
  "all": [
