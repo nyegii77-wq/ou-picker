@@ -63,6 +63,7 @@
                  color:var(--sub); font:600 13px inherit; font-family:inherit; }
   .days button.on { background:var(--accent); color:#000; border-color:var(--accent); }
   .toptag { font-size:10px; font-weight:800; color:#000; background:#fff; border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
+  .card.hitc { border-left-color:#22c55e; } .card.missc { border-left-color:#ef4444; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
   .grid .h { color:var(--sub); font-size:11px; }
@@ -149,7 +150,8 @@ function show(v) {
 
 // 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
 function box(o) {
-  return `<div class="card">
+  const rc = ["적중", "반적중"].includes(o.result) ? " hitc" : ["미적중", "반미적중"].includes(o.result) ? " missc" : "";
+  return `<div class="card${rc}">
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}</span>
       <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
@@ -231,7 +233,7 @@ function loadVal() {
     document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
       ${d.picks.length ? d.picks.map((p, i) => box({badge: ev10(p), sport: "축구", league: p.league, kickoff: p.kickoff,
         live: lv(p), rank: i + 1, home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
-        odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`,
+        odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result,
         foot: `${resTag(p.result)} <span>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${p.fold || "단폴더"} ${won(p.stake || 100000)} · 경기 전/진행 중`}</span>`})).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요.</div>`;
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
@@ -265,7 +267,7 @@ function showDay(key) {
       <div class="meta">${esc(d.date)} · 전체 ${ps.length}경기${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""}</div>`;
     document.getElementById("hist").innerHTML = ps.length ? ps.map((p, i) => box({
       badge: s10(p), sport: p.sport, league: p.league, kickoff: p.kickoff, live: lv(p), rank: i + 1,
-      home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side),
+      home: p.home, away: p.away, pick: ouPick(p), odds: od(p, p.side), result: p.result,
       foot: resLine(p)})).join("") : `<div class="empty">이 날은 조건에 맞는 경기가 없었어요.</div>`;
     setTimeout(fitNames, 50);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">기록을 불러오지 못했어요.</div>`);
