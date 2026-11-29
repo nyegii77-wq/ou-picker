@@ -1,0 +1,40 @@
+{
+ "date_key": "2026-11-30",
+ "date": "11월 30일 (월) 경기",
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "11/30 01:15",
+   "kickoff_unix": 1795968900,
+   "date_uk": "29/11/2026",
+   "home": "Toulouse",
+   "away": "Rennes",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.714,
+   "fair_odds": 1.76,
+   "ev": 7.1
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "11/30 04:00",
+   "kickoff_unix": 1795978800,
+   "date_uk": "29/11/2026",
+   "home": "AEK",
+   "away": "PAOK",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 2.1,
+   "pin_odds": 1.901,
+   "fair_odds": 1.96,
+   "ev": 6.9
+  }
+ ]
+}
