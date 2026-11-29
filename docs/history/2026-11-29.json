@@ -28,8 +28,6 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.25,
-   "min_gap": 0.64,
-   "min_ok": false,
    "odds_over": 2.15,
    "odds_under": 1.65,
    "pick_odds": 1.65,
@@ -66,8 +64,6 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.21,
-   "min_gap": 0.64,
-   "min_ok": false,
    "odds_over": 2.3,
    "odds_under": 1.57,
    "pick_odds": 1.57,
@@ -78,6 +74,5 @@
    "favorite": true,
    "rank": 2
   }
- ],
- "picks_min": []
+ ]
 }

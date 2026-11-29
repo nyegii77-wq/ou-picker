@@ -14,8 +14,6 @@
      득점 합(홈 평균득점 + 원정 평균득점), 실점 합(홈 평균실점 + 원정 평균실점)을
      각각 기준점과 비교. 둘 다 위면 오버, 둘 다 아래면 언더.
   4) 두 팀 모두 위면 오버, 모두 아래면 언더 (엇갈리면 제외).
-  6) 최소율 기준: 홈·원정 두 팀 차이가 각각 1 이상(축구 1골 기준, 다른 종목은
-     같은 비율로 환산)인 경기 중 합산 강도 상위 TOP N 을 따로 고른다.
   5) 종목마다 점수 단위가 달라서(축구 1골 ≠ 농구 1점) 차이를
      그 종목 총점의 보통 흔들림 폭(표준편차)으로 나눠 '차이 강도'로 환산하고,
      (홈 + 원정) 강도가 가장 큰 경기 TOP N 을 고른다.
@@ -28,7 +26,6 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 TOP_N = int(os.environ.get("TOP_N", "2"))
-MIN_GAP = float(os.environ.get("MIN_GAP", "1"))   # 최소율 기준: 두 팀 각각 이 값 이상 (축구 골 단위)
 MIN_PLAYED = int(os.environ.get("MIN_PLAYED", "3"))   # 홈팀 홈경기수 / 원정팀 원정경기수 최소
 KST = timezone(timedelta(hours=9))
 MOCK_DIR = os.environ.get("MOCK_DIR")
@@ -462,10 +459,9 @@ def save_history(date_key, out):
         with open(path, encoding="utf-8") as f:
             old = json.load(f)
         if os.environ.get("REWRITE_HISTORY") != "1" and \
-                any(p.get("result") for p in old.get("picks", []) + old.get("picks_min", [])):
+                any(p.get("result") for p in old.get("picks", [])):
             return
-    rec = {"date_key": date_key, "date": out["date"], "picks": out["picks"],
-           "picks_min": out.get("picks_min", [])}
+    rec = {"date_key": date_key, "date": out["date"], "picks": out["picks"]}
     with open(path, "w", encoding="utf-8") as f:
         json.dump(rec, f, ensure_ascii=False, indent=1)
 
@@ -510,7 +506,7 @@ def grade_history(now):
         with open(path, encoding="utf-8") as f:
             rec = json.load(f)
         changed = False
-        for p in rec.get("picks", []) + rec.get("picks_min", []):
+        for p in rec.get("picks", []):
             if p.get("result") or not p.get("event_id"):
                 continue
             if now.timestamp() < p["kickoff_unix"] + 2 * 3600:
@@ -532,7 +528,7 @@ def grade_history(now):
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(rec, f, ensure_ascii=False, indent=1)
         entry = {"date_key": rec["date_key"], "date": rec["date"]}
-        for key in ("picks", "picks_min"):
+        for key in ("picks",):
             lst = rec.get(key, [])
             res = [p.get("result") for p in lst]
             entry[key] = {"hit": res.count("적중"), "miss": res.count("미적중"),
@@ -625,8 +621,6 @@ def main():
             odds_over, odds_under = ou_odds(o_src) if line_src == "book" else fd_odds
             sd = SPREAD.get(league) or SPREAD.get(sport) or SPREAD.get("nfl")
             score = (abs(h_diff) + abs(a_diff)) / sd if side else 0
-            # 축구 골 단위로 환산한 두 팀 중 작은 쪽 차이 (최소율 기준용)
-            min_gap = min(abs(h_diff), abs(a_diff)) / sd * SPREAD["soccer"] if side else 0
             name = lambda c: c["team"].get("shortDisplayName") or c["team"].get("displayName")  # noqa: E731
             rows.append({
                 "sport": kind, "league": lname, "progress": round(prog[0] * 100),
@@ -639,7 +633,6 @@ def main():
                 "goal_sum": fmt(h_total), "concede_sum": fmt(a_total),
                 "goal_diff": round(h_diff, 2), "concede_diff": round(a_diff, 2),
                 "line": line, "line_src": line_src, "side": side, "score": round(score, 2),
-                "min_gap": round(min_gap, 2), "min_ok": bool(side) and min_gap >= MIN_GAP,
                 "odds_over": odds_over, "odds_under": odds_under,
                 "pick_odds": (odds_over if side == "OVER" else odds_under) if side else None,
                 "provider": (((odds[0].get("provider") or {}).get("name", "")) if odds else "") if line_src == "book" else "football-data 2.5배당 추정",
@@ -663,7 +656,6 @@ def main():
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
     picks = ranked[:TOP_N]
-    picks_min = [r for r in ranked if r["min_ok"]][:TOP_N]
     date_key = start.strftime("%Y-%m-%d")
     out = {
         "date": f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기",
@@ -673,7 +665,6 @@ def main():
         "date_key": date_key,
         "min_progress": round(MIN_PROGRESS * 100),
         "picks": picks,
-        "picks_min": picks_min,
         "all": ranked,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

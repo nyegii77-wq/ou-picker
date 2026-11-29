@@ -29,7 +29,7 @@ def main():
         print("이미 알림 보냄:", key)
         return
     parts = []
-    for title, lst in (("[합산 기준]", d.get("picks", [])), ("[최소율 기준]", d.get("picks_min", []))):
+    for title, lst in (("[TOP 2]", d.get("picks", [])),):
         parts.append(title)
         parts += [line(i, p) for i, p in enumerate(lst, 1)] or ["조건에 맞는 경기 없음"]
     try:

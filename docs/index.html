@@ -85,15 +85,12 @@
 
   <section id="v-today">
     <div class="meta" id="meta">불러오는 중…</div>
-    <h2>합산 기준 TOP 2 <small class="hint">득점·실점 차이 합이 가장 큰 경기</small></h2>
+    <h2>TOP 2 <small class="hint">득점·실점 차이 합이 가장 큰 경기</small></h2>
     <div id="picks"></div>
-    <h2>최소율 기준 TOP 2 <small class="hint">득점·실점 모두 차이 1 이상 중 합산 상위</small></h2>
-    <div id="picks_min"></div>
   </section>
 
   <section id="v-all" hidden>
     <div class="meta" id="meta2"></div>
-    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소율 기준</button></div>
     <div class="list" id="all"></div>
   </section>
 
@@ -108,7 +105,6 @@
   </section>
 
   <section id="v-hist" hidden>
-    <div class="seg"><button class="on" data-mode="sum" onclick="setMode('sum')">합산 기준</button><button data-mode="min" onclick="setMode('min')">최소율 기준</button></div>
     <div id="stats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
@@ -149,7 +145,7 @@ function card(m, i) {
       <span>득점</span><span>${m.home_scored} + ${m.away_scored}</span><span>${m.goal_sum ?? m.home_total}</span><span class="${cls(m.goal_diff ?? m.home_diff)}">${f(m.goal_diff ?? m.home_diff)}</span>
       <span>실점</span><span>${m.home_conceded} + ${m.away_conceded}</span><span>${m.concede_sum ?? m.away_total}</span><span class="${cls(m.concede_diff ?? m.away_diff)}">${f(m.concede_diff ?? m.away_diff)}</span>
     </div>
-    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b> · 최소 차 ${m.min_gap != null ? m.min_gap.toFixed(2) : "–"}${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
+    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b>${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
   </div>`;
 }
 
@@ -157,7 +153,7 @@ function row(m) {
   return `<div class="row">
     <span class="no">${m.rank ?? "–"}</span>
     <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)}${m.progress != null ? ` (시즌 ${m.progress}%)` : ""} · ${m.kickoff}${lv(m)}</small><small>${gc(m)}</small></span>
-    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}${m.min_ok ? `<span class="mintag">최소율</span>` : ""}</small>`
+    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}</small>`
       : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>득점합 ${m.home_total} · 실점합 ${m.away_total}</small>`}</span>
   </div>`;
 }
@@ -169,7 +165,6 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   const put = (id, list) => document.getElementById(id).innerHTML = (list && list.length)
     ? list.map(card).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   put("picks", d.picks);
-  put("picks_min", d.picks_min);
   DATA = d;
   renderAll();
 }).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
@@ -243,20 +238,15 @@ function loadHist() {
     .catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 
-let MODE = "sum", DATA = null, HIST = null;
-function setMode(m) {
-  MODE = m;
-  document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
-  renderAll(); renderHist();
-}
+let DATA = null, HIST = null;
 
 function renderAll() {
   if (!DATA) return;
   const ranked = DATA.all.filter(m => m.side);
-  const list = MODE === "sum" ? ranked : ranked.filter(m => m.min_ok);
+  const list = ranked;
   const thr = DATA.min_progress ?? 50;
   const main = list.filter(m => !m.fill), fill = list.filter(m => m.fill);
-  const title = MODE === "sum" ? "득점·실점 차이 합 순위" : "득점·실점 모두 차이 1 이상 · 합산 순위";
+  const title = "득점·실점 차이 합 순위";
   const html = `<div class="sec">시즌 ${thr}% 이상 리그 · ${title} (${main.length})</div>` +
     (main.length ? main.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
   document.getElementById("all").innerHTML = html;
@@ -264,7 +254,7 @@ function renderAll() {
 
 function renderHist() {
   if (!HIST) return;
-  const key = MODE === "sum" ? "picks" : "picks_min";
+  const key = "picks";
   let h = 0, m = 0;
   HIST.forEach(d => { const x = d[key] || {}; h += x.hit || 0; m += x.miss || 0; });
   document.getElementById("stats").innerHTML = `<div class="stats">
@@ -316,7 +306,7 @@ async function liveUpdate() {
 }
 setTimeout(liveUpdate, 1500);
 setInterval(() => { if (!document.hidden) liveUpdate(); }, 30000);
-document.addEventListener("click", e => { if (e.target.closest(".tabs, .seg")) setTimeout(liveUpdate, 800); });
+document.addEventListener("click", e => { if (e.target.closest(".tabs")) setTimeout(liveUpdate, 800); });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>

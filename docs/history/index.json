@@ -34,8 +34,6 @@
      "line_src": "book",
      "side": "UNDER",
      "score": 0.87,
-     "min_gap": 0.27,
-     "min_ok": false,
      "odds_over": 2.0,
      "odds_under": 1.74,
      "pick_odds": 1.74,
@@ -72,8 +70,6 @@
      "line_src": "book",
      "side": "OVER",
      "score": 0.71,
-     "min_gap": 0.07,
-     "min_ok": false,
      "odds_over": 1.62,
      "odds_under": 2.2,
      "pick_odds": 1.62,
@@ -85,13 +81,6 @@
      "rank": 2
     }
    ]
-  },
-  "picks_min": {
-   "hit": 0,
-   "miss": 0,
-   "push": 0,
-   "wait": 0,
-   "list": []
   }
  },
  {
@@ -129,8 +118,6 @@
      "line_src": "book",
      "side": "UNDER",
      "score": 1.25,
-     "min_gap": 0.64,
-     "min_ok": false,
      "odds_over": 2.15,
      "odds_under": 1.65,
      "pick_odds": 1.65,
@@ -167,8 +154,6 @@
      "line_src": "book",
      "side": "UNDER",
      "score": 1.21,
-     "min_gap": 0.64,
-     "min_ok": false,
      "odds_over": 2.3,
      "odds_under": 1.57,
      "pick_odds": 1.57,
@@ -180,13 +165,6 @@
      "rank": 2
     }
    ]
-  },
-  "picks_min": {
-   "hit": 0,
-   "miss": 0,
-   "push": 0,
-   "wait": 0,
-   "list": []
   }
  }
 ]
