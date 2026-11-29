@@ -121,6 +121,7 @@ const gc = m => (m.goal_diff != null)
   ? `득점합 ${m.goal_sum} <span class="${cls(m.goal_diff)}">${f(m.goal_diff)}</span> · 실점합 ${m.concede_sum} <span class="${cls(m.concede_diff)}">${f(m.concede_diff)}</span>` : "";
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
+const s10 = m => `${Math.min(10, Math.round(m.score * 10))}/10`;
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : r === "적중" ? `<span class="tag hit">적중</span>`
   : r === "미적중" ? `<span class="tag miss">미적중</span>`
@@ -145,7 +146,7 @@ function card(m, i) {
       <span>득점</span><span>${m.home_scored} + ${m.away_scored}</span><span>${m.goal_sum ?? m.home_total}</span><span class="${cls(m.goal_diff ?? m.home_diff)}">${f(m.goal_diff ?? m.home_diff)}</span>
       <span>실점</span><span>${m.home_conceded} + ${m.away_conceded}</span><span>${m.concede_sum ?? m.away_total}</span><span class="${cls(m.concede_diff ?? m.away_diff)}">${f(m.concede_diff ?? m.away_diff)}</span>
     </div>
-    <div class="score">차이 강도 <b>${m.score.toFixed(2)}</b>${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
+    <div class="score"><b>${s10(m)}</b>${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
   </div>`;
 }
 
@@ -153,7 +154,7 @@ function row(m) {
   return `<div class="row">
     <span class="no">${m.rank ?? "–"}</span>
     <span class="m">${esc(m.home)} vs ${esc(m.away)}<small>${esc(m.sport)} · ${esc(m.league)}${m.progress != null ? ` (시즌 ${m.progress}%)` : ""} · ${m.kickoff}${lv(m)}</small><small>${gc(m)}</small></span>
-    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>강도 ${m.score.toFixed(2)}</small>`
+    <span class="r">${m.side ? `<span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span><small>${s10(m)}</small>`
       : `<span style="color:var(--sub)">${m.line}${m.odds_over ? ` · 오 ${m.odds_over.toFixed(2)} / 언 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}</span><small>득점합 ${m.home_total} · 실점합 ${m.away_total}</small>`}</span>
   </div>`;
 }
