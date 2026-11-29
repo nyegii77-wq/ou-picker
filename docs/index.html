@@ -141,12 +141,7 @@ function card(m, i) {
     <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}${m.progress ? ` · 시즌 ${m.progress}%` : ""}</span><span>${m.kickoff} KST${lv(m)}</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${fillTag(m)} ${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
       <span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span></div>
-    <div class="grid">
-      <span class="h"></span><span class="h">홈 ${esc(m.home)}${m.home_n ? ` (${m.home_n})` : ""} + 원정 ${esc(m.away)}${m.away_n ? ` (${m.away_n})` : ""}</span><span class="h">합</span><span class="h">기준 ${m.line} 대비</span>
-      <span>득점</span><span>${m.home_scored} + ${m.away_scored}</span><span>${m.goal_sum ?? m.home_total}</span><span class="${cls(m.goal_diff ?? m.home_diff)}">${f(m.goal_diff ?? m.home_diff)}</span>
-      <span>실점</span><span>${m.home_conceded} + ${m.away_conceded}</span><span>${m.concede_sum ?? m.away_total}</span><span class="${cls(m.concede_diff ?? m.away_diff)}">${f(m.concede_diff ?? m.away_diff)}</span>
-    </div>
-    <div class="score"><b>${s10(m)}</b>${m.odds_over ? ` · 오버 ${m.odds_over.toFixed(2)} / 언더 ${m.odds_under ? m.odds_under.toFixed(2) : "–"}` : ""}${m.provider ? ` (${esc(m.provider)})` : ""}</div>
+    <div class="score">${s10(m)}</div>
   </div>`;
 }
 
