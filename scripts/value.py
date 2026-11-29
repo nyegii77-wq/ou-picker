@@ -6,7 +6,7 @@
   - football-data.co.uk fixtures.csv 의 업체 최고 배당(Max)과 비교
   - 기대값 = 공정확률 × 최고배당 − 1 ≥ 2%, 배당 ≤ 2.5
   - 마켓: 승무패 / 오버·언더 2.5 / 아시안 핸디캡(그 경기 기준 라인)
-  - 한 경기에서는 기대값 최고 1개, 하루 기대값 상위 2경기
+  - 한 경기에서는 기대값 최고 1개, 하루 기대값 상위 3경기 단폴 × 10만원 (모의 운용)
 백테스트(2021-24 학습 +10.8%, 2024-25 검증 +15.7%, 피나클 기준)를 바탕으로 한 실험이며 수익을 보장하지 않음.
 """
 import csv
@@ -26,7 +26,8 @@ UK = ZoneInfo("Europe/London")
 KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
 CAP = float(os.environ.get("VALUE_CAP", "2.5"))
-TOP_N = int(os.environ.get("VALUE_TOP_N", "2"))
+TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 백테스트 최적: 단폴 하루 3경기
+STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # 경기당 10만원 → 하루 최대 30만원 (모의 운용)
 DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
 HIST = os.path.join(DOCS, "history_value")
 LEAGUE_KO = {"E0": "EPL", "E1": "잉글랜드 챔피언십", "E2": "잉글랜드 리그1", "E3": "잉글랜드 리그2", "EC": "잉글랜드 내셔널리그",
@@ -160,6 +161,23 @@ def build(now):
     return start, cands, len(events), matched
 
 
+def settle(p, hg, ag):
+    o, k = p["best_odds"], p["key"]
+    if k in ("H", "D", "A"):
+        win = (k == "H" and hg > ag) or (k == "D" and hg == ag) or (k == "A" and hg < ag)
+        pnl = (o - 1) if win else -1
+    elif k in ("O", "U"):
+        win = (hg + ag > 2.5) if k == "O" else (hg + ag < 2.5)
+        pnl = (o - 1) if win else -1
+    else:
+        pnl = ah_pnl((hg - ag) if k == "AHH" else (ag - hg), p["line"], o)
+    p["score"] = f"{hg}-{ag}"
+    p["pnl"] = round(pnl, 4)
+    stake = p.get("stake", STAKE)
+    p["profit"] = round(stake * pnl)
+    p["result"] = "적중" if pnl > 0.5 * (o - 1) else "반적중" if pnl > 0 else "적특" if pnl == 0 else "반미적중" if pnl > -1 else "미적중"
+
+
 def save_history(date_key, date_label, picks):
     os.makedirs(HIST, exist_ok=True)
     path = os.path.join(HIST, f"{date_key}.json")
@@ -169,6 +187,38 @@ def save_history(date_key, date_label, picks):
             return
     json.dump({"date_key": date_key, "date": date_label, "picks": picks}, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
+
+
+from update import FD_DIV, SITE, get_json  # noqa: E402
+ESPN_OF = {v: k for k, v in FD_DIV.items()}
+
+
+def espn_score(p):
+    """ESPN 경기 결과 (빠름). 없으면 None"""
+    code = ESPN_OF.get(p["div"])
+    if not code:
+        return None
+    k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
+    for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
+        d = get_json(f"{SITE}/soccer/{code}/scoreboard?dates={day}", f"score_{code}_{day}")
+        for ev in (d or {}).get("events") or []:
+            comp = (ev.get("competitions") or [{}])[0] or {}
+            cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+            if "home" not in cs or "away" not in cs:
+                continue
+            nm = lambda c: [c.get("team", {}).get(x) or "" for x in ("displayName", "shortDisplayName", "name")]  # noqa: E731
+            if max(_sim(p["home"], n) for n in nm(cs["home"])) < 0.7 or max(_sim(p["away"], n) for n in nm(cs["away"])) < 0.7:
+                continue
+            st = ((ev.get("status") or {}).get("type") or {})
+            if "POSTPONED" in st.get("name", "") or "CANCEL" in st.get("name", ""):
+                return "void"
+            if not st.get("completed"):
+                return None
+            try:
+                return int(float(cs["home"].get("score"))), int(float(cs["away"].get("score")))
+            except (TypeError, ValueError):
+                return None
+    return None
 
 
 def grade(now):
@@ -184,6 +234,16 @@ def grade(now):
         for p in rec["picks"]:
             if p.get("result") or now.timestamp() < p["kickoff_unix"] + 3 * 3600:
                 continue
+            es = espn_score(p)
+            if es == "void":
+                p["result"], p["pnl"], p["score"] = "취소", 0.0, "-"
+                changed = True
+                continue
+            if es:
+                hg, ag = es
+                settle(p, hg, ag)
+                changed = True
+                continue
             d = datetime.strptime(p["date_uk"], "%d/%m/%Y")
             ck = (season_code(d), p["div"])
             if ck not in cache:
@@ -196,34 +256,51 @@ def grade(now):
                         and _sim(x.get("HomeTeam", ""), p["home"]) >= 0.9 and _sim(x.get("AwayTeam", ""), p["away"]) >= 0.9), None)
             if not row or not (row.get("FTHG") or "").strip():
                 continue
-            hg, ag = int(float(row["FTHG"])), int(float(row["FTAG"]))
-            o = p["best_odds"]
-            k = p["key"]
-            if k in ("H", "D", "A"):
-                win = (k == "H" and hg > ag) or (k == "D" and hg == ag) or (k == "A" and hg < ag)
-                pnl = (o - 1) if win else -1
-            elif k in ("O", "U"):
-                win = (hg + ag > 2.5) if k == "O" else (hg + ag < 2.5)
-                pnl = (o - 1) if win else -1
-            else:
-                pnl = ah_pnl((hg - ag) if k == "AHH" else (ag - hg), p["line"], o)
-            p["score"] = f"{hg}-{ag}"
-            p["pnl"] = round(pnl, 3)
-            p["result"] = "적중" if pnl > 0 else "적특" if pnl == 0 else "미적중"
+            settle(p, int(float(row["FTHG"])), int(float(row["FTAG"])))
             changed = True
         if changed:
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
     json.dump(index, open(os.path.join(HIST, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 수익 현황 (모의 운용)
+    days, cum, rows = [], 0, {"staked": 0, "returned": 0, "hit": 0, "miss": 0, "push": 0, "wait": 0, "bets": 0}
+    for rec in sorted(index, key=lambda r: r["date_key"]):
+        day_profit, day_staked, done = 0, 0, False
+        for p in rec["picks"]:
+            st = p.get("stake", STAKE)
+            rows["bets"] += 1
+            if not p.get("result"):
+                rows["wait"] += 1
+                continue
+            done = True
+            rows["staked"] += st
+            rows["returned"] += st + p.get("profit", round(st * p.get("pnl", 0)))
+            day_staked += st
+            day_profit += p.get("profit", round(st * p.get("pnl", 0)))
+            r = p["result"]
+            rows["hit" if r in ("적중", "반적중") else "push" if r in ("적특", "취소") else "miss"] += 1
+        if done:
+            cum += day_profit
+            days.append({"date": rec["date_key"], "staked": day_staked, "profit": day_profit, "cum": cum})
+    rows["profit"] = rows["returned"] - rows["staked"]
+    rows["roi"] = round(rows["profit"] / rows["staked"] * 100, 1) if rows["staked"] else None
+    json.dump({"updated_at": now.strftime("%Y-%m-%d %H:%M KST"), "summary": rows, "days": days},
+              open(os.path.join(DOCS, "pnl.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def main():
     now = datetime.now(KST)
+    if os.environ.get("GRADE_ONLY") == "1":
+        grade(now)
+        print("채점만 실행")
+        return
     if not KEY:
         print("PINNWIRE_KEY 없음 — 가치 픽 건너뜀")
         return
     start, cands, n_pin, matched = build(now)
     picks = cands[:TOP_N]
+    for p in picks:
+        p["stake"] = STAKE
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),

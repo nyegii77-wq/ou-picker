@@ -35,8 +35,8 @@ def main():
     try:
         v = json.load(open(os.path.join(BASE, "value.json"), encoding="utf-8"))
         if v.get("date_key") == key:
-            parts.append("[가치 픽·실험]")
-            parts += [f"{i}) {p['kickoff'].split(' ')[-1]} {p['home']} vs {p['away']} {p['pick']} @{p['best_odds']:.2f} (+{p['ev']}%)"
+            parts.append("[가치 픽·실험 · 단폴]")
+            parts += [f"{i}) {p['kickoff'].split(' ')[-1]} {p['home']} vs {p['away']} {p['pick']} @{p['best_odds']:.2f} → {p.get('stake', 100000) // 10000}만원"
                       for i, p in enumerate(v.get("picks", []), 1)] or ["조건에 맞는 경기 없음"]
     except (OSError, ValueError, KeyError):
         pass

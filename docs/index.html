@@ -94,7 +94,9 @@
 
   <section id="v-val" hidden>
     <div class="meta" id="vmeta">불러오는 중…</div>
-    <div class="sec" style="line-height:1.5">[실험] 피나클 공정 확률보다 업체 최고 배당이 유리한 경기 (기대값 2% 이상, 배당 2.5 이하). 유럽 22개 리그 축구. 백테스트 기반 실험으로 수익을 보장하지 않으며, 최고 배당은 해외 업체 기준입니다.</div>
+    <div class="sec" style="line-height:1.5">[실험] 피나클 공정 확률보다 업체 최고 배당이 유리한 경기 (기대값 2% 이상, 배당 2.5 이하) 중 상위 3경기를 단폴 10만원씩. 유럽 22개 리그 축구. 백테스트 기반 실험으로 수익을 보장하지 않으며, 최고 배당은 해외 업체 기준입니다.</div>
+    <h2>💰 수익 현황 <small class="hint">모의 운용 · 하루 최대 30만원 (단폴 3경기 × 10만원)</small></h2>
+    <div id="pnl"></div>
     <h2>오늘의 가치 픽</h2>
     <div id="vpicks"></div>
     <h2>지난 기록</h2>
@@ -169,16 +171,47 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
 }).catch(() => document.getElementById("meta").textContent = "아직 데이터가 없어요.");
 
 let valLoaded = false;
+const won = v => (v < 0 ? "−" : "") + Math.abs(v).toLocaleString("ko-KR") + "원";
+function pnlChart(days) {
+  if (!days.length) return "";
+  const W = 340, H = 120, P = 6, ys = days.map(d => d.cum).concat([0]);
+  const mn = Math.min(...ys), mx = Math.max(...ys), sp = (mx - mn) || 1;
+  const x = i => P + (W - 2 * P) * (days.length === 1 ? 0.5 : i / (days.length - 1));
+  const y = v => H - P - (H - 2 * P) * (v - mn) / sp;
+  const pts = days.map((d, i) => `${x(i).toFixed(1)},${y(d.cum).toFixed(1)}`).join(" ");
+  const last = days[days.length - 1].cum, col = last >= 0 ? "var(--hit)" : "var(--miss)";
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px">
+    <line x1="${P}" x2="${W - P}" y1="${y(0)}" y2="${y(0)}" stroke="#4a5160" stroke-dasharray="3 3"/>
+    <polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
+    ${days.map((d, i) => `<circle cx="${x(i)}" cy="${y(d.cum)}" r="3" fill="${col}"/>`).join("")}</svg>`;
+}
+function loadPnl() {
+  fetch("pnl.json?t=" + Date.now()).then(r => r.json()).then(d => {
+    const s = d.summary, col = s.profit >= 0 ? "var(--hit)" : "var(--miss)";
+    document.getElementById("pnl").innerHTML = `<div class="stats">
+      <div class="stat"><b style="color:${col}">${s.profit >= 0 ? "+" : ""}${won(s.profit)}</b><span>순수익</span></div>
+      <div class="stat"><b style="color:${col}">${s.roi == null ? "–" : (s.roi >= 0 ? "+" : "") + s.roi + "%"}</b><span>수익률</span></div>
+      <div class="stat"><b>${s.hit}/${s.miss}/${s.push}</b><span>적중/미적중/적특</span></div></div>
+      <div class="stats">
+      <div class="stat"><b style="font-size:16px">${won(s.staked)}</b><span>총 베팅</span></div>
+      <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
+      <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
+      ${pnlChart(d.days)}
+      <div class="meta">누적 수익 그래프 · 매시간 자동 채점 · 갱신 ${d.updated_at}</div>`;
+  }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
+}
 function vcard(p, i) {
   return `<div class="card">
     <div class="top"><span><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span><span>${p.kickoff} KST</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(p.home)} <span style="color:var(--sub)">vs</span> ${esc(p.away)}</span>
       <span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
+    <div class="score"><b style="color:#ffd166">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
     <div class="score">기대값 <b>+${p.ev}%</b> · 피나클 ${p.pin_odds} → 공정 배당 ${p.fair_odds} · 최고 배당 ${p.best_odds}</div>
   </div>`;
 }
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
+  loadPnl();
   fetch("value.json?t=" + Date.now()).then(r => r.json()).then(d => {
     document.getElementById("vmeta").textContent = `${d.date} · 피나클 ${d.pinnacle_events}경기 중 유럽 22개 리그 ${d.matched}경기 비교 · 후보 ${d.all.length} · 갱신 ${d.generated_at}`;
     document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
@@ -193,7 +226,7 @@ function loadVal() {
     document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
       ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${esc(p.league)} · ${p.kickoff} · 기대값 +${p.ev}%</small></span>
         <span class="rt"><span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
-        <small>${p.score ? `결과 ${p.score}` : "경기 전/진행 중"}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
+        <small>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${won(p.stake || 100000)} · 경기 전/진행 중`}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요.</div>`;
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
