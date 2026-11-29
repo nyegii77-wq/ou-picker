@@ -3,10 +3,10 @@
   "date_key": "2026-11-30",
   "date": "11월 30일 (월) 경기",
   "picks": {
-   "hit": 0,
+   "hit": 1,
    "miss": 0,
    "push": 0,
-   "wait": 2,
+   "wait": 1,
    "list": [
     {
      "sport": "축구",
@@ -43,7 +43,9 @@
      "league_code": "nor.1",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.613
+     "p_hit": 0.613,
+     "final_total": 3,
+     "result": "적중"
     },
     {
      "sport": "축구",

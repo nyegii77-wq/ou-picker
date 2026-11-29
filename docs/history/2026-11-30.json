@@ -37,7 +37,9 @@
    "league_code": "nor.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.613
+   "p_hit": 0.613,
+   "final_total": 3,
+   "result": "적중"
   },
   {
    "sport": "축구",
