@@ -151,7 +151,11 @@ const od = (m, side) => { const v = side === "OVER" ? m.odds_over : side === "UN
   return v ? ` <span class="odds">@${v.toFixed(2)}</span>` : ""; };
 const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">추정</span>` : "";
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
-const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
+const lv = m => {
+  const fin = m.final_score || (m.result && m.score && /^\d+-\d+$/.test(m.score) ? m.score : "");   // 끝난 경기: 저장된 최종 스코어
+  if (fin) return ` <span class="live post">종료 ${fin}</span>`;
+  return m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
+};
 const s10 = m => m.p_hit != null ? `${Math.max(1, Math.min(10, Math.round(m.p_hit * 10)))}/10` : `${Math.min(10, Math.round(m.score * 10))}/10`;   // 예상 적중 확률 기준
 const ev10 = p => `${Math.max(1, Math.min(10, Math.round(10 / p.fair_odds)))}/10`;   // 피나클 공정 확률 기준 예상 적중 확률
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
@@ -490,7 +494,7 @@ async function liveUpdate() {
   const now = Date.now() / 1000, groups = {};
   els.forEach(e => {
     const ts = +e.dataset.ts;
-    if (now < ts - 900 || now > ts + 6 * 3600) return;   // 시작 15분 전 ~ 시작 6시간 후만 조회
+    if (now < ts - 900 || now > ts + 36 * 3600) return;   // 시작 15분 전 ~ 시작 36시간 후까지 조회
     const day = new Date(ts * 1000).toISOString().slice(0, 10).replace(/-/g, "");
     (groups[`${e.dataset.sp}/${e.dataset.lg}/${day}`] ||= []).push(e);
   });

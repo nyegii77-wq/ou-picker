@@ -572,6 +572,9 @@ def save_history(date_key, out):
         json.dump(rec, f, ensure_ascii=False, indent=1)
 
 
+FINAL_SCORE = {}
+
+
 def final_total(p):
     """ESPN 경기 결과 → (상태, 총점). 상태: done / void / wait"""
     k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
@@ -594,6 +597,9 @@ def final_total(p):
             comp = (ev.get("competitions") or [{}])[0]
             try:
                 total = sum(float(c.get("score") or 0) for c in comp.get("competitors") or [])
+                cs = {c.get("homeAway"): c for c in comp.get("competitors") or []}
+                if "home" in cs and "away" in cs:
+                    FINAL_SCORE[str(p.get("event_id"))] = f"{int(float(cs['home'].get('score') or 0))}-{int(float(cs['away'].get('score') or 0))}"
             except (TypeError, ValueError):
                 return "wait", None
             return "done", total
@@ -613,7 +619,15 @@ def settle_ou(side, line, total):
 
 def grade_pick(p, now):
     """오버/언더 픽 하나 채점. 바뀌었으면 True"""
-    if p.get("result") or not p.get("event_id"):
+    if not p.get("event_id"):
+        return False
+    if p.get("result"):
+        if p.get("final_score") or p["result"] == "취소":
+            return False
+        state, _ = final_total(p)          # 예전에 채점된 경기: 최종 스코어만 채움
+        if state == "done" and FINAL_SCORE.get(str(p["event_id"])):
+            p["final_score"] = FINAL_SCORE[str(p["event_id"])]
+            return True
         return False
     if now.timestamp() < p["kickoff_unix"] + 100 * 60:   # 시작 100분 후부터 확인 (끝났는지는 ESPN 상태로 판단)
         return False
@@ -623,6 +637,8 @@ def grade_pick(p, now):
         return True
     if state == "done":
         p["final_total"] = int(total) if total == int(total) else total
+        if FINAL_SCORE.get(str(p["event_id"])):
+            p["final_score"] = FINAL_SCORE[str(p["event_id"])]
         p["result"] = settle_ou(p["side"], p["line"], total)
         return True
     return False
