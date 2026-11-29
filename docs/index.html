@@ -7,43 +7,43 @@
 <link rel="manifest" href="app.webmanifest">
 <link rel="icon" href="gold-192.png">
 <link rel="apple-touch-icon" href="gold-180.png">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="오버언더픽">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
-  :root { --bg:#0f1115; --card:#171a21; --line:#262b35; --text:#e8eaed; --sub:#8b93a1;
-          --over:#ff6b4a; --under:#3fa7ff; --hit:#2ecc71; --miss:#e5484d; }
+  :root { --bg:#000000; --card:#111111; --line:#2a2a2a; --text:#ffffff; --sub:#9b9b9b;
+          --accent:#FFD400; --over:#FFD400; --under:#ffffff; --hit:#FFD400; --miss:#8a8a8a; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text);
          font:15px/1.5 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
   main { max-width:760px; margin:0 auto; padding:16px 14px 60px; }
-  h1 { font-size:21px; margin:0 0 12px; }
+  h1 { font-size:21px; margin:0 0 12px; color:var(--accent); letter-spacing:-0.3px; }
   .tabs { display:flex; gap:6px; margin-bottom:14px; position:sticky; top:0; background:var(--bg); padding:6px 0; z-index:2; }
   .tabs button { flex:1; padding:10px 4px; border-radius:10px; border:1px solid var(--line); background:var(--card);
                  color:var(--sub); font:600 14px inherit; font-family:inherit; }
-  .tabs button.on { color:var(--text); border-color:var(--text); }
+  .tabs button.on { color:#000; background:var(--accent); border-color:var(--accent); }
   .seg { display:flex; gap:6px; margin-bottom:12px; }
   .seg button { flex:1; padding:8px; border-radius:20px; border:1px solid var(--line); background:transparent;
                 color:var(--sub); font:600 13px inherit; font-family:inherit; }
   .seg button.on { background:var(--text); color:var(--bg); border-color:var(--text); }
   .meta { color:var(--sub); font-size:12px; margin-bottom:16px; }
   h2 { font-size:15px; margin:22px 0 10px; }
-  .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:6px; color:#fff; white-space:nowrap; }
+  .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:6px; color:#000; white-space:nowrap; }
   .tag.OVER { background:var(--over); } .tag.UNDER { background:var(--under); }
-  .tag.hit { background:var(--hit); } .tag.miss { background:var(--miss); }
-  .tag.push, .tag.wait { background:#4a5160; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:10px; }
+  .tag.hit { background:var(--hit); color:#000; } .tag.miss { background:#333; color:#fff; }
+  .tag.push, .tag.wait { background:transparent; color:var(--sub); border:1px solid #444; }
+  .card { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:12px; padding:14px; margin-bottom:10px; }
   .top { display:flex; justify-content:space-between; color:var(--sub); font-size:12px; }
   .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
   .pick { white-space:nowrap; font-size:15px; font-weight:800; }
   .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
-  .odds { color:var(--text); font-weight:700; font-size:.85em; background:#262b35; padding:1px 6px; border-radius:6px; margin-left:4px; }
+  .odds { color:#000; font-weight:700; font-size:.85em; background:var(--accent); padding:1px 6px; border-radius:6px; margin-left:4px; }
   .hint { color:var(--sub); font-weight:400; font-size:11px; margin-left:4px; }
-  .mintag { font-size:10px; font-weight:700; color:#ffd166; border:1px solid #ffd166; border-radius:5px; padding:0 4px; margin-left:4px; }
+  .mintag { font-size:10px; font-weight:700; color:var(--accent); border:1px solid var(--accent); border-radius:5px; padding:0 4px; margin-left:4px; }
   .live { font-weight:700; white-space:nowrap; }
-  .live.in { color:#ff4d4f; } .live.in::before { content:"●"; margin-right:3px; animation:blink 1.2s infinite; }
+  .live.in { color:var(--accent); } .live.in::before { content:"●"; margin-right:3px; animation:blink 1.2s infinite; }
   .live.post { color:var(--sub); }
   @keyframes blink { 50% { opacity:.2; } }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
@@ -116,10 +116,10 @@ const kr = s => s === "OVER" ? "오버" : "언더";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const od = (m, side) => { const v = side === "OVER" ? m.odds_over : side === "UNDER" ? m.odds_under : null;
   return v ? ` <span class="odds">@${v.toFixed(2)}</span>` : ""; };
-const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#8b93a1;border-color:#8b93a1">추정</span>` : "";
+const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">추정</span>` : "";
 const gc = m => (m.goal_diff != null)
   ? `득점합 ${m.goal_sum} <span class="${cls(m.goal_diff)}">${f(m.goal_diff)}</span> · 실점합 ${m.concede_sum} <span class="${cls(m.concede_diff)}">${f(m.concede_diff)}</span>` : "";
-const fillTag = m => m.fill ? `<span class="mintag" style="color:#8b93a1;border-color:#8b93a1">보충</span>` : "";
+const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : r === "적중" ? `<span class="tag hit">적중</span>`
@@ -180,7 +180,7 @@ function pnlChart(days) {
   const pts = days.map((d, i) => `${x(i).toFixed(1)},${y(d.cum).toFixed(1)}`).join(" ");
   const last = days[days.length - 1].cum, col = last >= 0 ? "var(--hit)" : "var(--miss)";
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px">
-    <line x1="${P}" x2="${W - P}" y1="${y(0)}" y2="${y(0)}" stroke="#4a5160" stroke-dasharray="3 3"/>
+    <line x1="${P}" x2="${W - P}" y1="${y(0)}" y2="${y(0)}" stroke="#333" stroke-dasharray="3 3"/>
     <polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
     ${days.map((d, i) => `<circle cx="${x(i)}" cy="${y(d.cum)}" r="3" fill="${col}"/>`).join("")}</svg>`;
 }
@@ -203,8 +203,8 @@ function vcard(p, i) {
   return `<div class="card">
     <div class="top"><span><b style="color:var(--text)">축구</b> · ${esc(p.league)}</span><span>${p.kickoff} KST${lv(p)}</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(p.home)} <span style="color:var(--sub)">vs</span> ${esc(p.away)}</span>
-      <span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
-    <div class="score"><span class="tag" style="background:#4a5160">${p.fold || "단폴더"}</span> <b style="color:#ffd166">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
+      <span class="pick" style="color:var(--accent)">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span></div>
+    <div class="score"><span class="tag" style="background:#333">${p.fold || "단폴더"}</span> <b style="color:var(--accent)">${won(p.stake || 100000)}</b> 베팅 → 적중 시 ${won(Math.round((p.stake || 100000) * p.best_odds))} 회수</div>
     <div class="score">최고 배당 <b>${p.best_odds}</b> · 평균 배당 <b>${p.avg_odds ?? "–"}</b> · 공정 배당 ${p.fair_odds} (피나클 ${p.pin_odds})</div>
     <div class="score">기대값 최고 배당 기준 <b>+${p.ev}%</b>${p.avg_odds ? ` · 평균 배당 기준 ${((p.avg_odds / p.fair_odds - 1) * 100 >= 0 ? "+" : "")}${((p.avg_odds / p.fair_odds - 1) * 100).toFixed(1)}%` : ""}</div>
   </div>`;
@@ -224,7 +224,7 @@ function loadVal() {
       <div class="stat"><b>${n}</b><span>결과 나온 픽</span></div></div>`;
     document.getElementById("vhist").innerHTML = list.length ? list.map(d => `<div class="day"><h3>${esc(d.date)}</h3>
       ${d.picks.length ? d.picks.map((p, i) => `<div class="hp"><span>${i + 1}. ${esc(p.home)} vs ${esc(p.away)}<small>${p.fold || "단폴더"} · ${esc(p.league)} · ${p.kickoff}${lv(p)} · 최고 ${p.best_odds}${p.avg_odds ? ` / 평균 ${p.avg_odds}` : ""} · 기대값 +${p.ev}%</small></span>
-        <span class="rt"><span class="pick" style="color:#ffd166">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
+        <span class="rt"><span class="pick" style="color:var(--accent)">${esc(p.pick)} <span class="odds">@${p.best_odds.toFixed(2)}</span></span> ${resTag(p.result)}
         <small>${p.score ? `결과 ${p.score} · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : `${won(p.stake || 100000)} · 경기 전/진행 중`}</small></span></div>`).join("") : `<div class="empty">픽 없음</div>`}</div>`).join("")
       : `<div class="empty">아직 기록이 없어요.</div>`;
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
