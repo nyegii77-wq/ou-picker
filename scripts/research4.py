@@ -32,7 +32,7 @@ def day_plan(cands, mode):
     """cands: 기대값 내림차순. 반환: [(배당 비율 가중치, [다리...]), ...]"""
     if not cands:
         return []
-    if mode.startswith("단폴"):
+    if mode in ("단폴1", "단폴2", "단폴3", "단폴5", "단폴전부"):
         n = {"단폴1": 1, "단폴2": 2, "단폴3": 3, "단폴5": 5, "단폴전부": 99}[mode]
         top = cands[:n]
         return [(1, [c]) for c in top]
