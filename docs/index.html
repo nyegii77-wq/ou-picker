@@ -59,8 +59,22 @@
   .foot { margin-top:10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.6; }
   .s10 { display:inline-block; min-width:46px; text-align:center; }
   .days { display:flex; gap:6px; margin:4px 0 12px; overflow-x:auto; }
-  .days button { flex:1; min-width:58px; padding:8px 4px; border-radius:20px; border:1px solid var(--line); background:var(--card);
-                 color:var(--sub); font:600 13px inherit; font-family:inherit; }
+  .days button { flex:1; min-width:46px; padding:10px 2px 8px; border-radius:10px; border:1px solid var(--line); background:var(--card);
+                 color:var(--sub); font:700 14px inherit; font-family:inherit; line-height:1.25; }
+  .days button small { display:block; font-size:11px; font-weight:500; opacity:.8; }
+  .days button.empty { opacity:.55; }
+  .calbtn { width:100%; padding:12px; border-radius:10px; border:1px solid var(--accent); background:var(--card); color:var(--accent);
+            font:700 15px inherit; font-family:inherit; margin:4px 0 12px; }
+  .cal { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:12px; }
+  .cal .hd { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; font-weight:700; }
+  .cal .hd button { background:none; border:1px solid var(--line); color:var(--text); border-radius:8px; padding:4px 12px; font-size:16px; }
+  .cal .grid7 { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; }
+  .cal .wd { font-size:11px; color:var(--sub); padding:2px 0; }
+  .cal .d { padding:8px 0 6px; border-radius:8px; font-size:14px; color:#555; line-height:1.1; }
+  .cal .d.has { color:var(--text); background:#1d1d1d; cursor:pointer; }
+  .cal .d.has i { display:block; width:6px; height:6px; border-radius:3px; margin:3px auto 0; background:var(--accent); }
+  .cal .d.has.up i { background:#22c55e; } .cal .d.has.dn i { background:#ef4444; }
+  .cal .d.sel { outline:2px solid var(--accent); }
   .days button.on { background:var(--accent); color:#000; border-color:var(--accent); }
   .toptag { font-size:10px; font-weight:800; color:#000; background:#fff; border-radius:4px; padding:0 4px; margin-left:6px; vertical-align:2px; }
   .card.hitc { border-left-color:#22c55e; } .card.missc { border-left-color:#ef4444; }
@@ -111,7 +125,8 @@
     <h2>오늘의 가치 픽</h2>
     <div id="vpicks"></div>
     <h2>지난기록</h2>
-    <div class="days" id="vdays"></div>
+    <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
+    <div id="vcal"></div>
     <div id="vstats"></div>
     <div id="vhist"></div>
   </section>
@@ -182,9 +197,33 @@ fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   renderAll();
 }).catch(() => document.getElementById("all").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
 
-let valLoaded = false, VH = [];
+let valLoaded = false, VH = [], VSEL = null, CALM = null;
+function dayProfit(d) { return (d.picks || []).reduce((a, p) => a + (p.result ? (p.profit ?? 0) : 0), 0); }
+function toggleCal() {
+  const el = document.getElementById("vcal");
+  if (el.innerHTML) { el.innerHTML = ""; return; }
+  CALM = (VSEL || todayKST()).slice(0, 7); drawCal();
+}
+function drawCal() {
+  const [y, m] = CALM.split("-").map(Number);
+  const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), nd = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const map = {}; VH.forEach(d => map[d.date_key] = d);
+  let cells = "";
+  for (let i = 0; i < first; i++) cells += `<div></div>`;
+  for (let d = 1; d <= nd; d++) {
+    const k = `${CALM}-${String(d).padStart(2, "0")}`, r = map[k];
+    const cls = r ? ` has${dayProfit(r) > 0 ? " up" : dayProfit(r) < 0 ? " dn" : ""}` : "";
+    cells += `<div class="d${cls}${k === VSEL ? " sel" : ""}" ${r ? `onclick="showVDay('${k}');document.getElementById('vcal').innerHTML=''"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
+  }
+  document.getElementById("vcal").innerHTML = `<div class="cal"><div class="hd"><button onclick="CALM=shiftM(CALM,-1);drawCal()">‹</button>
+    <span>${y}년 ${m}월</span><button onclick="CALM=shiftM(CALM,1);drawCal()">›</button></div>
+    <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
+    <div class="meta" style="margin:8px 0 0">● 초록: 수익 · 빨강: 손실 · 노랑: 대기/본전</div></div>`;
+}
+function shiftM(ym, n) { let [y, m] = ym.split("-").map(Number); m += n; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } return `${y}-${String(m).padStart(2, "0")}`; }
 function showVDay(key) {
-  document.querySelectorAll("#vdays button").forEach(b => b.classList.toggle("on", b.dataset.d === key));
+  VSEL = key;
+  document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = VH.find(x => x.date_key === key); if (!d) return;
   const ps = d.picks || [];
   const h = ps.filter(p => (p.result || "").startsWith("적중")).length, m = ps.filter(p => (p.result || "").startsWith("미적중")).length,
@@ -246,31 +285,37 @@ function loadVal() {
     document.getElementById("vpicks").innerHTML = d.picks.length ? d.picks.map(vcard).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   }).catch(() => document.getElementById("vpicks").innerHTML = `<div class="empty">아직 데이터가 없어요.</div>`);
   fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).then(list => {
-    VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1).slice(-5);
+    VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
     if (!VH.length) { document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`; return; }
-    const md = k => `${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
-    document.getElementById("vdays").innerHTML = VH.map(d => `<button data-d="${d.date_key}" onclick="showVDay('${d.date_key}')">${md(d.date_key)}</button>`).join("");
     const t = VH.find(d => d.date_key === todayKST());
     showVDay((t || VH[VH.length - 1]).date_key);
   }).catch(() => document.getElementById("vhist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 
 let histLoaded = false;
+const WD = "일월화수목금토";
+const dayBtn = (k, has, fn) => `<button data-d="${k}" class="${has ? "" : "empty"}" onclick="${fn}('${k}')">${+k.slice(5, 7)}/${+k.slice(8, 10)}<small>${WD[new Date(Date.parse(k + "T12:00:00Z")).getUTCDay()]}</small></button>`;
+const addDays = (k, n) => new Date(Date.parse(k + "T12:00:00Z") + n * 86400000).toISOString().slice(0, 10);
 function loadHist() {
   if (histLoaded) return;
   histLoaded = true;
   fetch("daily/index.json?t=" + Date.now()).then(r => r.json()).then(days => {
-    DAYS = days.slice(-5);
-    if (!DAYS.length) { document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`; return; }
-    const md = k => `${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
-    document.getElementById("days").innerHTML = DAYS.map(d => `<button data-d="${d.date_key}" onclick="showDay('${d.date_key}')">${md(d.date_key)}</button>`).join("");
-    const t = DAYS.find(d => d.date_key === todayKST());   // 오늘 날짜를 먼저, 없으면 가장 최근 날짜
-    showDay((t || DAYS[DAYS.length - 1]).date_key);
+    DAYS = days;
+    const t = todayKST(), keys = [];
+    for (let n = -5; n <= 0; n++) keys.push(addDays(t, n));          // 앞 5일 + 오늘 (경기 없어도 버튼)
+    const tm = addDays(t, 1); if (days.some(d => d.date_key === tm)) keys.push(tm);   // 밤에 만든 내일 픽
+    document.getElementById("days").innerHTML = keys.map(k => dayBtn(k, days.some(d => d.date_key === k), "showDay")).join("");
+    showDay(t);
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 let DAYS = [];
 function showDay(key) {
   document.querySelectorAll("#days button").forEach(b => b.classList.toggle("on", b.dataset.d === key));
+  if (!DAYS.some(d => d.date_key === key)) {
+    document.getElementById("dstats").innerHTML = "";
+    document.getElementById("hist").innerHTML = `<div class="empty">${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일은 기록이 없어요.</div>`;
+    return;
+  }
   document.getElementById("hist").innerHTML = `<div class="empty">불러오는 중…</div>`;
   fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(d => {
     const ps = d.picks || [];

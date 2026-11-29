@@ -629,7 +629,7 @@ def grade_pick(p, now):
 
 
 DAILY = os.path.join(os.path.dirname(__file__), "..", "docs", "daily")
-KEEP_DAYS = 5
+KEEP_DAYS = 7   # 오늘 + 앞 5일 (+ 밤에 만든 내일)
 
 
 def save_daily(date_key, out):
