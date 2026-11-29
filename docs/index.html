@@ -62,7 +62,8 @@
   .sec { color:var(--sub); font-size:12px; margin:18px 0 4px; }
   .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:16px; }
   .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; text-align:center; }
-  .stat b { display:block; font-size:22px; } .stat span { color:var(--sub); font-size:12px; }
+  .stat b { display:block; font-size:22px; } .stat span { color:var(--sub); font-size:12px; white-space:nowrap; letter-spacing:-0.4px; }
+  .stat { padding:12px 6px; min-width:0; }
   .day { margin-bottom:14px; }
   .day h3 { font-size:14px; margin:0 0 6px; display:flex; justify-content:space-between; }
   .day h3 span { color:var(--sub); font-weight:500; font-size:12px; }
@@ -194,7 +195,7 @@ function loadPnl() {
     document.getElementById("pnl").innerHTML = `<div class="stats">
       <div class="stat"><b style="color:${col}">${s.profit >= 0 ? "+" : ""}${won(s.profit)}</b><span>순수익</span></div>
       <div class="stat"><b style="color:${col}">${s.roi == null ? "–" : (s.roi >= 0 ? "+" : "") + s.roi + "%"}</b><span>수익률</span></div>
-      <div class="stat"><b>${s.hit}/${s.miss}/${s.push}</b><span>적중/미적중/적특</span></div></div>
+      <div class="stat"><b>${s.hit}/${s.miss}/${s.push}</b><span style="font-size:11px">적중/미적중/적특</span></div></div>
       <div class="stats">
       <div class="stat"><b style="font-size:16px">${won(s.staked)}</b><span>총 베팅</span></div>
       <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
