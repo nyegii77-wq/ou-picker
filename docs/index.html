@@ -154,7 +154,7 @@ function row(m) {
 }
 
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  const meta = `${d.date} · ${(d.sports || []).join("·")} 득점·실점 방향 일치 ${d.all.filter(m => m.side).length}경기 · 갱신 ${d.generated_at}`;
+  const meta = (d.date || "").replace(/ 경기$/, "");
   document.getElementById("meta").textContent = meta;
   document.getElementById("meta2").textContent = meta;
   const put = (id, list) => document.getElementById(id).innerHTML = (list && list.length)
@@ -242,8 +242,7 @@ function renderAll() {
   const thr = DATA.min_progress ?? 50;
   const main = list.filter(m => !m.fill), fill = list.filter(m => m.fill);
   const title = "득점·실점 차이 합 순위";
-  const html = `<div class="sec">시즌 ${thr}% 이상 리그 · ${title} (${main.length})</div>` +
-    (main.length ? main.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
+  const html = (main.length ? main.map((m, i) => row({...m, rank: i + 1})).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`);
   document.getElementById("all").innerHTML = html;
 }
 
