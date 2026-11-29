@@ -1,6 +1,6 @@
 {
  "date": "11월 30일 (월) 경기",
- "generated_at": "2026-11-29 23:25 KST",
+ "generated_at": "2026-11-29 23:48 KST",
  "total_matches": 148,
  "analysed": 111,
  "sports": [
@@ -274,7 +274,7 @@
    "odds_over": 1.89,
    "odds_under": 1.93,
    "pick_odds": 1.89,
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "event_id": "401873088",
    "sport_code": "football",
    "league_code": "nfl",
