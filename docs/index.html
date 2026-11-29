@@ -128,8 +128,6 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const od = (m, side) => { const v = side === "OVER" ? m.odds_over : side === "UNDER" ? m.odds_under : null;
   return v ? ` <span class="odds">@${v.toFixed(2)}</span>` : ""; };
 const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">추정</span>` : "";
-const gc = m => (m.goal_diff != null)
-  ? `득점합 ${m.goal_sum} <span class="${cls(m.goal_diff)}">${f(m.goal_diff)}</span> · 실점합 ${m.concede_sum} <span class="${cls(m.concede_diff)}">${f(m.concede_diff)}</span>` : "";
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
 const s10 = m => `${Math.min(10, Math.round(m.score * 10))}/10`;
