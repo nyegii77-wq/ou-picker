@@ -127,11 +127,11 @@
   <section id="v-val" hidden>
     <h2>💰 수익 현황</h2>
     <div id="pnl"></div>
-    <h2>오늘의 가치 픽</h2>
-    <div id="vpicks"></div>
-    <h2>지난기록</h2>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
+    <h2>오늘의 가치 픽</h2>
+    <div id="vpicks"></div>
+    <h2 id="vhh">지난기록</h2>
     <div id="vstats"></div>
     <div id="vhist"></div>
   </section>
@@ -256,7 +256,7 @@ function drawCal() {
   for (let d = 1; d <= nd; d++) {
     const k = `${CALM}-${String(d).padStart(2, "0")}`, r = map[k];
     const cls = r ? ` has${dayProfit(r) > 0 ? " up" : dayProfit(r) < 0 ? " dn" : ""}` : "";
-    cells += `<div class="d${cls}${k === VSEL ? " sel" : ""}" ${r ? `onclick="showVDay('${k}');document.getElementById('vcal').innerHTML=''"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
+    cells += `<div class="d${cls}${k === VSEL ? " sel" : ""}" ${r ? `onclick="showVDay('${k}');document.getElementById('vcal').innerHTML='';document.getElementById('vhh').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
   document.getElementById("vcal").innerHTML = `<div class="cal"><div class="hd"><button onclick="CALM=shiftM(CALM,-1);drawCal()">‹</button>
     <span>${y}년 ${m}월</span><button onclick="CALM=shiftM(CALM,1);drawCal()">›</button></div>
@@ -305,8 +305,7 @@ function loadPnl() {
       <div class="stat"><b style="font-size:16px">${won(s.staked)}</b><span>총 베팅</span></div>
       <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
-      ${pnlChart(d.days)}
-      <div class="meta">누적 수익 그래프 · 5분마다 자동 채점 · 갱신 ${d.updated_at}</div>`;
+`;
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
