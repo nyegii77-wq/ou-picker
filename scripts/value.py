@@ -194,6 +194,33 @@ from update import FD_DIV, SITE, get_json  # noqa: E402
 ESPN_OF = {v: k for k, v in FD_DIV.items()}
 
 
+def espn_event(p):
+    """ESPN 경기 찾기 → (event, code) 또는 (None, code)"""
+    code = ESPN_OF.get(p["div"])
+    if not code:
+        return None, None
+    k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
+    for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
+        d = get_json(f"{SITE}/soccer/{code}/scoreboard?dates={day}", f"score_{code}_{day}")
+        for ev in (d or {}).get("events") or []:
+            comp = (ev.get("competitions") or [{}])[0] or {}
+            cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+            if "home" not in cs or "away" not in cs:
+                continue
+            nm = lambda c: [c.get("team", {}).get(x) or "" for x in ("displayName", "shortDisplayName", "name")]  # noqa: E731
+            if max(_sim(p["home"], n) for n in nm(cs["home"])) >= 0.7 and max(_sim(p["away"], n) for n in nm(cs["away"])) >= 0.7:
+                return ev, code
+    return None, code
+
+
+def attach_espn(p):
+    if p.get("event_id"):
+        return
+    ev, code = espn_event(p)
+    if ev:
+        p["event_id"], p["sport_code"], p["league_code"] = str(ev.get("id")), "soccer", code
+
+
 def espn_score(p):
     """ESPN 경기 결과 (빠름). 없으면 None"""
     code = ESPN_OF.get(p["div"])
@@ -233,6 +260,12 @@ def grade(now):
         rec = json.load(open(path, encoding="utf-8"))
         changed = False
         for p in rec["picks"]:
+            if not p.get("event_id"):
+                try:
+                    attach_espn(p)
+                    changed = changed or bool(p.get("event_id"))
+                except Exception:  # noqa: BLE001
+                    pass
             if p.get("result") or now.timestamp() < p["kickoff_unix"] + 3 * 3600:
                 continue
             es = espn_score(p)
@@ -263,6 +296,19 @@ def grade(now):
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
     json.dump(index, open(os.path.join(HIST, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 오늘 가치 픽(value.json)에도 ESPN 경기 ID 반영 (실시간 스코어용)
+    vp = os.path.join(DOCS, "value.json")
+    if os.path.exists(vp):
+        v = json.load(open(vp, encoding="utf-8"))
+        ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in index for p in rec["picks"] if p.get("event_id")}
+        hit = False
+        for p in v.get("picks", []):
+            src = ids.get((p["home"], p["away"], p["kickoff_unix"]))
+            if src and not p.get("event_id"):
+                p.update({k: src[k] for k in ("event_id", "sport_code", "league_code")})
+                hit = True
+        if hit:
+            json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # 수익 현황 (모의 운용)
     days, cum, rows = [], 0, {"staked": 0, "returned": 0, "hit": 0, "miss": 0, "push": 0, "wait": 0, "bets": 0}
     for rec in sorted(index, key=lambda r: r["date_key"]):
@@ -303,6 +349,10 @@ def main():
     for p in picks:
         p["stake"] = STAKE
         p["fold"] = "단폴더"
+        try:
+            attach_espn(p)
+        except Exception:  # noqa: BLE001
+            pass
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
