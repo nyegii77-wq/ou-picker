@@ -24,13 +24,13 @@
    "concede_sum": "2.14",
    "goal_diff": -0.64,
    "concede_diff": -1.36,
-   "line": 3.5,
+   "line": 4.5,
    "line_src": "book",
    "side": "UNDER",
    "score": 1.25,
-   "odds_over": 2.15,
-   "odds_under": 1.65,
-   "pick_odds": 1.65,
+   "odds_over": null,
+   "odds_under": 1.29,
+   "pick_odds": 1.29,
    "provider": "DraftKings",
    "event_id": "401842897",
    "sport_code": "soccer",
@@ -39,7 +39,11 @@
    "rank": 1,
    "final_total": 1,
    "result": "적중",
-   "top": true
+   "top": true,
+   "orig_line": 3.5,
+   "orig_odds": 1.65,
+   "p_hit": 0.75,
+   "alt": true
   },
   {
    "sport": "축구",
@@ -63,13 +67,13 @@
    "concede_sum": "2.21",
    "goal_diff": -0.64,
    "concede_diff": -1.29,
-   "line": 3.5,
+   "line": 4.5,
    "line_src": "book",
    "side": "UNDER",
    "score": 1.21,
-   "odds_over": 2.3,
-   "odds_under": 1.57,
-   "pick_odds": 1.57,
+   "odds_over": null,
+   "odds_under": 1.25,
+   "pick_odds": 1.25,
    "provider": "DraftKings",
    "event_id": "401842895",
    "sport_code": "soccer",
@@ -78,7 +82,11 @@
    "rank": 2,
    "final_total": 2,
    "result": "적중",
-   "top": true
+   "top": true,
+   "orig_line": 3.5,
+   "orig_odds": 1.57,
+   "p_hit": 0.774,
+   "alt": true
   }
  ]
 }

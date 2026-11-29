@@ -137,10 +137,10 @@ const od = (m, side) => { const v = side === "OVER" ? m.odds_over : side === "UN
 const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">추정</span>` : "";
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
-const s10 = m => `${Math.min(10, Math.round(m.score * 10))}/10`;
+const s10 = m => m.p_hit != null ? `${Math.max(1, Math.min(10, Math.round(m.p_hit * 10)))}/10` : `${Math.min(10, Math.round(m.score * 10))}/10`;   // 예상 적중 확률 기준
 const ev10 = p => `${Math.max(1, Math.min(10, Math.round(p.ev / 2)))}/10`;   // 기대값 2%당 1점, 20% 이상이면 10/10
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
-  : r === "적중" ? `<span class="tag hit">적중</span>`
+  : r === "적중" || r === "반적중" ? `<span class="tag hit">${r}</span>`
   : r === "미적중" ? `<span class="tag miss">미적중</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
@@ -269,7 +269,7 @@ function showDay(key) {
   document.getElementById("hist").innerHTML = `<div class="empty">불러오는 중…</div>`;
   fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(d => {
     const ps = d.picks || [];
-    const h = ps.filter(p => p.result === "적중").length, m = ps.filter(p => p.result === "미적중").length,
+    const h = ps.filter(p => p.result === "적중" || p.result === "반적중").length, m = ps.filter(p => p.result === "미적중" || p.result === "반미적중").length,
           pu = ps.filter(p => p.result === "적특" || p.result === "취소").length, w = ps.filter(p => !p.result).length;
     document.getElementById("dstats").innerHTML = `<div class="stats">
       <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>적중률</span></div>

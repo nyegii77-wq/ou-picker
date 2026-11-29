@@ -19,6 +19,7 @@
      (홈 + 원정) 강도가 가장 큰 경기 TOP N 을 고른다.
 """
 import json
+import math
 import os
 import sys
 import time
@@ -444,6 +445,85 @@ def ou_odds(o):
     return res
 
 
+# ---------- 한 단계 유리한 라인 ----------
+ALT_STEP = {"soccer": 1.0, "hockey": 1.0, "baseball": 1.0, "basketball": 5.0, "football": 3.0}
+
+
+def _pois_over(lam, line):
+    k = int(math.floor(line))
+    term, cdf = math.exp(-lam), 0.0
+    for i in range(k + 1):
+        if i:
+            term *= lam / i
+        cdf += term
+    return 1 - cdf
+
+
+def _ncdf(z):
+    return 0.5 * (1 + math.erf(z / math.sqrt(2)))
+
+
+def _nppf(p):
+    lo, hi = -8.0, 8.0
+    for _ in range(80):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if _ncdf(mid) < p else (lo, mid)
+    return (lo + hi) / 2
+
+
+def _pmf(lam, k):
+    return math.exp(-lam) * lam ** k / math.factorial(k) if k >= 0 else 0.0
+
+
+def _ou_eff(lam, line, side):
+    """포아송 총점에서 라인별 '환불 제외' 적중 확률 (쿼터 라인은 반반 평균)"""
+    parts = [line] if abs(line * 4) % 2 == 0 else [line - 0.25, line + 0.25]
+    res = []
+    for L in parts:
+        over = _pois_over(lam, L)                       # P(X > L)
+        push = _pmf(lam, int(L)) if L == int(L) else 0.0
+        under = 1 - over - push
+        win, lose = (over, under) if side == "OVER" else (under, over)
+        res.append(win / (win + lose) if win + lose > 0 else 0.5)
+    return sum(res) / len(res)
+
+
+def apply_alt(r):
+    """분석 결과 라인을 한 단계 유리하게 바꾸고, 바뀐 라인의 배당·예상 적중 확률을 추정"""
+    if r.get("alt") or not r.get("side"):
+        return r
+    sp = r.get("sport_code", "soccer")
+    step = ALT_STEP.get(sp, 1.0)
+    line, o, u = float(r["line"]), r.get("odds_over"), r.get("odds_under")
+    if o and u:
+        po = (1 / o) / (1 / o + 1 / u)
+        margin = 1 / o + 1 / u - 1
+    else:
+        po, margin = 0.5, 0.05
+    new = line - step if r["side"] == "OVER" else line + step
+    if sp in ("soccer", "hockey", "baseball"):
+        lo, hi = 0.01, 30.0
+        for _ in range(80):
+            mid = (lo + hi) / 2
+            lo, hi = (mid, hi) if _ou_eff(mid, line, "OVER") < po else (lo, mid)
+        lam = (lo + hi) / 2
+        p_hit = 1.0 if (r["side"] == "OVER" and new < 0) else _ou_eff(lam, new, r["side"])
+    else:
+        sd = SPREAD.get(r.get("league_code")) or SPREAD.get(sp) or 13.5
+        mean = line + sd * _nppf(min(max(po, 1e-4), 1 - 1e-4))
+        p_over_new = 1 - _ncdf((new - mean) / sd)
+        p_hit = p_over_new if r["side"] == "OVER" else 1 - p_over_new
+    p_hit = min(max(p_hit, 0.01), 0.995)
+    odds_new = max(1.01, round(1 / (p_hit * (1 + margin / 2)), 2))
+    r.update({"orig_line": line, "orig_odds": (o if r["side"] == "OVER" else u),
+              "line": new, "p_hit": round(p_hit, 3), "alt": True, "pick_odds": odds_new})
+    if r["side"] == "OVER":
+        r["odds_over"], r["odds_under"] = odds_new, None
+    else:
+        r["odds_under"], r["odds_over"] = odds_new, None
+    return r
+
+
 def fmt(x):
     return f"{x:.2f}" if abs(x) < 20 else f"{x:.1f}"
 
@@ -494,6 +574,16 @@ def final_total(p):
     return "wait", None
 
 
+def settle_ou(side, line, total):
+    """오버/언더 정산 (정수 라인 적특, 쿼터 라인 반적중/반미적중)"""
+    parts = [line] if abs(line * 4) % 2 == 0 else [line - 0.25, line + 0.25]
+    sc = []
+    for L in parts:
+        sc.append(0 if total == L else 1 if (side == "OVER") == (total > L) else -1)
+    v = sum(sc) / len(sc)
+    return "적중" if v == 1 else "미적중" if v == -1 else "적특" if v == 0 else "반적중" if v > 0 else "반미적중"
+
+
 def grade_pick(p, now):
     """오버/언더 픽 하나 채점. 바뀌었으면 True"""
     if p.get("result") or not p.get("event_id"):
@@ -506,12 +596,7 @@ def grade_pick(p, now):
         return True
     if state == "done":
         p["final_total"] = int(total) if total == int(total) else total
-        if total == p["line"]:
-            p["result"] = "적특"
-        elif (p["side"] == "OVER") == (total > p["line"]):
-            p["result"] = "적중"
-        else:
-            p["result"] = "미적중"
+        p["result"] = settle_ou(p["side"], p["line"], total)
         return True
     return False
 
@@ -554,7 +639,7 @@ def prune_daily():
             d = json.load(f)
         res = [p.get("result") for p in d["picks"]]
         days.append({"date_key": d["date_key"], "date": d["date"], "n": len(res),
-                     "hit": res.count("적중"), "miss": res.count("미적중"),
+                     "hit": res.count("적중") + res.count("반적중"), "miss": res.count("미적중") + res.count("반미적중"),
                      "push": res.count("적특") + res.count("취소"), "wait": sum(1 for r in res if not r)})
     with open(os.path.join(DAILY, "index.json"), "w", encoding="utf-8") as f:
         json.dump(days, f, ensure_ascii=False, indent=1)
@@ -599,7 +684,7 @@ def grade_history(now):
         for key in ("picks",):
             lst = rec.get(key, [])
             res = [p.get("result") for p in lst]
-            entry[key] = {"hit": res.count("적중"), "miss": res.count("미적중"),
+            entry[key] = {"hit": res.count("적중") + res.count("반적중"), "miss": res.count("미적중") + res.count("반미적중"),
                           "push": res.count("적특") + res.count("취소"),
                           "wait": sum(1 for r in res if not r), "list": lst}
         index.append(entry)
@@ -723,6 +808,8 @@ def main():
     for i, r in enumerate(ranked, 1):
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
+    for r in ranked:
+        apply_alt(r)
     picks = ranked[:TOP_N]
     date_key = start.strftime("%Y-%m-%d")
     out = {
