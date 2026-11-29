@@ -23,7 +23,7 @@ from datetime import datetime
 
 DIVS = ["E0", "E1", "E2", "E3", "EC", "SC0", "SC1", "SC2", "SC3", "D1", "D2", "I1", "I2",
         "SP1", "SP2", "F1", "F2", "N1", "B1", "P1", "T1", "G1"]
-TRAIN = ["2122", "2223", "2324"]
+TRAIN = ["2122", "2223", "2324"]  # pin: 피나클(없으면 Betfair 거래소로 대체), bfe: Betfair 거래소만
 TEST = ["2425", "2526"]
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "research2.json")
 K = 3
@@ -156,37 +156,49 @@ def collect():
                     P = [f(r, "PSH", "PH"), f(r, "PSD", "PD"), f(r, "PSA", "PA")]
                     M = [f(r, "MaxH", "BbMxH"), f(r, "MaxD", "BbMxD"), f(r, "MaxA", "BbMxA")]
                     A = [f(r, "AvgH", "BbAvH"), f(r, "AvgD", "BbAvD"), f(r, "AvgA", "BbAvA")]
+                    Bx = [f(r, "BFEH"), f(r, "BFED"), f(r, "BFEA")]
+                    if not all(P) and all(Bx):
+                        P = Bx
                     if all(P) and all(M) and all(A):
                         pin = novig(*P)
+                        bfe = novig(*Bx) if all(Bx) else None
                         res = 0 if hg > ag else 1 if hg == ag else 2
                         for k, (lab, pm) in enumerate((("홈승", pH), ("무", pD), ("원정승", pA))):
-                            rec["bets"].append({"mkt": "1X2", "lab": lab, "pin": pin[k], "mod": pm,
+                            rec["bets"].append({"mkt": "1X2", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None,
                                                 "max": M[k], "avg": A[k], "pnl_max": (M[k] - 1) if res == k else -1,
                                                 "pnl_avg": (A[k] - 1) if res == k else -1})
                     # --- O/U 2.5
                     Po, Pu = f(r, "P>2.5"), f(r, "P<2.5")
                     Mo, Mu = f(r, "Max>2.5", "BbMx>2.5"), f(r, "Max<2.5", "BbMx<2.5")
                     Ao, Au = f(r, "Avg>2.5", "BbAv>2.5"), f(r, "Avg<2.5", "BbAv<2.5")
+                    Bo, Bu = f(r, "BFE>2.5"), f(r, "BFE<2.5")
+                    if not (Po and Pu) and Bo and Bu:
+                        Po, Pu = Bo, Bu
                     if Po and Pu and Mo and Mu and Ao and Au:
                         pin = novig(Po, Pu)
+                        bfe = novig(Bo, Bu) if Bo and Bu else None
                         over = hg + ag > 2.5
                         for k, (lab, pm, mo, ao, win) in enumerate((("오버2.5", pO, Mo, Ao, over), ("언더2.5", 1 - pO, Mu, Au, not over))):
-                            rec["bets"].append({"mkt": "OU", "lab": lab, "pin": pin[k], "mod": pm, "max": mo, "avg": ao,
+                            rec["bets"].append({"mkt": "OU", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
                                                 "pnl_max": (mo - 1) if win else -1, "pnl_avg": (ao - 1) if win else -1})
                     # --- 아시안 핸디캡
                     line = fl(r, "AHh") if r.get("AHh") not in (None, "") else fl(r, "BbAHh")
                     Ph, Pa_ = f(r, "PAHH"), f(r, "PAHA")
                     Mh, Ma = f(r, "MaxAHH", "BbMxAHH"), f(r, "MaxAHA", "BbMxAHA")
                     Ah, Aa = f(r, "AvgAHH", "BbAvAHH"), f(r, "AvgAHA", "BbAvAHA")
+                    Bh, Ba = f(r, "BFEAHH"), f(r, "BFEAHA")
+                    if not (Ph and Pa_) and Bh and Ba:
+                        Ph, Pa_ = Bh, Ba
                     if line is not None and Ph and Pa_ and Mh and Ma and Ah and Aa:
                         pin = novig(Ph, Pa_)
+                        bfe = novig(Bh, Ba) if Bh and Ba else None
                         for k, (lab, mo, ao, sign) in enumerate((("홈핸디", Mh, Ah, 1), ("원정핸디", Ma, Aa, -1))):
                             L = line if sign == 1 else -line
                             # 모델 기대값을 '실질 확률'로 환산: EV(배당 2.0 기준)
                             ev2 = sum(p * ah_pnl(sign * m, L, 2.0) for m, p in margins.items())
                             pm = (ev2 + 1) / 2
                             mg = sign * (hg - ag)
-                            rec["bets"].append({"mkt": "AH", "lab": lab, "pin": pin[k], "mod": pm, "max": mo, "avg": ao,
+                            rec["bets"].append({"mkt": "AH", "lab": lab, "pin": pin[k], "mod": pm, "bfe": bfe[k] if bfe else None, "max": mo, "avg": ao,
                                                 "pnl_max": ah_pnl(mg, L, mo), "pnl_avg": ah_pnl(mg, L, ao)})
                     if rec["bets"]:
                         recs.append(rec)
@@ -215,7 +227,7 @@ def main():
     recs = collect()
     out = []
     for mkts in (("1X2",), ("OU",), ("AH",), ("1X2", "OU", "AH")):
-        for src in ("pin", "mod", "mix"):
+        for src in ("pin", "bfe", "mod", "mix"):
             for book in ("max", "avg"):
                 for cap in (2.5, 4.0, 99):
                     # 경기마다 기대값 최고 1개 미리 계산
@@ -225,7 +237,9 @@ def main():
                         for b in rec["bets"]:
                             if b["mkt"] not in mkts or b[book] > cap:
                                 continue
-                            p = b["pin"] if src == "pin" else b["mod"] if src == "mod" else 0.8 * b["pin"] + 0.2 * b["mod"]
+                            if src == "bfe" and b.get("bfe") is None:
+                                continue
+                            p = b["pin"] if src == "pin" else b["bfe"] if src == "bfe" else b["mod"] if src == "mod" else 0.8 * b["pin"] + 0.2 * b["mod"]
                             ev = p * b[book] - 1
                             if best is None or ev > best[0]:
                                 best = (ev, b["pnl_" + book])
