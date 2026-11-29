@@ -42,7 +42,8 @@
    "top": true,
    "final_total": 1,
    "result": "적중",
-   "p_hit": 0.662
+   "p_hit": 0.662,
+   "final_score": "1-0"
   },
   {
    "sport": "축구",
@@ -84,7 +85,8 @@
    "top": true,
    "final_total": 2,
    "result": "적중",
-   "p_hit": 0.672
+   "p_hit": 0.672,
+   "final_score": "1-1"
   },
   {
    "sport": "축구",
@@ -126,7 +128,8 @@
    "top": false,
    "final_total": 3,
    "result": "적중",
-   "p_hit": 0.632
+   "p_hit": 0.632,
+   "final_score": "1-2"
   },
   {
    "sport": "축구",
@@ -168,7 +171,8 @@
    "top": false,
    "final_total": 0,
    "result": "미적중",
-   "p_hit": 0.628
+   "p_hit": 0.628,
+   "final_score": "0-0"
   },
   {
    "sport": "축구",
@@ -210,7 +214,8 @@
    "top": false,
    "final_total": 1,
    "result": "미적중",
-   "p_hit": 0.603
+   "p_hit": 0.603,
+   "final_score": "1-0"
   },
   {
    "sport": "축구",
@@ -252,7 +257,8 @@
    "top": false,
    "final_total": 7,
    "result": "미적중",
-   "p_hit": 0.6
+   "p_hit": 0.6,
+   "final_score": "4-3"
   },
   {
    "sport": "축구",
@@ -294,7 +300,8 @@
    "top": false,
    "final_total": 6,
    "result": "적중",
-   "p_hit": 0.564
+   "p_hit": 0.564,
+   "final_score": "2-4"
   },
   {
    "sport": "축구",
@@ -336,7 +343,8 @@
    "top": false,
    "final_total": 5,
    "result": "적중",
-   "p_hit": 0.551
+   "p_hit": 0.551,
+   "final_score": "5-0"
   }
  ]
 }

@@ -40,7 +40,8 @@
    "top": true,
    "p_hit": 0.613,
    "final_total": 3,
-   "result": "적중"
+   "result": "적중",
+   "final_score": "2-1"
   },
   {
    "sport": "축구",
@@ -194,7 +195,8 @@
    "top": false,
    "p_hit": 0.553,
    "final_total": 64,
-   "result": "적중"
+   "result": "적중",
+   "final_score": "30-34"
   },
   {
    "sport": "축구",
@@ -234,7 +236,8 @@
    "top": false,
    "p_hit": 0.608,
    "final_total": 4,
-   "result": "미적중"
+   "result": "미적중",
+   "final_score": "2-2"
   },
   {
    "sport": "축구",

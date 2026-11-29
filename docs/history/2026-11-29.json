@@ -39,7 +39,8 @@
    "rank": 1,
    "final_total": 1,
    "result": "적중",
-   "p_hit": 0.662
+   "p_hit": 0.662,
+   "final_score": "1-0"
   },
   {
    "sport": "축구",
@@ -78,7 +79,8 @@
    "rank": 2,
    "final_total": 2,
    "result": "적중",
-   "p_hit": 0.672
+   "p_hit": 0.672,
+   "final_score": "1-1"
   }
  ]
 }
