@@ -18,7 +18,26 @@
     "best_odds": 1.88,
     "pin_odds": 1.714,
     "fair_odds": 1.76,
-    "ev": 7.1
+    "ev": 7.1,
+    "stake": 100000
+   },
+   {
+    "div": "SP2",
+    "league": "스페인 2부",
+    "kickoff": "11/30 00:15",
+    "kickoff_unix": 1795965300,
+    "date_uk": "29/11/2026",
+    "home": "Mallorca",
+    "away": "Castellon",
+    "mkt": "AH",
+    "pick": "원정 +0.25",
+    "key": "AHA",
+    "line": 0.25,
+    "best_odds": 1.8,
+    "pin_odds": 1.637,
+    "fair_odds": 1.68,
+    "ev": 6.8,
+    "stake": 100000
    },
    {
     "div": "G1",
@@ -33,9 +52,10 @@
     "key": "U",
     "line": null,
     "best_odds": 2.1,
-    "pin_odds": 1.901,
-    "fair_odds": 1.96,
-    "ev": 6.9
+    "pin_odds": 1.909,
+    "fair_odds": 1.97,
+    "ev": 6.4,
+    "stake": 100000
    }
   ]
  }

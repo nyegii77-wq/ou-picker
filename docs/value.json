@@ -1,8 +1,8 @@
 {
  "date": "11월 30일 (월) 경기",
  "date_key": "2026-11-30",
- "generated_at": "2026-11-29 19:12 KST",
- "pinnacle_events": 997,
+ "generated_at": "2026-11-29 19:26 KST",
+ "pinnacle_events": 1009,
  "matched": 27,
  "edge": 2.0,
  "cap": 2.5,
@@ -22,7 +22,26 @@
    "best_odds": 1.88,
    "pin_odds": 1.714,
    "fair_odds": 1.76,
-   "ev": 7.1
+   "ev": 7.1,
+   "stake": 100000
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/30 00:15",
+   "kickoff_unix": 1795965300,
+   "date_uk": "29/11/2026",
+   "home": "Mallorca",
+   "away": "Castellon",
+   "mkt": "AH",
+   "pick": "원정 +0.25",
+   "key": "AHA",
+   "line": 0.25,
+   "best_odds": 1.8,
+   "pin_odds": 1.637,
+   "fair_odds": 1.68,
+   "ev": 6.8,
+   "stake": 100000
   },
   {
    "div": "G1",
@@ -37,9 +56,10 @@
    "key": "U",
    "line": null,
    "best_odds": 2.1,
-   "pin_odds": 1.901,
-   "fair_odds": 1.96,
-   "ev": 6.9
+   "pin_odds": 1.909,
+   "fair_odds": 1.97,
+   "ev": 6.4,
+   "stake": 100000
   }
  ],
  "all": [
@@ -58,7 +78,26 @@
    "best_odds": 1.88,
    "pin_odds": 1.714,
    "fair_odds": 1.76,
-   "ev": 7.1
+   "ev": 7.1,
+   "stake": 100000
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/30 00:15",
+   "kickoff_unix": 1795965300,
+   "date_uk": "29/11/2026",
+   "home": "Mallorca",
+   "away": "Castellon",
+   "mkt": "AH",
+   "pick": "원정 +0.25",
+   "key": "AHA",
+   "line": 0.25,
+   "best_odds": 1.8,
+   "pin_odds": 1.637,
+   "fair_odds": 1.68,
+   "ev": 6.8,
+   "stake": 100000
   },
   {
    "div": "G1",
@@ -73,9 +112,10 @@
    "key": "U",
    "line": null,
    "best_odds": 2.1,
-   "pin_odds": 1.901,
-   "fair_odds": 1.96,
-   "ev": 6.9
+   "pin_odds": 1.909,
+   "fair_odds": 1.97,
+   "ev": 6.4,
+   "stake": 100000
   },
   {
    "div": "P1",
@@ -114,23 +154,6 @@
   {
    "div": "SP2",
    "league": "스페인 2부",
-   "kickoff": "11/30 00:15",
-   "kickoff_unix": 1795965300,
-   "date_uk": "29/11/2026",
-   "home": "Mallorca",
-   "away": "Castellon",
-   "mkt": "OU",
-   "pick": "언더 2.5",
-   "key": "U",
-   "line": null,
-   "best_odds": 2.0,
-   "pin_odds": 1.855,
-   "fair_odds": 1.91,
-   "ev": 4.7
-  },
-  {
-   "div": "SP2",
-   "league": "스페인 2부",
    "kickoff": "11/30 02:30",
    "kickoff_unix": 1795973400,
    "date_uk": "29/11/2026",
@@ -141,7 +164,7 @@
    "key": "U",
    "line": null,
    "best_odds": 2.5,
-   "pin_odds": 2.31,
+   "pin_odds": 2.3,
    "fair_odds": 2.39,
    "ev": 4.6
   },
@@ -177,6 +200,23 @@
    "best_odds": 1.9,
    "pin_odds": 1.794,
    "fair_odds": 1.84,
+   "ev": 3.4
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/30 00:15",
+   "kickoff_unix": 1795965300,
+   "date_uk": "29/11/2026",
+   "home": "La Coruna",
+   "away": "Barcelona",
+   "mkt": "AH",
+   "pick": "홈 +2",
+   "key": "AHH",
+   "line": 2.0,
+   "best_odds": 1.93,
+   "pin_odds": 1.82,
+   "fair_odds": 1.87,
    "ev": 3.4
   },
   {
