@@ -272,11 +272,7 @@ function showVDay(key) {
   const h = us.filter(u => (u.result || "").startsWith("적중")).length, m = us.filter(u => (u.result || "").startsWith("미적중")).length,
         pu = us.filter(u => u.result === "적특" || u.result === "취소").length, w = us.filter(u => !u.result).length;
   const prof = dayProfit(d);
-  document.getElementById("vstats").innerHTML = `<div class="stats">
-    <div class="stat"><b>${h + m ? Math.round(h / (h + m) * 100) + "%" : "–"}</b><span>베팅 적중률</span></div>
-    <div class="stat"><b style="color:var(--hit)">${h}</b><span>적중</span></div>
-    <div class="stat"><b style="color:var(--miss)">${m}</b><span>미적중</span></div></div>
-    <div class="meta">${esc(d.date)} · ${d.bets ? `${d.bets[0]?.fold || ""} ${d.bets.length}개` : `단폴더 ${ps.length}개`}${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
+  document.getElementById("vstats").innerHTML = `<div class="meta">${esc(d.date)} · ${d.bets ? `${d.bets[0]?.fold || ""} ${d.bets.length}개` : `단폴더 ${ps.length}개`}${pu ? ` · 적특 ${pu}` : ""}${w ? ` · 대기 ${w}` : ""} · 이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}</div>`;
   document.getElementById("vhist").innerHTML = ps.length ? vlist(d) + betsBlock(d) : `<div class="empty">이 날은 가치 픽이 없었어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
