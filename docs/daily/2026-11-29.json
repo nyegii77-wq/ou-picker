@@ -133,7 +133,9 @@
    "orig_line": 2.5,
    "orig_odds": 1.56,
    "p_hit": 0.817,
-   "alt": true
+   "alt": true,
+   "final_total": 3,
+   "result": "적중"
   },
   {
    "sport": "축구",
@@ -176,7 +178,9 @@
    "orig_line": 2.5,
    "orig_odds": 1.59,
    "p_hit": 0.81,
-   "alt": true
+   "alt": true,
+   "final_total": 0,
+   "result": "미적중"
   },
   {
    "sport": "축구",
@@ -219,7 +223,9 @@
    "orig_line": 2.5,
    "orig_odds": 1.71,
    "p_hit": 0.779,
-   "alt": true
+   "alt": true,
+   "final_total": 1,
+   "result": "미적중"
   },
   {
    "sport": "축구",
@@ -262,7 +268,9 @@
    "orig_line": 3.5,
    "orig_odds": 1.71,
    "p_hit": 0.733,
-   "alt": true
+   "alt": true,
+   "final_total": 7,
+   "result": "미적중"
   },
   {
    "sport": "축구",
@@ -305,7 +313,9 @@
    "orig_line": 2.5,
    "orig_odds": 1.56,
    "p_hit": 0.817,
-   "alt": true
+   "alt": true,
+   "final_total": 6,
+   "result": "적중"
   },
   {
    "sport": "축구",
@@ -348,7 +358,9 @@
    "orig_line": 2.5,
    "orig_odds": 1.59,
    "p_hit": 0.81,
-   "alt": true
+   "alt": true,
+   "final_total": 5,
+   "result": "적중"
   }
  ]
 }
