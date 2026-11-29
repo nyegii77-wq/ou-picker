@@ -18,7 +18,8 @@
    "pin_odds": 1.714,
    "fair_odds": 1.76,
    "ev": 7.1,
-   "stake": 100000
+   "stake": 100000,
+   "fold": "단폴더"
   },
   {
    "div": "SP2",
@@ -36,7 +37,8 @@
    "pin_odds": 1.637,
    "fair_odds": 1.68,
    "ev": 6.8,
-   "stake": 100000
+   "stake": 100000,
+   "fold": "단폴더"
   },
   {
    "div": "G1",
@@ -54,7 +56,8 @@
    "pin_odds": 1.909,
    "fair_odds": 1.97,
    "ev": 6.4,
-   "stake": 100000
+   "stake": 100000,
+   "fold": "단폴더"
   }
  ]
 }

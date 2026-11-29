@@ -301,6 +301,7 @@ def main():
     picks = cands[:TOP_N]
     for p in picks:
         p["stake"] = STAKE
+        p["fold"] = "단폴더"
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
