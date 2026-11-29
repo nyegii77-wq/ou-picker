@@ -117,6 +117,9 @@
 
 
   <section id="v-all">
+    <h2>💰 가치 픽 <small class="hint">단폴더 × 10만원</small></h2>
+    <div id="vtoday"><div class="empty">불러오는 중…</div></div>
+    <h2>오버/언더</h2>
     <div id="all"></div>
   </section>
 
@@ -204,6 +207,11 @@ function row(m) {
 }
 
 
+// 오늘의픽 탭: 가치 픽도 함께
+fetch("value.json?t=" + Date.now()).then(r => r.json()).then(v => {
+  document.getElementById("vtoday").innerHTML = (v.picks || []).length ? v.picks.map(vcard).join("")
+    : `<div class="empty">오늘은 가치 픽이 없어요.</div>`;
+}).catch(() => document.getElementById("vtoday").innerHTML = `<div class="empty">가치 픽 데이터가 없어요.</div>`);
 fetch("picks.json?t=" + Date.now()).then(r => r.json()).then(d => {
   DATA = d;
   renderAll();
