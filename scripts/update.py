@@ -649,7 +649,16 @@ def main():
 
     thr = MIN_PROGRESS * 100
     # 시즌 진행률 기준 미만 리그는 제외 (보충 없음 — 부족하면 픽이 2개 미만)
-    ranked = sorted([r for r in rows if r["side"] and r["progress"] >= thr], key=lambda r: -r["score"])
+    def is_fav(r):
+        """뽑힌 쪽이 정배(배당이 더 낮은 쪽)인지. 배당 없거나 같으면 False"""
+        o, u = r.get("odds_over"), r.get("odds_under")
+        if not o or not u:
+            return False
+        return o < u if r["side"] == "OVER" else u < o
+    for r in rows:
+        r["favorite"] = bool(r["side"]) and is_fav(r)
+    ranked = sorted([r for r in rows if r["side"] and r["progress"] >= thr and r["favorite"]],
+                    key=lambda r: -r["score"])
     for i, r in enumerate(ranked, 1):
         r["rank"] = i
     mixed = sorted([r for r in rows if not r["side"]], key=lambda r: r["kickoff_unix"])
