@@ -14,6 +14,10 @@ on:
         description: "대상 날짜 YYYY-MM-DD (비우면 자동)"
         required: false
         default: ""
+      skip_notify:
+        description: "알림 보내지 않기 (1)"
+        required: false
+        default: "0"
       rewrite_history:
         description: "그날 지난 기록 다시 쓰기 (1)"
         required: false
@@ -47,6 +51,7 @@ jobs:
         env:
           NTFY_TOPIC: oupick-3ycve7z32o1g
           FORCE_NOTIFY: ${{ github.event.inputs.force_notify || '0' }}
+          SKIP_NOTIFY: ${{ github.event.inputs.skip_notify || '0' }}
         run: python scripts/notify.py || true
       - name: Commit
         run: |

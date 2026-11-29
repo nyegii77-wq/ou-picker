@@ -8,6 +8,7 @@ TOPIC = os.environ.get("NTFY_TOPIC", "")
 BASE = os.path.join(os.path.dirname(__file__), "..", "docs")
 SITE = "https://nyegii77-wq.github.io/ou-picker/"
 FORCE = os.environ.get("FORCE_NOTIFY") == "1"
+SKIP = os.environ.get("SKIP_NOTIFY") == "1"
 
 
 def line(i, p):
@@ -18,7 +19,7 @@ def line(i, p):
 
 
 def main():
-    if not TOPIC:
+    if not TOPIC or SKIP:
         return
     with open(os.path.join(BASE, "picks.json"), encoding="utf-8") as f:
         d = json.load(f)

@@ -122,7 +122,7 @@ function show(v) {
 
 function card(m, i) {
   return `<div class="card">
-    <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}</span><span>${m.kickoff} KST</span></div>
+    <div class="top"><span><b style="color:var(--text)">${esc(m.sport)}</b> · ${esc(m.league)}${m.progress ? ` · 시즌 ${m.progress}%` : ""}</span><span>${m.kickoff} KST</span></div>
     <div class="teams"><span><span class="rank">${i + 1}</span>${esc(m.home)} <span style="color:var(--sub)">vs</span> ${esc(m.away)}</span>
       <span class="pick ${m.side}">${m.line}${est(m)} ${kr(m.side)}${od(m, m.side)}</span></div>
     <div class="grid">

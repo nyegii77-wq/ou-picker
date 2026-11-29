@@ -274,6 +274,42 @@ def team_venue(sport, league, tid, stype):
     return res
 
 
+# 시즌 진행률: 이 비율 이상 진행된 리그만 다룸
+MIN_PROGRESS = float(os.environ.get("MIN_PROGRESS", "0.5"))
+# 팀당 정규시즌 경기 수 (없으면 축구는 팀 수로 2라운드로빈 계산)
+SEASON_GAMES = {
+    "nba": 82, "wnba": 44, "nhl": 82, "nfl": 17, "mlb": 162, "cfl": 18, "ufl": 10,
+    "mens-college-basketball": 31, "womens-college-basketball": 30, "college-football": 12,
+    "college-baseball": 56, "mens-college-hockey": 34,
+    "usa.1": 34, "usa.usl.1": 34, "usa.nwsl": 26, "sco.1": 38, "sco.2": 36, "sco.3": 36, "sco.4": 36,
+    "bel.1": 30, "aut.1": 22, "sui.1": 38, "den.1": 22, "eng.5": 46,
+    "uefa.champions": 8, "uefa.europa": 8, "uefa.europa.conf": 6,
+    "mex.1": 17, "mex.2": 15, "arg.1": 16, "col.1": 19, "per.1": 18, "uru.1": 15, "par.1": 22,
+    "crc.1": 22, "ecu.1": 30, "chi.1": 30,
+}
+
+
+def season_progress(sport, league, as_of=None):
+    """(진행률, 팀당 치른 경기 중앙값, 시즌 경기수) — 순위표 없으면 None"""
+    data = get_json(f"{STAND}/{sport}/{league}/standings", f"stand_{league}")
+    entries = []
+    walk_entries(data or {}, entries)
+    gps = []
+    for e in entries:
+        st = {x.get("name"): x.get("value") for x in e.get("stats") or [] if x.get("value") is not None}
+        gp = st.get("gamesPlayed") or sum(st.get(k, 0) or 0 for k in ("wins", "losses", "ties", "otLosses"))
+        if gp:
+            gps.append(gp)
+    if not gps:
+        return None
+    gps.sort()
+    med = gps[len(gps) // 2]
+    total = SEASON_GAMES.get(league) or (2 * (len(gps) - 1) if sport == "soccer" else None)
+    if not total:
+        return None
+    return min(med / total, 1.0), int(med), total
+
+
 def team_table(sport, league):
     data = get_json(f"{STAND}/{sport}/{league}/standings", f"stand_{league}")
     entries = []
@@ -544,6 +580,10 @@ def main():
         if not todays:
             continue
         total += len(todays)
+        prog = season_progress(sport, league)
+        if not prog or prog[0] < MIN_PROGRESS:
+            print(f"  {lname}: 시즌 진행률 {('%d%%' % (prog[0] * 100)) if prog else '알 수 없음'} → 제외")
+            continue
         table = {} if AS_OF_TS else venue_table(sport, league, season, now)
         stype = ((season or {}).get("type") or {}).get("type")
         src = "range" if table else "schedule"
@@ -592,7 +632,7 @@ def main():
             min_gap = min(abs(h_diff), abs(a_diff)) / sd * SPREAD["soccer"] if side else 0
             name = lambda c: c["team"].get("shortDisplayName") or c["team"].get("displayName")  # noqa: E731
             rows.append({
-                "sport": kind, "league": lname,
+                "sport": kind, "league": lname, "progress": round(prog[0] * 100),
                 "kickoff": k.strftime("%m/%d %H:%M"), "kickoff_unix": int(k.timestamp()),
                 "home": name(teams["home"]), "away": name(teams["away"]),
                 "home_n": h[2], "away_n": a[2],
@@ -608,7 +648,7 @@ def main():
                 "provider": (((odds[0].get("provider") or {}).get("name", "")) if odds else "") if line_src == "book" else "football-data 2.5배당 추정",
                 "event_id": str(ev.get("id")), "sport_code": sport, "league_code": league,
             })
-        print(f"  {lname}: 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)} ({src})")
+        print(f"  {lname} ({round(prog[0] * 100)}%): 경기 {len(todays)} / 분석 {len(rows) - n_before} / 팀기록 {len(table)} ({src})")
 
     ranked = sorted([r for r in rows if r["side"]], key=lambda r: -r["score"])
     for i, r in enumerate(ranked, 1):
