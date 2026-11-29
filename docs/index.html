@@ -122,7 +122,6 @@
 
   <section id="v-all">
     <div id="all"><div class="empty">불러오는 중…</div></div>
-    <div id="vbets"></div>
   </section>
 
   <section id="v-val" hidden>
@@ -216,7 +215,6 @@ Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() =>
   const sameDay = v && d && v.date_key === d.date_key ? v : (v && !d ? v : (v && d && v.date_key >= d.date_key ? v : null));
   const items = mergedList(d ? d.all : [], sameDay, false);
   document.getElementById("all").innerHTML = items.length ? items.map((it, i) => it.html(i)).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
-  document.getElementById("vbets").innerHTML = sameDay ? betsBlock(sameDay) : "";
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 });
 
@@ -228,7 +226,7 @@ function mergedList(ou, vrec, withFoot) {
   const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), html: i => box({
       badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
       home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: withFoot ? resLine(m) : ""})}))
-    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f}, i)})));
+    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f}, i, true)})));
   items.sort((a, b) => b.n - a.n);
   return items;
 }
@@ -308,9 +306,10 @@ function loadPnl() {
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
-function vcard(p, i) {
+function vcard(p, i, lite) {
   const legacy = !!p.stake;
-  const res = p.result ? `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>` : "";
+  const res = !p.result ? "" : lite ? resTag(p.result)
+    : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
   return box({badge: ev10(p), sport: "축구", league: p.league, tag: p._fold || (legacy ? "단폴더" : ""), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
@@ -392,8 +391,8 @@ function showDay(key) {
       <div class="stat"><b>${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div>
       <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
       <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div></div>
-      <div class="meta">${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 · 전체 ${items.length}경기${c.pu ? ` · 적특 ${c.pu}` : ""}${c.w ? ` · 대기 ${c.w}` : ""}${prof != null && dayUnits(vrec).some(u => u.result) ? ` · 가치 픽 손익 ${prof >= 0 ? "+" : ""}${won(prof)}` : ""}</div>`;
-    document.getElementById("hist").innerHTML = items.map((it, i) => it.html(i)).join("") + (vrec ? betsBlock(vrec) : "");
+      <div class="meta">${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 · 전체 ${items.length}경기${c.pu ? ` · 적특 ${c.pu}` : ""}${c.w ? ` · 대기 ${c.w}` : ""}</div>`;
+    document.getElementById("hist").innerHTML = items.map((it, i) => it.html(i)).join("");
     setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
   };
   if (!DAYS.some(d => d.date_key === key)) { draw(null); return; }
@@ -473,7 +472,7 @@ function quickSettle(card, hs, as) {
       const pnl = v === 1 ? o - 1 : v === 0.5 ? (o - 1) / 2 : v === 0 ? 0 : v === -0.5 ? -0.5 : -1;
       money = ` · ${pnl >= 0 ? "+" : ""}${won(Math.round(st * pnl))}`;
     }
-    foot.innerHTML = `${resTag(lab)} <span>결과 ${hs}-${as}${money}</span>`;
+    foot.innerHTML = (k === "v" && card.closest("#all, #hist")) ? resTag(lab) : `${resTag(lab)} <span>결과 ${hs}-${as}${money}</span>`;
   }
   card.dataset.done = "1";
 }
