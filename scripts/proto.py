@@ -268,6 +268,48 @@ def build(now):
     return start, cands, len(games), n_pin, matched
 
 
+ESPN_SPORT = {"축구": "soccer", "농구": "basketball", "하키": "hockey", "야구": "baseball"}
+
+
+def attach_espn(picks):
+    """실시간 스코어용: 피나클 영문 팀명 + 시작시간으로 ESPN 경기 찾기 (ESPN에 없는 리그는 그냥 둠)"""
+    from update import LEAGUES, SITE, get_json, _sim
+    cache = {}
+    for p in picks:
+        sp = ESPN_SPORT.get(p["sport"])
+        if not sp or not p.get("pin_home"):
+            continue
+        k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
+        day = k.strftime("%Y%m%d")
+        best, bs = None, 0
+        for sport, code, ko, sport_ko in LEAGUES:
+            if sport != sp:
+                continue
+            key = (code, day)
+            if key not in cache:
+                try:
+                    cache[key] = (get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300", f"pl_{code}_{day}") or {}).get("events") or []
+                except Exception:  # noqa: BLE001
+                    cache[key] = []
+            for ev in cache[key]:
+                try:
+                    ts = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).timestamp()
+                except (KeyError, ValueError):
+                    continue
+                if abs(ts - p["kickoff_unix"]) > 3 * 3600:
+                    continue
+                comp = (ev.get("competitions") or [{}])[0] or {}
+                cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+                if "home" not in cs or "away" not in cs:
+                    continue
+                nm = lambda c: [c.get("team", {}).get(x) or "" for x in ("displayName", "shortDisplayName", "location", "name")]  # noqa: E731
+                sc = min(max(_sim(p["pin_home"], n) for n in nm(cs["home"])), max(_sim(p["pin_away"], n) for n in nm(cs["away"])))
+                if sc > bs:
+                    best, bs = (str(ev.get("id")), sport, code), sc
+        if best and bs >= 0.75:
+            p["event_id"], p["sport_code"], p["league_code"] = best
+
+
 def save_history(date_key, rec):
     os.makedirs(HIST, exist_ok=True)
     path = os.path.join(HIST, f"{date_key}.json")
@@ -368,6 +410,10 @@ def main():
     picks = cands[:TOP_N]
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
+    try:
+        attach_espn(picks)
+    except Exception as e:  # noqa: BLE001
+        print("ESPN 연결 실패", repr(e)[:100])
     rec = {"date_key": date_key, "date": label, "picks": picks}
     out = dict(rec, generated_at=now.strftime("%Y-%m-%d %H:%M KST"), proto_games=n_games, pinnacle_events=n_pin,
                matched=matched, edge=EDGE * 100, cap=CAP, all=cands)
