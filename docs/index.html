@@ -135,8 +135,6 @@
   </section>
 
   <section id="v-pro" hidden>
-    <h2>💰 프로토 수익 현황</h2>
-    <div id="ppnl"></div>
     <button class="calbtn" id="pcalbtn" onclick="toggleCal('p')">📅 날짜 선택</button>
     <div id="pcal"></div>
     <h2 id="ptitle">오늘의 프로토 픽</h2>
@@ -269,13 +267,14 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const cls = r ? ` has${dayProfit(r) > 0 ? " up" : dayProfit(r) < 0 ? " dn" : ""}` : "";
+    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : dayProfit(r);
+    const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
   document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')">‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
-    <div class="meta" style="margin:8px 0 0">● 초록: 수익 · 빨강: 손실 · 노랑: 대기/본전</div></div>`;
+    <div class="meta" style="margin:8px 0 0">${md === "p" ? "● 초록: 적중 많음 · 빨강: 미적중 많음 · 노랑: 대기/같음" : "● 초록: 수익 · 빨강: 손실 · 노랑: 대기/본전"}</div></div>`;
 }
 function shiftM(ym, n) { let [y, m] = ym.split("-").map(Number); m += n; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } return `${y}-${String(m).padStart(2, "0")}`; }
 let VTODAY = null;
@@ -373,14 +372,11 @@ function showPDay(key) {
   document.getElementById("ptitle").textContent = key === todayKST() ? "오늘의 프로토 픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 프로토 픽`;
   const el = document.getElementById("ppicks");
   if (!d || !(d.picks || []).length) { el.innerHTML = `<div class="empty">이 날은 프로토 픽이 없어요.</div>`; return; }
-  const f = (d.bets && d.bets.length) ? d.bets[0].fold : "";
-  el.innerHTML = d.picks.map((p, i) => pcard(p, i, f)).join("")
-    + betsBlock(d);
+  el.innerHTML = d.picks.map((p, i) => pcard(p, i)).join("");
   setTimeout(fitNames, 50);
 }
 function loadPro() {
   if (proLoaded) return; proLoaded = true;
-  loadPnl("proto_pnl.json", "ppnl");
   Promise.all([fetch("proto.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_proto/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     PTODAY = v;

@@ -6,7 +6,7 @@
   - 같은 종목·같은 시작 시간의 피나클 경기와 짝지음 (팀명이 한글이라 시간 + 배당 모양으로 매칭)
   - 피나클에서 같은 마켓·같은 기준점의 배당으로 마진을 뺀 공정 확률 계산
   - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 ≤ 2.5, 한 경기 1개, 하루 상위 3경기
-  - 베팅 구성(모의, 하루 30만원): 3경기 → 2폴더 3개, 2경기 → 2폴더 1개, 1경기 → 단폴더 (한경기구매 규정은 따지지 않음)
+  - 픽만 기록 (금액·베팅 구성 없음)
   - 채점은 베트맨 공식 결과(gameResult)로 함
 수익을 보장하지 않는 실험.
 """
@@ -18,7 +18,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
-from value import make_bets, fold_name, settle_bets, prod_, novig  # noqa: E402
+from value import novig  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
 KEY = os.environ.get("PINNWIRE_KEY", "")
@@ -26,7 +26,6 @@ EDGE = float(os.environ.get("PROTO_EDGE", "0.02"))
 EV_MAX = 0.15          # 이보다 크면 잘못 짝지은 경기일 가능성이 커서 제외
 CAP = float(os.environ.get("PROTO_CAP", "2.5"))
 TOP_N = 3
-BUDGET = 300000
 DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
 HIST = os.path.join(DOCS, "history_proto")
 BASE = "https://www.betman.co.kr"
@@ -312,10 +311,6 @@ def grade(now):
                 p["pnl"] = round(p["best_odds"] - 1, 4) if win else -1.0
                 p["result"] = "적중" if win else "미적중"
             changed = True
-        if rec.get("bets"):
-            before = json.dumps(rec["bets"], ensure_ascii=False)
-            settle_bets(rec)
-            changed = changed or json.dumps(rec["bets"], ensure_ascii=False) != before
         if changed:
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
@@ -325,23 +320,9 @@ def grade(now):
     if os.path.exists(vp):
         v = json.load(open(vp, encoding="utf-8"))
         src = next((r for r in index if r.get("date_key") == v.get("date_key")), None)
-        if src and (src.get("picks") != v.get("picks") or src.get("bets") != v.get("bets")):
-            v["picks"], v["bets"] = src.get("picks", []), src.get("bets", [])
+        if src and src.get("picks") != v.get("picks"):
+            v["picks"] = src.get("picks", [])
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    rows = {"staked": 0, "returned": 0, "hit": 0, "miss": 0, "push": 0, "wait": 0, "bets": 0}
-    for rec in index:
-        for b in rec.get("bets") or []:
-            rows["bets"] += 1
-            if not b.get("result"):
-                rows["wait"] += 1
-                continue
-            rows["staked"] += b["stake"]
-            rows["returned"] += b["return"]
-            rows["hit" if b["result"].startswith("적중") else "push" if b["result"] == "적특" else "miss"] += 1
-    rows["profit"] = rows["returned"] - rows["staked"]
-    rows["roi"] = round(rows["profit"] / rows["staked"] * 100, 1) if rows["staked"] else None
-    json.dump({"updated_at": now.strftime("%Y-%m-%d %H:%M KST"), "summary": rows},
-              open(os.path.join(DOCS, "proto_pnl.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def main():
@@ -360,12 +341,9 @@ def main():
         grade(now)
         return
     picks = cands[:TOP_N]
-    combos = make_bets(len(picks))
-    bets = [{"legs": list(c), "fold": fold_name(len(c)), "stake": BUDGET // len(combos),
-             "odds": round(prod_(picks[i]["best_odds"] for i in c), 2)} for c in combos]
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
-    rec = {"date_key": date_key, "date": label, "picks": picks, "bets": bets}
+    rec = {"date_key": date_key, "date": label, "picks": picks}
     out = dict(rec, generated_at=now.strftime("%Y-%m-%d %H:%M KST"), proto_games=n_games, pinnacle_events=n_pin,
                matched=matched, edge=EDGE * 100, cap=CAP, all=cands)
     json.dump(out, open(os.path.join(DOCS, "proto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
