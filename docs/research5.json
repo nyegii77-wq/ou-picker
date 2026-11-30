@@ -1,0 +1,588 @@
+{
+ "generated_at": "2026-11-30 14:25 UTC",
+ "budget": 300000,
+ "cap": 2.5,
+ "edge": 0.02,
+ "results": [
+  {
+   "kind": "고정",
+   "name": "3폴1",
+   "test_mdd": -4419030,
+   "mix": {
+    "1폴": 32,
+    "2폴": 20,
+    "3폴": 49
+   },
+   "train": {
+    "days": 344,
+    "profit": 41330749,
+    "roi": 40.05,
+    "win_days": 32.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 18183159,
+    "roi": 20.27,
+    "win_days": 34.4
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base1000 믿음1.0",
+   "test_mdd": -4419030,
+   "mix": {
+    "1폴": 32,
+    "2폴": 20,
+    "3폴": 49
+   },
+   "train": {
+    "days": 344,
+    "profit": 41330749,
+    "roi": 40.05,
+    "win_days": 32.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 18183159,
+    "roi": 20.27,
+    "win_days": 34.4
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base1000 믿음0.5",
+   "test_mdd": -4419030,
+   "mix": {
+    "1폴": 32,
+    "2폴": 20,
+    "3폴": 48
+   },
+   "train": {
+    "days": 344,
+    "profit": 41305797,
+    "roi": 40.02,
+    "win_days": 32.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 18190339,
+    "roi": 20.28,
+    "win_days": 34.4
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base100 믿음1.0",
+   "test_mdd": -3963800,
+   "mix": {
+    "1폴": 32,
+    "2폴": 35,
+    "3폴": 32
+   },
+   "train": {
+    "days": 344,
+    "profit": 37745967,
+    "roi": 36.58,
+    "win_days": 35.2
+   },
+   "test": {
+    "days": 299,
+    "profit": 15365184,
+    "roi": 17.13,
+    "win_days": 38.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base1000 믿음1.0",
+   "test_mdd": -4419030,
+   "mix": {
+    "1폴": 32,
+    "2폴": 20,
+    "3폴": 49
+   },
+   "train": {
+    "days": 344,
+    "profit": 33778327,
+    "roi": 32.73,
+    "win_days": 34.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 19308319,
+    "roi": 21.53,
+    "win_days": 36.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base1000 믿음0.5",
+   "test_mdd": -4395244,
+   "mix": {
+    "1폴": 32,
+    "2폴": 20,
+    "3폴": 48
+   },
+   "train": {
+    "days": 344,
+    "profit": 31630956,
+    "roi": 30.65,
+    "win_days": 35.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 18411316,
+    "roi": 20.53,
+    "win_days": 36.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base100 믿음1.0",
+   "test_mdd": -3731644,
+   "mix": {
+    "1폴": 32,
+    "2폴": 25,
+    "3폴": 42
+   },
+   "train": {
+    "days": 344,
+    "profit": 30101193,
+    "roi": 29.17,
+    "win_days": 37.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 15755079,
+    "roi": 17.56,
+    "win_days": 38.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base100 믿음0.5",
+   "test_mdd": -2636077,
+   "mix": {
+    "1폴": 41,
+    "2폴": 47,
+    "3폴": 11
+   },
+   "train": {
+    "days": 344,
+    "profit": 28988972,
+    "roi": 28.09,
+    "win_days": 42.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 12011261,
+    "roi": 13.39,
+    "win_days": 43.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base100 믿음0.5",
+   "test_mdd": -2872978,
+   "mix": {
+    "1폴": 41,
+    "2폴": 33,
+    "3폴": 26
+   },
+   "train": {
+    "days": 344,
+    "profit": 27359610,
+    "roi": 26.51,
+    "win_days": 42.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 11904242,
+    "roi": 13.27,
+    "win_days": 42.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base30 믿음1.0",
+   "test_mdd": -2463748,
+   "mix": {
+    "1폴": 52,
+    "2폴": 45,
+    "3폴": 3
+   },
+   "train": {
+    "days": 344,
+    "profit": 24804994,
+    "roi": 24.04,
+    "win_days": 49.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 10041196,
+    "roi": 11.19,
+    "win_days": 46.8
+   }
+  },
+  {
+   "kind": "고정",
+   "name": "2폴x3",
+   "test_mdd": -2177220,
+   "mix": {
+    "1폴": 32,
+    "2폴": 68
+   },
+   "train": {
+    "days": 344,
+    "profit": 24360445,
+    "roi": 23.61,
+    "win_days": 48.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 15946128,
+    "roi": 17.78,
+    "win_days": 47.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base30 믿음1.0",
+   "test_mdd": -2935615,
+   "mix": {
+    "1폴": 49,
+    "2폴": 39,
+    "3폴": 12
+   },
+   "train": {
+    "days": 344,
+    "profit": 22407270,
+    "roi": 21.71,
+    "win_days": 47.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 9814310,
+    "roi": 10.94,
+    "win_days": 45.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base30 믿음0.5",
+   "test_mdd": -2106158,
+   "mix": {
+    "1폴": 80,
+    "2폴": 20,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 17092874,
+    "roi": 16.56,
+    "win_days": 54.7
+   },
+   "test": {
+    "days": 299,
+    "profit": 9562463,
+    "roi": 10.66,
+    "win_days": 51.2
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base30 믿음0.5",
+   "test_mdd": -2362514,
+   "mix": {
+    "1폴": 72,
+    "2폴": 26,
+    "3폴": 2
+   },
+   "train": {
+    "days": 344,
+    "profit": 16134113,
+    "roi": 15.63,
+    "win_days": 52.6
+   },
+   "test": {
+    "days": 299,
+    "profit": 8875449,
+    "roi": 9.89,
+    "win_days": 49.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base10 믿음1.0",
+   "test_mdd": -1932617,
+   "mix": {
+    "1폴": 90,
+    "2폴": 10,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 14116084,
+    "roi": 13.68,
+    "win_days": 55.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 9233330,
+    "roi": 10.29,
+    "win_days": 53.2
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base10 믿음1.0",
+   "test_mdd": -2165459,
+   "mix": {
+    "1폴": 83,
+    "2폴": 17,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 13977271,
+    "roi": 13.54,
+    "win_days": 53.5
+   },
+   "test": {
+    "days": 299,
+    "profit": 8551811,
+    "roi": 9.53,
+    "win_days": 51.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base10 믿음0.5",
+   "test_mdd": -1902386,
+   "mix": {
+    "1폴": 99,
+    "2폴": 1,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 11643198,
+    "roi": 11.28,
+    "win_days": 56.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 9086101,
+    "roi": 10.13,
+    "win_days": 54.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base3 믿음1.0",
+   "test_mdd": -1933094,
+   "mix": {
+    "1폴": 100,
+    "2폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 11160113,
+    "roi": 10.81,
+    "win_days": 56.4
+   },
+   "test": {
+    "days": 299,
+    "profit": 9078687,
+    "roi": 10.12,
+    "win_days": 55.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base10 믿음0.5",
+   "test_mdd": -2032655,
+   "mix": {
+    "1폴": 98,
+    "2폴": 2,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 10795521,
+    "roi": 10.46,
+    "win_days": 57.3
+   },
+   "test": {
+    "days": 299,
+    "profit": 8119811,
+    "roi": 9.05,
+    "win_days": 53.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base3 믿음0.5",
+   "test_mdd": -1873500,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 10582559,
+    "roi": 10.25,
+    "win_days": 56.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 9189744,
+    "roi": 10.24,
+    "win_days": 56.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base1 믿음1.0",
+   "test_mdd": -1870844,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 10574030,
+    "roi": 10.25,
+    "win_days": 56.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 9213941,
+    "roi": 10.27,
+    "win_days": 56.2
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N3 base1 믿음0.5",
+   "test_mdd": -1832654,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 10334082,
+    "roi": 10.01,
+    "win_days": 56.1
+   },
+   "test": {
+    "days": 299,
+    "profit": 9279332,
+    "roi": 10.34,
+    "win_days": 54.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base3 믿음1.0",
+   "test_mdd": -2047287,
+   "mix": {
+    "1폴": 99,
+    "2폴": 1,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 10272809,
+    "roi": 9.95,
+    "win_days": 57.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 8003804,
+    "roi": 8.92,
+    "win_days": 54.5
+   }
+  },
+  {
+   "kind": "고정",
+   "name": "단폴3",
+   "test_mdd": -1788750,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 10012250,
+    "roi": 9.7,
+    "win_days": 54.7
+   },
+   "test": {
+    "days": 299,
+    "profit": 9658500,
+    "roi": 10.77,
+    "win_days": 52.8
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base3 믿음0.5",
+   "test_mdd": -2047010,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 9557018,
+    "roi": 9.26,
+    "win_days": 57.6
+   },
+   "test": {
+    "days": 299,
+    "profit": 7855725,
+    "roi": 8.76,
+    "win_days": 55.5
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base1 믿음1.0",
+   "test_mdd": -2047032,
+   "mix": {
+    "1폴": 100,
+    "2폴": 0,
+    "3폴": 0
+   },
+   "train": {
+    "days": 344,
+    "profit": 9537559,
+    "roi": 9.24,
+    "win_days": 57.6
+   },
+   "test": {
+    "days": 299,
+    "profit": 7861489,
+    "roi": 8.76,
+    "win_days": 55.2
+   }
+  },
+  {
+   "kind": "켈리",
+   "name": "N4 base1 믿음0.5",
+   "test_mdd": -2036307,
+   "mix": {
+    "1폴": 100
+   },
+   "train": {
+    "days": 344,
+    "profit": 9210068,
+    "roi": 8.92,
+    "win_days": 57.8
+   },
+   "test": {
+    "days": 299,
+    "profit": 7844380,
+    "roi": 8.75,
+    "win_days": 54.5
+   }
+  }
+ ]
+}
