@@ -1,11 +1,11 @@
 {
  "date": "12월 01일 (화) 경기",
  "date_key": "2026-12-01",
- "generated_at": "2026-11-30 23:47 KST",
- "pinnacle_events": 1005,
- "matched": 30,
+ "generated_at": "2026-12-01 00:05 KST",
+ "pinnacle_events": 1007,
+ "matched": 31,
  "edge": 2.0,
- "cap": 2.5,
+ "cap": 2.0,
  "picks": [
   {
    "div": "I1",
@@ -132,27 +132,6 @@
    "fair_odds": 1.9,
    "ev": 4.0,
    "event_id": "401875095",
-   "sport_code": "soccer",
-   "league_code": "ita.1"
-  },
-  {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "12/01 04:45",
-   "kickoff_unix": 1796067900,
-   "date_uk": "30/11/2026",
-   "home": "Cagliari",
-   "away": "Milan",
-   "mkt": "AH",
-   "pick": "홈 +0.75",
-   "key": "AHH",
-   "line": 0.75,
-   "best_odds": 1.95,
-   "avg_odds": 1.88,
-   "pin_odds": 1.855,
-   "fair_odds": 1.89,
-   "ev": 3.1,
-   "event_id": "401875019",
    "sport_code": "soccer",
    "league_code": "ita.1"
   },
