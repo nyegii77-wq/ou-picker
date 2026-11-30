@@ -66,27 +66,6 @@
    "league_code": "ita.1"
   },
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "12/01 05:00",
-   "kickoff_unix": 1796068800,
-   "date_uk": "30/11/2026",
-   "home": "Espanol",
-   "away": "Getafe",
-   "mkt": "OU",
-   "pick": "오버 2.5",
-   "key": "O",
-   "line": null,
-   "best_odds": 2.5,
-   "avg_odds": 2.41,
-   "pin_odds": 2.35,
-   "fair_odds": 2.43,
-   "ev": 2.8,
-   "event_id": "401882792",
-   "sport_code": "soccer",
-   "league_code": "esp.1"
-  },
-  {
    "sport": "농구",
    "league": "NCAA 남자농구",
    "kickoff": "12/01 09:00",

@@ -5,7 +5,7 @@
   - 베트맨 프로토 승부식(G101) 발매 중인 회차의 경기·배당을 가져옴
   - 같은 종목·같은 시작 시간의 피나클 경기와 짝지음 (팀명이 한글이라 시간 + 배당 모양으로 매칭)
   - 피나클에서 같은 마켓·같은 기준점의 배당으로 마진을 뺀 공정 확률 계산
-  - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 ≤ 2.5, 한 경기 1개, 하루 상위 3경기
+  - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 2.0 미만, 한 경기 1개, 하루 상위 3경기
   - 픽만 기록 (금액·베팅 구성 없음)
   - 새벽 경기는 전날 23:00에 구매 마감이라, 하루 한 번 20:37(KST)에 뽑고 다시 뽑지 않음
   - 채점은 베트맨 공식 결과(gameResult)로 함
@@ -25,7 +25,7 @@ KST = timezone(timedelta(hours=9))
 KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("PROTO_EDGE", "0.02"))
 EV_MAX = 0.15          # 이보다 크면 잘못 짝지은 경기일 가능성이 커서 제외
-CAP = float(os.environ.get("PROTO_CAP", "2.5"))
+CAP = float(os.environ.get("PROTO_CAP", "2.0"))   # 배당 2.0 이상은 제외
 TOP_N = 3
 DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
 HIST = os.path.join(DOCS, "history_proto")
@@ -245,7 +245,7 @@ def build(now):
                     continue
                 for slot, pf in fr.items():
                     o = r.get({"win": "winAllot", "draw": "drawAllot", "lose": "loseAllot"}[slot]) or 0
-                    if o <= 1 or o > CAP:
+                    if o <= 1 or o >= CAP:
                         continue
                     ev = pf * o - 1
                     if EDGE <= ev <= EV_MAX:
