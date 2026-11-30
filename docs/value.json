@@ -71,18 +71,6 @@
    "league_code": "esp.1"
   }
  ],
- "bets": [
-  {
-   "legs": [
-    0,
-    1,
-    2
-   ],
-   "fold": "3폴더",
-   "stake": 300000,
-   "odds": 9.65
-  }
- ],
  "all": [
   {
    "div": "I1",
@@ -147,10 +135,5 @@
    "sport_code": "soccer",
    "league_code": "esp.1"
   }
- ],
- "plan": {
-  "exp_profit": 35000,
-  "p_profit": 12,
-  "p_lose_all": 88
- }
+ ]
 }

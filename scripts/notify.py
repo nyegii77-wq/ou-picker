@@ -36,9 +36,6 @@ def main():
             parts.append("[추천픽]")
             parts += [f"{i}) {p['kickoff'].split(' ')[-1]} {p['home']} vs {p['away']} {p['pick']} @{p['best_odds']:.2f}"
                       for i, p in enumerate(v.get("picks", []), 1)] or ["조건에 맞는 경기 없음"]
-            if v.get("bets"):
-                parts.append("[베팅]")
-                parts += [f"{b['fold']} {'+'.join(str(x + 1) for x in b['legs'])} @{b['odds']:.2f} → {b['stake'] // 10000}만원" for b in v["bets"]]
     except (OSError, ValueError, KeyError):
         pass
     if not parts:

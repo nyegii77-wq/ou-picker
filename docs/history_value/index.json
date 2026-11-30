@@ -66,24 +66,7 @@
     "sport_code": "soccer",
     "league_code": "esp.1"
    }
-  ],
-  "bets": [
-   {
-    "legs": [
-     0,
-     1,
-     2
-    ],
-    "fold": "3폴더",
-    "stake": 300000,
-    "odds": 9.65
-   }
-  ],
-  "plan": {
-   "exp_profit": 35000,
-   "p_profit": 12,
-   "p_lose_all": 88
-  }
+  ]
  },
  {
   "date_key": "2026-11-30",
@@ -164,26 +147,6 @@
     "pnl": 0.4,
     "result": "적중(반)"
    }
-  ],
-  "bets": [
-   {
-    "legs": [
-     0,
-     1,
-     2
-    ],
-    "fold": "3폴더",
-    "stake": 300000,
-    "odds": 6.7,
-    "return": 1563408,
-    "profit": 1263408,
-    "result": "적중"
-   }
-  ],
-  "plan": {
-   "exp_profit": 112000,
-   "p_profit": 20,
-   "p_lose_all": 80
-  }
+  ]
  }
 ]

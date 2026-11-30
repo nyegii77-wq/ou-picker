@@ -493,13 +493,8 @@ def main():
         grade(now)
         return
     start, cands, n_pin, matched = build(now)
-    picks = cands[:TOP_N]
-    bets, plan = plan_bets(picks)
-    # 계산 결과 안 쓰인 경기는 빼고 번호 다시 매김
-    used = sorted({i for b in bets for i in b["legs"]})
-    picks = [picks[i] for i in used]
-    for b in bets:
-        b["legs"] = [used.index(i) for i in b["legs"]]
+    picks = cands            # 조건(기대값 2% 이상, 배당 2.5 이하) 넘은 경기 전부 나열, 금액·조합 없음
+    bets, plan = [], {}
     for p in picks:
         try:
             attach_espn(p)
@@ -511,7 +506,7 @@ def main():
            "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
            "picks": picks, "bets": bets, "plan": plan, "all": cands}
     json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    save_history(date_key, label, picks, bets, plan)
+    save_history(date_key, label, picks)
     grade(now)
     print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 

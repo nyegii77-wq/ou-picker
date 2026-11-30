@@ -132,8 +132,7 @@
   </section>
 
   <section id="v-val" hidden>
-    <h2 id="vday">💰 프로젝트</h2>
-    <div id="pnl"></div>
+    <h2 id="vday">프로젝트</h2>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
     <h2 id="vtitle">오늘의 추천픽</h2>
@@ -283,14 +282,14 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : dayProfit(r);
+    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(r.picks || []));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
   document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')">‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
-    <div class="meta" style="margin:8px 0 0">${md !== "v" ? "● 초록: 적중 많음 · 빨강: 미적중 많음 · 노랑: 대기/같음" : "● 초록: 수익 · 빨강: 손실 · 노랑: 대기/본전"}</div></div>`;
+    <div class="meta" style="margin:8px 0 0">● 초록: 적중 많음 · 빨강: 미적중 많음 · 노랑: 대기/같음</div></div>`;
 }
 function shiftM(ym, n) { let [y, m] = ym.split("-").map(Number); m += n; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } return `${y}-${String(m).padStart(2, "0")}`; }
 let VTODAY = null;
@@ -299,7 +298,7 @@ function showVDay(key) {
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
-  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? slipList(d) : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? d.picks.map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -384,10 +383,8 @@ function betsBlock(rec) {
 }
 
 
-setInterval(() => { if (!document.hidden && valLoaded && !document.getElementById("v-val").hidden) loadPnl(); }, 60000);
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
-  loadPnl();
   Promise.all([fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     VTODAY = v;
@@ -395,7 +392,7 @@ function loadVal() {
     // 프로젝트 n일차 = 픽이 나온 날 수
     const pd = new Set(VH.filter(x => (x.picks || []).length).map(x => x.date_key));
     if (v && (v.picks || []).length) pd.add(v.date_key);
-    document.getElementById("vday").textContent = `💰 프로젝트 ${pd.size}일차`;
+    document.getElementById("vday").textContent = `프로젝트 ${pd.size}일차`;
     VREADY = true;
     showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length)));
   });
