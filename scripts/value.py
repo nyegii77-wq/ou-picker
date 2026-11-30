@@ -43,6 +43,84 @@ def make_bets(n):
     return []
 
 
+def kelly_weights(p, o, base_ratio, iters=800):
+    """
+    p: 경기별 적중 확률, o: 배당. 후보 = 단폴더·2폴더·3폴더 전부.
+    하루 예산을 1로 보고, 잔고(= 예산 × base_ratio + 예산)의 기대 로그값을 최대로 하는 예산 비율.
+    반환: [(다리 튜플, 비율), ...]
+    """
+    import itertools
+    import math
+    n = len(p)
+    combos = [c for k in (1, 2, 3) for c in itertools.combinations(range(n), k)]
+    scen = list(itertools.product((1, 0), repeat=n))
+    sp = [math.prod(p[i] if w else 1 - p[i] for i, w in enumerate(sc)) for sc in scen]
+    R = [[math.prod(o[i] for i in c) if all(sc[i] for i in c) else 0.0 for c in combos] for sc in scen]
+    m = len(combos)
+    w = [1 / m] * m
+    for _ in range(iters):            # 지수 경사법 (오목 함수 → 전역 최적)
+        g = [0.0] * m
+        for s_, r in zip(sp, R):
+            inv = s_ / (base_ratio + sum(wi * ri for wi, ri in zip(w, r)))
+            for j in range(m):
+                g[j] += inv * r[j]
+        mx = max(g)
+        w = [wi * math.exp(2.0 * (gj - mx) / mx) for wi, gj in zip(w, g)]
+        t = sum(w)
+        w = [wi / t for wi in w]
+    return list(zip(combos, w))
+
+
+PLAN_BASE = float(os.environ.get("PLAN_BASE", "3"))     # 잔고를 하루 예산의 몇 배로 볼지 (클수록 다폴더 쪽)
+PLAN_SHRINK = float(os.environ.get("PLAN_SHRINK", "0.5"))   # 추정 기대값을 얼마나 믿을지 (과대추정 보정)
+
+
+def plan_bets(picks, budget=BUDGET, unit=10000):
+    """
+    매일 그날 경기·확률을 보고 30만원을 어떻게 나눌지 정함 (고정 규칙 없음).
+    후보: 단폴더 전부 + 2폴더 전부 + 3폴더 전부. 경기별 확률 = 피나클 공정 확률(기대값은 절반만 믿음).
+    모든 적중/미적중 경우의 수에서 잔고의 기대 로그값(켈리 기준)이 최대가 되게 배분.
+    → 확률·기대값 높은 경기에 더, 묶는 게 이득이면 다폴더, 위험하면 단폴더로 감.
+    설정값(PLAN_BASE, PLAN_SHRINK)은 과거 시즌 백테스트(research5)로 고름.
+    """
+    n = len(picks)
+    if n == 0:
+        return [], {}
+    o = [q["best_odds"] for q in picks]
+    p = [min(0.97, (1 + (q["best_odds"] / q["fair_odds"] - 1) * PLAN_SHRINK) / q["best_odds"]) for q in picks]
+    ws = kelly_weights(p, o, PLAN_BASE)
+    units = budget // unit
+    raw = [wi * units for _, wi in ws]
+    st = [int(x) for x in raw]
+    for j in sorted(range(len(ws)), key=lambda j: -(raw[j] - st[j]))[: units - sum(st)]:
+        st[j] += 1
+    bets = [{"legs": list(c), "fold": fold_name(len(c)), "stake": st[j] * unit,
+             "odds": round(prod_(o[i] for i in c), 2)} for j, (c, _) in enumerate(ws) if st[j] > 0]
+    bets.sort(key=lambda b: (len(b["legs"]), b["legs"]))
+    # 요약 (피나클 공정 확률 그대로 기준): 기대 손익, 수익 날 확률, 전액 잃을 확률
+    import itertools
+    import math
+    pf = [1 / q["fair_odds"] for q in picks]
+    ep = pp = pl = 0.0
+    for sc in itertools.product((1, 0), repeat=n):
+        pr = math.prod(pf[i] if w else 1 - pf[i] for i, w in enumerate(sc))
+        x = sum(b["stake"] * b["odds"] for b in bets if all(sc[i] for i in b["legs"])) - budget
+        ep += pr * x
+        pp += pr * (x > 0)
+        pl += pr * (x <= -budget + 1)
+    plan = {"exp_profit": int(round(ep, -3)), "p_profit": round(pp * 100), "p_lose_all": round(pl * 100)}
+    return bets, plan
+
+
+def current_bank():
+    """프로젝트 현재금액 = 30만 + 지금까지 확정 손익"""
+    try:
+        d = json.load(open(os.path.join(DOCS, "pnl.json"), encoding="utf-8"))
+        return BUDGET + int(d["summary"].get("profit") or 0)
+    except (OSError, ValueError, KeyError):
+        return BUDGET
+
+
 def fold_name(k):
     return "단폴더" if k == 1 else f"{k}폴더"
 
@@ -223,7 +301,7 @@ def settle(p, hg, ag):
     p["result"] = ("적중" if pnl >= full_win else "적중(반)") if pnl > 0 else "적특" if pnl == 0 else ("미적중" if pnl <= -0.999 else "미적중(반)")
 
 
-def save_history(date_key, date_label, picks, bets=None):
+def save_history(date_key, date_label, picks, bets=None, plan=None):
     os.makedirs(HIST, exist_ok=True)
     path = os.path.join(HIST, f"{date_key}.json")
     if os.path.exists(path):
@@ -233,6 +311,8 @@ def save_history(date_key, date_label, picks, bets=None):
     rec = {"date_key": date_key, "date": date_label, "picks": picks}
     if bets is not None:
         rec["bets"] = bets
+    if plan:
+        rec["plan"] = plan
     json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
@@ -410,9 +490,7 @@ def main():
         return
     start, cands, n_pin, matched = build(now)
     picks = cands[:TOP_N]
-    combos = make_bets(len(picks))
-    bets = [{"legs": list(c), "fold": fold_name(len(c)), "stake": BUDGET // len(combos),
-             "odds": round(prod_(picks[i]["best_odds"] for i in c), 2)} for c in combos]
+    bets, plan = plan_bets(picks)
     for p in picks:
         try:
             attach_espn(p)
@@ -422,9 +500,9 @@ def main():
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
            "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
-           "picks": picks, "bets": bets, "all": cands}
+           "picks": picks, "bets": bets, "plan": plan, "all": cands}
     json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    save_history(date_key, label, picks, bets)
+    save_history(date_key, label, picks, bets, plan)
     grade(now)
     print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 
