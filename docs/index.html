@@ -167,8 +167,9 @@ const lv = m => {
   if (fin) return ` <span class="live post">종료 ${fin}</span>`;
   return m.event_id ? ` <span class="live" data-ev="${m.event_id}" data-sp="${m.sport_code}" data-lg="${m.league_code}" data-ts="${m.kickoff_unix}"></span>` : "";
 };
-const s10 = m => m.p_hit != null ? `${Math.max(1, Math.min(10, Math.round(m.p_hit * 10)))}/10` : `${Math.min(10, Math.round(m.score * 10))}/10`;   // 예상 적중 확률 기준
-const ev10 = p => `${Math.max(1, Math.min(10, Math.round(10 / p.fair_odds)))}/10`;   // 피나클 공정 확률 기준 예상 적중 확률
+const pct = x => `${Math.max(1, Math.min(99, Math.round(x * 100)))}%`;
+const s10 = m => pct(m.p_hit != null ? m.p_hit : Math.min(1, m.score));   // 예상 적중률
+const ev10 = p => pct(1 / p.fair_odds);   // 피나클 공정 확률 = 예상 적중률
 const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : r.startsWith("적중") ? `<span class="tag hit">${r}</span>`
   : r.startsWith("미적중") ? `<span class="tag miss">${r}</span>`
