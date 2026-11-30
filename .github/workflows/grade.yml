@@ -31,10 +31,18 @@ jobs:
         run: |
           git config user.name "picks-bot"
           git config user.email "picks-bot@users.noreply.github.com"
-          end=$(( $(date +%s) + 350*60 ))
+          end=$(( $(date +%s) + 350*60 )); proto_go=""; daily_go=""
           while [ $(date +%s) -lt $end ]; do
             git pull --rebase -q || { git rebase --abort; git reset -q --hard origin/main; }
             python scripts/grade_only.py || true
+            # 예약 실행이 1~2시간씩 밀려서, 픽 뽑기도 이 루프가 제시간에 직접 시작함
+            hm=$(TZ=Asia/Seoul date +%H%M); tmr=$(TZ=Asia/Seoul date -d tomorrow +%F)
+            if [ "$hm" -ge 2037 ] && [ ! -f docs/history_proto/$tmr.json ] && [ "$proto_go" != "$tmr" ]; then
+              gh workflow run proto.yml --ref main && proto_go=$tmr || true
+            fi
+            if [ "$hm" -ge 2237 ] && ! grep -q "\"date_key\": \"$tmr\"" docs/picks.json && [ "$daily_go" != "$tmr" ]; then
+              gh workflow run daily.yml --ref main && daily_go=$tmr || true
+            fi
             git add -A docs
             if ! git diff --cached --quiet; then
               git commit -q -m "grade $(TZ=Asia/Seoul date +%F_%H%M)"
