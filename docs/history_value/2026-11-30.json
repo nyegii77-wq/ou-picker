@@ -93,7 +93,13 @@
    "avg_odds": 2.45,
    "pin_odds": 2.23,
    "fair_odds": 2.31,
-   "ev": 8.1
+   "ev": 8.1,
+   "event_id": "401883105",
+   "sport_code": "soccer",
+   "league_code": "esp.2",
+   "score": "1-3",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "G1",
@@ -111,7 +117,13 @@
    "avg_odds": 1.74,
    "pin_odds": 1.625,
    "fair_odds": 1.69,
-   "ev": 6.6
+   "ev": 6.6,
+   "event_id": "401896722",
+   "sport_code": "soccer",
+   "league_code": "gre.1",
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SP1",
@@ -129,7 +141,13 @@
    "avg_odds": 1.96,
    "pin_odds": 1.87,
    "fair_odds": 1.91,
-   "ev": 6.4
+   "ev": 6.4,
+   "event_id": "401882795",
+   "sport_code": "soccer",
+   "league_code": "esp.1",
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "D1",
@@ -147,7 +165,13 @@
    "avg_odds": 1.91,
    "pin_odds": 1.855,
    "fair_odds": 1.89,
-   "ev": 4.7
+   "ev": 4.7,
+   "event_id": "401884725",
+   "sport_code": "soccer",
+   "league_code": "ger.1",
+   "score": "0-4",
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "div": "F1",
@@ -165,7 +189,13 @@
    "avg_odds": 1.9,
    "pin_odds": 1.806,
    "fair_odds": 1.86,
-   "ev": 3.8
+   "ev": 3.8,
+   "event_id": "401876389",
+   "sport_code": "soccer",
+   "league_code": "fra.1",
+   "score": "1-3",
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "div": "G1",
@@ -183,7 +213,13 @@
    "avg_odds": 1.92,
    "pin_odds": 1.84,
    "fair_odds": 1.89,
-   "ev": 3.0
+   "ev": 3.0,
+   "event_id": "401896721",
+   "sport_code": "soccer",
+   "league_code": "gre.1",
+   "score": "3-2",
+   "pnl": 0.475,
+   "result": "적중(반)"
   },
   {
    "div": "I1",
@@ -201,7 +237,13 @@
    "avg_odds": 1.91,
    "pin_odds": 1.885,
    "fair_odds": 1.93,
-   "ev": 2.7
+   "ev": 2.7,
+   "event_id": "401874769",
+   "sport_code": "soccer",
+   "league_code": "ita.1",
+   "score": "4-0",
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ]
 }
