@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Probe
+        env:
+          PINNWIRE_KEY: ${{ secrets.PINNWIRE_KEY }}
         run: python scripts/betman_probe.py
       - name: Commit
         run: |
