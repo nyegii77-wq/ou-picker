@@ -1,10 +1,17 @@
-name: Proto picks (manual)
+name: Proto picks
 
 on:
+  schedule:
+    - cron: "37 11 * * *"   # 20:37 KST (새벽 경기 구매 마감 23:00 전)
+    - cron: "7 12 * * *"    # 21:07 KST 예비 (이미 뽑았으면 건너뜀)
   workflow_dispatch:
-  push:
-    paths:
-      - scripts/proto.py
+    inputs:
+      force:
+        description: "이미 뽑았어도 다시 뽑기 (1)"
+        default: "0"
+      skip_notify:
+        description: "알림 안 보내기 (1)"
+        default: "0"
 
 permissions:
   contents: write
@@ -24,6 +31,9 @@ jobs:
       - name: Proto value picks
         env:
           PINNWIRE_KEY: ${{ secrets.PINNWIRE_KEY }}
+          NTFY_TOPIC: oupick-3ycve7z32o1g
+          FORCE_PROTO: ${{ github.event.inputs.force || '0' }}
+          SKIP_NOTIFY: ${{ github.event.inputs.skip_notify || '0' }}
         run: python scripts/proto.py
       - name: Commit
         run: |

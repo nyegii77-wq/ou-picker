@@ -360,7 +360,8 @@ function loadVal() {
 // ---- 프로토 가치 픽 ----
 let proLoaded = false;
 function pcard(p, i, fold) {
-  const res = p.result ? `${resTag(p.result)}${p.score ? ` <span>결과 ${esc(p.score)}</span>` : ""}` : "";
+  const res = p.result ? `${resTag(p.result)}${p.score ? ` <span>결과 ${esc(p.score)}</span>` : ""}`
+    : p.deadline ? `구매 마감 <b style="color:var(--text)">${esc(p.deadline)}</b>` : "";
   return box({badge: ev10(p), sport: p.sport, league: p.league, tag: fold || "", kickoff: p.kickoff, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, foot: res});

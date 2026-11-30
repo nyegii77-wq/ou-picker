@@ -7,6 +7,7 @@
   - 피나클에서 같은 마켓·같은 기준점의 배당으로 마진을 뺀 공정 확률 계산
   - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 ≤ 2.5, 한 경기 1개, 하루 상위 3경기
   - 픽만 기록 (금액·베팅 구성 없음)
+  - 새벽 경기는 전날 23:00에 구매 마감이라, 하루 한 번 20:37(KST)에 뽑고 다시 뽑지 않음
   - 채점은 베트맨 공식 결과(gameResult)로 함
 수익을 보장하지 않는 실험.
 """
@@ -217,7 +218,8 @@ def build(now):
     for g in proto_rounds():
         rows += proto_rows(g)
     rows = [r for r in rows if r.get("protoStatus") == "2" and r.get("buyReject") == "0" and r.get("gameReject") == "0"
-            and start.timestamp() <= r["gameDate"] / 1000 < end.timestamp()]
+            and start.timestamp() <= r["gameDate"] / 1000 < end.timestamp()
+            and (r.get("endDate") or r["gameDate"]) / 1000 > now.timestamp() + 10 * 60]   # 구매 마감 10분 전까지만
     games = {}
     for r in rows:
         games.setdefault((r["itemCode"], r["homeName"], r["awayName"], r["gameDate"]), []).append(r)
@@ -253,9 +255,11 @@ def build(now):
             ev, r, slot, pf, o = max(opts, key=lambda x: x[0])
             mkt, lab = pick_label(r, slot)
             k = datetime.fromtimestamp(r["gameDate"] / 1000, KST)
+            dl = datetime.fromtimestamp((r.get("endDate") or r["gameDate"]) / 1000, KST)
             cands.append({
                 "sport": sname, "league": r.get("leagueName") or "", "kickoff": k.strftime("%m/%d %H:%M"),
-                "kickoff_unix": int(r["gameDate"] / 1000), "home": r["homeName"], "away": r["awayName"],
+                "kickoff_unix": int(r["gameDate"] / 1000), "deadline": dl.strftime("%m/%d %H:%M"),
+                "deadline_unix": int(dl.timestamp()), "home": r["homeName"], "away": r["awayName"],
                 "pin_home": e.get("home"), "pin_away": e.get("away"), "pin_league": e.get("league_name"),
                 "mkt": mkt, "pick": lab, "slot": slot, "best_odds": round(o, 2), "fair_odds": round(1 / pf, 2),
                 "ev": round(ev * 100, 1), "gmTs": r["gmTs"], "matchSeq": r["matchSeq"], "sgl": r.get("sgl") == "1",
@@ -325,6 +329,22 @@ def grade(now):
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def notify(label, picks):
+    topic = os.environ.get("NTFY_TOPIC", "")
+    if not topic or os.environ.get("SKIP_NOTIFY") == "1":
+        return
+    lines = [f"{i}) {p['kickoff'].split(' ')[-1]} {p['home']} vs {p['away']} {p['pick']} @{p['best_odds']:.2f} (마감 {p['deadline'].split(' ')[-1]})"
+             for i, p in enumerate(picks, 1)] or ["조건에 맞는 경기 없음"]
+    body = {"topic": topic, "title": f"🎯 {label} 프로토 픽", "message": "\n".join(lines),
+            "click": "https://nyegii77-wq.github.io/ou-picker/", "tags": ["dart"], "priority": 4}
+    try:
+        r = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
+                                   headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(r, timeout=30).read()
+    except Exception as e:  # noqa: BLE001
+        print("알림 실패", repr(e)[:80])
+
+
 def main():
     now = datetime.now(KST)
     if os.environ.get("GRADE_ONLY") == "1":
@@ -332,6 +352,11 @@ def main():
         return
     if not KEY or os.environ.get("AS_OF") or (os.environ.get("TARGET_DATE") and os.environ["TARGET_DATE"] < now.strftime("%Y-%m-%d")):
         print("프로토 가치 픽 건너뜀")
+        grade(now)
+        return
+    start0 = now.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1 if now.hour >= 18 else 0)
+    if os.path.exists(os.path.join(HIST, f"{start0:%Y-%m-%d}.json")) and os.environ.get("FORCE_PROTO") != "1":
+        print("오늘 프로토 픽은 이미 뽑음 (마감 지난 경기가 빠지지 않게 다시 뽑지 않음)")
         grade(now)
         return
     try:
@@ -348,6 +373,7 @@ def main():
                matched=matched, edge=EDGE * 100, cap=CAP, all=cands)
     json.dump(out, open(os.path.join(DOCS, "proto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     save_history(date_key, rec)
+    notify(label, picks)
     grade(now)
     print(f"프로토 {label}: 프로토 {n_games}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 
