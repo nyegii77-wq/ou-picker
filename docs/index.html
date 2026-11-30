@@ -335,7 +335,7 @@ function vcard(p, i, lite, inSlip) {
   const legacy = !!p.stake && !inSlip;
   const res = !p.result ? "" : (lite || inSlip) ? `${resTag(p.result)}${inSlip && p.score ? ` <span>결과 ${p.score}</span>` : ""}`
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({rec: !!lite, badge: ev10(p), sport: "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: !!lite, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
@@ -542,7 +542,7 @@ function quickSettle(card, hs, as) {
   } else {
     const key = card.dataset.key;
     if (key === "H") v = hs > as ? 1 : -1; else if (key === "A") v = as > hs ? 1 : -1; else if (key === "D") v = hs === as ? 1 : -1;
-    else if (key === "O" || key === "U") v = settleLine((key === "O" ? 1 : -1) * (hs + as - 2.5));
+    else if (key === "O" || key === "U") v = settleLine((key === "O" ? 1 : -1) * (hs + as - (isNaN(line) ? 2.5 : line)));
     else { const mg = key === "AHH" ? hs - as : as - hs; const ps = parts(line).map(L => settleLine(mg + L)); v = ps.reduce((a, b) => a + b, 0) / ps.length; }
   }
   const lab = v === 1 ? "적중" : v > 0 ? "적중(반)" : v === 0 ? "적특" : v === -1 ? "미적중" : "미적중(반)";

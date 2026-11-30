@@ -283,14 +283,194 @@ def build(now):
     return start, cands, len(events), matched
 
 
+# ---------- 축구 외 종목: 피나클 vs ESPN 제휴 업체 배당 ----------
+PIN_SPORT = {"basketball": 3, "hockey": 4, "football": 5, "baseball": 6}
+
+
+def amer(v):
+    """미국식 배당 → 소수 배당 (반올림 없이)"""
+    try:
+        v = str(v).strip().upper()
+        if v in ("EVEN", "EV"):
+            return 2.0
+        a = float(v.replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+    if a == 0:
+        return None
+    if abs(a) < 30:
+        return a if a > 1 else None
+    return 1 + a / 100 if a > 0 else 1 + 100 / abs(a)
+
+
+def _node(n, field):
+    """ESPN 배당 노드: current → close → open 순서로 값 찾기"""
+    if not isinstance(n, dict):
+        return None
+    for k in ("current", "close", "open"):
+        v = (n.get(k) or {}).get(field)
+        if v not in (None, ""):
+            return v
+    return None
+
+
+def _line(v):
+    try:
+        v = str(v).strip().lower().lstrip("ou")
+        return 0.0 if v in ("pk", "even") else float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def espn_markets(o):
+    """ESPN 배당 → [(mkt, key, line, 업체배당)]"""
+    out = []
+    ml = o.get("moneyline") or {}
+    hm = amer(_node(ml.get("home"), "odds") or (o.get("homeTeamOdds") or {}).get("moneyLine"))
+    am = amer(_node(ml.get("away"), "odds") or (o.get("awayTeamOdds") or {}).get("moneyLine"))
+    if hm and am:
+        out += [("ML", "H", None, hm), ("ML", "A", None, am)]
+    ps = o.get("pointSpread") or {}
+    hl = _line(_node(ps.get("home"), "line"))
+    if hl is None and o.get("spread") not in (None, ""):
+        hl = _line(o.get("spread"))
+    ho = amer(_node(ps.get("home"), "odds") or (o.get("homeTeamOdds") or {}).get("spreadOdds"))
+    ao = amer(_node(ps.get("away"), "odds") or (o.get("awayTeamOdds") or {}).get("spreadOdds"))
+    if hl is not None and ho and ao:
+        out += [("AH", "AHH", hl, ho), ("AH", "AHA", -hl, ao)]
+    tt = o.get("total") or {}
+    tl = _line(_node(tt.get("over"), "line"))
+    if tl is None and o.get("overUnder") not in (None, ""):
+        tl = _line(o.get("overUnder"))
+    oo = amer(_node(tt.get("over"), "odds") or o.get("overOdds"))
+    uo = amer(_node(tt.get("under"), "odds") or o.get("underOdds"))
+    if tl and oo and uo:
+        out += [("OU", "O", tl, oo), ("OU", "U", tl, uo)]
+    return out
+
+
+def pin_fair(p0, mkt, key, line):
+    """피나클 같은 마켓·같은 기준점 공정 확률"""
+    def lk(d, x):
+        for k in (f"{x:g}", str(x), f"{x:.1f}"):
+            if k in (d or {}):
+                return d[k]
+        for v in (d or {}).values():
+            h = v.get("hdp", v.get("points"))
+            if h is not None and abs(float(h) - x) < 1e-6:
+                return v
+        return None
+    if mkt == "ML":
+        ml = p0.get("money_line") or {}
+        if ml.get("home") and ml.get("away") and not ml.get("draw"):
+            f = novig(ml["home"], ml["away"])
+            return (f[0], ml["home"]) if key == "H" else (f[1], ml["away"])
+        return None
+    if mkt == "AH":
+        hl = line if key == "AHH" else -line
+        sp = lk(p0.get("spreads"), hl)
+        if sp and sp.get("home") and sp.get("away"):
+            f = novig(sp["home"], sp["away"])
+            return (f[0], sp["home"]) if key == "AHH" else (f[1], sp["away"])
+        return None
+    t = lk(p0.get("totals"), line)
+    if t and t.get("over") and t.get("under"):
+        f = novig(t["over"], t["under"])
+        return (f[0], t["over"]) if key == "O" else (f[1], t["under"])
+    return None
+
+
+def build_espn(start, end):
+    from update import LEAGUES
+    pins, cands, n_pin, matched = {}, [], 0, 0
+    days = sorted({(start + timedelta(hours=h)).astimezone(timezone.utc).strftime("%Y%m%d") for h in (0, 12, 23)})
+    for sport, code, ko, sport_ko in LEAGUES:
+        if sport not in PIN_SPORT:
+            continue
+        evs = []
+        for day in days:
+            try:
+                grp = "&groups=50" if "college-basketball" in code else "&groups=80" if code == "college-football" else ""
+                d = get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300{grp}", f"vsb_{code}_{day}")
+            except Exception:  # noqa: BLE001
+                d = None
+            evs += (d or {}).get("events") or []
+        seen = set()
+        for ev in evs:
+            if ev.get("id") in seen:
+                continue
+            seen.add(ev.get("id"))
+            try:
+                ts = datetime.fromisoformat(ev["date"].replace("Z", "+00:00"))
+            except (KeyError, ValueError):
+                continue
+            kk = ts.astimezone(KST)
+            if not (start <= kk < end):
+                continue
+            comp = (ev.get("competitions") or [{}])[0] or {}
+            cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
+            odds = [o for o in comp.get("odds") or [] if isinstance(o, dict)]
+            if "home" not in cs or "away" not in cs or not odds:
+                continue
+            sid = PIN_SPORT[sport]
+            if sid not in pins:
+                try:
+                    pins[sid] = json.loads(http(f"https://pinnwire.com/kit/v1/prematch/fixtures?sport_id={sid}&key={KEY}")).get("events") or []
+                except Exception as e:  # noqa: BLE001
+                    print("피나클 실패", sid, repr(e)[:80])
+                    pins[sid] = []
+                n_pin += len(pins[sid])
+            names = lambda c: [x for x in ((c.get("team") or {}).get(k) for k in ("displayName", "shortDisplayName", "location", "name")) if x]  # noqa: E731
+            best, bs = None, 0
+            for e in pins[sid]:
+                try:
+                    ets = datetime.fromisoformat(e["starts"].replace("Z", "+00:00")).timestamp()
+                except (KeyError, ValueError):
+                    continue
+                if abs(ets - ts.timestamp()) > 3 * 3600:
+                    continue
+                sc = min(max(_sim(n, e.get("home", "")) for n in names(cs["home"])),
+                         max(_sim(n, e.get("away", "")) for n in names(cs["away"])))
+                if sc > bs:
+                    best, bs = e, sc
+            if not best or bs < 0.7:
+                continue
+            matched += 1
+            p0 = (best.get("periods") or {}).get("num_0") or {}
+            good = []
+            for mkt, key, line, bo in espn_markets(odds[0]):
+                if not bo or bo > CAP:
+                    continue
+                f = pin_fair(p0, mkt, key, line)
+                if not f:
+                    continue
+                ev_ = f[0] * bo - 1
+                if EDGE <= ev_ <= 0.15:       # 15% 넘으면 잘못 짝지은 경기일 가능성
+                    good.append((ev_, mkt, key, line, bo, f))
+            if not good:
+                continue
+            ev_, mkt, key, line, bo, (pf, po) = max(good, key=lambda x: x[0])
+            lab = {"H": "홈승", "A": "원정승"}.get(key) or (f"홈 {fmt_line(line)}" if key == "AHH" else f"원정 {fmt_line(line)}" if key == "AHA"
+                                                         else f"오버 {line:g}" if key == "O" else f"언더 {line:g}")
+            cands.append({
+                "sport": sport_ko, "league": ko, "kickoff": kk.strftime("%m/%d %H:%M"), "kickoff_unix": int(kk.timestamp()),
+                "home": (cs["home"].get("team") or {}).get("displayName", ""), "away": (cs["away"].get("team") or {}).get("displayName", ""),
+                "mkt": mkt, "pick": lab, "key": key, "line": line, "best_odds": round(bo, 2), "pin_odds": round(po, 3),
+                "fair_odds": round(1 / pf, 2), "ev": round(ev_ * 100, 1), "book": ((odds[0].get("provider") or {}).get("name") or ""),
+                "event_id": str(ev.get("id")), "sport_code": sport, "league_code": code,
+            })
+    return cands, n_pin, matched
+
+
 def settle(p, hg, ag):
     o, k = p["best_odds"], p["key"]
     if k in ("H", "D", "A"):
         win = (k == "H" and hg > ag) or (k == "D" and hg == ag) or (k == "A" and hg < ag)
-        pnl = (o - 1) if win else -1
+        pnl = (o - 1) if win else 0 if (hg == ag and p.get("sport_code", "soccer") != "soccer") else -1
     elif k in ("O", "U"):
-        win = (hg + ag > 2.5) if k == "O" else (hg + ag < 2.5)
-        pnl = (o - 1) if win else -1
+        L = p.get("line") or 2.5
+        m = (hg + ag - L) * (1 if k == "O" else -1)
+        pnl = (o - 1) if m > 0 else 0 if m == 0 else -1
     else:
         pnl = ah_pnl((hg - ag) if k == "AHH" else (ag - hg), p["line"], o)
     p["score"] = f"{hg}-{ag}"
@@ -323,7 +503,7 @@ ESPN_OF = {v: k for k, v in FD_DIV.items()}
 
 def espn_event(p):
     """ESPN 경기 찾기 → (event, code) 또는 (None, code)"""
-    code = ESPN_OF.get(p["div"])
+    code = ESPN_OF.get(p.get("div"))
     if not code:
         return None, None
     k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
@@ -350,20 +530,25 @@ def attach_espn(p):
 
 def espn_score(p):
     """ESPN 경기 결과 (빠름). 없으면 None"""
-    code = ESPN_OF.get(p["div"])
+    sport = p.get("sport_code") or "soccer"
+    code = p.get("league_code") or ESPN_OF.get(p.get("div"))
     if not code:
         return None
     k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
     for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
-        d = get_json(f"{SITE}/soccer/{code}/scoreboard?dates={day}", f"score_{code}_{day}")
+        d = get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300", f"score_{code}_{day}")
         for ev in (d or {}).get("events") or []:
             comp = (ev.get("competitions") or [{}])[0] or {}
             cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}
             if "home" not in cs or "away" not in cs:
                 continue
-            nm = lambda c: [c.get("team", {}).get(x) or "" for x in ("displayName", "shortDisplayName", "name")]  # noqa: E731
-            if max(_sim(p["home"], n) for n in nm(cs["home"])) < 0.7 or max(_sim(p["away"], n) for n in nm(cs["away"])) < 0.7:
-                continue
+            if p.get("event_id"):
+                if str(ev.get("id")) != p["event_id"]:
+                    continue
+            else:
+                nm = lambda c: [c.get("team", {}).get(x) or "" for x in ("displayName", "shortDisplayName", "name")]  # noqa: E731
+                if max(_sim(p["home"], n) for n in nm(cs["home"])) < 0.7 or max(_sim(p["away"], n) for n in nm(cs["away"])) < 0.7:
+                    continue
             st = ((ev.get("status") or {}).get("type") or {})
             if "POSTPONED" in st.get("name", "") or "CANCEL" in st.get("name", ""):
                 return "void"
@@ -404,6 +589,8 @@ def grade(now):
                 hg, ag = es
                 settle(p, hg, ag)
                 changed = True
+                continue
+            if not p.get("date_uk"):
                 continue
             d = datetime.strptime(p["date_uk"], "%d/%m/%Y")
             ck = (season_code(d), p["div"])
@@ -493,6 +680,13 @@ def main():
         grade(now)
         return
     start, cands, n_pin, matched = build(now)
+    try:
+        c2, n2, m2 = build_espn(start, start + timedelta(days=1))
+        cands = sorted(cands + c2, key=lambda c: -c["ev"])
+        n_pin, matched = n_pin + n2, matched + m2
+        print(f"축구 외 종목: 매칭 {m2}, 후보 {len(c2)}")
+    except Exception as e:  # noqa: BLE001
+        print("축구 외 종목 실패", repr(e)[:200])
     picks = cands            # 조건(기대값 2% 이상, 배당 2.5 이하) 넘은 경기 전부 나열, 금액·조합 없음
     bets, plan = [], {}
     for p in picks:
