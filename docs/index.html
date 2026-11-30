@@ -305,13 +305,14 @@ function pnlChart(days) {
 function loadPnl(file = "pnl.json", elId = "pnl") {
   fetch(file + "?t=" + Date.now()).then(r => r.json()).then(d => {
     const s = d.summary, col = s.profit >= 0 ? "var(--hit)" : "var(--miss)";
+    const START = 300000, cur = START + s.profit, roi = Math.round(s.profit / START * 1000) / 10;   // 출발금액 30만원 고정
     document.getElementById(elId).innerHTML = `<div class="stats">
       <div class="stat"><b style="color:${col}">${s.profit >= 0 ? "+" : ""}${won(s.profit)}</b><span>순수익</span></div>
-      <div class="stat"><b style="color:${col}">${s.roi == null ? "–" : (s.roi >= 0 ? "+" : "") + s.roi + "%"}</b><span>수익률</span></div>
+      <div class="stat"><b style="color:${col}">${(roi >= 0 ? "+" : "") + roi + "%"}</b><span>수익률</span></div>
       <div class="stat"><b>${s.hit}/${s.miss}/${s.push}</b><span style="font-size:11px">적중/미적중/적특</span></div></div>
       <div class="stats">
-      <div class="stat"><b style="font-size:16px">${won(s.staked)}</b><span>총 베팅</span></div>
-      <div class="stat"><b style="font-size:16px">${won(s.returned)}</b><span>총 회수</span></div>
+      <div class="stat"><b style="font-size:16px">${won(START)}</b><span>출발금액</span></div>
+      <div class="stat"><b style="font-size:16px;color:${col}">${won(cur)}</b><span>현재금액</span></div>
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
 `;
     setTimeout(fitNames, 30);
@@ -346,6 +347,7 @@ function betsBlock(rec) {
 }
 
 
+setInterval(() => { if (!document.hidden && valLoaded && !document.getElementById("v-val").hidden) loadPnl(); }, 60000);
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
   loadPnl();
