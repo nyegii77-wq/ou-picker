@@ -4,9 +4,9 @@
   "date": "11월 30일 (월) 경기",
   "picks": {
    "hit": 1,
-   "miss": 0,
+   "miss": 1,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "축구",
@@ -83,7 +83,10 @@
      "league_code": "chi.1",
      "favorite": true,
      "rank": 2,
-     "p_hit": 0.584
+     "p_hit": 0.584,
+     "final_total": 2,
+     "final_score": "2-0",
+     "result": "미적중"
     }
    ]
   }
