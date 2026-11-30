@@ -39,7 +39,6 @@
   .teams { font-size:16px; font-weight:600; margin:6px 0 10px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
   .pick { white-space:nowrap; font-size:15px; font-weight:800; }
   .pick.OVER { color:var(--over); } .pick.UNDER { color:var(--under); }
-  a.odds { text-decoration:none; }
   .odds { color:#000; font-weight:700; font-size:.85em; background:var(--accent); padding:1px 6px; border-radius:6px; margin-left:4px; }
   .hint { color:var(--sub); font-weight:400; font-size:11px; margin-left:4px; }
   .mintag { font-size:10px; font-weight:700; color:var(--accent); border:1px solid var(--accent); border-radius:5px; padding:0 4px; margin-left:4px; }
@@ -159,17 +158,8 @@ const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
 const cls = n => n > 0 ? "pos" : "neg";
 const kr = s => s === "OVER" ? "오버" : "언더";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-// 배당 출처 링크
-function srcUrl(book, m) {
-  const b = (book || "").toLowerCase();
-  if (b === "betman") return "https://www.betman.co.kr/main/mainPage/gamebuy/buyableGameList.do";
-  if (b.includes("football-data")) return "https://www.football-data.co.uk/matches.php";
-  if (b.includes("draft")) return "https://sportsbook.draftkings.com/";
-  return gameUrl(m.sport_code, m.league_code, m.event_id) || "https://www.espn.com/";
-}
-const oddsA = (v, book, m) => `<a class="odds" href="${srcUrl(book, m)}" target="_blank" rel="noopener">@${v.toFixed(2)}</a>`;
 const od = (m, side) => { const v = side === "OVER" ? m.odds_over : side === "UNDER" ? m.odds_under : null;
-  return v ? ` ${oddsA(v, m.provider, m)}` : ""; };
+  return v ? ` <span class="odds">@${v.toFixed(2)}</span>` : ""; };
 const est = m => m.line_src === "est" ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">추정</span>` : "";
 const fillTag = m => m.fill ? `<span class="mintag" style="color:#9b9b9b;border-color:#9b9b9b">보충</span>` : "";
 const lv = m => {
@@ -363,7 +353,7 @@ function vcard(p, i, lite, inSlip) {
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
   return box({rec: !!lite, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
-              odds: oddsA(p.best_odds, p.book || "football-data", p), result: p.result, calc: vCalc(p),
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
 }
 // 베팅 구성 (2폴더 × 3 등)
@@ -431,7 +421,7 @@ function pcard(p, i, fold) {
     : p.deadline ? `구매 마감 <b style="color:var(--text)">${esc(p.deadline)}</b>` : "";
   return box({badge: ev10(p), sport: p.sport, league: p.league, tag: fold || "", kickoff: p.kickoff, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
-              odds: oddsA(p.best_odds, "betman", p), result: p.result, foot: res});
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, foot: res});
 }
 function showPDay(key) {
   PSEL = key;
