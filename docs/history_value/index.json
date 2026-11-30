@@ -70,7 +70,10 @@
     "ev": 3.1,
     "event_id": "401875019",
     "sport_code": "soccer",
-    "league_code": "ita.1"
+    "league_code": "ita.1",
+    "score": "0-1",
+    "pnl": -0.5,
+    "result": "미적중(반)"
    },
    {
     "sport": "농구",
