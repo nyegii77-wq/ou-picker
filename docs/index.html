@@ -116,7 +116,7 @@
   <div class="tabs">
     <button id="t-all" class="on" onclick="show('all')">오늘의픽</button>
     <button id="t-hist" onclick="show('hist')">지난기록</button>
-    <button id="t-val" onclick="show('val')">가치 픽</button>
+    <button id="t-val" onclick="show('val')">추천픽</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
@@ -130,7 +130,7 @@
     <div id="pnl"></div>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
-    <h2 id="vtitle">오늘의 가치 픽</h2>
+    <h2 id="vtitle">오늘의 추천픽</h2>
     <div id="vpicks"></div>
   </section>
 
@@ -218,7 +218,7 @@ function row(m) {
 }
 
 
-// 오늘의픽 탭: 오버/언더 + 가치 픽 합쳐서 n/10 높은 순
+// 오늘의픽 탭: 오버/언더 + 추천픽 합쳐서 n/10 높은 순
 Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
              fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null)]).then(([d, v]) => {
   DATA = d;
@@ -228,7 +228,7 @@ Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() =>
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 });
 
-// 오버/언더 + 가치 픽을 하나로, n/10(예상 적중 확률) 높은 순
+// 오버/언더 + 추천픽을 하나로, n/10(예상 적중 확률) 높은 순
 function probOU(m) { return m.p_hit != null ? m.p_hit : Math.min(1, m.score); }
 function probV(p) { return 1 / p.fair_odds; }
 function mergedList(ou, vrec, withFoot) {
@@ -246,8 +246,8 @@ function countRes(list) {
           pu: r.filter(x => x === "적특" || x === "취소").length, w: r.filter(x => !x).length};
 }
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
-// 달력 공통: v = 가치 픽, p = 프로토
-const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle", name: "가치 픽"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle", name: "프로토 픽", H: [], T: null, sel: null}};
+// 달력 공통: v = 추천픽, p = 프로토
+const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle", name: "추천픽"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle", name: "프로토 픽", H: [], T: null, sel: null}};
 let PH = [], PTODAY = null, PSEL = null, PCALM = null;
 function dayUnits(d) { return d.bets ? d.bets : (d.picks || []).map(p => ({result: p.result, profit: p.profit})); }
 function dayProfit(d) { return dayUnits(d).reduce((a, u) => a + (u.result ? (u.profit ?? 0) : 0), 0); }
@@ -282,8 +282,8 @@ function showVDay(key) {
   VSEL = key;
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
-  document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 가치 픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 가치 픽`;
-  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? vlist(d) + betsBlock(d) : `<div class="empty">이 날은 가치 픽이 없어요.</div>`;
+  document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
+  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? vlist(d) + betsBlock(d) : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -357,7 +357,7 @@ function loadVal() {
 }
 
 
-// ---- 프로토 가치 픽 ----
+// ---- 프로토 추천픽 ----
 let proLoaded = false;
 function pcard(p, i, fold) {
   const res = p.result ? `${resTag(p.result)}${p.score ? ` <span>결과 ${esc(p.score)}</span>` : ""}`
@@ -410,7 +410,7 @@ function renderHVal(key) {
   const v = HVAL[key], el = document.getElementById("hval");
   if (!v || !(v.picks || []).length) { el.innerHTML = ""; return; }
   const prof = dayProfit(v), done = dayUnits(v).some(u => u.result);
-  el.innerHTML = `<h2>💰 가치 픽 <small class="hint">${done ? `이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}` : "결과 대기"}</small></h2>`
+  el.innerHTML = `<h2>💰 추천픽 <small class="hint">${done ? `이날 손익 ${prof >= 0 ? "+" : ""}${won(prof)}` : "결과 대기"}</small></h2>`
     + vlist(v) + betsBlock(v);
 }
 function showDay(key) {
