@@ -50,7 +50,10 @@
    "ev": 2.3,
    "event_id": "401888237",
    "sport_code": "soccer",
-   "league_code": "tur.1"
+   "league_code": "tur.1",
+   "result": "적중",
+   "score": "1-1",
+   "pnl": 0.8
   },
   {
    "div": "I1",
