@@ -1,5 +1,103 @@
 [
  {
+  "date_key": "2026-12-01",
+  "date": "12월 01일 (화) 경기",
+  "picks": [
+   {
+    "div": "I1",
+    "league": "세리에A",
+    "kickoff": "12/01 04:45",
+    "kickoff_unix": 1796067900,
+    "date_uk": "30/11/2026",
+    "home": "Cagliari",
+    "away": "Milan",
+    "mkt": "AH",
+    "pick": "홈 +0.75",
+    "key": "AHH",
+    "line": 0.75,
+    "best_odds": 1.95,
+    "avg_odds": 1.88,
+    "pin_odds": 1.833,
+    "fair_odds": 1.87,
+    "ev": 4.3,
+    "event_id": "401875019",
+    "sport_code": "soccer",
+    "league_code": "ita.1"
+   },
+   {
+    "div": "I1",
+    "league": "세리에A",
+    "kickoff": "12/01 02:30",
+    "kickoff_unix": 1796059800,
+    "date_uk": "30/11/2026",
+    "home": "Lecce",
+    "away": "Atalanta",
+    "mkt": "1X2",
+    "pick": "원정승",
+    "key": "A",
+    "line": null,
+    "best_odds": 1.98,
+    "avg_odds": 1.84,
+    "pin_odds": 1.855,
+    "fair_odds": 1.9,
+    "ev": 4.0,
+    "event_id": "401875095",
+    "sport_code": "soccer",
+    "league_code": "ita.1"
+   },
+   {
+    "div": "SP1",
+    "league": "라리가",
+    "kickoff": "12/01 05:00",
+    "kickoff_unix": 1796068800,
+    "date_uk": "30/11/2026",
+    "home": "Espanol",
+    "away": "Getafe",
+    "mkt": "OU",
+    "pick": "오버 2.5",
+    "key": "O",
+    "line": null,
+    "best_odds": 2.5,
+    "avg_odds": 2.41,
+    "pin_odds": 2.35,
+    "fair_odds": 2.43,
+    "ev": 2.8,
+    "event_id": "401882792",
+    "sport_code": "soccer",
+    "league_code": "esp.1"
+   }
+  ],
+  "bets": [
+   {
+    "legs": [
+     0,
+     1
+    ],
+    "fold": "2폴더",
+    "stake": 100000,
+    "odds": 3.86
+   },
+   {
+    "legs": [
+     0,
+     2
+    ],
+    "fold": "2폴더",
+    "stake": 100000,
+    "odds": 4.88
+   },
+   {
+    "legs": [
+     1,
+     2
+    ],
+    "fold": "2폴더",
+    "stake": 100000,
+    "odds": 4.95
+   }
+  ]
+ },
+ {
   "date_key": "2026-11-30",
   "date": "11월 30일 (월) 경기",
   "picks": [
