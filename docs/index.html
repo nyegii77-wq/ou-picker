@@ -375,7 +375,7 @@ function showPDay(key) {
   if (!d || !(d.picks || []).length) { el.innerHTML = `<div class="empty">이 날은 프로토 픽이 없어요.</div>`; return; }
   const f = (d.bets && d.bets.length) ? d.bets[0].fold : "";
   el.innerHTML = d.picks.map((p, i) => pcard(p, i, f)).join("")
-    + (d.bets && d.bets.length ? betsBlock(d) : `<div class="meta">한경기구매가 안 되는 경기라 베팅 없이 기록만 해요.</div>`);
+    + betsBlock(d);
   setTimeout(fitNames, 50);
 }
 function loadPro() {

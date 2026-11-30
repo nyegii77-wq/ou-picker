@@ -6,7 +6,7 @@
   - 같은 종목·같은 시작 시간의 피나클 경기와 짝지음 (팀명이 한글이라 시간 + 배당 모양으로 매칭)
   - 피나클에서 같은 마켓·같은 기준점의 배당으로 마진을 뺀 공정 확률 계산
   - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 ≤ 2.5, 한 경기 1개, 하루 상위 3경기
-  - 베팅 구성(모의, 하루 30만원): 3경기 → 2폴더 3개, 2경기 → 2폴더 1개, 1경기 → 한경기구매 가능할 때만 단폴더
+  - 베팅 구성(모의, 하루 30만원): 3경기 → 2폴더 3개, 2경기 → 2폴더 1개, 1경기 → 단폴더 (한경기구매 규정은 따지지 않음)
   - 채점은 베트맨 공식 결과(gameResult)로 함
 수익을 보장하지 않는 실험.
 """
@@ -361,8 +361,6 @@ def main():
         return
     picks = cands[:TOP_N]
     combos = make_bets(len(picks))
-    if len(picks) == 1 and not picks[0]["sgl"]:
-        combos = []                      # 한경기구매 안 되는 경기는 단폴더 불가
     bets = [{"legs": list(c), "fold": fold_name(len(c)), "stake": BUDGET // len(combos),
              "odds": round(prod_(picks[i]["best_odds"] for i in c), 2)} for c in combos]
     date_key = start.strftime("%Y-%m-%d")
