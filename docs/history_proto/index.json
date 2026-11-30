@@ -23,16 +23,6 @@
     "matchSeq": 6875,
     "sgl": false
    }
-  ],
-  "bets": [
-   {
-    "legs": [
-     0
-    ],
-    "fold": "단폴더",
-    "stake": 300000,
-    "odds": 1.74
-   }
   ]
  }
 ]
