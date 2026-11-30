@@ -1,8 +1,96 @@
 {
- "sofa_live_bk": {
-  "err": "<HTTPError 403: 'Forbidden'>"
- },
- "sofa_www": {
-  "err": "<HTTPError 403: 'Forbidden'>"
- }
+ "크로아티아_남자": [
+  {
+   "betTypNm": "일반 승패",
+   "mchScore": null,
+   "gameResult": "4",
+   "protoStatus": "4",
+   "matchSeq": 6874,
+   "live": "N",
+   "endDate": 1796047200000
+  },
+  {
+   "betTypNm": "일반 소수핸디캡",
+   "mchScore": null,
+   "gameResult": null,
+   "protoStatus": "3",
+   "matchSeq": 6875,
+   "live": "N",
+   "endDate": 1796047200000
+  },
+  {
+   "betTypNm": "일반 언더오버",
+   "mchScore": null,
+   "gameResult": null,
+   "protoStatus": "3",
+   "matchSeq": 6876,
+   "live": "N",
+   "endDate": 1796047200000
+  },
+  {
+   "betTypNm": "일반 홀짝",
+   "mchScore": null,
+   "gameResult": null,
+   "protoStatus": "3",
+   "matchSeq": 6877,
+   "live": "N",
+   "endDate": 1796047200000
+  }
+ ],
+ "_keys": [
+  "itemCode",
+  "itemName",
+  "gameName",
+  "gameDate",
+  "endDate",
+  "unsetEndDate",
+  "leagueCode",
+  "leagueName",
+  "leagueShortName",
+  "domastic",
+  "managedLeague",
+  "meetStadiumFullName",
+  "matchSeq",
+  "homeId",
+  "awayId",
+  "homeName",
+  "awayName",
+  "winTxt",
+  "winAllot",
+  "drawTxt",
+  "drawAllot",
+  "loseTxt",
+  "loseAllot",
+  "handi",
+  "winHandi",
+  "drawHandi",
+  "loseHandi",
+  "neutral",
+  "noticeNo",
+  "gameReject",
+  "buyReject",
+  "protoStatus",
+  "gameResult",
+  "gameSubject",
+  "live",
+  "sgl",
+  "unsetSchedule",
+  "mchScore",
+  "betId",
+  "betNm",
+  "betTypId",
+  "betTypNm",
+  "prlYn",
+  "grndsYn",
+  "grndsList",
+  "relatedGmYn",
+  "gameKey",
+  "natId",
+  "natGmsNm",
+  "lngtrYn",
+  "wlTypClCd",
+  "matchSportId",
+  "sortSeq",
+  "gmTs"
+ ]
 }
