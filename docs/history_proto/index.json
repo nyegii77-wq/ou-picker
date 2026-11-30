@@ -8,6 +8,8 @@
     "league": "FIBA 남자농구 월드컵예선",
     "kickoff": "12/01 04:00",
     "kickoff_unix": 1796065200,
+    "deadline": "11/30 23:00",
+    "deadline_unix": 1796047200,
     "home": "크로아티아_남자",
     "away": "네덜란드_남자",
     "pin_home": "Croatia",
