@@ -71,14 +71,14 @@ def kelly_weights(p, o, base_ratio, iters=800):
     return list(zip(combos, w))
 
 
-PLAN_BASE = float(os.environ.get("PLAN_BASE", "3"))     # 잔고를 하루 예산의 몇 배로 볼지 (클수록 다폴더 쪽)
-PLAN_SHRINK = float(os.environ.get("PLAN_SHRINK", "0.5"))   # 추정 기대값을 얼마나 믿을지 (과대추정 보정)
+PLAN_BASE = float(os.environ.get("PLAN_BASE", "1000"))  # 잔고를 하루 예산의 몇 배로 볼지 (클수록 다폴더 쪽). research5 학습 구간 수익 1위
+PLAN_SHRINK = float(os.environ.get("PLAN_SHRINK", "1.0"))  # 추정 기대값을 얼마나 믿을지
 
 
 def plan_bets(picks, budget=BUDGET, unit=10000):
     """
     매일 그날 경기·확률을 보고 30만원을 어떻게 나눌지 정함 (고정 규칙 없음).
-    후보: 단폴더 전부 + 2폴더 전부 + 3폴더 전부. 경기별 확률 = 피나클 공정 확률(기대값은 절반만 믿음).
+    후보: 단폴더 전부 + 2폴더 전부 + 3폴더 전부. 경기별 확률 = 피나클 공정 확률.
     모든 적중/미적중 경우의 수에서 잔고의 기대 로그값(켈리 기준)이 최대가 되게 배분.
     → 확률·기대값 높은 경기에 더, 묶는 게 이득이면 다폴더, 위험하면 단폴더로 감.
     설정값(PLAN_BASE, PLAN_SHRINK)은 과거 시즌 백테스트(research5)로 고름.
@@ -443,6 +443,9 @@ def grade(now):
         src_rec = next((r for r in index if r.get("date_key") == v.get("date_key")), None)
         if src_rec and src_rec.get("bets") and v.get("bets") != src_rec["bets"]:
             v["bets"] = src_rec["bets"]
+            hit = True
+        if src_rec and src_rec.get("plan") and v.get("plan") != src_rec["plan"]:
+            v["plan"] = src_rec["plan"]
             hit = True
         if hit:
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -71,31 +71,19 @@
    {
     "legs": [
      0,
-     1
-    ],
-    "fold": "2폴더",
-    "stake": 100000,
-    "odds": 3.86
-   },
-   {
-    "legs": [
-     0,
-     2
-    ],
-    "fold": "2폴더",
-    "stake": 100000,
-    "odds": 4.88
-   },
-   {
-    "legs": [
      1,
      2
     ],
-    "fold": "2폴더",
-    "stake": 100000,
-    "odds": 4.95
+    "fold": "3폴더",
+    "stake": 300000,
+    "odds": 9.65
    }
-  ]
+  ],
+  "plan": {
+   "exp_profit": 35000,
+   "p_profit": 12,
+   "p_lose_all": 88
+  }
  },
  {
   "date_key": "2026-11-30",
@@ -118,14 +106,12 @@
     "pin_odds": 1.654,
     "fair_odds": 1.71,
     "ev": 15.8,
-    "stake": 100000,
     "fold": "단폴더",
     "event_id": "401878928",
     "sport_code": "soccer",
     "league_code": "bel.1",
     "score": "0-1",
     "pnl": 0.98,
-    "profit": 98000,
     "result": "적중"
    },
    {
@@ -145,14 +131,12 @@
     "pin_odds": 1.676,
     "fair_odds": 1.72,
     "ev": 9.5,
-    "stake": 100000,
     "fold": "단폴더",
     "event_id": "401876386",
     "sport_code": "soccer",
     "league_code": "fra.1",
     "score": "3-2",
     "pnl": 0.88,
-    "profit": 88000,
     "result": "적중"
    },
    {
@@ -172,16 +156,34 @@
     "pin_odds": 1.613,
     "fair_odds": 1.66,
     "ev": 8.4,
-    "stake": 100000,
     "fold": "단폴더",
     "event_id": "401882295",
     "sport_code": "soccer",
     "league_code": "esp.2",
     "score": "0-0",
     "pnl": 0.4,
-    "profit": 40000,
     "result": "적중(반)"
    }
-  ]
+  ],
+  "bets": [
+   {
+    "legs": [
+     0,
+     1,
+     2
+    ],
+    "fold": "3폴더",
+    "stake": 300000,
+    "odds": 6.7,
+    "return": 1563408,
+    "profit": 1263408,
+    "result": "적중"
+   }
+  ],
+  "plan": {
+   "exp_profit": 112000,
+   "p_profit": 20,
+   "p_lose_all": 80
+  }
  }
 ]

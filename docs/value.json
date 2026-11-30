@@ -75,29 +75,12 @@
   {
    "legs": [
     0,
-    1
-   ],
-   "fold": "2폴더",
-   "stake": 100000,
-   "odds": 3.86
-  },
-  {
-   "legs": [
-    0,
-    2
-   ],
-   "fold": "2폴더",
-   "stake": 100000,
-   "odds": 4.88
-  },
-  {
-   "legs": [
     1,
     2
    ],
-   "fold": "2폴더",
-   "stake": 100000,
-   "odds": 4.95
+   "fold": "3폴더",
+   "stake": 300000,
+   "odds": 9.65
   }
  ],
  "all": [
@@ -164,5 +147,10 @@
    "sport_code": "soccer",
    "league_code": "esp.1"
   }
- ]
+ ],
+ "plan": {
+  "exp_profit": 35000,
+  "p_profit": 12,
+  "p_lose_all": 88
+ }
 }

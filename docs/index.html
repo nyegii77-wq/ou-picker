@@ -365,7 +365,9 @@ function slipList(rec) {
     </div>`;
   }).join("");
   const tot = bets.reduce((a, b) => a + (b.stake || 0), 0);
-  return (tot ? `<div class="meta" style="margin:-4px 0 10px">총 ${won(tot)}</div>` : "") + html;
+  const pl = rec.plan;
+  const info = tot ? `<div class="meta" style="margin:-4px 0 10px">총 ${won(tot)}${pl ? ` · 기대수익 ${pl.exp_profit >= 0 ? "+" : ""}${won(pl.exp_profit)} · 수익 날 확률 ${pl.p_profit}%` : ""}</div>` : "";
+  return info + html;
 }
 function betsBlock(rec) {
   const bets = rec.bets || [];
