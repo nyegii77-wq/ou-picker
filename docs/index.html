@@ -309,10 +309,11 @@ function showVDay(key) {
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
   const c = countRes((d && d.picks) || []);
-  document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px">
+  document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px;grid-template-columns:repeat(4,1fr)">
     <div class="stat"><b>${c.w}</b><span>대기</span></div>
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
-    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div></div>`;
+    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
+    <div class="stat"><b style="color:var(--accent)">${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div></div>`;
   document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? byTime(d.picks).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
