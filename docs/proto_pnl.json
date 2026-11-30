@@ -1,0 +1,14 @@
+{
+ "updated_at": "2026-11-30 20:35 KST",
+ "summary": {
+  "staked": 0,
+  "returned": 0,
+  "hit": 0,
+  "miss": 0,
+  "push": 0,
+  "wait": 0,
+  "bets": 0,
+  "profit": 0,
+  "roi": null
+ }
+}
