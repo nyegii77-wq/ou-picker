@@ -117,7 +117,7 @@
   <div class="tabs">
     <button id="t-all" class="on" onclick="show('all')">오늘의픽</button>
     <button id="t-hist" onclick="show('hist')">지난기록</button>
-    <button id="t-val" onclick="show('val')">추천픽</button>
+    <button id="t-val" onclick="show('val')">프로젝트</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
@@ -127,7 +127,7 @@
   </section>
 
   <section id="v-val" hidden>
-    <h2>💰 수익 현황</h2>
+    <h2 id="vday">💰 프로젝트</h2>
     <div id="pnl"></div>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
@@ -353,6 +353,10 @@ function loadVal() {
                fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     VTODAY = v;
     VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
+    // 프로젝트 n일차 = 픽이 나온 날 수
+    const pd = new Set(VH.filter(x => (x.picks || []).length).map(x => x.date_key));
+    if (v && (v.picks || []).length) pd.add(v.date_key);
+    document.getElementById("vday").textContent = `💰 프로젝트 ${pd.size}일차`;
     showVDay(todayKST());
   });
 }
