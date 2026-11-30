@@ -493,10 +493,12 @@ function showDay(key) {
     }
     const c = countRes(ou.filter(m => m.side).concat((vrec && vrec.picks) || []));
     const prof = vrec ? dayProfit(vrec) : null;
-    document.getElementById("dstats").innerHTML = `<div class="stats">
-      <div class="stat"><b>${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div>
+    const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–", today = key === todayKST();
+    document.getElementById("dstats").innerHTML = `<div class="stats"${today ? ` style="grid-template-columns:repeat(4,1fr)"` : ""}>
+      ${today ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
       <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
-      <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div></div>
+      <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
+      <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>
       <div class="meta">${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 · 전체 ${items.length}경기${c.pu ? ` · 적특 ${c.pu}` : ""}${c.w ? ` · 대기 ${c.w}` : ""}</div>`;
     document.getElementById("hist").innerHTML = items.map((it, i) => it.html(i)).join("");
     setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
