@@ -82,6 +82,7 @@
   .card.bet { padding:12px 14px; }
   .betrow { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:14px; flex-wrap:wrap; }
   .betamt { white-space:nowrap; color:var(--sub); font-size:13px; }
+  .rectag { font-size:10px; font-weight:800; color:var(--accent); border:1px solid var(--accent); border-radius:5px; padding:0 4px; margin-left:6px; vertical-align:1px; }
   .card.hitc { border-left-color:#22c55e; } .card.missc { border-left-color:#ef4444; }
   .rank { color:var(--sub); font-weight:700; margin-right:6px; }
   .grid { display:grid; grid-template-columns:auto 1fr auto auto; gap:4px 12px; font-size:13px; font-variant-numeric:tabular-nums; }
@@ -195,7 +196,7 @@ function box(o) {
   const url = gameUrl(o.sp, o.lg, o.ev);
   return `<div class="card${rc}"${o.result ? "" : (o.calc || "")}${url ? ` data-url="${url}"` : ""}>
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}${o.tag ? ` <span class="foldtag">${o.tag}</span>` : ""}</span>
-      <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}</span></div>
+      <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}${o.rec ? `<span class="rectag">추천!</span>` : ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
       <span class="tm"><div class="tm1">${esc(o.home)} <span class="vs">vs</span> ${esc(o.away)}</div></span>
       <span class="pk">${o.pick}${o.odds || ""}</span></div>
@@ -320,7 +321,7 @@ function vcard(p, i, lite) {
   const legacy = !!p.stake;
   const res = !p.result ? "" : lite ? resTag(p.result)
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({badge: ev10(p), sport: "축구", league: p.league, tag: lite ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: !!lite, badge: ev10(p), sport: "축구", league: p.league, tag: lite ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
