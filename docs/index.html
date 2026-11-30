@@ -242,13 +242,22 @@ Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() =>
 // 오버/언더 + 추천픽을 하나로, n/10(예상 적중 확률) 높은 순
 function probOU(m) { return m.p_hit != null ? m.p_hit : Math.min(1, m.score); }
 function probV(p) { return 1 / p.fair_odds; }
+// 경기 시작 시간 (정렬용): kickoff_unix 없으면 "MM/DD HH:MM" 로 계산
+function kt(m) {
+  if (m.kickoff_unix) return m.kickoff_unix;
+  const x = /(\d+)\/(\d+) (\d+):(\d+)/.exec(m.kickoff || "");
+  if (!x) return 9e12;
+  const now = new Date(), y = now.getUTCFullYear() - (now.getUTCMonth() === 0 && +x[1] === 12 ? 1 : 0);
+  return Date.UTC(y, x[1] - 1, x[2], x[3] - 9, x[4]) / 1000;
+}
+const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
 function mergedList(ou, vrec, withFoot) {
   const f = vrec && vrec.bets && vrec.bets.length ? vrec.bets[0].fold : "단폴더";
-  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), html: i => box({
+  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({
       badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
       home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: withFoot ? resLine(m) : ""})}))
-    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f}, i, true)})));
-  items.sort((a, b) => b.n - a.n);
+    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f}, i, true)})));
+  items.sort((a, b) => a.t - b.t || b.n - a.n);   // 경기 시작 빠른 순
   return items;
 }
 function countRes(list) {
@@ -297,7 +306,7 @@ function showVDay(key) {
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
-  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? d.picks.map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? byTime(d.picks).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -414,7 +423,7 @@ function showPDay(key) {
   document.getElementById("ptitle").textContent = key === todayKST() ? "오늘의 프로토 픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 프로토 픽`;
   const el = document.getElementById("ppicks");
   if (!d || !(d.picks || []).length) { el.innerHTML = `<div class="empty">이 날은 프로토 픽이 없어요.</div>`; return; }
-  el.innerHTML = d.picks.map((p, i) => pcard(p, i)).join("");
+  el.innerHTML = byTime(d.picks).map((p, i) => pcard(p, i)).join("");
   setTimeout(fitNames, 50);
 }
 function loadPro() {

@@ -483,18 +483,19 @@ def settle(p, hg, ag):
 
 
 def save_history(date_key, date_label, picks, bets=None, plan=None):
+    """한 번 올라간 추천픽은 빼지 않음. 다시 돌리면 새로 조건을 넘은 경기만 추가. 반환: 합친 픽 목록"""
     os.makedirs(HIST, exist_ok=True)
     path = os.path.join(HIST, f"{date_key}.json")
-    if os.path.exists(path):
-        old = json.load(open(path, encoding="utf-8"))
-        if any(p.get("result") for p in old.get("picks", [])) and os.environ.get("REWRITE_HISTORY") != "1":
-            return
-    rec = {"date_key": date_key, "date": date_label, "picks": picks}
-    if bets is not None:
-        rec["bets"] = bets
-    if plan:
-        rec["plan"] = plan
+    old = []
+    if os.path.exists(path) and os.environ.get("REWRITE_HISTORY") != "1":
+        old = json.load(open(path, encoding="utf-8")).get("picks", [])
+    key = lambda p: (p["home"], p["away"], p["kickoff_unix"])  # noqa: E731
+    have = {key(p) for p in old}
+    merged = old + [p for p in picks if key(p) not in have]
+    merged.sort(key=lambda p: p["kickoff_unix"])
+    rec = {"date_key": date_key, "date": date_label, "picks": merged}
     json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return merged
 
 
 from update import FD_DIV, SITE, get_json  # noqa: E402
@@ -699,8 +700,8 @@ def main():
     out = {"date": label, "date_key": date_key, "generated_at": now.strftime("%Y-%m-%d %H:%M KST"),
            "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
            "picks": picks, "bets": bets, "plan": plan, "all": cands}
+    out["picks"] = save_history(date_key, label, picks)
     json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    save_history(date_key, label, picks)
     grade(now)
     print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 
