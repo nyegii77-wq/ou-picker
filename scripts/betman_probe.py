@@ -15,9 +15,16 @@ out = {}
 def post(path, body):
     h = {"User-Agent": UA, "Referer": BASE + "/main/mainPage/gamebuy/buyableGameList.do",
          "Content-Type": "application/json; charset=UTF-8", "X-Requested-With": "XMLHttpRequest"}
-    r = urllib.request.Request(BASE + path, data=json.dumps(body).encode(), headers=h)
-    with urllib.request.urlopen(r, timeout=30) as f:
-        return json.loads(f.read().decode("utf-8", "replace"))
+    import time
+    for i in range(6):
+        try:
+            r = urllib.request.Request(BASE + path, data=json.dumps(body).encode(), headers=h)
+            with urllib.request.urlopen(r, timeout=30) as f:
+                return json.loads(f.read().decode("utf-8", "replace"))
+        except Exception as e:  # noqa: BLE001
+            print("retry", i, repr(e)[:80])
+            time.sleep(5 * (i + 1))
+    raise SystemExit("betman unreachable")
 
 
 def rows_of(gmts):
