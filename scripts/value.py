@@ -43,7 +43,7 @@ def make_bets(n):
     return []
 
 
-def kelly_weights(p, o, base_ratio, iters=800):
+def kelly_weights(p, o, base_ratio, iters=800, max_fold=3):
     """
     p: 경기별 적중 확률, o: 배당. 후보 = 단폴더·2폴더·3폴더 전부.
     하루 예산을 1로 보고, 잔고(= 예산 × base_ratio + 예산)의 기대 로그값을 최대로 하는 예산 비율.
@@ -52,7 +52,7 @@ def kelly_weights(p, o, base_ratio, iters=800):
     import itertools
     import math
     n = len(p)
-    combos = [c for k in (1, 2, 3) for c in itertools.combinations(range(n), k)]
+    combos = [c for k in range(1, max_fold + 1) for c in itertools.combinations(range(n), k)]
     scen = list(itertools.product((1, 0), repeat=n))
     sp = [math.prod(p[i] if w else 1 - p[i] for i, w in enumerate(sc)) for sc in scen]
     R = [[math.prod(o[i] for i in c) if all(sc[i] for i in c) else 0.0 for c in combos] for sc in scen]
