@@ -122,7 +122,7 @@
   <div class="tabs">
     <button id="t-all" class="on" onclick="show('all')">오늘의픽</button>
     <button id="t-hist" onclick="show('hist')">지난기록</button>
-    <button id="t-val" onclick="show('val')">프로젝트</button>
+    <button id="t-val" onclick="show('val')">추천픽</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
@@ -132,7 +132,6 @@
   </section>
 
   <section id="v-val" hidden>
-    <h2 id="vday">프로젝트</h2>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
     <h2 id="vtitle">오늘의 추천픽</h2>
@@ -392,7 +391,7 @@ function loadVal() {
     // 프로젝트 n일차 = 픽이 나온 날 수
     const pd = new Set(VH.filter(x => (x.picks || []).length).map(x => x.date_key));
     if (v && (v.picks || []).length) pd.add(v.date_key);
-    document.getElementById("vday").textContent = `프로젝트 ${pd.size}일차`;
+
     VREADY = true;
     showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length)));
   });
