@@ -26,7 +26,8 @@ UK = ZoneInfo("Europe/London")
 KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
 CAP = float(os.environ.get("VALUE_CAP", "2.5"))
-TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 백테스트 최적: 단폴 하루 3경기
+TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 베팅 조합 계산에 넣을 최대 경기 수 (실제로 쓸지는 계산이 정함)
+PLAN_FOLD = int(os.environ.get("PLAN_FOLD", "3"))      # 최대 몇 폴더까지 후보로 볼지
 STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # (예전 단폴 기록용)
 BUDGET = int(os.environ.get("VALUE_BUDGET", "300000"))  # 하루 예산 30만원 (모의 운용)
 # 백테스트 최적: 상위 3경기로 2폴더 3개(A+B, A+C, B+C) × 10만원. 2경기면 2폴더 1개, 1경기면 단폴더 1개
@@ -88,7 +89,7 @@ def plan_bets(picks, budget=BUDGET, unit=10000):
         return [], {}
     o = [q["best_odds"] for q in picks]
     p = [min(0.97, (1 + (q["best_odds"] / q["fair_odds"] - 1) * PLAN_SHRINK) / q["best_odds"]) for q in picks]
-    ws = kelly_weights(p, o, PLAN_BASE)
+    ws = kelly_weights(p, o, PLAN_BASE, iters=400, max_fold=min(PLAN_FOLD, n))
     units = budget // unit
     raw = [wi * units for _, wi in ws]
     st = [int(x) for x in raw]
@@ -494,6 +495,11 @@ def main():
     start, cands, n_pin, matched = build(now)
     picks = cands[:TOP_N]
     bets, plan = plan_bets(picks)
+    # 계산 결과 안 쓰인 경기는 빼고 번호 다시 매김
+    used = sorted({i for b in bets for i in b["legs"]})
+    picks = [picks[i] for i in used]
+    for b in bets:
+        b["legs"] = [used.index(i) for i in b["legs"]]
     for p in picks:
         try:
             attach_espn(p)
