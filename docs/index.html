@@ -176,9 +176,15 @@ function show(v) {
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
   setTimeout(fitNames, 50); setTimeout(fitNames, 600); setTimeout(fitNames, 1500);
-  if (v === "hist") loadHist();
-  if (v === "val") loadVal();
-  if (v === "pro") loadPro();
+  // 메뉴를 누를 때마다 가장 최근에 픽이 나온 날짜로
+  if (v === "hist") { if (histLoaded && HREADY) showDay(latestKey(HH.filter(x => x.n))); else loadHist(); }
+  if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length))); else loadVal(); }
+  if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []).filter(x => (x.picks || []).length))); else loadPro(); }
+}
+let HREADY = false, VREADY = false, PREADY = false;
+function latestKey(list) {
+  const ks = list.map(x => x.date_key).filter(Boolean).sort();
+  return ks.length ? ks[ks.length - 1] : todayKST();
 }
 
 // 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
@@ -363,7 +369,8 @@ function loadVal() {
     const pd = new Set(VH.filter(x => (x.picks || []).length).map(x => x.date_key));
     if (v && (v.picks || []).length) pd.add(v.date_key);
     document.getElementById("vday").textContent = `💰 프로젝트 ${pd.size}일차`;
-    showVDay(todayKST());
+    VREADY = true;
+    showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length)));
   });
 }
 
@@ -395,7 +402,8 @@ function loadPro() {
     PH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     // 오늘 픽이 없고 내일 픽이 있으면 내일 먼저
     const t = todayKST(), has = k => (PTODAY && PTODAY.date_key === k) || PH.some(x => x.date_key === k);
-    showPDay(has(t) ? t : (PTODAY && PTODAY.date_key) || t);
+    PREADY = true;
+    showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []).filter(x => (x.picks || []).length)));
   });
 }
 
@@ -411,10 +419,11 @@ function loadHist() {
     DAYS = days; HVAL = {}; vals.forEach(v => HVAL[v.date_key] = v);
     // 달력용: 날짜별 적중/미적중 (오버언더 + 추천픽)
     const m = {};
-    days.forEach(d => m[d.date_key] = {date_key: d.date_key, h: d.hit || 0, m: d.miss || 0});
-    vals.forEach(v => { const c = countRes(v.picks || []); const x = m[v.date_key] ||= {date_key: v.date_key, h: 0, m: 0}; x.h += c.h; x.m += c.m; });
+    days.forEach(d => m[d.date_key] = {date_key: d.date_key, h: d.hit || 0, m: d.miss || 0, n: d.n || 0});
+    vals.forEach(v => { const c = countRes(v.picks || []); const x = m[v.date_key] ||= {date_key: v.date_key, h: 0, m: 0, n: 0}; x.h += c.h; x.m += c.m; x.n += (v.picks || []).length; });
     HH = Object.values(m).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
-    showDay(todayKST());
+    HREADY = true;
+    showDay(latestKey(HH.filter(x => x.n)));
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 let DAYS = [], HVAL = {};
