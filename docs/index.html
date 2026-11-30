@@ -80,6 +80,11 @@
   .card[data-url] { cursor:pointer; } .card[data-url]:active { opacity:.8; }
   .foldtag { font-size:11px; font-weight:700; color:#fff; background:#333; border-radius:5px; padding:1px 6px; margin-left:4px; }
   .card.bet { padding:12px 14px; }
+  .card.slip { padding:12px 14px 4px; }
+  .sliphd { display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:10px; }
+  .sliphd .betamt { font-size:13px; color:var(--muted); white-space:nowrap; }
+  .slip .card { background:transparent; border:none; border-top:1px solid var(--line); border-radius:0; margin:0; padding:12px 0; }
+  .slipft { border-top:1px solid var(--line); padding:10px 0 8px; font-size:13px; color:var(--muted); }
   .betrow { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:14px; flex-wrap:wrap; }
   .betamt { white-space:nowrap; color:var(--sub); font-size:13px; }
   .rectag { font-size:10px; font-weight:800; color:var(--accent); border:1px solid var(--accent); border-radius:5px; padding:0 4px; margin-left:6px; vertical-align:1px; }
@@ -294,7 +299,7 @@ function showVDay(key) {
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
-  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? vlist(d) + betsBlock(d) : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? slipList(d) : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -328,11 +333,11 @@ function loadPnl(file = "pnl.json", elId = "pnl") {
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById(elId).innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
-function vcard(p, i, lite) {
-  const legacy = !!p.stake;
-  const res = !p.result ? "" : lite ? resTag(p.result)
+function vcard(p, i, lite, inSlip) {
+  const legacy = !!p.stake && !inSlip;
+  const res = !p.result ? "" : (lite || inSlip) ? `${resTag(p.result)}${inSlip && p.score ? ` <span>결과 ${p.score}</span>` : ""}`
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({rec: !!lite, badge: ev10(p), sport: "축구", league: p.league, tag: lite ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: !!lite, badge: ev10(p), sport: "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
@@ -341,6 +346,26 @@ function vcard(p, i, lite) {
 function vlist(rec) {   // 다리 카드 목록 (리그 옆에 단폴더/2폴더 표시)
   const f = (rec.bets && rec.bets.length) ? rec.bets[0].fold : "단폴더";
   return (rec.picks || []).map((p, i) => vcard({...p, _fold: p.stake ? "단폴더" : f}, i)).join("");
+}
+// 프로젝트 탭: 베팅 한 장(폴더)마다 박스 하나, 그 안에 경기들
+function slipList(rec) {
+  const picks = rec.picks || [];
+  let bets = rec.bets || [];
+  if (!bets.length)    // 예전 기록(단폴더 각각)
+    bets = picks.map((p, i) => ({legs: [i], fold: "단폴더", stake: p.stake || 0, odds: p.best_odds, result: p.result,
+                                 return: p.result ? (p.stake || 0) + (p.profit || 0) : null, profit: p.profit}));
+  const html = bets.map(b => {
+    const rc = (b.result || "").startsWith("적중") ? " hitc" : (b.result || "").startsWith("미적중") ? " missc" : "";
+    const legs = b.legs.map(i => picks[i] ? vcard(picks[i], i, false, true) : "").join("");
+    return `<div class="card slip${rc}">
+      <div class="sliphd"><span><span class="tag" style="background:#333;color:#fff">${b.fold}</span> <span class="odds">@${b.odds.toFixed(2)}</span></span>
+        <span class="betamt">${b.stake ? `<b style="color:var(--accent)">${won(b.stake)}</b> → ${won(Math.round(b.stake * b.odds))}` : ""}</span></div>
+      ${legs}
+      ${b.result ? `<div class="slipft">${resTag(b.result)} <span>회수 ${won(b.return)} · ${b.profit >= 0 ? "+" : ""}${won(b.profit)}</span></div>` : ""}
+    </div>`;
+  }).join("");
+  const tot = bets.reduce((a, b) => a + (b.stake || 0), 0);
+  return (tot ? `<div class="meta" style="margin:-4px 0 10px">총 ${won(tot)}</div>` : "") + html;
 }
 function betsBlock(rec) {
   const bets = rec.bets || [];
