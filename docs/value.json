@@ -26,7 +26,10 @@
    "ev": 4.0,
    "event_id": "401875095",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "result": "적중",
+   "score": "1-2",
+   "pnl": 0.98
   },
   {
    "div": "T1",
