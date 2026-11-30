@@ -23,7 +23,9 @@
     "ev": 4.2,
     "gmTs": 260142,
     "matchSeq": 6875,
-    "sgl": false
+    "sgl": false,
+    "pnl": 0.74,
+    "result": "적중"
    }
   ]
  }
