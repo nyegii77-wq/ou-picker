@@ -58,6 +58,12 @@ jobs:
           AS_OF: ${{ github.event.inputs.as_of || '' }}
           REWRITE_HISTORY: ${{ github.event.inputs.rewrite_history || '0' }}
         run: python scripts/value.py || echo "value picks failed"
+      - name: Proto value picks (experiment)
+        env:
+          PINNWIRE_KEY: ${{ secrets.PINNWIRE_KEY }}
+          TARGET_DATE: ${{ github.event.inputs.target_date || '' }}
+          AS_OF: ${{ github.event.inputs.as_of || '' }}
+        run: python scripts/proto.py || echo "proto picks failed"
       - name: Phone notification
         env:
           NTFY_TOPIC: oupick-3ycve7z32o1g
