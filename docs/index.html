@@ -117,6 +117,7 @@
     <button id="t-all" class="on" onclick="show('all')">오늘의픽</button>
     <button id="t-hist" onclick="show('hist')">지난기록</button>
     <button id="t-val" onclick="show('val')">가치 픽</button>
+    <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
 
@@ -131,6 +132,15 @@
     <div id="vcal"></div>
     <h2 id="vtitle">오늘의 가치 픽</h2>
     <div id="vpicks"></div>
+  </section>
+
+  <section id="v-pro" hidden>
+    <h2>💰 프로토 수익 현황</h2>
+    <div id="ppnl"></div>
+    <button class="calbtn" id="pcalbtn" onclick="toggleCal('p')">📅 날짜 선택</button>
+    <div id="pcal"></div>
+    <h2 id="ptitle">오늘의 프로토 픽</h2>
+    <div id="ppicks"></div>
   </section>
 
   <section id="v-hist" hidden>
@@ -161,13 +171,14 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["all", "hist", "val"]) {
+  for (const k of ["all", "hist", "val", "pro"]) {
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
   setTimeout(fitNames, 50); setTimeout(fitNames, 600); setTimeout(fitNames, 1500);
   if (v === "hist") loadHist();
   if (v === "val") loadVal();
+  if (v === "pro") loadPro();
 }
 
 // 모든 박스 공통 틀: [배지][종목·리그] ... [시간/경기상황] / [순위][홈·원정][픽·배당] / [하단]
@@ -237,26 +248,32 @@ function countRes(list) {
           pu: r.filter(x => x === "적특" || x === "취소").length, w: r.filter(x => !x).length};
 }
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
+// 달력 공통: v = 가치 픽, p = 프로토
+const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle", name: "가치 픽"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle", name: "프로토 픽", H: [], T: null, sel: null}};
+let PH = [], PTODAY = null, PSEL = null, PCALM = null;
 function dayUnits(d) { return d.bets ? d.bets : (d.picks || []).map(p => ({result: p.result, profit: p.profit})); }
 function dayProfit(d) { return dayUnits(d).reduce((a, u) => a + (u.result ? (u.profit ?? 0) : 0), 0); }
-function toggleCal() {
-  const el = document.getElementById("vcal");
+function toggleCal(md = "v") {
+  const el = document.getElementById(CX[md].cal);
   if (el.innerHTML) { el.innerHTML = ""; return; }
-  CALM = (VSEL || todayKST()).slice(0, 7); drawCal();
+  if (md === "p") PCALM = (PSEL || todayKST()).slice(0, 7); else CALM = (VSEL || todayKST()).slice(0, 7);
+  drawCal(md);
 }
-function drawCal() {
-  const [y, m] = CALM.split("-").map(Number);
+function drawCal(md = "v") {
+  const ym = md === "p" ? PCALM : CALM, H = md === "p" ? PH : VH, T = md === "p" ? PTODAY : VTODAY, SEL = md === "p" ? PSEL : VSEL;
+  const c = CX[md], showFn = md === "p" ? "showPDay" : "showVDay", mv = md === "p" ? "PCALM" : "CALM";
+  const [y, m] = ym.split("-").map(Number);
   const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), nd = new Date(Date.UTC(y, m, 0)).getUTCDate();
-  const map = {}; VH.forEach(d => map[d.date_key] = d); if (VTODAY && VTODAY.date_key) map[VTODAY.date_key] = map[VTODAY.date_key] || VTODAY;
+  const map = {}; H.forEach(d => map[d.date_key] = d); if (T && T.date_key) map[T.date_key] = map[T.date_key] || T;
   let cells = "";
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
-    const k = `${CALM}-${String(d).padStart(2, "0")}`, r = map[k];
+    const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
     const cls = r ? ` has${dayProfit(r) > 0 ? " up" : dayProfit(r) < 0 ? " dn" : ""}` : "";
-    cells += `<div class="d${cls}${k === VSEL ? " sel" : ""}" ${r ? `onclick="showVDay('${k}');document.getElementById('vcal').innerHTML='';document.getElementById('vtitle').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
+    cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
-  document.getElementById("vcal").innerHTML = `<div class="cal"><div class="hd"><button onclick="CALM=shiftM(CALM,-1);drawCal()">‹</button>
-    <span>${y}년 ${m}월</span><button onclick="CALM=shiftM(CALM,1);drawCal()">›</button></div>
+  document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')">‹</button>
+    <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
     <div class="meta" style="margin:8px 0 0">● 초록: 수익 · 빨강: 손실 · 노랑: 대기/본전</div></div>`;
 }
@@ -285,10 +302,10 @@ function pnlChart(days) {
     <polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
     ${days.map((d, i) => `<circle cx="${x(i)}" cy="${y(d.cum)}" r="3" fill="${col}"/>`).join("")}</svg>`;
 }
-function loadPnl() {
-  fetch("pnl.json?t=" + Date.now()).then(r => r.json()).then(d => {
+function loadPnl(file = "pnl.json", elId = "pnl") {
+  fetch(file + "?t=" + Date.now()).then(r => r.json()).then(d => {
     const s = d.summary, col = s.profit >= 0 ? "var(--hit)" : "var(--miss)";
-    document.getElementById("pnl").innerHTML = `<div class="stats">
+    document.getElementById(elId).innerHTML = `<div class="stats">
       <div class="stat"><b style="color:${col}">${s.profit >= 0 ? "+" : ""}${won(s.profit)}</b><span>순수익</span></div>
       <div class="stat"><b style="color:${col}">${s.roi == null ? "–" : (s.roi >= 0 ? "+" : "") + s.roi + "%"}</b><span>수익률</span></div>
       <div class="stat"><b>${s.hit}/${s.miss}/${s.push}</b><span style="font-size:11px">적중/미적중/적특</span></div></div>
@@ -298,7 +315,7 @@ function loadPnl() {
       <div class="stat"><b style="font-size:16px">${s.wait}</b><span>결과 대기</span></div></div>
 `;
     setTimeout(fitNames, 30);
-  }).catch(() => document.getElementById("pnl").innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
+  }).catch(() => document.getElementById(elId).innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
 function vcard(p, i, lite) {
   const legacy = !!p.stake;
@@ -340,6 +357,39 @@ function loadVal() {
   });
 }
 
+
+// ---- 프로토 가치 픽 ----
+let proLoaded = false;
+function pcard(p, i, fold) {
+  const res = p.result ? `${resTag(p.result)}${p.score ? ` <span>결과 ${esc(p.score)}</span>` : ""}` : "";
+  return box({badge: ev10(p), sport: p.sport, league: p.league, tag: fold || "", kickoff: p.kickoff, rank: i + 1,
+              home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
+              odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, foot: res});
+}
+function showPDay(key) {
+  PSEL = key;
+  document.getElementById("pcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
+  const d = (PTODAY && PTODAY.date_key === key) ? PTODAY : PH.find(x => x.date_key === key);
+  document.getElementById("ptitle").textContent = key === todayKST() ? "오늘의 프로토 픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 프로토 픽`;
+  const el = document.getElementById("ppicks");
+  if (!d || !(d.picks || []).length) { el.innerHTML = `<div class="empty">이 날은 프로토 픽이 없어요.</div>`; return; }
+  const f = (d.bets && d.bets.length) ? d.bets[0].fold : "";
+  el.innerHTML = d.picks.map((p, i) => pcard(p, i, f)).join("")
+    + (d.bets && d.bets.length ? betsBlock(d) : `<div class="meta">한경기구매가 안 되는 경기라 베팅 없이 기록만 해요.</div>`);
+  setTimeout(fitNames, 50);
+}
+function loadPro() {
+  if (proLoaded) return; proLoaded = true;
+  loadPnl("proto_pnl.json", "ppnl");
+  Promise.all([fetch("proto.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
+               fetch("history_proto/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
+    PTODAY = v;
+    PH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);
+    // 오늘 픽이 없고 내일 픽이 있으면 내일 먼저
+    const t = todayKST(), has = k => (PTODAY && PTODAY.date_key === k) || PH.some(x => x.date_key === k);
+    showPDay(has(t) ? t : (PTODAY && PTODAY.date_key) || t);
+  });
+}
 
 let histLoaded = false;
 const WD = "일월화수목금토";
