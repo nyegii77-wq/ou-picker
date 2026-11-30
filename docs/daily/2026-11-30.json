@@ -278,7 +278,10 @@
    "favorite": true,
    "rank": 7,
    "top": false,
-   "p_hit": 0.513
+   "p_hit": 0.513,
+   "final_total": 2,
+   "final_score": "0-2",
+   "result": "미적중"
   }
  ]
 }
