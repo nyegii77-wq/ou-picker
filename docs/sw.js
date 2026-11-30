@@ -1,5 +1,5 @@
 // 홈 화면 앱 설치용 서비스 워커: 항상 최신 데이터를 받고, 오프라인일 때만 캐시 사용
-const CACHE = "oupick-v74";
+const CACHE = "oupick-v76";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "index.html", "app.webmanifest", "ball-192.png"])));
   self.skipWaiting();
