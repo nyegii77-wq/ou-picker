@@ -1,6 +1,6 @@
 {
-  "name": "오버/언더 TOP 2 픽",
-  "short_name": "O/U 픽",
+  "name": "스포츠 분석기",
+  "short_name": "스포츠 분석기",
   "id": "/ou-picker/",
   "start_url": "/ou-picker/",
   "scope": "/ou-picker/",
