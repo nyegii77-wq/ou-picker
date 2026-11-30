@@ -134,6 +134,7 @@
   <section id="v-val" hidden>
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
+    <div id="vstats"></div>
     <h2 id="vtitle">오늘의 추천픽</h2>
     <div id="vpicks"></div>
   </section>
@@ -306,6 +307,11 @@ function showVDay(key) {
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
+  const c = countRes((d && d.picks) || []);
+  document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px">
+    <div class="stat"><b>${c.w}</b><span>대기</span></div>
+    <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
+    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div></div>`;
   document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? byTime(d.picks).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
