@@ -41,5 +41,9 @@ jobs:
           git config user.email "picks-bot@users.noreply.github.com"
           git add -A docs
           git diff --cached --quiet || git commit -m "proto picks $(date -u +%F_%H%M)"
-          git pull --rebase -q
-          git push
+          # 채점 루프와 동시에 커밋하면 충돌 → 내 변경을 우선해서 다시 시도
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q || { git rebase --abort; git pull --rebase -X theirs -q; }
+            git push -q && break
+            sleep 7
+          done
