@@ -142,7 +142,10 @@
     "ev": 8.0,
     "event_id": "401881234",
     "sport_code": "soccer",
-    "league_code": "eng.4"
+    "league_code": "eng.4",
+    "score": "2-1",
+    "pnl": 0.0,
+    "result": "적특"
    },
    {
     "div": "E2",
