@@ -97,7 +97,10 @@
    "book": "Draft Kings",
    "event_id": "401926789",
    "sport_code": "basketball",
-   "league_code": "mens-college-basketball"
+   "league_code": "mens-college-basketball",
+   "result": "적중",
+   "score": "70-54",
+   "pnl": 0.9
   },
   {
    "sport": "농구",
@@ -117,7 +120,10 @@
    "book": "Draft Kings",
    "event_id": "401927383",
    "sport_code": "basketball",
-   "league_code": "mens-college-basketball"
+   "league_code": "mens-college-basketball",
+   "result": "미적중",
+   "score": "76-72",
+   "pnl": -1
   }
  ],
  "bets": [],
