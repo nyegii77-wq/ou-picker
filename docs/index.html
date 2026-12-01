@@ -301,7 +301,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? recPicks(r.picks) : (r.picks || [])));
+    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? recPicks((r.picks || []).concat(r.ou || [])) : (r.picks || [])));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
@@ -431,6 +431,15 @@ function loadVal() {
     if (v && (v.picks || []).length) pd.add(v.date_key);
 
     VREADY = true;
+    // 달력 색깔용: 날짜마다 오버/언더 픽도 미리 불러옴
+    VH.concat(VTODAY ? [VTODAY] : []).forEach(d => {
+      if (d._ouLoaded) return; d._ouLoaded = true; d.ou = d.ou || [];
+      fetch(`daily/${d.date_key}.json?t=` + Date.now()).then(r => r.json()).then(j => {
+        d.ou = (j.picks || []).filter(m => m.side);
+        if (document.getElementById("vcal").innerHTML) drawCal("v");
+        if (VSEL === d.date_key) showVDay(d.date_key);
+      }).catch(() => {});
+    });
     showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : [])));
   });
 }
