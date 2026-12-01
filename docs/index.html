@@ -231,12 +231,18 @@ function row(m) {
 }
 
 
-// 오늘의픽 탭: 오버/언더 + 추천픽 합쳐서 n/10 높은 순
+// 추천! = 그날 추천픽 중 적중률(%)이 가장 높은 것 (같으면 여러 개) + 60% 이상은 무조건
+const pctOf = p => Math.round(100 / p.fair_odds);
+function recPicks(picks) {
+  const mx = Math.max(...(picks || []).map(pctOf));
+  return (picks || []).filter(p => pctOf(p) >= 60 || pctOf(p) === mx);
+}
+// 오늘의픽 탭: 가치픽(추천픽 후보)만, 시작시간 순
 Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
              fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null)]).then(([d, v]) => {
   DATA = d;
   const sameDay = v && d && v.date_key === d.date_key ? v : (v && !d ? v : (v && d && v.date_key >= d.date_key ? v : null));
-  const items = mergedList(d ? d.all : [], sameDay, false);
+  const items = mergedList([], v, false);
   document.getElementById("all").innerHTML = items.length ? items.map((it, i) => it.html(i)).join("") : `<div class="empty">조건에 맞는 경기가 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 });
@@ -255,10 +261,11 @@ function kt(m) {
 const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
 function mergedList(ou, vrec, withFoot) {
   const f = vrec && vrec.bets && vrec.bets.length ? vrec.bets[0].fold : "단폴더";
+  const recs = new Set(recPicks((vrec && vrec.picks) || []));
   const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({
       badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
       home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: withFoot ? resLine(m) : ""})}))
-    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f}, i, true)})));
+    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f, _rec: recs.has(p)}, i, true)})));
   items.sort((a, b) => a.t - b.t || b.n - a.n);   // 경기 시작 빠른 순
   return items;
 }
@@ -292,7 +299,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(r.picks || []));
+    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? recPicks(r.picks) : (r.picks || [])));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
@@ -308,13 +315,14 @@ function showVDay(key) {
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
-  const c = countRes((d && d.picks) || []);
+  const rp = recPicks((d && d.picks) || []);    // 추천! 붙은 경기만
+  const c = countRes(rp);
   document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px;grid-template-columns:repeat(4,1fr)">
     <div class="stat"><b>${c.w}</b><span>대기</span></div>
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div></div>`;
-  document.getElementById("vpicks").innerHTML = d && (d.picks || []).length ? byTime(d.picks).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  document.getElementById("vpicks").innerHTML = rp.length ? byTime(rp).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -352,7 +360,7 @@ function vcard(p, i, lite, inSlip) {
   const legacy = !!p.stake && !inSlip;
   const res = !p.result ? "" : (lite || inSlip) ? `${resTag(p.result)}${inSlip && p.score ? ` <span>결과 ${p.score}</span>` : ""}`
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({rec: !!lite, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: !!lite && !!p._rec, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
