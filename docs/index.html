@@ -501,7 +501,7 @@ function showDay(key) {
     }
     const c = countRes(ou.filter(m => m.side).concat((vrec && vrec.picks) || []));
     const prof = vrec ? dayProfit(vrec) : null;
-    const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–", today = key === todayKST();
+    const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–", today = key === todayKST() || c.w > 0;   // 오늘이거나 아직 안 끝난 경기가 있으면 대기 칸 표시
     document.getElementById("dstats").innerHTML = `<div class="stats"${today ? ` style="grid-template-columns:repeat(4,1fr)"` : ""}>
       ${today ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
       <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
