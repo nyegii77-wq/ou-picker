@@ -232,7 +232,8 @@ function row(m) {
 
 
 // 추천! = 그날 추천픽 중 적중률(%)이 가장 높은 것 (같으면 여러 개) + 60% 이상은 무조건
-const pctOf = p => Math.round(100 / p.fair_odds);
+// 가치픽 = 피나클 공정확률, 가치픽이 없던 날(11/29 등)은 오버/언더 예상 적중률
+const pctOf = p => Math.round(100 * (p.fair_odds ? 1 / p.fair_odds : probOU(p)));
 function recPicks(picks) {
   const mx = Math.max(...(picks || []).map(pctOf));
   return (picks || []).filter(p => pctOf(p) >= 60 || pctOf(p) === mx);
@@ -261,8 +262,9 @@ function kt(m) {
 const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
 function mergedList(ou, vrec, withFoot) {
   const f = vrec && vrec.bets && vrec.bets.length ? vrec.bets[0].fold : "단폴더";
-  const recs = new Set(recPicks((vrec && vrec.picks) || []));
-  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({
+  const vp = (vrec && vrec.picks) || [];
+  const recs = new Set(recPicks(vp.length ? vp : (ou || []).filter(m => m.side)));
+  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({rec: recs.has(m),
       badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
       home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: withFoot ? resLine(m) : ""})}))
     .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f, _rec: recs.has(p)}, i, true)})));
@@ -322,7 +324,10 @@ function showVDay(key) {
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div></div>`;
-  document.getElementById("vpicks").innerHTML = rp.length ? byTime(rp).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  if (d && d.ouOnly && !d.picks) {     // 가치픽이 없던 날: 오버/언더 픽 불러와서 같은 규칙 적용
+    fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(j => { d.picks = (j.picks || []).filter(m => m.side); if (VSEL === key) showVDay(key); }).catch(() => {});
+  }
+  document.getElementById("vpicks").innerHTML = rp.length ? byTime(rp).map((p, i) => p.fair_odds ? vcard(p, i, false, true) : oucard(p, i)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -355,6 +360,10 @@ function loadPnl(file = "pnl.json", elId = "pnl") {
 `;
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById(elId).innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
+}
+function oucard(m, i) {
+  return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
+              home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: resLine(m)});
 }
 function vcard(p, i, lite, inSlip) {
   const legacy = !!p.stake && !inSlip;
@@ -410,9 +419,12 @@ function betsBlock(rec) {
 function loadVal() {
   if (valLoaded) return; valLoaded = true;
   Promise.all([fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
-               fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
+               fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => []),
+               fetch("daily/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list, dl]) => {
     VTODAY = v;
-    VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
+    const have = new Set(list.map(x => x.date_key).concat(v ? [v.date_key] : []));
+    const extra = (dl || []).filter(x => x.n && !have.has(x.date_key)).map(x => ({date_key: x.date_key, ouOnly: true}));
+    VH = list.concat(extra).sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 제한 없이 전부
     // 프로젝트 n일차 = 픽이 나온 날 수
     const pd = new Set(VH.filter(x => (x.picks || []).length).map(x => x.date_key));
     if (v && (v.picks || []).length) pd.add(v.date_key);
