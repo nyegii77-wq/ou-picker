@@ -120,14 +120,13 @@
 <main>
   <h1>스포츠 분석기</h1>
   <div class="tabs">
-    <button id="t-all" class="on" onclick="show('all')">오늘의픽</button>
-    <button id="t-hist" onclick="show('hist')">지난기록</button>
+    <button id="t-hist" class="on" onclick="show('hist')">전체픽</button>
     <button id="t-val" onclick="show('val')">추천픽</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
 
-  <section id="v-all">
+  <section id="v-all" hidden>
     <div id="all"><div class="empty">불러오는 중…</div></div>
   </section>
 
@@ -146,7 +145,7 @@
     <div id="ppicks"></div>
   </section>
 
-  <section id="v-hist" hidden>
+  <section id="v-hist">
     <button class="calbtn" id="hcalbtn" onclick="toggleCal('h')">📅 날짜 선택</button>
     <div id="hcal"></div>
     <div id="dstats"></div>
@@ -177,6 +176,7 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
 
 function show(v) {
   for (const k of ["all", "hist", "val", "pro"]) {
+    if (!document.getElementById("t-" + k)) { document.getElementById("v-" + k).hidden = true; continue; }
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
   }
@@ -638,6 +638,7 @@ setInterval(() => { if (!document.hidden) liveUpdate(); }, 30000);
 document.addEventListener("click", e => { if (e.target.closest(".tabs")) setTimeout(liveUpdate, 800); });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+show("hist");   // 첫 화면 = 전체픽
 </script>
 </body>
 </html>
