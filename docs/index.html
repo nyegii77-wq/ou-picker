@@ -182,9 +182,9 @@ function show(v) {
   }
   setTimeout(fitNames, 50); setTimeout(fitNames, 600); setTimeout(fitNames, 1500);
   // 메뉴를 누를 때마다 가장 최근에 픽이 나온 날짜로
-  if (v === "hist") { if (histLoaded && HREADY) showDay(latestKey(HH.filter(x => x.n))); else loadHist(); }
-  if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length))); else loadVal(); }
-  if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []).filter(x => (x.picks || []).length))); else loadPro(); }
+  if (v === "hist") { if (histLoaded && HREADY) showDay(latestKey(HH)); else loadHist(); }
+  if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []))); else loadVal(); }
+  if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []))); else loadPro(); }
 }
 let HREADY = false, VREADY = false, PREADY = false;
 function latestKey(list) {
@@ -410,7 +410,7 @@ function loadVal() {
     if (v && (v.picks || []).length) pd.add(v.date_key);
 
     VREADY = true;
-    showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []).filter(x => (x.picks || []).length)));
+    showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : [])));
   });
 }
 
@@ -448,7 +448,7 @@ function loadPro() {
     // 오늘 픽이 없고 내일 픽이 있으면 내일 먼저
     const t = todayKST(), has = k => (PTODAY && PTODAY.date_key === k) || PH.some(x => x.date_key === k);
     PREADY = true;
-    showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []).filter(x => (x.picks || []).length)));
+    showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : [])));
   });
 }
 
@@ -468,7 +468,7 @@ function loadHist() {
     vals.forEach(v => { const c = countRes(v.picks || []); const x = m[v.date_key] ||= {date_key: v.date_key, h: 0, m: 0, n: 0}; x.h += c.h; x.m += c.m; x.n += (v.picks || []).length; });
     HH = Object.values(m).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     HREADY = true;
-    showDay(latestKey(HH.filter(x => x.n)));
+    showDay(latestKey(HH));
   }).catch(() => document.getElementById("hist").innerHTML = `<div class="empty">아직 기록이 없어요.</div>`);
 }
 let DAYS = [], HVAL = {};
