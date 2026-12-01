@@ -317,8 +317,8 @@ function showVDay(key) {
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
   const rp = recPicks((d && d.picks) || []);    // 추천! 붙은 경기만
   const c = countRes(rp);
-  document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px;grid-template-columns:repeat(4,1fr)">
-    <div class="stat"><b>${c.w}</b><span>대기</span></div>
+  document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
+    ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–"}</b><span>적중률</span></div></div>`;
@@ -501,7 +501,7 @@ function showDay(key) {
     }
     const c = countRes(ou.filter(m => m.side).concat((vrec && vrec.picks) || []));
     const prof = vrec ? dayProfit(vrec) : null;
-    const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–", today = key === todayKST() || c.w > 0;   // 오늘이거나 아직 안 끝난 경기가 있으면 대기 칸 표시
+    const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–", today = c.w > 0;   // 아직 안 끝난 경기가 있을 때만 대기 칸 표시
     document.getElementById("dstats").innerHTML = `<div class="stats"${today ? ` style="grid-template-columns:repeat(4,1fr)"` : ""}>
       ${today ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
       <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
