@@ -579,7 +579,7 @@ def final_total(p):
     """ESPN 경기 결과 → (상태, 총점). 상태: done / void / wait"""
     k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
     for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
-        url = f"{SITE}/{p['sport_code']}/{p['league_code']}/scoreboard?dates={day}&limit=400"
+        url = f"{SITE}/{p['sport_code']}/{p['league_code']}/scoreboard?dates={day}&limit=400{"&groups=50" if "college-basketball" in p['league_code'] else "&groups=80" if p['league_code'] == "college-football" else ""}"
         if p["league_code"] == "mens-college-basketball":
             url += "&groups=50"
         if p["league_code"] == "college-football":
@@ -750,7 +750,7 @@ def main():
     for sport, league, lname, kind in LEAGUES:
         events, season = {}, None
         for day in utc_days:
-            url = f"{SITE}/{sport}/{league}/scoreboard?dates={day}&limit=400"
+            url = f"{SITE}/{sport}/{league}/scoreboard?dates={day}&limit=400{"&groups=50" if "college-basketball" in league else "&groups=80" if league == "college-football" else ""}"
             if league == "mens-college-basketball" or league == "college-football":
                 url += "&groups=50" if sport == "basketball" else "&groups=80"
             d = get_json(url, f"score_{league}_{day}")

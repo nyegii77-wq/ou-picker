@@ -288,7 +288,7 @@ def attach_espn(picks):
             key = (code, day)
             if key not in cache:
                 try:
-                    cache[key] = (get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300", f"pl_{code}_{day}") or {}).get("events") or []
+                    cache[key] = (get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300{"&groups=50" if "college-basketball" in code else "&groups=80" if code == "college-football" else ""}", f"pl_{code}_{day}") or {}).get("events") or []
                 except Exception:  # noqa: BLE001
                     cache[key] = []
             for ev in cache[key]:

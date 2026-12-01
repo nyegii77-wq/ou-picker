@@ -537,7 +537,8 @@ def espn_score(p):
         return None
     k = datetime.fromtimestamp(p["kickoff_unix"], timezone.utc)
     for day in sorted({(k + timedelta(hours=h)).strftime("%Y%m%d") for h in (-12, 0, 12)}):
-        d = get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300", f"score_{code}_{day}")
+        grp = "&groups=50" if "college-basketball" in code else "&groups=80" if code == "college-football" else ""
+        d = get_json(f"{SITE}/{sport}/{code}/scoreboard?dates={day}&limit=300{grp}", f"score_{code}_{day}")
         for ev in (d or {}).get("events") or []:
             comp = (ev.get("competitions") or [{}])[0] or {}
             cs = {c.get("homeAway"): c for c in comp.get("competitors") or [] if isinstance(c, dict)}

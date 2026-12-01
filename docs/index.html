@@ -605,7 +605,7 @@ async function liveUpdate() {
   for (const [k, list] of Object.entries(groups)) {
     const [sp, lg, day] = k.split("/");
     try {
-      const d = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/${sp}/${lg}/scoreboard?dates=${day}&limit=400`)).json();
+      const d = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/${sp}/${lg}/scoreboard?dates=${day}&limit=400${lg.includes("college-basketball") ? "&groups=50" : lg === "college-football" ? "&groups=80" : ""}`)).json();
       const byId = {};
       (d.events || []).forEach(ev => byId[ev.id] = ev);
       list.forEach(e => {
