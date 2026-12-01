@@ -121,7 +121,7 @@
   <h1>스포츠 분석기</h1>
   <div class="tabs">
     <button id="t-hist" class="on" onclick="show('hist')">전체픽</button>
-    <button id="t-val" onclick="show('val')">추천픽</button>
+    <button id="t-val" onclick="show('val')">TOP3</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
   </div>
 
@@ -134,7 +134,7 @@
     <button class="calbtn" id="vcalbtn" onclick="toggleCal()">📅 날짜 선택</button>
     <div id="vcal"></div>
     <div id="vstats"></div>
-    <h2 id="vtitle">오늘의 추천픽</h2>
+    <h2 id="vtitle">오늘의 TOP3</h2>
     <div id="vpicks"></div>
   </section>
 
@@ -208,7 +208,7 @@ function box(o) {
   const url = gameUrl(o.sp, o.lg, o.ev);
   return `<div class="card${rc}"${o.result ? "" : (o.calc || "")}${url ? ` data-url="${url}"` : ""}>
     <div class="top"><span class="lg"><span class="s10">${o.badge || "&nbsp;"}</span><b style="color:var(--text)">${esc(o.sport)}</b> · ${esc(o.league)}${o.tag ? ` <span class="foldtag">${o.tag}</span>` : ""}</span>
-      <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}${o.rec ? `<span class="rectag">추천!</span>` : ""}</span></div>
+      <span class="when"><span class="kt">${o.kickoff}</span>${o.live || ""}${o.rec ? `<span class="rectag">TOP${o.rec}</span>` : ""}</span></div>
     <div class="body"><span class="rk">${o.rank ?? ""}</span>
       <span class="tm"><div class="tm1">${esc(o.home)} <span class="vs">vs</span> ${esc(o.away)}</div></span>
       <span class="pk">${o.pick}${o.odds || ""}</span></div>
@@ -231,12 +231,13 @@ function row(m) {
 }
 
 
-// 추천! = 그날 픽 중 적중률(%)이 가장 높은 것만 (같으면 여러 개)
-// 가치픽 = 피나클 공정확률, 가치픽이 없던 날(11/29 등)은 오버/언더 예상 적중률
-const pctOf = p => Math.round(100 * (p.fair_odds ? 1 / p.fair_odds : probOU(p)));
-function recPicks(picks) {
-  const mx = Math.max(...(picks || []).map(pctOf));
-  return (picks || []).filter(p => pctOf(p) === mx);
+// TOP3 = 그날 픽(가치픽 + 오버언더) 중 예상 적중률 높은 순 3개.
+// 동률이면: 반올림 전 확률 → 기대값(가치픽, 피나클 대비 배당 우위) → 낮은 배당(덜 위험) 순
+const probOf = p => p.fair_odds ? 1 / p.fair_odds : probOU(p);
+const pctOf = p => Math.round(100 * probOf(p));
+const oddsOf = p => p.best_odds || p.pick_odds || 9;
+function topPicks(picks) {
+  return (picks || []).slice().sort((a, b) => probOf(b) - probOf(a) || (b.ev || 0) - (a.ev || 0) || oddsOf(a) - oddsOf(b)).slice(0, 3);
 }
 // 오늘의픽 탭: 가치픽(추천픽 후보)만, 시작시간 순
 Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
@@ -263,11 +264,12 @@ const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
 function mergedList(ou, vrec, withFoot) {
   const f = vrec && vrec.bets && vrec.bets.length ? vrec.bets[0].fold : "단폴더";
   const vp = (vrec && vrec.picks) || [];
-  const recs = new Set(recPicks(vp.concat((ou || []).filter(m => m.side))));   // 가치픽 + 오버언더 전부 중 최고
-  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({rec: recs.has(m),
+  const top = topPicks(vp.concat((ou || []).filter(m => m.side)));   // 가치픽 + 오버언더 전부 중 TOP3
+  const recs = new Map(top.map((p, i) => [p, i + 1]));
+  const items = (ou || []).filter(m => m.side).map(m => ({n: probOU(m), t: kt(m), html: i => box({rec: recs.get(m),
       badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
       home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: withFoot ? resLine(m) : ""})}))
-    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f, _rec: recs.has(p)}, i, true)})));
+    .concat(((vrec && vrec.picks) || []).map(p => ({n: probV(p), t: kt(p), html: i => vcard({...p, _fold: p.stake ? "단폴더" : f, _rec: recs.get(p)}, i, true)})));
   items.sort((a, b) => a.t - b.t || b.n - a.n);   // 경기 시작 빠른 순
   return items;
 }
@@ -301,7 +303,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? recPicks((r.picks || []).concat(r.ou || [])) : (r.picks || [])));
+    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? topPicks((r.picks || []).concat(r.ou || [])) : (r.picks || [])));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
@@ -316,8 +318,8 @@ function showVDay(key) {
   VSEL = key;
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
-  document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 추천픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 추천픽`;
-  const rp = recPicks(((d && d.picks) || []).concat((d && d.ou) || []));    // 추천! 붙은 경기만 (가치픽 + 오버언더 중 최고)
+  document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 TOP3" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 TOP3`;
+  const rp = topPicks(((d && d.picks) || []).concat((d && d.ou) || []));    // 가치픽 + 오버언더 중 TOP3
   const c = countRes(rp);
   document.getElementById("vstats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
     ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
@@ -328,7 +330,7 @@ function showVDay(key) {
     d._ouLoaded = true; d.ou = [];
     fetch(`daily/${key}.json?t=` + Date.now()).then(r => r.json()).then(j => { d.ou = (j.picks || []).filter(m => m.side); if (VSEL === key) showVDay(key); }).catch(() => {});
   }
-  document.getElementById("vpicks").innerHTML = rp.length ? byTime(rp).map((p, i) => p.fair_odds ? vcard(p, i, false, true) : oucard(p, i)).join("") : `<div class="empty">이 날은 추천픽이 없어요.</div>`;
+  document.getElementById("vpicks").innerHTML = rp.length ? rp.map((p, i) => p.fair_odds ? vcard({...p, _rec: i + 1}, i, false, true) : oucard(p, i, i + 1)).join("") : `<div class="empty">이 날은 픽이 없어요.</div>`;   // TOP1 → TOP3 순
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -362,15 +364,15 @@ function loadPnl(file = "pnl.json", elId = "pnl") {
     setTimeout(fitNames, 30);
   }).catch(() => document.getElementById(elId).innerHTML = `<div class="empty">아직 결과가 나온 픽이 없어요. 첫 경기 결과가 나오면 여기 표시돼요.</div>`);
 }
-function oucard(m, i) {
-  return box({badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
+function oucard(m, i, rec) {
+  return box({rec, badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
               home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: resLine(m)});
 }
 function vcard(p, i, lite, inSlip) {
   const legacy = !!p.stake && !inSlip;
   const res = !p.result ? "" : (lite || inSlip) ? `${resTag(p.result)}${inSlip && p.score ? ` <span>결과 ${p.score}</span>` : ""}`
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({rec: !!lite && !!p._rec, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: p._rec || 0, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
