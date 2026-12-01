@@ -26,7 +26,10 @@
    "ev": 3.8,
    "event_id": "401880712",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "미적중",
+   "score": "2-1",
+   "pnl": -1.0
   },
   {
    "div": "E3",
