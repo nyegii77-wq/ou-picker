@@ -231,12 +231,12 @@ function row(m) {
 }
 
 
-// 추천! = 그날 추천픽 중 적중률(%)이 가장 높은 것 (같으면 여러 개) + 60% 이상은 무조건
+// 추천! = 그날 픽 중 적중률(%)이 가장 높은 것만 (같으면 여러 개)
 // 가치픽 = 피나클 공정확률, 가치픽이 없던 날(11/29 등)은 오버/언더 예상 적중률
 const pctOf = p => Math.round(100 * (p.fair_odds ? 1 / p.fair_odds : probOU(p)));
 function recPicks(picks) {
   const mx = Math.max(...(picks || []).map(pctOf));
-  return (picks || []).filter(p => pctOf(p) >= 60 || pctOf(p) === mx);
+  return (picks || []).filter(p => pctOf(p) === mx);
 }
 // 오늘의픽 탭: 가치픽(추천픽 후보)만, 시작시간 순
 Promise.all([fetch("picks.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
