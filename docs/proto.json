@@ -1,11 +1,11 @@
 {
- "date_key": "2026-12-02",
- "date": "12월 02일 (수) 경기",
+ "date_key": "2026-12-03",
+ "date": "12월 03일 (목) 경기",
  "picks": [],
- "generated_at": "2026-12-01 20:38 KST",
- "proto_games": 16,
- "pinnacle_events": 968,
- "matched": 12,
+ "generated_at": "2026-12-02 20:38 KST",
+ "proto_games": 27,
+ "pinnacle_events": 975,
+ "matched": 15,
  "edge": 2.0,
  "cap": 2.0,
  "all": []
