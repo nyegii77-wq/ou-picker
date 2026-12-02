@@ -64,6 +64,27 @@
    "event_id": "401878322",
    "sport_code": "soccer",
    "league_code": "sco.1"
+  },
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "12/03 04:45",
+   "kickoff_unix": 1796240700,
+   "date_uk": "02/12/2026",
+   "home": "Dundee",
+   "away": "Celtic",
+   "mkt": "AH",
+   "pick": "홈 +1.5",
+   "key": "AHH",
+   "line": 1.5,
+   "best_odds": 1.93,
+   "avg_odds": 1.9,
+   "pin_odds": 1.82,
+   "fair_odds": 1.88,
+   "ev": 2.9,
+   "event_id": "401878326",
+   "sport_code": "soccer",
+   "league_code": "sco.1"
   }
  ]
 }
