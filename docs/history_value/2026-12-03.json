@@ -85,6 +85,27 @@
    "event_id": "401878326",
    "sport_code": "soccer",
    "league_code": "sco.1"
+  },
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "12/03 04:45",
+   "kickoff_unix": 1796240700,
+   "date_uk": "02/12/2026",
+   "home": "Hearts",
+   "away": "Aberdeen",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.58,
+   "avg_odds": 1.53,
+   "pin_odds": 1.483,
+   "fair_odds": 1.54,
+   "ev": 2.4,
+   "event_id": "401878324",
+   "sport_code": "soccer",
+   "league_code": "sco.1"
   }
  ]
 }
