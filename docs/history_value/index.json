@@ -1,5 +1,32 @@
 [
  {
+  "date_key": "2026-12-04",
+  "date": "12월 04일 (금) 경기",
+  "picks": [
+   {
+    "div": "E0",
+    "league": "EPL",
+    "kickoff": "12/04 05:00",
+    "kickoff_unix": 1796328000,
+    "date_uk": "03/12/2026",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "mkt": "AH",
+    "pick": "원정 +0.75",
+    "key": "AHA",
+    "line": 0.75,
+    "best_odds": 1.93,
+    "avg_odds": 1.86,
+    "pin_odds": 1.847,
+    "fair_odds": 1.88,
+    "ev": 2.5,
+    "event_id": "401878749",
+    "sport_code": "soccer",
+    "league_code": "eng.1"
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-03",
   "date": "12월 03일 (목) 경기",
   "picks": [
