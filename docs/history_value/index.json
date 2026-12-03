@@ -22,7 +22,10 @@
     "ev": 2.5,
     "event_id": "401878749",
     "sport_code": "soccer",
-    "league_code": "eng.1"
+    "league_code": "eng.1",
+    "score": "1-1",
+    "pnl": 0.93,
+    "result": "적중"
    }
   ]
  },
