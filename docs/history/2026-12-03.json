@@ -37,7 +37,10 @@
    "league_code": "bra.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.711
+   "p_hit": 0.711,
+   "final_total": 0,
+   "final_score": "0-0",
+   "result": "적중"
   },
   {
    "sport": "축구",
