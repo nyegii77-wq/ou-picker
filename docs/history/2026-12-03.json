@@ -77,7 +77,10 @@
    "league_code": "bra.1",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.652
+   "p_hit": 0.652,
+   "final_total": 5,
+   "final_score": "3-2",
+   "result": "미적중"
   }
  ]
 }
