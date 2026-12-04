@@ -245,7 +245,7 @@ def build(now):
                     continue
                 for slot, pf in fr.items():
                     o = r.get({"win": "winAllot", "draw": "drawAllot", "lose": "loseAllot"}[slot]) or 0
-                    if o <= 1 or o >= CAP:
+                    if o < 1.30 or o >= CAP:
                         continue
                     ev = pf * o - 1
                     if EDGE <= ev <= EV_MAX:

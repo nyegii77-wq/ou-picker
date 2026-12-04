@@ -3,7 +3,7 @@
 모든경기 지난 기록 백테스트 (이번 시즌 시작 ~ 실시간 운영 첫날 전날)
 - 가정: D일 경기 픽은 D-1일 23:00(KST) 전에 나왔다고 봄 → football-data의 경기 전 배당(시가 수집분) 사용
 - 이번 시즌 football-data에는 피나클이 1X2(PPH/PPD/PPA)만 있어서 1X2 옵션만 비교 가능
-- 경기마다: 피나클 공정확률 × 업체 최고배당(Max) − 1 이 가장 큰 옵션, 배당 2.0 미만
+- 경기마다: 피나클 공정확률 × 업체 최고배당(Max) − 1 이 가장 큰 옵션, 배당 1.30 이상 2.0 미만
 - 결과도 같은 파일의 실제 스코어로 채점. 기록에 backtest 표시
 """
 import csv
@@ -14,7 +14,7 @@ import sys
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(__file__))
-from value import HIST_ALL, KST, UK, CAP, LEAGUE_KO, fnum, novig, settle, http  # noqa: E402
+from value import HIST_ALL, KST, UK, CAP, MIN_ODDS, LEAGUE_KO, fnum, novig, settle, http  # noqa: E402
 from update import FD_DIV  # noqa: E402
 
 SEASON = os.environ.get("BF_SEASON", "2627")
@@ -46,7 +46,7 @@ def main():
             opts = []
             for lab, key, pf, po, mx in (("홈승", "H", fair[0], ph, "MaxH"), ("무승부", "D", fair[1], pd, "MaxD"), ("원정승", "A", fair[2], pa, "MaxA")):
                 b = fnum(r, mx)
-                if b and b < CAP:
+                if b and MIN_ODDS <= b < CAP:
                     opts.append((pf * b - 1, lab, key, pf, po, b))
             if not opts:
                 continue

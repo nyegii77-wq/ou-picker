@@ -204,26 +204,6 @@
    "league_code": "ned.1"
   },
   {
-   "div": "D1",
-   "league": "분데스리가",
-   "kickoff": "12/05 04:30",
-   "kickoff_unix": 1796412600,
-   "date_uk": "04/12/2026",
-   "home": "Bayern Munich",
-   "away": "Paderborn",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.18,
-   "pin_odds": 1.155,
-   "fair_odds": 1.2,
-   "ev": -1.8,
-   "event_id": "401884718",
-   "sport_code": "soccer",
-   "league_code": "ger.1"
-  },
-  {
    "div": "I2",
    "league": "세리에B",
    "kickoff": "12/05 04:30",

@@ -847,7 +847,7 @@ def main():
     for r in rows:
         r["favorite"] = bool(r["side"]) and is_fav(r)
     ranked = sorted([r for r in rows if r["side"] and r["progress"] >= thr and r["favorite"]
-                     and not (r.get("pick_odds") and r["pick_odds"] >= 2.0)],     # 배당 2.0 이상 제외
+                     and not (r.get("pick_odds") and not 1.30 <= r["pick_odds"] < 2.0)],     # 배당 1.30 미만·2.0 이상 제외
                     key=lambda r: -r["score"])
     for i, r in enumerate(ranked, 1):
         r["rank"] = i

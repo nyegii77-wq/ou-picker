@@ -26,6 +26,7 @@ UK = ZoneInfo("Europe/London")
 KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
 CAP = float(os.environ.get("VALUE_CAP", "2.0"))   # 배당 2.0 이상은 제외
+MIN_ODDS = float(os.environ.get("MIN_ODDS", "1.30"))   # 너무 낮은 배당(1.30 미만)도 제외
 TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 베팅 조합 계산에 넣을 최대 경기 수 (실제로 쓸지는 계산이 정함)
 PLAN_FOLD = int(os.environ.get("PLAN_FOLD", "3"))      # 최대 몇 폴더까지 후보로 볼지
 STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # (예전 단폴 기록용)
@@ -266,7 +267,7 @@ def build(now):
                              "best": fnum(r, "MaxAHA"), "avg": fnum(r, "AvgAHA"), "key": "AHA", "line": -ahh})
         good, every = [], []
         for o in opts:
-            if not o["best"] or o["best"] >= CAP:
+            if not o["best"] or o["best"] >= CAP or o["best"] < MIN_ODDS:
                 continue
             o["ev"] = o["fair"] * o["best"] - 1
             every.append(o)
@@ -450,7 +451,7 @@ def build_espn(start, end):
             p0 = (best.get("periods") or {}).get("num_0") or {}
             good, every = [], []
             for mkt, key, line, bo in espn_markets(odds[0]):
-                if not bo or bo >= CAP:
+                if not bo or bo >= CAP or bo < MIN_ODDS:
                     continue
                 f = pin_fair(p0, mkt, key, line)
                 if not f:
