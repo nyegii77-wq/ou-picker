@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-09-11",
+ "date": "09월 11일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "09/11 03:15",
+   "kickoff_unix": 1789064100,
+   "date_uk": "10/09/2026",
+   "home": "Panathinaikos",
+   "away": "Kifisia",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.29,
+   "pin_odds": 1.22,
+   "fair_odds": 1.35,
+   "ev": -4.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.29,
+   "result": "적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "09/11 04:15",
+   "kickoff_unix": 1789067700,
+   "date_uk": "10/09/2026",
+   "home": "Estrela",
+   "away": "Sp Braga",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.7,
+   "fair_odds": 1.82,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

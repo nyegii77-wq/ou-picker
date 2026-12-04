@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-09-04",
+ "date": "09월 04일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/04 03:30",
+   "kickoff_unix": 1788460200,
+   "date_uk": "03/09/2026",
+   "home": "Anderlecht",
+   "away": "Kortrijk",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.53,
+   "pin_odds": 1.44,
+   "fair_odds": 1.59,
+   "ev": -3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.53,
+   "result": "적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/04 03:30",
+   "kickoff_unix": 1788460200,
+   "date_uk": "03/09/2026",
+   "home": "Gent",
+   "away": "Oud-Heverlee Leuven",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.63,
+   "pin_odds": 1.57,
+   "fair_odds": 1.73,
+   "ev": -5.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.63,
+   "result": "적중"
+  }
+ ]
+}

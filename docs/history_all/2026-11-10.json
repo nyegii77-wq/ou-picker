@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-10",
+ "date": "11월 10일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/10 04:30",
+   "kickoff_unix": 1794252600,
+   "date_uk": "09/11/2026",
+   "home": "Sabadell",
+   "away": "Sociedad B",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.82,
+   "ev": -6.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

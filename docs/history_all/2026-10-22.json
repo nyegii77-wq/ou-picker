@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-10-22",
+ "date": "10월 22일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/22 04:00",
+   "kickoff_unix": 1792609200,
+   "date_uk": "21/10/2026",
+   "home": "Reading",
+   "away": "Leyton Orient",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.55,
+   "pin_odds": 1.5,
+   "fair_odds": 1.61,
+   "ev": -3.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.55,
+   "result": "적중"
+  }
+ ]
+}

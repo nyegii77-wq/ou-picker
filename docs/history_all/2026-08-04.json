@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-04",
+ "date": "08월 04일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "08/04 03:30",
+   "kickoff_unix": 1785781800,
+   "date_uk": "03/08/2026",
+   "home": "Celtic",
+   "away": "Dundee",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.22,
+   "pin_odds": 1.22,
+   "fair_odds": 1.33,
+   "ev": -8.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.22,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-10-20",
+ "date": "10월 20일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/20 04:00",
+   "kickoff_unix": 1792436400,
+   "date_uk": "19/10/2026",
+   "home": "Tottenham",
+   "away": "Coventry",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.5,
+   "pin_odds": 1.44,
+   "fair_odds": 1.54,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.5,
+   "result": "적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "10/20 04:15",
+   "kickoff_unix": 1792437300,
+   "date_uk": "19/10/2026",
+   "home": "Sp Braga",
+   "away": "Gil Vicente",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.6,
+   "pin_odds": 1.57,
+   "fair_odds": 1.7,
+   "ev": -5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-14",
+ "date": "11월 14일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "11/14 21:30",
+   "kickoff_unix": 1794659400,
+   "date_uk": "14/11/2026",
+   "home": "Exeter",
+   "away": "Cheltenham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.85,
+   "fair_odds": 1.98,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

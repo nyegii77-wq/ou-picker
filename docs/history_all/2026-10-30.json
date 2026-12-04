@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-10-30",
+ "date": "10월 30일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/30 02:30",
+   "kickoff_unix": 1793295000,
+   "date_uk": "29/10/2026",
+   "home": "Frosinone",
+   "away": "Lecce",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}
