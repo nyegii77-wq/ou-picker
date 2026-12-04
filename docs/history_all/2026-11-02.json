@@ -26,6 +26,28 @@
    "result": "미적중"
   },
   {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/02 00:15",
+   "kickoff_unix": 1793546100,
+   "date_uk": "01/11/2026",
+   "home": "Santander",
+   "away": "Real Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.18,
+   "fair_odds": 1.28,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "P1",
    "league": "포르투갈 1부",
    "kickoff": "11/02 00:30",

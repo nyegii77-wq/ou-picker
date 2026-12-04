@@ -70,6 +70,28 @@
    "result": "적중"
   },
   {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "10/18 01:30",
+   "kickoff_unix": 1792254600,
+   "date_uk": "17/10/2026",
+   "home": "Bayern Munich",
+   "away": "RB Leipzig",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.2,
+   "fair_odds": 1.28,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "6-1",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "10/18 01:30",

@@ -92,6 +92,28 @@
    "result": "미적중"
   },
   {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "08/29 03:30",
+   "kickoff_unix": 1787941800,
+   "date_uk": "28/08/2026",
+   "home": "Bayern Munich",
+   "away": "Stuttgart",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.18,
+   "fair_odds": 1.26,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-1",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "B1",
    "league": "벨기에 1부",
    "kickoff": "08/29 03:45",

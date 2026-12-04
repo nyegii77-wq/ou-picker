@@ -488,6 +488,28 @@
    "result": "적중"
   },
   {
+   "div": "SC2",
+   "league": "스코틀랜드 3부",
+   "kickoff": "11/22 00:00",
+   "kickoff_unix": 1795273200,
+   "date_uk": "21/11/2026",
+   "home": "Ross County",
+   "away": "Cove Rangers",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.17,
+   "fair_odds": 1.27,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-1",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "SC3",
    "league": "스코틀랜드 4부",
    "kickoff": "11/22 00:00",

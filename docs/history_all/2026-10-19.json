@@ -136,6 +136,28 @@
    "result": "미적중"
   },
   {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "10/19 03:00",
+   "kickoff_unix": 1792346400,
+   "date_uk": "18/10/2026",
+   "home": "PAOK",
+   "away": "Iraklis",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.2,
+   "fair_odds": 1.33,
+   "ev": -5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "N1",
    "league": "에레디비시",
    "kickoff": "10/19 03:00",
@@ -222,6 +244,28 @@
    "score": "0-3",
    "pnl": -1,
    "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/19 04:00",
+   "kickoff_unix": 1792350000,
+   "date_uk": "18/10/2026",
+   "home": "Real Madrid",
+   "away": "Sevilla",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.26,
+   "pin_odds": 1.22,
+   "fair_odds": 1.31,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.26,
+   "result": "적중"
   }
  ]
 }

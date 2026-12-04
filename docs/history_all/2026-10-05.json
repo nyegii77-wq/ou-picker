@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-10-05",
+ "date": "10월 05일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/05 01:30",
+   "kickoff_unix": 1791131400,
+   "date_uk": "04/10/2026",
+   "home": "Castellon",
+   "away": "Ceuta",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.27,
+   "pin_odds": 1.2,
+   "fair_odds": 1.33,
+   "ev": -4.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -354,6 +354,28 @@
    "score": "3-0",
    "pnl": 0.32,
    "result": "적중"
+  },
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "11/25 05:00",
+   "kickoff_unix": 1795550400,
+   "date_uk": "24/11/2026",
+   "home": "Rangers",
+   "away": "Aberdeen",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.2,
+   "fair_odds": 1.28,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.25,
+   "result": "적중"
   }
  ]
 }

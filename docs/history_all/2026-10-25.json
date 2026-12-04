@@ -136,6 +136,28 @@
    "result": "적중"
   },
   {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/25 04:00",
+   "kickoff_unix": 1792868400,
+   "date_uk": "24/10/2026",
+   "home": "Ath Madrid",
+   "away": "La Coruna",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.28,
+   "pin_odds": 1.22,
+   "fair_odds": 1.33,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.28,
+   "result": "적중"
+  },
+  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "10/25 04:00",

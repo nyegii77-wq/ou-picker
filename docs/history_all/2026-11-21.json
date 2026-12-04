@@ -334,6 +334,28 @@
    "result": "미적중"
   },
   {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/21 22:00",
+   "kickoff_unix": 1795266000,
+   "date_uk": "21/11/2026",
+   "home": "Galatasaray",
+   "away": "Samsunspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.25,
+   "pin_odds": 1.18,
+   "fair_odds": 1.3,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.25,
+   "result": "적중"
+  },
+  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "11/21 23:00",
