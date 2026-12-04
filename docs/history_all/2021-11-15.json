@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-15",
+ "date": "11월 15일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/15 00:00",
+   "kickoff_unix": 1636902000,
+   "date_uk": "14/11/2021",
+   "home": "Girona",
+   "away": "Cartagena",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.71,
+   "fair_odds": 1.78,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

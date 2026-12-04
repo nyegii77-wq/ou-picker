@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-04",
+ "date": "08월 04일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/04 01:30",
+   "kickoff_unix": 1754238600,
+   "date_uk": "03/08/2025",
+   "home": "St. Gilloise",
+   "away": "Oud-Heverlee Leuven",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.36,
+   "pin_odds": 1.32,
+   "fair_odds": 1.4,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-0",
+   "pnl": 0.36,
+   "result": "적중"
+  }
+ ]
+}

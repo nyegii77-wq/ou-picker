@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-16",
+ "date": "11월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/16 22:00",
+   "kickoff_unix": 1731762000,
+   "date_uk": "16/11/2024",
+   "home": "Eibar",
+   "away": "Ferrol",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.81,
+   "fair_odds": 1.89,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

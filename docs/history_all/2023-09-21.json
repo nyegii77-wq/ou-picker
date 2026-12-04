@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-09-21",
+ "date": "09월 21일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/21 03:45",
+   "kickoff_unix": 1695235500,
+   "date_uk": "20/09/2023",
+   "home": "Millwall",
+   "away": "Rotherham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.73,
+   "fair_odds": 1.78,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

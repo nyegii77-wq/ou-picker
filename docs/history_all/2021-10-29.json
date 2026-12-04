@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-10-29",
+ "date": "10월 29일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/29 03:45",
+   "kickoff_unix": 1635446700,
+   "date_uk": "28/10/2021",
+   "home": "Napoli",
+   "away": "Bologna",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.38,
+   "pin_odds": 1.37,
+   "fair_odds": 1.4,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.38,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/29 04:30",
+   "kickoff_unix": 1635449400,
+   "date_uk": "28/10/2021",
+   "home": "Levante",
+   "away": "Ath Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

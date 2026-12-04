@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-02-15",
+ "date": "02월 15일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "02/15 05:00",
+   "kickoff_unix": 1644868800,
+   "date_uk": "14/02/2022",
+   "home": "West Brom",
+   "away": "Blackburn",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "02/15 05:00",
+   "kickoff_unix": 1644868800,
+   "date_uk": "14/02/2022",
+   "home": "Ponferradina",
+   "away": "Sociedad B",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.94,
+   "pin_odds": 1.9,
+   "fair_odds": 1.98,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

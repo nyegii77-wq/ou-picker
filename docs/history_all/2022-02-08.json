@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-02-08",
+ "date": "02월 08일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/08 04:00",
+   "kickoff_unix": 1644260400,
+   "date_uk": "07/02/2022",
+   "home": "Tondela",
+   "away": "Benfica",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.38,
+   "pin_odds": 1.36,
+   "fair_odds": 1.41,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.38,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/08 05:00",
+   "kickoff_unix": 1644264000,
+   "date_uk": "07/02/2022",
+   "home": "Ath Bilbao",
+   "away": "Espanol",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.68,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.68,
+   "result": "적중"
+  }
+ ]
+}

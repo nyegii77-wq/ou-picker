@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-07",
+ "date": "01월 07일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "01/07 01:00",
+   "kickoff_unix": 1736179200,
+   "date_uk": "06/01/2025",
+   "home": "Panetolikos",
+   "away": "Olympiakos",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.41,
+   "pin_odds": 1.35,
+   "fair_odds": 1.43,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.41,
+   "result": "적중"
+  }
+ ]
+}

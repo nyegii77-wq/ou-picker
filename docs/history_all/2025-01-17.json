@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-01-17",
+ "date": "01월 17일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "01/17 04:30",
+   "kickoff_unix": 1737055800,
+   "date_uk": "16/01/2025",
+   "home": "Ipswich",
+   "away": "Brighton",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.96,
+   "fair_odds": 2.03,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.98,
+   "result": "적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "01/17 05:00",
+   "kickoff_unix": 1737057600,
+   "date_uk": "16/01/2025",
+   "home": "Man United",
+   "away": "Southampton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.33,
+   "pin_odds": 1.31,
+   "fair_odds": 1.36,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.33,
+   "result": "적중"
+  }
+ ]
+}

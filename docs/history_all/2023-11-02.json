@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-11-02",
+ "date": "11월 02일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "11/02 04:45",
+   "kickoff_unix": 1698867900,
+   "date_uk": "01/11/2023",
+   "home": "Dundee",
+   "away": "Rangers",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.42,
+   "pin_odds": 1.41,
+   "fair_odds": 1.46,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-5",
+   "pnl": 0.42,
+   "result": "적중"
+  },
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "11/02 04:45",
+   "kickoff_unix": 1698867900,
+   "date_uk": "01/11/2023",
+   "home": "Hearts",
+   "away": "Livingston",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

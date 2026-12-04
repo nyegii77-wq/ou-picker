@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-04-10",
+ "date": "04월 10일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/10 03:45",
+   "kickoff_unix": 1744224300,
+   "date_uk": "09/04/2025",
+   "home": "Swansea",
+   "away": "Plymouth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.66,
+   "pin_odds": 1.63,
+   "fair_odds": 1.72,
+   "ev": -3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.66,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/10 04:00",
+   "kickoff_unix": 1744225200,
+   "date_uk": "09/04/2025",
+   "home": "Coventry",
+   "away": "Portsmouth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.68,
+   "pin_odds": 1.65,
+   "fair_odds": 1.74,
+   "ev": -3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.68,
+   "result": "적중"
+  }
+ ]
+}

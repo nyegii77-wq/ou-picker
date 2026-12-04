@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-19",
+ "date": "11월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "11/19 21:00",
+   "kickoff_unix": 1668859200,
+   "date_uk": "19/11/2022",
+   "home": "Exeter",
+   "away": "Ipswich",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

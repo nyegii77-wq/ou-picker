@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-11-18",
+ "date": "11월 18일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/18 00:15",
+   "kickoff_unix": 1731856500,
+   "date_uk": "17/11/2024",
+   "home": "Oviedo",
+   "away": "Tenerife",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.7,
+   "fair_odds": 1.79,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.78,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/18 05:00",
+   "kickoff_unix": 1731873600,
+   "date_uk": "17/11/2024",
+   "home": "Zaragoza",
+   "away": "Malaga",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.86,
+   "fair_odds": 1.96,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

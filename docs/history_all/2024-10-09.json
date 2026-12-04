@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-10-09",
+ "date": "10월 09일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "EC",
+   "league": "잉글랜드 내셔널리그",
+   "kickoff": "10/09 03:45",
+   "kickoff_unix": 1728413100,
+   "date_uk": "08/10/2024",
+   "home": "Tamworth",
+   "away": "Gateshead",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.94,
+   "fair_odds": 2.04,
+   "ev": -4.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "10/09 03:45",
+   "kickoff_unix": 1728413100,
+   "date_uk": "08/10/2024",
+   "home": "Falkirk",
+   "away": "Livingston",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.6,
+   "pin_odds": 1.57,
+   "fair_odds": 1.66,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-14",
+ "date": "10월 14일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/14 04:00",
+   "kickoff_unix": 1665687600,
+   "date_uk": "13/10/2022",
+   "home": "Granada",
+   "away": "Sp Gijon",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.86,
+   "fair_odds": 1.95,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-0",
+   "pnl": 0.91,
+   "result": "적중"
+  }
+ ]
+}

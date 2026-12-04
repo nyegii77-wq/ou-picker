@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-08-30",
+ "date": "08월 30일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/30 02:00",
+   "kickoff_unix": 1724950800,
+   "date_uk": "29/08/2024",
+   "home": "Girona",
+   "away": "Osasuna",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.79,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/30 04:30",
+   "kickoff_unix": 1724959800,
+   "date_uk": "29/08/2024",
+   "home": "Las Palmas",
+   "away": "Real Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.42,
+   "pin_odds": 1.38,
+   "fair_odds": 1.43,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

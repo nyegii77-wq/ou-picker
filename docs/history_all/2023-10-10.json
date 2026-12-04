@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-10-10",
+ "date": "10월 10일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/10 04:00",
+   "kickoff_unix": 1696878000,
+   "date_uk": "09/10/2023",
+   "home": "Villarreal B",
+   "away": "Espanol",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

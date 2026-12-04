@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-01-17",
+ "date": "01월 17일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "01/17 02:45",
+   "kickoff_unix": 1673891100,
+   "date_uk": "16/01/2023",
+   "home": "Genoa",
+   "away": "Venezia",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.73,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/17 05:00",
+   "kickoff_unix": 1673899200,
+   "date_uk": "16/01/2023",
+   "home": "Cadiz",
+   "away": "Elche",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.97,
+   "fair_odds": 2.02,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

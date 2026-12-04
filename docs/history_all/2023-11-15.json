@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-15",
+ "date": "11월 15일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC2",
+   "league": "스코틀랜드 3부",
+   "kickoff": "11/15 04:45",
+   "kickoff_unix": 1699991100,
+   "date_uk": "14/11/2023",
+   "home": "Cove Rangers",
+   "away": "Montrose",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.8,
+   "fair_odds": 1.92,
+   "ev": -5.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

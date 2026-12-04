@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-23",
+ "date": "08월 23일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "08/23 04:00",
+   "kickoff_unix": 1724353200,
+   "date_uk": "22/08/2024",
+   "home": "Notts County",
+   "away": "Grimsby",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.88,
+   "fair_odds": 1.99,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

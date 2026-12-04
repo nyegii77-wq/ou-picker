@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-20",
+ "date": "05월 20일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/20 04:00",
+   "kickoff_unix": 1652986800,
+   "date_uk": "19/05/2022",
+   "home": "Chelsea",
+   "away": "Leicester",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.42,
+   "pin_odds": 1.39,
+   "fair_odds": 1.43,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

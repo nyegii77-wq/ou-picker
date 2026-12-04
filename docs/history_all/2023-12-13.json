@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-13",
+ "date": "12월 13일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/13 04:45",
+   "kickoff_unix": 1702410300,
+   "date_uk": "12/12/2023",
+   "home": "Rotherham",
+   "away": "West Brom",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

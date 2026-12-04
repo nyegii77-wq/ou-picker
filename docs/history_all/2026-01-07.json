@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-01-07",
+ "date": "01월 07일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/07 02:00",
+   "kickoff_unix": 1767718800,
+   "date_uk": "06/01/2026",
+   "home": "Lecce",
+   "away": "Roma",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.8,
+   "result": "적중"
+  },
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/07 04:45",
+   "kickoff_unix": 1767728700,
+   "date_uk": "06/01/2026",
+   "home": "Sassuolo",
+   "away": "Juventus",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.73,
+   "fair_odds": 1.79,
+   "ev": -3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

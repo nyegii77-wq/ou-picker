@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-11-25",
+ "date": "11월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/25 02:00",
+   "kickoff_unix": 1764003600,
+   "date_uk": "24/11/2025",
+   "home": "Konyaspor",
+   "away": "Antalyaspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.69,
+   "fair_odds": 1.78,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/25 05:00",
+   "kickoff_unix": 1764014400,
+   "date_uk": "24/11/2025",
+   "home": "Man United",
+   "away": "Everton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.8,
+   "fair_odds": 1.86,
+   "ev": -4.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

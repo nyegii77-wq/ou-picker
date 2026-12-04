@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-22",
+ "date": "01월 22일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "01/22 04:45",
+   "kickoff_unix": 1737488700,
+   "date_uk": "21/01/2025",
+   "home": "Wigan",
+   "away": "Burton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.67,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": -4.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

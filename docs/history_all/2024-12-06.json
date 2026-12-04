@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-06",
+ "date": "12월 06일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/06 05:15",
+   "kickoff_unix": 1733429700,
+   "date_uk": "05/12/2024",
+   "home": "Moreirense",
+   "away": "Sp Lisbon",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.37,
+   "pin_odds": 1.34,
+   "fair_odds": 1.41,
+   "ev": -3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

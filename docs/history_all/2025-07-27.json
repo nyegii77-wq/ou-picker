@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-07-27",
+ "date": "07월 27일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/27 20:30",
+   "kickoff_unix": 1753615800,
+   "date_uk": "27/07/2025",
+   "home": "Anderlecht",
+   "away": "Westerlo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.75,
+   "fair_odds": 1.85,
+   "ev": -5.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-2",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

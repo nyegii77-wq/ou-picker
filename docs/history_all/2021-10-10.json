@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-10",
+ "date": "10월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/10 01:15",
+   "kickoff_unix": 1633796100,
+   "date_uk": "09/10/2021",
+   "home": "Almeria",
+   "away": "Las Palmas",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

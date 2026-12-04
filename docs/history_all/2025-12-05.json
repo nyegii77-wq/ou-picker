@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-05",
+ "date": "12월 05일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/05 05:00",
+   "kickoff_unix": 1764878400,
+   "date_uk": "04/12/2025",
+   "home": "Man United",
+   "away": "West Ham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.46,
+   "pin_odds": 1.47,
+   "fair_odds": 1.53,
+   "ev": -4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

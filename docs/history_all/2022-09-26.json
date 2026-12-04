@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-26",
+ "date": "09월 26일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/26 01:30",
+   "kickoff_unix": 1664123400,
+   "date_uk": "25/09/2022",
+   "home": "Eibar",
+   "away": "Santander",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.61,
+   "pin_odds": 1.56,
+   "fair_odds": 1.62,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.61,
+   "result": "적중"
+  }
+ ]
+}

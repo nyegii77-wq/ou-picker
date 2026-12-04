@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-02-05",
+ "date": "02월 05일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "02/05 04:45",
+   "kickoff_unix": 1738698300,
+   "date_uk": "04/02/2025",
+   "home": "Burnley",
+   "away": "Oxford",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.52,
+   "pin_odds": 1.52,
+   "fair_odds": 1.58,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.52,
+   "result": "적중"
+  },
+  {
+   "div": "EC",
+   "league": "잉글랜드 내셔널리그",
+   "kickoff": "02/05 04:45",
+   "kickoff_unix": 1738698300,
+   "date_uk": "04/02/2025",
+   "home": "Halifax",
+   "away": "Fylde",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.51,
+   "pin_odds": 1.49,
+   "fair_odds": 1.57,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

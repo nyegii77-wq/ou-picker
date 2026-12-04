@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-04-05",
+ "date": "04월 05일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "04/05 02:30",
+   "kickoff_unix": 1712251800,
+   "date_uk": "04/04/2024",
+   "home": "Samsunspor",
+   "away": "Pendikspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.76,
+   "fair_odds": 1.92,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "04/05 04:00",
+   "kickoff_unix": 1712257200,
+   "date_uk": "04/04/2024",
+   "home": "Ajax",
+   "away": "Go Ahead Eagles",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.5,
+   "pin_odds": 1.48,
+   "fair_odds": 1.54,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-01-19",
+ "date": "01월 19일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/19 03:45",
+   "kickoff_unix": 1705603500,
+   "date_uk": "18/01/2024",
+   "home": "Famalicao",
+   "away": "Sp Braga",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.83,
+   "result": "적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/19 05:45",
+   "kickoff_unix": 1705610700,
+   "date_uk": "18/01/2024",
+   "home": "Vizela",
+   "away": "Sp Lisbon",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.4,
+   "pin_odds": 1.39,
+   "fair_odds": 1.43,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-5",
+   "pnl": 0.4,
+   "result": "적중"
+  }
+ ]
+}

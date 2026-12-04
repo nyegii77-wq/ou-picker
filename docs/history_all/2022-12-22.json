@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-12-22",
+ "date": "12월 22일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/22 03:00",
+   "kickoff_unix": 1671645600,
+   "date_uk": "21/12/2022",
+   "home": "Giannina",
+   "away": "Olympiakos",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.45,
+   "pin_odds": 1.38,
+   "fair_odds": 1.45,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/22 04:30",
+   "kickoff_unix": 1671651000,
+   "date_uk": "21/12/2022",
+   "home": "Ionikos",
+   "away": "Panathinaikos",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.5,
+   "pin_odds": 1.47,
+   "fair_odds": 1.54,
+   "ev": -2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

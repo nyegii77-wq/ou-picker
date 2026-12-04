@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-10-26",
+ "date": "10월 26일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/26 03:45",
+   "kickoff_unix": 1698259500,
+   "date_uk": "25/10/2023",
+   "home": "Rotherham",
+   "away": "Coventry",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.99,
+   "pin_odds": 1.93,
+   "fair_odds": 1.99,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

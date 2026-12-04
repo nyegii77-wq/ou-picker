@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-01-12",
+ "date": "01월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "01/12 00:45",
+   "kickoff_unix": 1768146300,
+   "date_uk": "11/01/2026",
+   "home": "Sparta Rotterdam",
+   "away": "Heracles",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.81,
+   "fair_odds": 1.91,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.87,
+   "result": "적중"
+  },
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/12 04:45",
+   "kickoff_unix": 1768160700,
+   "date_uk": "11/01/2026",
+   "home": "Inter",
+   "away": "Napoli",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.75,
+   "fair_odds": 1.82,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

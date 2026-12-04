@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-09",
+ "date": "01월 09일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "EC",
+   "league": "잉글랜드 내셔널리그",
+   "kickoff": "01/09 04:45",
+   "kickoff_unix": 1736365500,
+   "date_uk": "08/01/2025",
+   "home": "Forest Green",
+   "away": "Dag and Red",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.6,
+   "pin_odds": 1.56,
+   "fair_odds": 1.68,
+   "ev": -4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

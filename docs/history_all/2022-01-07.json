@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-07",
+ "date": "01월 07일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/07 00:30",
+   "kickoff_unix": 1641483000,
+   "date_uk": "06/01/2022",
+   "home": "Sassuolo",
+   "away": "Genoa",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.66,
+   "pin_odds": 1.64,
+   "fair_odds": 1.68,
+   "ev": -1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

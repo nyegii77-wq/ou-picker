@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-11-27",
+ "date": "11월 27일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/27 04:45",
+   "kickoff_unix": 1764186300,
+   "date_uk": "26/11/2025",
+   "home": "Millwall",
+   "away": "Sheffield Weds",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.67,
+   "fair_odds": 1.76,
+   "ev": -2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/27 04:45",
+   "kickoff_unix": 1764186300,
+   "date_uk": "26/11/2025",
+   "home": "Sheffield United",
+   "away": "Portsmouth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.79,
+   "fair_odds": 1.89,
+   "ev": -4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

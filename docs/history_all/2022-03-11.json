@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-03-11",
+ "date": "03월 11일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "03/11 04:30",
+   "kickoff_unix": 1646940600,
+   "date_uk": "10/03/2022",
+   "home": "Norwich",
+   "away": "Chelsea",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.32,
+   "pin_odds": 1.28,
+   "fair_odds": 1.31,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.32,
+   "result": "적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "03/11 04:30",
+   "kickoff_unix": 1646940600,
+   "date_uk": "10/03/2022",
+   "home": "Wolves",
+   "away": "Watford",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.84,
+   "fair_odds": 1.88,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

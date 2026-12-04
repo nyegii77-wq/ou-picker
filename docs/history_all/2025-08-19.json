@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-08-19",
+ "date": "08월 19일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/19 04:15",
+   "kickoff_unix": 1755544500,
+   "date_uk": "18/08/2025",
+   "home": "Gil Vicente",
+   "away": "Porto",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.5,
+   "pin_odds": 1.5,
+   "fair_odds": 1.59,
+   "ev": -5.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.5,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "08/19 04:30",
+   "kickoff_unix": 1755545400,
+   "date_uk": "18/08/2025",
+   "home": "Almeria",
+   "away": "Albacete",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.67,
+   "pin_odds": 1.66,
+   "fair_odds": 1.75,
+   "ev": -4.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

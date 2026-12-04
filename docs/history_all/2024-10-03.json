@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-10-03",
+ "date": "10월 03일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/03 03:45",
+   "kickoff_unix": 1727894700,
+   "date_uk": "02/10/2024",
+   "home": "Sheffield United",
+   "away": "Swansea",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.76,
+   "fair_odds": 1.86,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.8,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/03 03:45",
+   "kickoff_unix": 1727894700,
+   "date_uk": "02/10/2024",
+   "home": "Stoke",
+   "away": "Portsmouth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.83,
+   "fair_odds": 1.93,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "6-1",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

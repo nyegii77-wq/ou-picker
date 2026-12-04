@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-04-12",
+ "date": "04월 12일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/12 03:45",
+   "kickoff_unix": 1681238700,
+   "date_uk": "11/04/2023",
+   "home": "Dundee",
+   "away": "Raith Rvs",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.47,
+   "pin_odds": 1.42,
+   "fair_odds": 1.49,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.47,
+   "result": "적중"
+  },
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/12 03:45",
+   "kickoff_unix": 1681238700,
+   "date_uk": "11/04/2023",
+   "home": "Morton",
+   "away": "Hamilton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.63,
+   "pin_odds": 1.6,
+   "fair_odds": 1.68,
+   "ev": -3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.63,
+   "result": "적중"
+  }
+ ]
+}

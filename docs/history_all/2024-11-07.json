@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-11-07",
+ "date": "11월 07일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/07 04:45",
+   "kickoff_unix": 1730922300,
+   "date_uk": "06/11/2024",
+   "home": "Coventry",
+   "away": "Derby",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.77,
+   "fair_odds": 1.87,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/07 05:00",
+   "kickoff_unix": 1730923200,
+   "date_uk": "06/11/2024",
+   "home": "Luton",
+   "away": "Cardiff",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.89,
+   "fair_odds": 1.99,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

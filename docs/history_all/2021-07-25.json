@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-07-25",
+ "date": "07월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/25 01:30",
+   "kickoff_unix": 1627144200,
+   "date_uk": "24/07/2021",
+   "home": "Kortrijk",
+   "away": "Seraing",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.8,
+   "fair_odds": 1.87,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.83,
+   "result": "적중"
+  },
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "07/25 20:30",
+   "kickoff_unix": 1627212600,
+   "date_uk": "25/07/2021",
+   "home": "Nurnberg",
+   "away": "Erzgebirge Aue",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.7,
+   "fair_odds": 1.75,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

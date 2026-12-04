@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-09-26",
+ "date": "09월 26일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/26 02:00",
+   "kickoff_unix": 1727283600,
+   "date_uk": "25/09/2024",
+   "home": "Girona",
+   "away": "Vallecano",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.76,
+   "fair_odds": 1.82,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/26 04:00",
+   "kickoff_unix": 1727290800,
+   "date_uk": "25/09/2024",
+   "home": "Barcelona",
+   "away": "Getafe",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.26,
+   "pin_odds": 1.23,
+   "fair_odds": 1.28,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.26,
+   "result": "적중"
+  }
+ ]
+}

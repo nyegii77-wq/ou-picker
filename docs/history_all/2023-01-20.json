@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-01-20",
+ "date": "01월 20일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "01/20 02:30",
+   "kickoff_unix": 1674149400,
+   "date_uk": "19/01/2023",
+   "home": "Gent",
+   "away": "Charleroi",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.6,
+   "pin_odds": 1.55,
+   "fair_odds": 1.63,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "01/20 05:00",
+   "kickoff_unix": 1674158400,
+   "date_uk": "19/01/2023",
+   "home": "Man City",
+   "away": "Tottenham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.4,
+   "pin_odds": 1.39,
+   "fair_odds": 1.43,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": 0.4,
+   "result": "적중"
+  }
+ ]
+}

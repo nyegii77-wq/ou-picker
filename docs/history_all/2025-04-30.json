@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-30",
+ "date": "04월 30일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "04/30 03:30",
+   "kickoff_unix": 1745951400,
+   "date_uk": "29/04/2025",
+   "home": "Almeria",
+   "away": "Ferrol",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.31,
+   "pin_odds": 1.29,
+   "fair_odds": 1.36,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.31,
+   "result": "적중"
+  }
+ ]
+}

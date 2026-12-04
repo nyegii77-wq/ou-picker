@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-12",
+ "date": "01월 12일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "01/12 02:00",
+   "kickoff_unix": 1704992400,
+   "date_uk": "11/01/2024",
+   "home": "Trabzonspor",
+   "away": "Samsunspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

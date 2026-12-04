@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-26",
+ "date": "11월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "11/26 23:00",
+   "kickoff_unix": 1669471200,
+   "date_uk": "26/11/2022",
+   "home": "Parma",
+   "away": "Modena",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.98,
+   "fair_odds": 2.04,
+   "ev": -2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

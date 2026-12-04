@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-07-28",
+ "date": "07월 28일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/28 01:30",
+   "kickoff_unix": 1753633800,
+   "date_uk": "27/07/2025",
+   "home": "Club Brugge",
+   "away": "Genk",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.78,
+   "fair_odds": 1.87,
+   "ev": -5.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

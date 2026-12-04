@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-23",
+ "date": "11월 23일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "EC",
+   "league": "잉글랜드 내셔널리그",
+   "kickoff": "11/23 05:00",
+   "kickoff_unix": 1700683200,
+   "date_uk": "22/11/2023",
+   "home": "Barnet",
+   "away": "Oldham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.87,
+   "fair_odds": 1.96,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

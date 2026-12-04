@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-26",
+ "date": "10월 26일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/26 03:45",
+   "kickoff_unix": 1635187500,
+   "date_uk": "25/10/2021",
+   "home": "Auxerre",
+   "away": "Bastia",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.83,
+   "fair_odds": 1.91,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-16",
+ "date": "05월 16일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/16 04:30",
+   "kickoff_unix": 1747337400,
+   "date_uk": "15/05/2025",
+   "home": "Espanol",
+   "away": "Barcelona",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.32,
+   "pin_odds": 1.31,
+   "fair_odds": 1.37,
+   "ev": -3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.32,
+   "result": "적중"
+  }
+ ]
+}

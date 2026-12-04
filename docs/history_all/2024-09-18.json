@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-18",
+ "date": "09월 18일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "09/18 03:00",
+   "kickoff_unix": 1726596000,
+   "date_uk": "17/09/2024",
+   "home": "Twente",
+   "away": "Heerenveen",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.38,
+   "pin_odds": 1.36,
+   "fair_odds": 1.41,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.38,
+   "result": "적중"
+  }
+ ]
+}

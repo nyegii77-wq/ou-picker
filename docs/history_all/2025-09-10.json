@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-10",
+ "date": "09월 10일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "EC",
+   "league": "잉글랜드 내셔널리그",
+   "kickoff": "09/10 03:45",
+   "kickoff_unix": 1757443500,
+   "date_uk": "09/09/2025",
+   "home": "York",
+   "away": "Tamworth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.5,
+   "pin_odds": 1.5,
+   "fair_odds": 1.58,
+   "ev": -5.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.5,
+   "result": "적중"
+  }
+ ]
+}

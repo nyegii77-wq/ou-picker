@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-12-12",
+ "date": "12월 12일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "12/12 05:00",
+   "kickoff_unix": 1702324800,
+   "date_uk": "11/12/2023",
+   "home": "Granada",
+   "away": "Ath Bilbao",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/12 05:00",
+   "kickoff_unix": 1702324800,
+   "date_uk": "11/12/2023",
+   "home": "Tenerife",
+   "away": "Alcorcon",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 3.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.79,
+   "result": "적중"
+  }
+ ]
+}

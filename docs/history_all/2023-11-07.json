@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-07",
+ "date": "11월 07일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/07 05:00",
+   "kickoff_unix": 1699300800,
+   "date_uk": "06/11/2023",
+   "home": "Getafe",
+   "away": "Cadiz",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.93,
+   "fair_odds": 2.0,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

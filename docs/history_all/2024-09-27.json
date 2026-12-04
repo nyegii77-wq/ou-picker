@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-27",
+ "date": "09월 27일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/27 04:00",
+   "kickoff_unix": 1727377200,
+   "date_uk": "26/09/2024",
+   "home": "Celta",
+   "away": "Ath Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.93,
+   "fair_odds": 1.99,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}
