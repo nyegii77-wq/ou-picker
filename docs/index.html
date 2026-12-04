@@ -315,7 +315,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : (md === "p" || md === "a") ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? topPicks(r.picks || []) : (r.picks || [])));
+    const sc = !r ? 0 : (md === "a" && r.h != null && !r.picks) ? r.h - r.m : (md === "v" && r.th != null && !r.picks) ? r.th - r.tm : (md === "p" || md === "a") ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? topPicks(r.picks || []) : (r.picks || [])));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
@@ -330,6 +330,7 @@ function showVDay(key) {
   VSEL = key;
   document.getElementById("vcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (VTODAY && VTODAY.date_key === key) ? VTODAY : VH.find(x => x.date_key === key);
+  if (needDay(d, key, () => { if (VSEL === key) showVDay(key); })) { document.getElementById("vpicks").innerHTML = `<div class="empty">불러오는 중…</div>`; return; }
   document.getElementById("vtitle").textContent = key === todayKST() ? "오늘의 TOP3" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 TOP3`;
   const rp = topPicks((d && d.picks) || []);    // 전체픽 중 예상 적중률 TOP3
   const c = countRes(rp);
@@ -439,11 +440,20 @@ function loadVal() {
 }
 
 
+// 전체픽 지난 기록은 날짜 파일을 필요할 때만 불러옴 (index.json엔 요약만)
+function needDay(d, key, redraw) {
+  if (!d || d.picks || d._loading) return false;
+  d._loading = true;
+  fetch(`history_all/${key}.json`).then(r => r.json()).then(j => { d.picks = j.picks || []; d.backtest = j.backtest; redraw(); })
+    .catch(() => { d.picks = []; redraw(); });
+  return true;
+}
 // ---- 모든경기: 경기마다 가장 좋은 옵션 ----
 function showADay(key) {
   ASEL = key;
   document.getElementById("acalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (ATODAY && ATODAY.date_key === key) ? ATODAY : AH.find(x => x.date_key === key);
+  if (needDay(d, key, () => { if (ASEL === key) showADay(key); })) { document.getElementById("apicks").innerHTML = `<div class="empty">불러오는 중…</div>`; return; }
   document.getElementById("atitle").textContent = key === todayKST() ? "오늘의 전체픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 전체픽`;
   const ps = (d && d.picks) || [], c = countRes(ps);
   const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";

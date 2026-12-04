@@ -583,6 +583,21 @@ def espn_score(p):
     return None
 
 
+def _res(p):
+    r = p.get("result") or ""
+    return "h" if r.startswith("적중") else "m" if r.startswith("미적중") else "w" if not r else "x"
+
+
+def day_summary(rec):
+    """전체픽 날짜 요약: 경기 수, 적중/미적중/대기, TOP3 적중/미적중"""
+    ps = rec.get("picks") or []
+    top = sorted(ps, key=lambda p: (-1 / p["fair_odds"], -(p.get("ev") or 0), p["best_odds"]))[:3]
+    c = {k: sum(1 for p in ps if _res(p) == k) for k in "hmw"}
+    t = {k: sum(1 for p in top if _res(p) == k) for k in "hmw"}
+    return {"date_key": rec["date_key"], "backtest": bool(rec.get("backtest")), "n": len(ps), "h": c["h"], "m": c["m"], "w": c["w"],
+            "th": t["h"], "tm": t["m"], "tw": t["w"]}
+
+
 def grade(now, hist=None, live="value.json"):
     hist = hist or HIST
     if hist == HIST:
@@ -641,12 +656,15 @@ def grade(now, hist=None, live="value.json"):
         if changed:
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
-    json.dump(index, open(os.path.join(hist, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    full = index
+    if hist == HIST_ALL:
+        index = [day_summary(r) for r in index]       # 기록이 많아서 날짜별 요약만 (경기는 날짜 파일에서)
+    json.dump(index, open(os.path.join(hist, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=None if hist == HIST_ALL else 1)
     # 오늘 화면용 파일에도 ESPN 경기 ID·결과 반영 (실시간 스코어용)
     vp = os.path.join(DOCS, live)
     if os.path.exists(vp):
         v = json.load(open(vp, encoding="utf-8"))
-        ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in index for p in rec["picks"]}
+        ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in full for p in rec["picks"]}
         hit = False
         for p in v.get("picks", []):
             src = ids.get((p["home"], p["away"], p["kickoff_unix"]))
@@ -656,7 +674,7 @@ def grade(now, hist=None, live="value.json"):
                 if src.get(k) is not None and p.get(k) != src.get(k):
                     p[k] = src[k]
                     hit = True
-        src_rec = next((r for r in index if r.get("date_key") == v.get("date_key")), None)
+        src_rec = next((r for r in full if r.get("date_key") == v.get("date_key")), None)
         if src_rec and src_rec.get("bets") and v.get("bets") != src_rec["bets"]:
             v["bets"] = src_rec["bets"]
             hit = True
@@ -665,6 +683,8 @@ def grade(now, hist=None, live="value.json"):
             hit = True
         if hit:
             json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if hist != HIST:
+        return
     # 수익 현황 (모의 운용)
     days, cum, rows = [], 0, {"staked": 0, "returned": 0, "hit": 0, "miss": 0, "push": 0, "wait": 0, "bets": 0}
     for rec in sorted(index, key=lambda r: r["date_key"]):
