@@ -2,7 +2,29 @@
  {
   "date_key": "2026-12-05",
   "date": "12월 05일 (토) 경기",
-  "picks": []
+  "picks": [
+   {
+    "div": "T1",
+    "league": "튀르키예 1부",
+    "kickoff": "12/05 02:00",
+    "kickoff_unix": 1796403600,
+    "date_uk": "04/12/2026",
+    "home": "Galatasaray",
+    "away": "Rizespor",
+    "mkt": "1X2",
+    "pick": "홈승",
+    "key": "H",
+    "line": null,
+    "best_odds": 1.48,
+    "avg_odds": 1.41,
+    "pin_odds": 1.392,
+    "fair_odds": 1.44,
+    "ev": 2.7,
+    "event_id": "401888231",
+    "sport_code": "soccer",
+    "league_code": "tur.1"
+   }
+  ]
  },
  {
   "date_key": "2026-12-04",

@@ -34,16 +34,16 @@
      "line_src": "book",
      "side": "UNDER",
      "score": 1.43,
-     "odds_over": 2.0,
-     "odds_under": 1.77,
-     "pick_odds": 1.77,
+     "odds_over": 1.91,
+     "odds_under": 1.83,
+     "pick_odds": 1.83,
      "provider": "DraftKings",
      "event_id": "401843502",
      "sport_code": "soccer",
      "league_code": "nor.1",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.642
+     "p_hit": 0.632
     }
    ]
   }

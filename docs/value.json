@@ -1,13 +1,57 @@
 {
  "date": "12월 05일 (토) 경기",
  "date_key": "2026-12-05",
- "generated_at": "2026-12-04 22:42 KST",
- "pinnacle_events": 1772,
- "matched": 22,
+ "generated_at": "2026-12-05 00:10 KST",
+ "pinnacle_events": 1791,
+ "matched": 67,
  "edge": 2.0,
  "cap": 2.0,
- "picks": [],
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "12/05 02:00",
+   "kickoff_unix": 1796403600,
+   "date_uk": "04/12/2026",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.48,
+   "avg_odds": 1.41,
+   "pin_odds": 1.392,
+   "fair_odds": 1.44,
+   "ev": 2.7,
+   "event_id": "401888231",
+   "sport_code": "soccer",
+   "league_code": "tur.1"
+  }
+ ],
  "bets": [],
  "plan": {},
- "all": []
+ "all": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "12/05 02:00",
+   "kickoff_unix": 1796403600,
+   "date_uk": "04/12/2026",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.48,
+   "avg_odds": 1.41,
+   "pin_odds": 1.392,
+   "fair_odds": 1.44,
+   "ev": 2.7,
+   "event_id": "401888231",
+   "sport_code": "soccer",
+   "league_code": "tur.1"
+  }
+ ]
 }
