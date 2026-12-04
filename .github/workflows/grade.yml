@@ -37,8 +37,10 @@ jobs:
             python scripts/grade_only.py || true
             # 예약 실행이 1~2시간씩 밀려서, 픽 뽑기도 이 루프가 제시간에 직접 시작함
             hm=$(TZ=Asia/Seoul date +%H%M); tmr=$(TZ=Asia/Seoul date -d tomorrow +%F)
-            if [ "$hm" -ge 2037 ] && [ ! -f docs/history_proto/$tmr.json ] && [ "$proto_go" != "$tmr" ]; then
-              gh workflow run proto.yml --ref main && proto_go=$tmr || true
+            # 프로토: 실패(베트맨 접속 끊김)하면 15분마다 다시 시도, 22:45까지
+            now=$(date +%s)
+            if [ "$hm" -ge 2037 ] && [ "$hm" -le 2245 ] && [ ! -f docs/history_proto/$tmr.json ] && [ $(( now - ${proto_at:-0} )) -ge 900 ]; then
+              gh workflow run proto.yml --ref main && proto_at=$now || true
             fi
             if [ "$hm" -ge 2237 ] && ! grep -q "\"date_key\": \"$tmr\"" docs/picks.json && [ "$daily_go" != "$tmr" ]; then
               gh workflow run daily.yml --ref main && daily_go=$tmr || true
