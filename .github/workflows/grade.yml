@@ -42,7 +42,7 @@ jobs:
             if [ "$hm" -ge 2037 ] && [ "$hm" -le 2245 ] && [ ! -f docs/history_proto/$tmr.json ] && [ $(( now - ${proto_at:-0} )) -ge 900 ]; then
               gh workflow run proto.yml --ref main && proto_at=$now || true
             fi
-            if [ "$hm" -ge 2237 ] && ! grep -q "\"date_key\": \"$tmr\"" docs/picks.json && [ "$daily_go" != "$tmr" ]; then
+            if [ "$hm" -ge 2330 ] && ! grep -q "\"date_key\": \"$tmr\"" docs/picks.json && [ "$daily_go" != "$tmr" ]; then
               gh workflow run daily.yml --ref main && daily_go=$tmr || true
             fi
             git add -A docs

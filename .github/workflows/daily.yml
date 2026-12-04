@@ -2,8 +2,8 @@ name: Daily O/U picks
 
 on:
   schedule:
-    - cron: "37 13 * * *"  # 매일 22:37 (한국시간) — 다음 날 경기 전체 분석
-    - cron: "7 14 * * *"   # 23:07 한 번 더 (GitHub 예약 지연 대비, 23:30 전 완료)
+    # 예약 실행은 수 시간씩 밀려서 쓰지 않음. 채점 루프(grade.yml)가 매일 23:30(한국시간)에 직접 시작함
+    - cron: "0 0 31 2 *"   # (실행 안 됨: 2월 31일)
   workflow_dispatch:        # Actions 탭에서 수동 실행 가능
     inputs:
       force_notify:
