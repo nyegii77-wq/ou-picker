@@ -473,7 +473,8 @@ function showADay(key) {
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
-  document.getElementById("apicks").innerHTML = ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 경기가 없어요.</div>`;
+  document.getElementById("apicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:00 전 배당 기준으로 다시 계산 (이 기간은 승무패만 비교 가능)</div>` : "")
+    + (ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 경기가 없어요.</div>`);
   setTimeout(fitNames, 50);
 }
 function loadAllGames() {
