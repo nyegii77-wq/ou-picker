@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-05",
  "date": "12월 05일 (토) 경기",
- "generated_at": "2026-12-05 00:10 KST",
+ "generated_at": "2026-12-05 07:39 KST",
  "picks": [
   {
    "div": "T1",
@@ -22,9 +22,9 @@
    "event_id": "401888231",
    "sport_code": "soccer",
    "league_code": "tur.1",
-   "result": "적중",
    "score": "3-2",
-   "pnl": 0.48
+   "pnl": 0.48,
+   "result": "적중"
   },
   {
    "div": "D2",
@@ -45,9 +45,9 @@
    "event_id": "401885031",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "result": "미적중",
    "score": "0-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "D2",
@@ -68,9 +68,9 @@
    "event_id": "401885030",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "div": "F2",
@@ -91,9 +91,9 @@
    "event_id": "401876682",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "적중",
    "score": "3-3",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "div": "F2",
@@ -114,9 +114,9 @@
    "event_id": "401876681",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "미적중",
    "score": "4-3",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "F2",
@@ -137,9 +137,9 @@
    "event_id": "401876680",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "미적중",
    "score": "0-3",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "F2",
@@ -160,9 +160,9 @@
    "event_id": "401876679",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "적중",
    "score": "0-0",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "div": "F2",
@@ -183,9 +183,9 @@
    "event_id": "401876677",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "미적중",
    "score": "1-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "F2",
@@ -206,9 +206,9 @@
    "event_id": "401876676",
    "sport_code": "soccer",
    "league_code": "fra.2",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "N1",
@@ -229,9 +229,9 @@
    "event_id": "401875522",
    "sport_code": "soccer",
    "league_code": "ned.1",
-   "result": "미적중(반)",
    "score": "1-1",
-   "pnl": -0.5
+   "pnl": -0.5,
+   "result": "미적중(반)"
   },
   {
    "div": "I2",
@@ -252,9 +252,9 @@
    "event_id": "401899511",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "미적중",
    "score": "2-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -275,9 +275,9 @@
    "event_id": "401878515",
    "sport_code": "soccer",
    "league_code": "sco.2",
-   "result": "적중",
    "score": "3-1",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "EC",
@@ -298,9 +298,9 @@
    "event_id": "401889168",
    "sport_code": "soccer",
    "league_code": "eng.5",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.67
+   "pnl": 0.67,
+   "result": "적중"
   },
   {
    "div": "I1",
@@ -321,9 +321,9 @@
    "event_id": "401874984",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "result": "미적중",
    "score": "1-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SC3",
@@ -340,7 +340,8 @@
    "best_odds": 1.57,
    "pin_odds": 1.493,
    "fair_odds": 1.6,
-   "ev": -2.1
+   "ev": -2.1,
+   "_espn_tried": true
   },
   {
    "div": "E1",
@@ -361,9 +362,9 @@
    "event_id": "401880116",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중(반)",
    "score": "1-1",
-   "pnl": 0.425
+   "pnl": 0.425,
+   "result": "적중(반)"
   },
   {
    "div": "SP1",
@@ -384,9 +385,9 @@
    "event_id": "401882786",
    "sport_code": "soccer",
    "league_code": "esp.1",
-   "result": "미적중",
    "score": "2-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1163,7 +1164,8 @@
    "best_odds": 1.8,
    "pin_odds": 1.813,
    "fair_odds": 1.86,
-   "ev": -3.2
+   "ev": -3.2,
+   "_espn_tried": true
   },
   {
    "div": "SP2",
@@ -1180,7 +1182,8 @@
    "best_odds": 1.98,
    "pin_odds": 2.01,
    "fair_odds": 2.07,
-   "ev": -4.4
+   "ev": -4.4,
+   "_espn_tried": true
   },
   {
    "div": "T1",
@@ -1197,7 +1200,8 @@
    "best_odds": 1.95,
    "pin_odds": 1.952,
    "fair_odds": 2.01,
-   "ev": -2.9
+   "ev": -2.9,
+   "_espn_tried": true
   },
   {
    "div": "I1",
@@ -1294,7 +1298,8 @@
    "best_odds": 1.48,
    "pin_odds": 1.437,
    "fair_odds": 1.51,
-   "ev": -1.7
+   "ev": -1.7,
+   "_espn_tried": true
   },
   {
    "div": "D1",
