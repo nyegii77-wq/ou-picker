@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""최소 배당 기준별 백테스트 (이번 시즌, 축구 승무패, 경기 전 배당). 결과: docs/research_min.json"""
+import csv, io, json, os, sys
+from datetime import datetime
+sys.path.insert(0, os.path.dirname(__file__))
+from value import KST, UK, CAP, fnum, novig, settle, http  # noqa: E402
+from update import FD_DIV  # noqa: E402
+
+rows = []
+for div in sorted(set(FD_DIV.values())):
+    try:
+        rows += list(csv.DictReader(io.StringIO(http(f"https://www.football-data.co.uk/mmz4281/2627/{div}.csv"))))
+    except Exception:  # noqa: BLE001
+        pass
+out = []
+for lo in (1.01, 1.10, 1.15, 1.20, 1.25, 1.30, 1.40):
+    n = h = m = 0
+    pnl = 0.0
+    for r in rows:
+        try:
+            k = datetime.strptime(f"{r['Date']} {r.get('Time') or '15:00'}", "%d/%m/%Y %H:%M").replace(tzinfo=UK).astimezone(KST)
+            hg, ag = int(float(r["FTHG"])), int(float(r["FTAG"]))
+        except (KeyError, ValueError, TypeError):
+            continue
+        if k.strftime("%Y-%m-%d") >= "2026-12-05":
+            continue
+        ph, pd, pa = fnum(r, "PPH"), fnum(r, "PPD"), fnum(r, "PPA")
+        if not (ph and pd and pa):
+            continue
+        f = novig(ph, pd, pa)
+        opts = [(f[i] * b - 1, key, b) for i, (key, mx) in enumerate((("H", "MaxH"), ("D", "MaxD"), ("A", "MaxA")))
+                for b in [fnum(r, mx)] if b and lo <= b < CAP]
+        if not opts:
+            continue
+        ev, key, b = max(opts)
+        p = {"key": key, "best_odds": b}
+        settle(p, hg, ag)
+        n += 1
+        pnl += p["pnl"]
+        h += p["result"].startswith("적중")
+        m += p["result"].startswith("미적중")
+    row = {"min": lo, "n": n, "hit": round(h / (h + m) * 100, 1), "roi": round(pnl / n * 100, 2)}
+    out.append(row)
+    print(row)
+json.dump(out, open(os.path.join(os.path.dirname(__file__), "..", "docs", "research_min.json"), "w"), indent=1)
