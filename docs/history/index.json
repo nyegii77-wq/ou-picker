@@ -4,9 +4,9 @@
   "date": "12월 05일 (토) 경기",
   "picks": {
    "hit": 0,
-   "miss": 0,
+   "miss": 1,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "축구",
@@ -43,7 +43,10 @@
      "league_code": "nor.1",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.632
+     "p_hit": 0.632,
+     "final_total": 8,
+     "final_score": "3-5",
+     "result": "미적중"
     }
    ]
   }
