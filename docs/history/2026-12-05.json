@@ -1,0 +1,43 @@
+{
+ "date_key": "2026-12-05",
+ "date": "12월 05일 (토) 경기",
+ "picks": [
+  {
+   "sport": "축구",
+   "league": "노르웨이 1부",
+   "progress": 93,
+   "kickoff": "12/05 03:00",
+   "kickoff_unix": 1796407200,
+   "home": "Molde",
+   "away": "Viking FK",
+   "home_n": 14,
+   "away_n": 14,
+   "home_scored": "2.64",
+   "home_conceded": "1.36",
+   "home_total": "4.21",
+   "away_scored": "1.57",
+   "away_conceded": "1.14",
+   "away_total": "2.50",
+   "home_diff": -0.29,
+   "away_diff": -2.0,
+   "goal_sum": "4.21",
+   "concede_sum": "2.50",
+   "goal_diff": -0.29,
+   "concede_diff": -2.0,
+   "line": 4.5,
+   "line_src": "book",
+   "side": "UNDER",
+   "score": 1.43,
+   "odds_over": 2.0,
+   "odds_under": 1.77,
+   "pick_odds": 1.77,
+   "provider": "DraftKings",
+   "event_id": "401843502",
+   "sport_code": "soccer",
+   "league_code": "nor.1",
+   "favorite": true,
+   "rank": 1,
+   "p_hit": 0.642
+  }
+ ]
+}
