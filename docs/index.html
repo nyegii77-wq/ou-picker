@@ -21,7 +21,7 @@
   main { max-width:760px; margin:0 auto; padding:16px 14px 60px; }
   h1 { font-size:21px; margin:0 0 12px; color:var(--accent); letter-spacing:-0.3px; }
   .tabs { display:flex; gap:6px; margin-bottom:14px; position:sticky; top:0; background:var(--bg); padding:6px 0; z-index:2; }
-  .tabs button { flex:1; padding:10px 4px; border-radius:10px; border:1px solid var(--line); background:var(--card);
+  .tabs button { flex:1; padding:10px 2px; white-space:nowrap; border-radius:10px; border:1px solid var(--line); background:var(--card);
                  color:var(--sub); font:600 14px inherit; font-family:inherit; }
   .tabs button.on { color:#000; background:var(--accent); border-color:var(--accent); }
   .seg { display:flex; gap:6px; margin-bottom:12px; }
@@ -123,6 +123,7 @@
     <button id="t-hist" class="on" onclick="show('hist')">전체픽</button>
     <button id="t-val" onclick="show('val')">TOP3</button>
     <button id="t-pro" onclick="show('pro')">프로토</button>
+    <button id="t-every" onclick="show('every')">모든경기</button>
   </div>
 
 
@@ -136,6 +137,15 @@
     <div id="vstats"></div>
     <h2 id="vtitle">오늘의 TOP3</h2>
     <div id="vpicks"></div>
+  </section>
+
+  <section id="v-every" hidden>
+    <button class="calbtn" id="acalbtn" onclick="toggleCal('a')">📅 날짜 선택</button>
+    <div id="acal"></div>
+    <div id="astats"></div>
+    <h2 id="atitle">모든경기</h2>
+    <div class="meta" style="margin:-6px 0 10px">경기마다 피나클 대비 가장 유리한 옵션 1개 (배당 2.0 미만)</div>
+    <div id="apicks"></div>
   </section>
 
   <section id="v-pro" hidden>
@@ -175,7 +185,7 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["all", "hist", "val", "pro"]) {
+  for (const k of ["all", "hist", "val", "pro", "every"]) {
     if (!document.getElementById("t-" + k)) { document.getElementById("v-" + k).hidden = true; continue; }
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
@@ -184,6 +194,7 @@ function show(v) {
   // 메뉴를 누를 때마다 가장 최근에 픽이 나온 날짜로
   if (v === "hist") { if (histLoaded && HREADY) showDay(latestKey(HH)); else loadHist(); }
   if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []))); else loadVal(); }
+  if (v === "every") { if (allLoaded && AREADY) showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : []))); else loadAllGames(); }
   if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []))); else loadPro(); }
 }
 let HREADY = false, VREADY = false, PREADY = false;
@@ -280,7 +291,8 @@ function countRes(list) {
 }
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
 // 달력 공통: v = 추천픽, p = 프로토
-const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}};
+const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}, a: {cal: "acal", btn: "acalbtn", title: "atitle"}};
+let AH = [], ATODAY = null, ASEL = null, ACALM = null, allLoaded = false, AREADY = false;
 let HH = [], HSEL = null, HCALM = null;
 let PH = [], PTODAY = null, PSEL = null, PCALM = null;
 function dayUnits(d) { return d.bets ? d.bets : (d.picks || []).map(p => ({result: p.result, profit: p.profit})); }
@@ -290,11 +302,12 @@ function toggleCal(md = "v") {
   if (el.innerHTML) { el.innerHTML = ""; return; }
   if (md === "p") PCALM = (PSEL || todayKST()).slice(0, 7);
   else if (md === "h") HCALM = (HSEL || todayKST()).slice(0, 7);
+  else if (md === "a") ACALM = (ASEL || todayKST()).slice(0, 7);
   else CALM = (VSEL || todayKST()).slice(0, 7);
   drawCal(md);
 }
 function drawCal(md = "v") {
-  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"]}[md];
+  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"], a: [ACALM, AH, ATODAY, ASEL, "showADay", "ACALM"]}[md];
   const [ym, H, T, SEL, showFn, mv] = M, c = CX[md];
   const [y, m] = ym.split("-").map(Number);
   const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), nd = new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -303,7 +316,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : md === "p" ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? topPicks((r.picks || []).concat(r.ou || [])) : (r.picks || [])));
+    const sc = !r ? 0 : (md === "p" || md === "a") ? (c2 => c2.h - c2.m)(countRes(r.picks || [])) : md === "h" ? r.h - r.m : (c2 => c2.h - c2.m)(countRes(md === "v" ? topPicks((r.picks || []).concat(r.ou || [])) : (r.picks || [])));
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
@@ -446,6 +459,33 @@ function loadVal() {
   });
 }
 
+
+// ---- 모든경기: 경기마다 가장 좋은 옵션 ----
+function showADay(key) {
+  ASEL = key;
+  document.getElementById("acalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
+  const d = (ATODAY && ATODAY.date_key === key) ? ATODAY : AH.find(x => x.date_key === key);
+  document.getElementById("atitle").textContent = key === todayKST() ? "오늘의 모든경기" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 모든경기`;
+  const ps = (d && d.picks) || [], c = countRes(ps);
+  const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";
+  document.getElementById("astats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
+    ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
+    <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
+    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
+    <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
+  document.getElementById("apicks").innerHTML = ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 경기가 없어요.</div>`;
+  setTimeout(fitNames, 50);
+}
+function loadAllGames() {
+  if (allLoaded) return; allLoaded = true;
+  Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
+               fetch("history_all/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
+    ATODAY = v;
+    AH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);
+    AREADY = true;
+    showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : [])));
+  });
+}
 
 // ---- 프로토 추천픽 ----
 let proLoaded = false;

@@ -151,6 +151,8 @@ def prod_(it):
     return r
 DOCS = os.path.join(os.path.dirname(__file__), "..", "docs")
 HIST = os.path.join(DOCS, "history_value")
+HIST_ALL = os.path.join(DOCS, "history_all")     # 모든경기: 경기마다 가장 좋은 옵션 (조건 없이)
+EVERY = []
 LEAGUE_KO = {"E0": "EPL", "E1": "잉글랜드 챔피언십", "E2": "잉글랜드 리그1", "E3": "잉글랜드 리그2", "EC": "잉글랜드 내셔널리그",
              "SC0": "스코틀랜드 1부", "SC1": "스코틀랜드 2부", "SC2": "스코틀랜드 3부", "SC3": "스코틀랜드 4부",
              "D1": "분데스리가", "D2": "독일 2부", "I1": "세리에A", "I2": "세리에B", "SP1": "라리가", "SP2": "스페인 2부",
@@ -262,13 +264,22 @@ def build(now):
                              "best": fnum(r, "MaxAHH"), "avg": fnum(r, "AvgAHH"), "key": "AHH", "line": ahh})
                 opts.append({"mkt": "AH", "pick": f"원정 {fmt_line(-ahh)}", "fair": fair[1], "pin": s["away"],
                              "best": fnum(r, "MaxAHA"), "avg": fnum(r, "AvgAHA"), "key": "AHA", "line": -ahh})
-        good = []
+        good, every = [], []
         for o in opts:
             if not o["best"] or o["best"] >= CAP:
                 continue
             o["ev"] = o["fair"] * o["best"] - 1
+            every.append(o)
             if o["ev"] >= EDGE:
                 good.append(o)
+        if every:     # 모든경기: 기대값이 가장 높은 옵션 (마이너스여도)
+            b = max(every, key=lambda x: x["ev"])
+            EVERY.append({
+                "div": r["Div"], "league": LEAGUE_KO.get(r["Div"], r["Div"]), "kickoff": kk.strftime("%m/%d %H:%M"),
+                "kickoff_unix": int(kk.timestamp()), "date_uk": r["Date"], "home": r["HomeTeam"], "away": r["AwayTeam"],
+                "mkt": b["mkt"], "pick": b["pick"], "key": b["key"], "line": b.get("line"),
+                "best_odds": round(b["best"], 2), "pin_odds": round(b["pin"], 3), "fair_odds": round(1 / b["fair"], 2),
+                "ev": round(b["ev"] * 100, 1)})
         if not good:
             continue
         o = max(good, key=lambda x: x["ev"])
@@ -437,7 +448,7 @@ def build_espn(start, end):
                 continue
             matched += 1
             p0 = (best.get("periods") or {}).get("num_0") or {}
-            good = []
+            good, every = [], []
             for mkt, key, line, bo in espn_markets(odds[0]):
                 if not bo or bo >= CAP:
                     continue
@@ -445,11 +456,14 @@ def build_espn(start, end):
                 if not f:
                     continue
                 ev_ = f[0] * bo - 1
+                if ev_ <= 0.15:
+                    every.append((ev_, mkt, key, line, bo, f))
                 if EDGE <= ev_ <= 0.15:       # 15% 넘으면 잘못 짝지은 경기일 가능성
                     good.append((ev_, mkt, key, line, bo, f))
-            if not good:
+            pool = good or every
+            if not pool:
                 continue
-            ev_, mkt, key, line, bo, (pf, po) = max(good, key=lambda x: x[0])
+            ev_, mkt, key, line, bo, (pf, po) = max(pool, key=lambda x: x[0])
             lab = {"H": "홈승", "A": "원정승"}.get(key) or (f"홈 {fmt_line(line)}" if key == "AHH" else f"원정 {fmt_line(line)}" if key == "AHA"
                                                          else f"오버 {line:g}" if key == "O" else f"언더 {line:g}")
             cands.append({
@@ -459,6 +473,10 @@ def build_espn(start, end):
                 "fair_odds": round(1 / pf, 2), "ev": round(ev_ * 100, 1), "book": ((odds[0].get("provider") or {}).get("name") or ""),
                 "event_id": str(ev.get("id")), "sport_code": sport, "league_code": code,
             })
+            if not good:          # 조건 미달 → 모든경기에만
+                EVERY.append(cands.pop())
+            else:
+                EVERY.append(dict(cands[-1]))
     return cands, n_pin, matched
 
 
@@ -482,10 +500,11 @@ def settle(p, hg, ag):
     p["result"] = ("적중" if pnl >= full_win else "적중(반)") if pnl > 0 else "적특" if pnl == 0 else ("미적중" if pnl <= -0.999 else "미적중(반)")
 
 
-def save_history(date_key, date_label, picks, bets=None, plan=None):
+def save_history(date_key, date_label, picks, bets=None, plan=None, hist=None):
     """한 번 올라간 추천픽은 빼지 않음. 다시 돌리면 새로 조건을 넘은 경기만 추가. 반환: 합친 픽 목록"""
-    os.makedirs(HIST, exist_ok=True)
-    path = os.path.join(HIST, f"{date_key}.json")
+    hist = hist or HIST
+    os.makedirs(hist, exist_ok=True)
+    path = os.path.join(hist, f"{date_key}.json")
     old = []
     if os.path.exists(path) and os.environ.get("REWRITE_HISTORY") != "1":
         old = json.load(open(path, encoding="utf-8")).get("picks", [])
@@ -563,23 +582,29 @@ def espn_score(p):
     return None
 
 
-def grade(now):
-    if not os.path.isdir(HIST):
+def grade(now, hist=None, live="value.json"):
+    hist = hist or HIST
+    if hist == HIST:
+        grade(now, HIST_ALL, "allgames.json")
+    if not os.path.isdir(hist):
         return
     cache, index = {}, []
-    for fn in sorted(os.listdir(HIST), reverse=True):
+    for fn in sorted(os.listdir(hist), reverse=True):
         if not fn.endswith(".json") or fn == "index.json":
             continue
-        path = os.path.join(HIST, fn)
+        path = os.path.join(hist, fn)
         rec = json.load(open(path, encoding="utf-8"))
         changed = False
         for p in rec["picks"]:
-            if not p.get("event_id"):
+            if not p.get("event_id") and not p.get("_espn_tried"):
                 try:
                     attach_espn(p)
                     changed = changed or bool(p.get("event_id"))
                 except Exception:  # noqa: BLE001
                     pass
+                if hist == HIST_ALL and not p.get("event_id"):
+                    p["_espn_tried"] = True        # 모든경기는 경기가 많아서 한 번만 시도
+                    changed = True
             if p.get("result") or now.timestamp() < p["kickoff_unix"] + 100 * 60:
                 continue
             es = espn_score(p)
@@ -615,9 +640,9 @@ def grade(now):
         if changed:
             json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index.append(rec)
-    json.dump(index, open(os.path.join(HIST, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    # 오늘 가치 픽(value.json)에도 ESPN 경기 ID 반영 (실시간 스코어용)
-    vp = os.path.join(DOCS, "value.json")
+    json.dump(index, open(os.path.join(hist, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 오늘 화면용 파일에도 ESPN 경기 ID·결과 반영 (실시간 스코어용)
+    vp = os.path.join(DOCS, live)
     if os.path.exists(vp):
         v = json.load(open(vp, encoding="utf-8"))
         ids = {(p["home"], p["away"], p["kickoff_unix"]): p for rec in index for p in rec["picks"]}
@@ -702,6 +727,13 @@ def main():
            "pinnacle_events": n_pin, "matched": matched, "edge": EDGE * 100, "cap": CAP,
            "picks": picks, "bets": bets, "plan": plan, "all": cands}
     out["picks"] = save_history(date_key, label, picks)
+    try:
+        allp = save_history(date_key, label, sorted(EVERY, key=lambda c: c["kickoff_unix"]), hist=HIST_ALL)
+        json.dump({"date_key": date_key, "date": label, "generated_at": out["generated_at"], "picks": allp},
+                  open(os.path.join(DOCS, "allgames.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"모든경기 {len(allp)}")
+    except Exception as e:  # noqa: BLE001
+        print("모든경기 저장 실패", repr(e)[:100])
     json.dump(out, open(os.path.join(DOCS, "value.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     grade(now)
     print(f"가치 픽 {label}: 피나클 {n_pin}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
