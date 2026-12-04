@@ -296,7 +296,10 @@
    "ev": -5.4,
    "event_id": "401889168",
    "sport_code": "soccer",
-   "league_code": "eng.5"
+   "league_code": "eng.5",
+   "score": "2-1",
+   "pnl": 0.67,
+   "result": "적중"
   },
   {
    "div": "I1",
