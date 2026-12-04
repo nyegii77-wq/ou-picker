@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "N1",
-   "league": "에레디비시",
-   "kickoff": "09/16 03:00",
-   "kickoff_unix": 1789495200,
-   "date_uk": "15/09/2026",
-   "home": "Ajax",
-   "away": "Willem II",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.13,
-   "pin_odds": 1.08,
-   "fair_odds": 1.19,
-   "ev": -4.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "5-1",
-   "pnl": 0.13,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "09/16 03:00",
@@ -221,28 +199,6 @@
    "_espn_tried": true,
    "score": "8-0",
    "pnl": 0.3,
-   "result": "적중"
-  },
-  {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "09/16 04:30",
-   "kickoff_unix": 1789500600,
-   "date_uk": "15/09/2026",
-   "home": "Elche",
-   "away": "Real Madrid",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.22,
-   "pin_odds": 1.17,
-   "fair_odds": 1.25,
-   "ev": -2.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": 0.22,
    "result": "적중"
   }
  ]

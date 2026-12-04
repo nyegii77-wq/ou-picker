@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "EC",
-   "league": "잉글랜드 내셔널리그",
-   "kickoff": "11/26 04:00",
-   "kickoff_unix": 1795633200,
-   "date_uk": "25/11/2026",
-   "home": "Boreham Wood",
-   "away": "Aldershot",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.19,
-   "pin_odds": 1.14,
-   "fair_odds": 1.25,
-   "ev": -4.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-1",
-   "pnl": 0.19,
-   "result": "적중"
-  },
-  {
    "div": "I2",
    "league": "세리에B",
    "kickoff": "11/26 04:00",

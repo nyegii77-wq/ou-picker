@@ -26,28 +26,6 @@
    "result": "미적중"
   },
   {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "08/18 04:15",
-   "kickoff_unix": 1786994100,
-   "date_uk": "17/08/2026",
-   "home": "Casa Pia",
-   "away": "Benfica",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.25,
-   "pin_odds": 1.18,
-   "fair_odds": 1.29,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-7",
-   "pnl": 0.25,
-   "result": "적중"
-  },
-  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "08/18 04:30",

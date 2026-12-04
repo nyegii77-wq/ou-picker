@@ -266,28 +266,6 @@
    "score": "1-2",
    "pnl": 0.43,
    "result": "적중"
-  },
-  {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "09/21 03:45",
-   "kickoff_unix": 1789929900,
-   "date_uk": "20/09/2026",
-   "home": "Milan",
-   "away": "Lecce",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.28,
-   "pin_odds": 1.22,
-   "fair_odds": 1.32,
-   "ev": -3.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.28,
-   "result": "적중"
   }
  ]
 }

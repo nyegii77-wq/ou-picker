@@ -158,28 +158,6 @@
    "result": "적중"
   },
   {
-   "div": "SC0",
-   "league": "스코틀랜드 1부",
-   "kickoff": "12/03 04:45",
-   "kickoff_unix": 1796240700,
-   "date_uk": "02/12/2026",
-   "home": "Rangers",
-   "away": "Dundee United",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.26,
-   "pin_odds": 1.22,
-   "fair_odds": 1.3,
-   "ev": -3.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.26,
-   "result": "적중"
-  },
-  {
    "div": "E0",
    "league": "EPL",
    "kickoff": "12/03 05:15",

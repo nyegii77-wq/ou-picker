@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "08/31 00:00",
-   "kickoff_unix": 1788102000,
-   "date_uk": "30/08/2026",
-   "home": "Real Madrid",
-   "away": "Malaga",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.14,
-   "pin_odds": 1.1,
-   "fair_odds": 1.17,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-0",
-   "pnl": 0.14,
-   "result": "적중"
-  },
-  {
    "div": "F1",
    "league": "리그1",
    "kickoff": "08/31 00:15",

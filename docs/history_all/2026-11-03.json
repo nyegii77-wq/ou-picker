@@ -134,28 +134,6 @@
    "score": "2-1",
    "pnl": 0.5,
    "result": "적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "11/03 05:15",
-   "kickoff_unix": 1793650500,
-   "date_uk": "02/11/2026",
-   "home": "Benfica",
-   "away": "Alverca",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.2,
-   "pin_odds": 1.14,
-   "fair_odds": 1.23,
-   "ev": -2.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.2,
-   "result": "적중"
   }
  ]
 }

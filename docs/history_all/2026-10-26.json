@@ -376,28 +376,6 @@
    "score": "1-2",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "10/26 05:30",
-   "kickoff_unix": 1792960200,
-   "date_uk": "25/10/2026",
-   "home": "Sp Lisbon",
-   "away": "Academico Viseu",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.28,
-   "pin_odds": 1.2,
-   "fair_odds": 1.31,
-   "ev": -2.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-2",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

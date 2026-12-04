@@ -68,28 +68,6 @@
    "score": "1-2",
    "pnl": 0.73,
    "result": "적중"
-  },
-  {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "09/17 04:30",
-   "kickoff_unix": 1789587000,
-   "date_uk": "16/09/2026",
-   "home": "Barcelona",
-   "away": "Santander",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.07,
-   "pin_odds": 1.05,
-   "fair_odds": 1.1,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "7-2",
-   "pnl": 0.07,
-   "result": "적중"
   }
  ]
 }

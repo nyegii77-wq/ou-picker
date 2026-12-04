@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "10/13 00:00",
-   "kickoff_unix": 1791817200,
-   "date_uk": "12/10/2026",
-   "home": "PAOK",
-   "away": "Kalamata",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.21,
-   "pin_odds": 1.17,
-   "fair_odds": 1.28,
-   "ev": -5.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-3",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "10/13 01:30",
