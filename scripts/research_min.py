@@ -13,7 +13,7 @@ for div in sorted(set(FD_DIV.values())):
     except Exception:  # noqa: BLE001
         pass
 out = []
-for lo in (1.01, 1.10, 1.15, 1.20, 1.25, 1.30, 1.40):
+for lo in (1.01, 1.10, 1.20, 1.25, 1.30, 1.35, 1.40, 1.45, 1.50, 1.60, 1.70, 1.80):
     n = h = m = 0
     pnl = 0.0
     days = {}
@@ -57,7 +57,8 @@ for lo in (1.01, 1.10, 1.15, 1.20, 1.25, 1.30, 1.40):
     t1 = [sorted(lst, key=lambda x: (-x[0], -x[1], x[2]))[0] for lst in days.values() if lst]
     t1n, t1h, t1p = len(t1), sum(1 for x in t1 if x[3] > 0), sum(x[3] for x in t1)
     t1m = sum(1 for x in t1 if x[3] < 0)
-    row = {"top1_days": t1n, "top1_hit": round(t1h / max(t1h + t1m, 1) * 100, 1), "top1_roi": round(t1p / max(t1n, 1) * 100, 2), "min": lo, "n": n, "hit": round(h / (h + m) * 100, 1), "roi": round(pnl / n * 100, 2),
+    t1c = sum((x[2] - 0.1 if x[3] > 0 else 0) - 1 for x in t1)      # 배당 0.1 낮게 가정
+    row = {"top1_days": t1n, "top1_hit": round(t1h / max(t1h + t1m, 1) * 100, 1), "top1_roi": round(t1p / max(t1n, 1) * 100, 2), "top1_roi_cut": round(t1c / max(t1n, 1) * 100, 2), "min": lo, "n": n, "hit": round(h / (h + m) * 100, 1), "roi": round(pnl / n * 100, 2),
            "parlay_days": pn, "parlay_hit": round(ph_ / pn * 100, 1) if pn else None, "parlay_roi": round(pp / pn * 100, 2) if pn else None}
     out.append(row)
     print(row)
