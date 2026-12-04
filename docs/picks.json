@@ -1,6 +1,6 @@
 {
  "date": "12월 05일 (토) 경기",
- "generated_at": "2026-12-05 00:08 KST",
+ "generated_at": "2026-12-04 22:41 KST",
  "total_matches": 131,
  "analysed": 90,
  "sports": [
@@ -38,16 +38,16 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.43,
-   "odds_over": 1.91,
-   "odds_under": 1.83,
-   "pick_odds": 1.83,
+   "odds_over": 2.0,
+   "odds_under": 1.77,
+   "pick_odds": 1.77,
    "provider": "DraftKings",
    "event_id": "401843502",
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.632
+   "p_hit": 0.642
   }
  ],
  "all": [
@@ -77,16 +77,16 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.43,
-   "odds_over": 1.91,
-   "odds_under": 1.83,
-   "pick_odds": 1.83,
+   "odds_over": 2.0,
+   "odds_under": 1.77,
+   "pick_odds": 1.77,
    "provider": "DraftKings",
    "event_id": "401843502",
    "sport_code": "soccer",
    "league_code": "nor.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.632
+   "p_hit": 0.642
   }
  ]
 }
