@@ -250,7 +250,10 @@
    "ev": -1.6,
    "event_id": "401899511",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -270,7 +273,10 @@
    "ev": -2.8,
    "event_id": "401878515",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "score": "3-1",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "EC",
