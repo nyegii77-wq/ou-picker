@@ -105,6 +105,27 @@
    "score": "1-0",
    "pnl": -1,
    "result": "미적중"
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/06 11:00",
+   "kickoff_unix": 1796522400,
+   "home": "UC Santa Barbara Gauchos",
+   "away": "Cal Poly Mustangs",
+   "mkt": "AH",
+   "pick": "홈 -10.5",
+   "key": "AHH",
+   "line": -10.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.758,
+   "fair_odds": 1.83,
+   "ev": 2.8,
+   "book": "DraftKings",
+   "event_id": "401917380",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641577091
   }
  ]
 }
