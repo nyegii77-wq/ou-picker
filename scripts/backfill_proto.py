@@ -71,7 +71,7 @@ def main():
                     "result": "적중" if win else "미적중", "pnl": round(odd - 1, 4) if win else -1.0, "backtest": True})
             if rn % 20 == 0:
                 print("회차", gmts, "날짜", len(days), flush=True)
-            time.sleep(0.3)
+            time.sleep(1.5)
         print("year", yy, "rounds so far", n_rounds, flush=True)
         write(days)
         days = {}
