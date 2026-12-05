@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-12-20",
+ "date": "12월 20일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/20 04:30",
+   "kickoff_unix": 1671478200,
+   "date_uk": "19/12/2022",
+   "home": "Perugia",
+   "away": "Venezia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/20 05:00",
+   "kickoff_unix": 1671480000,
+   "date_uk": "19/12/2022",
+   "home": "Wigan",
+   "away": "Sheffield United",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-03-07",
+ "date": "03월 07일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/07 04:45",
+   "kickoff_unix": 1709754300,
+   "date_uk": "06/03/2024",
+   "home": "Middlesbrough",
+   "away": "Norwich",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.76,
+   "fair_odds": 1.82,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.8,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/07 04:45",
+   "kickoff_unix": 1709754300,
+   "date_uk": "06/03/2024",
+   "home": "Watford",
+   "away": "Swansea",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.93,
+   "fair_odds": 1.98,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-09-02",
+ "date": "09월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/02 02:30",
+   "kickoff_unix": 1756747800,
+   "date_uk": "01/09/2025",
+   "home": "Huesca",
+   "away": "Eibar",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.78,
+   "fair_odds": 1.85,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.8,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/02 04:30",
+   "kickoff_unix": 1756755000,
+   "date_uk": "01/09/2025",
+   "home": "Leganes",
+   "away": "La Coruna",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.83,
+   "pin_odds": 1.74,
+   "fair_odds": 1.81,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

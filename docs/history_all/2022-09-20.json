@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-20",
+ "date": "09월 20일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/20 04:00",
+   "kickoff_unix": 1663614000,
+   "date_uk": "19/09/2022",
+   "home": "Tenerife",
+   "away": "Malaga",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.86,
+   "pin_odds": 1.81,
+   "fair_odds": 1.87,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

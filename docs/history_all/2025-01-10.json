@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-10",
+ "date": "01월 10일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "01/10 05:00",
+   "kickoff_unix": 1736452800,
+   "date_uk": "09/01/2025",
+   "home": "Dundee",
+   "away": "Rangers",
+   "mkt": "AH",
+   "pick": "원정 -1.5",
+   "key": "AHA",
+   "line": -1.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.79,
+   "fair_odds": 1.88,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-09-26",
+ "date": "09월 26일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/26 01:30",
+   "kickoff_unix": 1664123400,
+   "date_uk": "25/09/2022",
+   "home": "Albacete",
+   "away": "Andorra",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.91,
+   "fair_odds": 1.97,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/26 01:30",
+   "kickoff_unix": 1664123400,
+   "date_uk": "25/09/2022",
+   "home": "Eibar",
+   "away": "Santander",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

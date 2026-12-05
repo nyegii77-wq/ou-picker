@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-10-11",
+ "date": "10월 11일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/11 01:15",
+   "kickoff_unix": 1633882500,
+   "date_uk": "10/10/2021",
+   "home": "Alcorcon",
+   "away": "Burgos",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.82,
+   "pin_odds": 1.71,
+   "fair_odds": 1.78,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.82,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/11 01:15",
+   "kickoff_unix": 1633882500,
+   "date_uk": "10/10/2021",
+   "home": "Fuenlabrada",
+   "away": "Leganes",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.83,
+   "fair_odds": 1.9,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-05-20",
+ "date": "05월 20일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/20 03:30",
+   "kickoff_unix": 1747679400,
+   "date_uk": "19/05/2025",
+   "home": "Cordoba",
+   "away": "Mirandes",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.94,
+   "fair_odds": 2.03,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.98,
+   "result": "적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/20 04:00",
+   "kickoff_unix": 1747681200,
+   "date_uk": "19/05/2025",
+   "home": "Brighton",
+   "away": "Liverpool",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.9,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

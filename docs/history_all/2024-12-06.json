@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-12-06",
+ "date": "12월 06일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/06 05:15",
+   "kickoff_unix": 1733429700,
+   "date_uk": "05/12/2024",
+   "home": "Bournemouth",
+   "away": "Tottenham",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/06 05:15",
+   "kickoff_unix": 1733429700,
+   "date_uk": "05/12/2024",
+   "home": "Moreirense",
+   "away": "Sp Lisbon",
+   "mkt": "AH",
+   "pick": "홈 +1.5",
+   "key": "AHH",
+   "line": 1.5,
+   "best_odds": 1.84,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.84,
+   "result": "적중"
+  }
+ ]
+}

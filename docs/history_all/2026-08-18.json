@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-18",
+ "date": "08월 18일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "08/18 02:00",
+   "kickoff_unix": 1786986000,
+   "date_uk": "17/08/2026",
+   "home": "Sp Gijon",
+   "away": "Sabadell",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.75,
+   "fair_odds": 1.93,
+   "ev": -6.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

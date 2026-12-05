@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-06-01",
+ "date": "06월 01일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "06/01 01:00",
+   "kickoff_unix": 1748707200,
+   "date_uk": "31/05/2025",
+   "home": "Ad. Demirspor",
+   "away": "Gaziantep",
+   "mkt": "AH",
+   "pick": "홈 +1.5",
+   "key": "AHH",
+   "line": 1.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.88,
+   "fair_odds": 1.98,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.93,
+   "result": "적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "06/01 01:00",
+   "kickoff_unix": 1748707200,
+   "date_uk": "31/05/2025",
+   "home": "Alanyaspor",
+   "away": "Sivasspor",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.85,
+   "fair_odds": 1.94,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

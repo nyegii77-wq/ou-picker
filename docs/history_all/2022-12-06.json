@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-06",
+ "date": "12월 06일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/06 05:00",
+   "kickoff_unix": 1670270400,
+   "date_uk": "05/12/2022",
+   "home": "Ponferradina",
+   "away": "Burgos",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.99,
+   "pin_odds": 1.95,
+   "fair_odds": 2.03,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-06",
+ "date": "02월 06일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "02/06 04:45",
+   "kickoff_unix": 1738784700,
+   "date_uk": "05/02/2025",
+   "home": "Coventry",
+   "away": "Leeds",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

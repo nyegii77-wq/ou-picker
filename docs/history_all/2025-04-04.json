@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-04",
+ "date": "04월 04일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "04/04 04:00",
+   "kickoff_unix": 1743706800,
+   "date_uk": "03/04/2025",
+   "home": "Chelsea",
+   "away": "Tottenham",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.84,
+   "pin_odds": 1.81,
+   "fair_odds": 1.87,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

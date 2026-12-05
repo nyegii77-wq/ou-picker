@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-09-10",
+ "date": "09월 10일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/10 04:00",
+   "kickoff_unix": 1725908400,
+   "date_uk": "09/09/2024",
+   "home": "Albacete",
+   "away": "Eibar",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.72,
+   "fair_odds": 1.8,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.79,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/10 04:00",
+   "kickoff_unix": 1725908400,
+   "date_uk": "09/09/2024",
+   "home": "Castellon",
+   "away": "Cadiz",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.86,
+   "fair_odds": 1.94,
+   "ev": -3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

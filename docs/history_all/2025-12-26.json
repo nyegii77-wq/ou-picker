@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-12-26",
+ "date": "12월 26일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/26 21:30",
+   "kickoff_unix": 1766752200,
+   "date_uk": "26/12/2025",
+   "home": "Birmingham",
+   "away": "Derby",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.93,
+   "fair_odds": 2.0,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.95,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/26 22:00",
+   "kickoff_unix": 1766754000,
+   "date_uk": "26/12/2025",
+   "home": "Millwall",
+   "away": "Ipswich",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.83,
+   "pin_odds": 1.81,
+   "fair_odds": 1.88,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

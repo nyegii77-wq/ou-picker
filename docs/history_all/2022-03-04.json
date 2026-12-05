@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-04",
+ "date": "03월 04일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "03/04 02:30",
+   "kickoff_unix": 1646328600,
+   "date_uk": "03/03/2022",
+   "home": "Atromitos",
+   "away": "Volos NFC",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.9,
+   "pin_odds": 1.85,
+   "fair_odds": 1.95,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-07-26",
+ "date": "07월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/26 03:45",
+   "kickoff_unix": 1753469100,
+   "date_uk": "25/07/2025",
+   "home": "Antwerp",
+   "away": "St. Gilloise",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.9,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.9,
+   "result": "적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/26 23:00",
+   "kickoff_unix": 1753538400,
+   "date_uk": "26/07/2025",
+   "home": "Dender",
+   "away": "Cercle Brugge",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.75,
+   "fair_odds": 1.83,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

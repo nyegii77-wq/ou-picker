@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-05-29",
+ "date": "05월 29일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/29 01:15",
+   "kickoff_unix": 1653754500,
+   "date_uk": "28/05/2022",
+   "home": "Amorebieta",
+   "away": "Ponferradina",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.84,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/29 01:15",
+   "kickoff_unix": 1653754500,
+   "date_uk": "28/05/2022",
+   "home": "Lugo",
+   "away": "Malaga",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.74,
+   "fair_odds": 1.82,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

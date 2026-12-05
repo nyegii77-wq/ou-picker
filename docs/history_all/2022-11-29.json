@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-29",
+ "date": "11월 29일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/29 05:00",
+   "kickoff_unix": 1669665600,
+   "date_uk": "28/11/2022",
+   "home": "Ibiza",
+   "away": "Andorra",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.94,
+   "fair_odds": 2.02,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

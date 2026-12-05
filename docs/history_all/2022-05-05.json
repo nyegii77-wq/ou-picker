@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-05",
+ "date": "05월 05일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "05/05 01:00",
+   "kickoff_unix": 1651680000,
+   "date_uk": "04/05/2022",
+   "home": "PAOK",
+   "away": "Olympiakos",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.92,
+   "fair_odds": 2.01,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

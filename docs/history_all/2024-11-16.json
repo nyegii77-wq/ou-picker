@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-11-16",
+ "date": "11월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "11/16 21:30",
+   "kickoff_unix": 1731760200,
+   "date_uk": "16/11/2024",
+   "home": "Exeter",
+   "away": "Lincoln",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.99,
+   "pin_odds": 1.96,
+   "fair_odds": 2.03,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/16 22:00",
+   "kickoff_unix": 1731762000,
+   "date_uk": "16/11/2024",
+   "home": "Eibar",
+   "away": "Ferrol",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.81,
+   "fair_odds": 1.89,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

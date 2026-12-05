@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-01",
+ "date": "01월 01일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "01/01 21:30",
+   "kickoff_unix": 1704112200,
+   "date_uk": "01/01/2024",
+   "home": "Sunderland",
+   "away": "Preston",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.88,
+   "fair_odds": 1.92,
+   "ev": -2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

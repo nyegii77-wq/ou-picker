@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-05-20",
+ "date": "05월 20일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/20 03:45",
+   "kickoff_unix": 1652985900,
+   "date_uk": "19/05/2022",
+   "home": "Everton",
+   "away": "Crystal Palace",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.99,
+   "pin_odds": 1.93,
+   "fair_odds": 1.97,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/20 04:00",
+   "kickoff_unix": 1652986800,
+   "date_uk": "19/05/2022",
+   "home": "Aston Villa",
+   "away": "Burnley",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.85,
+   "fair_odds": 1.89,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

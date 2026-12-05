@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-12-03",
+ "date": "12월 03일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/03 04:30",
+   "kickoff_unix": 1796239800,
+   "date_uk": "02/12/2026",
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.91,
+   "fair_odds": 2.05,
+   "ev": -3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/03 05:15",
+   "kickoff_unix": 1796242500,
+   "date_uk": "02/12/2026",
+   "home": "Brentford",
+   "away": "Arsenal",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.91,
+   "fair_odds": 2.05,
+   "ev": -4.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

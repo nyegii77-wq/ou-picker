@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-10",
+ "date": "02월 10일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/10 03:00",
+   "kickoff_unix": 1675965600,
+   "date_uk": "09/02/2023",
+   "home": "Estoril",
+   "away": "Boavista",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.84,
+   "pin_odds": 1.84,
+   "fair_odds": 1.88,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.84,
+   "result": "적중"
+  }
+ ]
+}

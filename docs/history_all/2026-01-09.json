@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-01-09",
+ "date": "01월 09일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/09 04:45",
+   "kickoff_unix": 1767901500,
+   "date_uk": "08/01/2026",
+   "home": "Milan",
+   "away": "Genoa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.83,
+   "result": "적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "01/09 05:00",
+   "kickoff_unix": 1767902400,
+   "date_uk": "08/01/2026",
+   "home": "Arsenal",
+   "away": "Liverpool",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": -4.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

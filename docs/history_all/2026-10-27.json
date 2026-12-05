@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-10-27",
+ "date": "10월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/27 04:30",
+   "kickoff_unix": 1793043000,
+   "date_uk": "26/10/2026",
+   "home": "Andorra",
+   "away": "Burgos",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.9,
+   "fair_odds": 2.1,
+   "ev": -9.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/27 05:00",
+   "kickoff_unix": 1793044800,
+   "date_uk": "26/10/2026",
+   "home": "Sevilla",
+   "away": "Osasuna",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.9,
+   "fair_odds": 2.03,
+   "ev": -4.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-08-02",
+ "date": "08월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "08/02 03:45",
+   "kickoff_unix": 1659379500,
+   "date_uk": "01/08/2022",
+   "home": "Sochaux",
+   "away": "Paris FC",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.84,
+   "pin_odds": 1.75,
+   "fair_odds": 1.82,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.84,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "08/02 04:00",
+   "kickoff_unix": 1659380400,
+   "date_uk": "01/08/2022",
+   "home": "Watford",
+   "away": "Sheffield United",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.79,
+   "result": "적중"
+  }
+ ]
+}

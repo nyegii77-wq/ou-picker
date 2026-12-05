@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-24",
+ "date": "10월 24일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/24 04:00",
+   "kickoff_unix": 1761246000,
+   "date_uk": "23/10/2025",
+   "home": "Exeter",
+   "away": "Plymouth",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.74,
+   "fair_odds": 1.82,
+   "ev": -1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

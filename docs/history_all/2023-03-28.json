@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-03-28",
+ "date": "03월 28일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/28 04:00",
+   "kickoff_unix": 1679943600,
+   "date_uk": "27/03/2023",
+   "home": "Malaga",
+   "away": "Leganes",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.79,
+   "pin_odds": 1.7,
+   "fair_odds": 1.77,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

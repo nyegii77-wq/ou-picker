@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-12-13",
+ "date": "12월 13일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/13 04:30",
+   "kickoff_unix": 1670873400,
+   "date_uk": "12/12/2022",
+   "home": "Brescia",
+   "away": "Parma",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.85,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/13 05:00",
+   "kickoff_unix": 1670875200,
+   "date_uk": "12/12/2022",
+   "home": "Sunderland",
+   "away": "West Brom",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.78,
+   "fair_odds": 1.84,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

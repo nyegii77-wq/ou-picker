@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-09-19",
+ "date": "09월 19일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/19 02:00",
+   "kickoff_unix": 1726678800,
+   "date_uk": "18/09/2024",
+   "home": "Betis",
+   "away": "Getafe",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.94,
+   "pin_odds": 1.93,
+   "fair_odds": 1.98,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/19 02:00",
+   "kickoff_unix": 1726678800,
+   "date_uk": "18/09/2024",
+   "home": "Samsunspor",
+   "away": "Buyuksehyr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.72,
+   "fair_odds": 1.8,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

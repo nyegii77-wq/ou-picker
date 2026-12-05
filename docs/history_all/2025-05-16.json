@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-05-16",
+ "date": "05월 16일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/16 02:00",
+   "kickoff_unix": 1747328400,
+   "date_uk": "15/05/2025",
+   "home": "Vallecano",
+   "away": "Betis",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.82,
+   "fair_odds": 1.88,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/16 02:00",
+   "kickoff_unix": 1747328400,
+   "date_uk": "15/05/2025",
+   "home": "Osasuna",
+   "away": "Ath Madrid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.75,
+   "fair_odds": 1.81,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

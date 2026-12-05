@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-17",
+ "date": "01월 17일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/17 04:45",
+   "kickoff_unix": 1705434300,
+   "date_uk": "16/01/2024",
+   "home": "Juventus",
+   "away": "Sassuolo",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.79,
+   "result": "적중"
+  }
+ ]
+}

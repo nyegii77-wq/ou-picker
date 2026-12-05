@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-21",
+ "date": "11월 21일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/21 05:00",
+   "kickoff_unix": 1700510400,
+   "date_uk": "20/11/2023",
+   "home": "Levante",
+   "away": "Santander",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.92,
+   "fair_odds": 2.03,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

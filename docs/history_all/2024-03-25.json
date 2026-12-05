@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-03-25",
+ "date": "03월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/25 02:30",
+   "kickoff_unix": 1711301400,
+   "date_uk": "24/03/2024",
+   "home": "Levante",
+   "away": "Elche",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.84,
+   "pin_odds": 1.82,
+   "fair_odds": 1.91,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.84,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/25 02:30",
+   "kickoff_unix": 1711301400,
+   "date_uk": "24/03/2024",
+   "home": "Mirandes",
+   "away": "Zaragoza",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-11-24",
+ "date": "11월 24일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/24 02:00",
+   "kickoff_unix": 1795453200,
+   "date_uk": "23/11/2026",
+   "home": "Buyuksehyr",
+   "away": "Corum",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.85,
+   "fair_odds": 2.03,
+   "ev": -5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": 0.91,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/24 04:30",
+   "kickoff_unix": 1795462200,
+   "date_uk": "23/11/2026",
+   "home": "Ceuta",
+   "away": "Almeria",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.91,
+   "fair_odds": 2.1,
+   "ev": -5.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

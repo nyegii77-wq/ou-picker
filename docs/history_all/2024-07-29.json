@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-07-29",
+ "date": "07월 29일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/29 01:30",
+   "kickoff_unix": 1722184200,
+   "date_uk": "28/07/2024",
+   "home": "Charleroi",
+   "away": "Antwerp",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.71,
+   "fair_odds": 1.8,
+   "ev": -3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

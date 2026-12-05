@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-27",
+ "date": "05월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "05/27 02:00",
+   "kickoff_unix": 1748278800,
+   "date_uk": "26/05/2025",
+   "home": "Hatayspor",
+   "away": "Fenerbahce",
+   "mkt": "AH",
+   "pick": "원정 -2",
+   "key": "AHA",
+   "line": -2.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.85,
+   "fair_odds": 1.96,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

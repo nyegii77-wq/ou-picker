@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-13",
+ "date": "09월 13일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "09/13 04:00",
+   "kickoff_unix": 1726167600,
+   "date_uk": "12/09/2024",
+   "home": "Harrogate",
+   "away": "Doncaster",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.84,
+   "fair_odds": 1.94,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

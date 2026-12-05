@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-03-27",
+ "date": "03월 27일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/27 01:30",
+   "kickoff_unix": 1679848200,
+   "date_uk": "26/03/2023",
+   "home": "Granada",
+   "away": "Oviedo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.86,
+   "pin_odds": 1.78,
+   "fair_odds": 1.87,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.86,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/27 04:00",
+   "kickoff_unix": 1679857200,
+   "date_uk": "26/03/2023",
+   "home": "Las Palmas",
+   "away": "Sp Gijon",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.71,
+   "fair_odds": 1.79,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

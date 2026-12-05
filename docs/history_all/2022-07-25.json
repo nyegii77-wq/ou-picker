@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-07-25",
+ "date": "07월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/25 01:30",
+   "kickoff_unix": 1658680200,
+   "date_uk": "24/07/2022",
+   "home": "Anderlecht",
+   "away": "Oostende",
+   "mkt": "AH",
+   "pick": "홈 -1.5",
+   "key": "AHH",
+   "line": -1.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.81,
+   "fair_odds": 1.89,
+   "ev": -2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.85,
+   "result": "적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/25 04:00",
+   "kickoff_unix": 1658689200,
+   "date_uk": "24/07/2022",
+   "home": "Westerlo",
+   "away": "Cercle Brugge",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.88,
+   "fair_odds": 1.95,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

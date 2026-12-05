@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-05-11",
+ "date": "05월 11일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/11 02:00",
+   "kickoff_unix": 1652202000,
+   "date_uk": "10/05/2022",
+   "home": "Valencia",
+   "away": "Betis",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.85,
+   "fair_odds": 1.9,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/11 03:00",
+   "kickoff_unix": 1652205600,
+   "date_uk": "10/05/2022",
+   "home": "Granada",
+   "away": "Ath Bilbao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.89,
+   "fair_odds": 1.94,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

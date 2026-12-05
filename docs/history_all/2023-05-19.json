@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-05-19",
+ "date": "05월 19일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "05/19 02:00",
+   "kickoff_unix": 1684429200,
+   "date_uk": "18/05/2023",
+   "home": "Fenerbahce",
+   "away": "Trabzonspor",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.94,
+   "fair_odds": 1.99,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/19 03:30",
+   "kickoff_unix": 1684434600,
+   "date_uk": "18/05/2023",
+   "home": "Newcastle",
+   "away": "Brighton",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.85,
+   "fair_odds": 1.9,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

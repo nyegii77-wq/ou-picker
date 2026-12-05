@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-11-15",
+ "date": "11월 15일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "11/15 01:00",
+   "kickoff_unix": 1668441600,
+   "date_uk": "14/11/2022",
+   "home": "Asteras Tripolis",
+   "away": "Ionikos",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.76,
+   "fair_odds": 1.86,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.83,
+   "result": "적중"
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "11/15 02:30",
+   "kickoff_unix": 1668447000,
+   "date_uk": "14/11/2022",
+   "home": "OFI Crete",
+   "away": "Levadeiakos",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.81,
+   "fair_odds": 1.9,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

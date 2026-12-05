@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-28",
+ "date": "09월 28일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "09/28 03:45",
+   "kickoff_unix": 1664304300,
+   "date_uk": "27/09/2022",
+   "home": "Grimsby",
+   "away": "Carlisle",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.83,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

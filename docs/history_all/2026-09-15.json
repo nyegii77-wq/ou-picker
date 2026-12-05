@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-15",
+ "date": "09월 15일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/15 04:00",
+   "kickoff_unix": 1789412400,
+   "date_uk": "14/09/2026",
+   "home": "Villarreal",
+   "away": "Betis",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.87,
+   "fair_odds": 2.0,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

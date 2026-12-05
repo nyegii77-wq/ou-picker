@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-01-28",
+ "date": "01월 28일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "01/28 04:45",
+   "kickoff_unix": 1643312700,
+   "date_uk": "27/01/2022",
+   "home": "Club Brugge",
+   "away": "St. Gilloise",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.83,
+   "fair_odds": 1.91,
+   "ev": -2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.85,
+   "result": "적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/28 05:15",
+   "kickoff_unix": 1643314500,
+   "date_uk": "27/01/2022",
+   "home": "Estoril",
+   "away": "Arouca",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.94,
+   "pin_odds": 1.89,
+   "fair_odds": 1.94,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

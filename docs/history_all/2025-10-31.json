@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-31",
+ "date": "10월 31일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/31 02:30",
+   "kickoff_unix": 1761845400,
+   "date_uk": "30/10/2025",
+   "home": "Cagliari",
+   "away": "Sassuolo",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.87,
+   "fair_odds": 1.92,
+   "ev": -3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

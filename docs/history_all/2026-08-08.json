@@ -1,0 +1,51 @@
+{
+ "date_key": "2026-08-08",
+ "date": "08월 08일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "08/08 20:00",
+   "kickoff_unix": 1786186800,
+   "date_uk": "08/08/2026",
+   "home": "Magdeburg",
+   "away": "Braunschweig",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.73,
+   "fair_odds": 1.89,
+   "ev": -6.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-6",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "08/08 23:00",
+   "kickoff_unix": 1786197600,
+   "date_uk": "08/08/2026",
+   "home": "Queens Park",
+   "away": "Raith Rvs",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.85,
+   "fair_odds": 2.03,
+   "ev": -5.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

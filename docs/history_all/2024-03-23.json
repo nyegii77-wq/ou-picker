@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-23",
+ "date": "03월 23일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "03/23 22:00",
+   "kickoff_unix": 1711198800,
+   "date_uk": "23/03/2024",
+   "home": "Harrogate",
+   "away": "Bradford",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

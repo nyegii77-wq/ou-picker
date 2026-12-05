@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-04",
+ "date": "05월 04일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "05/04 03:00",
+   "kickoff_unix": 1651600800,
+   "date_uk": "03/05/2022",
+   "home": "Bournemouth",
+   "away": "Nott'm Forest",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.79,
+   "result": "적중"
+  }
+ ]
+}

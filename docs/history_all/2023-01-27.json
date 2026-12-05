@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-01-27",
+ "date": "01월 27일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "01/27 02:45",
+   "kickoff_unix": 1674755100,
+   "date_uk": "26/01/2023",
+   "home": "Groningen",
+   "away": "Cambuur",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.91,
+   "fair_odds": 1.96,
+   "ev": -2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.91,
+   "result": "적중"
+  },
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "01/27 05:00",
+   "kickoff_unix": 1674763200,
+   "date_uk": "26/01/2023",
+   "home": "Ajax",
+   "away": "Volendam",
+   "mkt": "AH",
+   "pick": "홈 -2.5",
+   "key": "AHH",
+   "line": -2.5,
+   "best_odds": 1.96,
+   "pin_odds": 1.91,
+   "fair_odds": 1.96,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-03-28",
+ "date": "03월 28일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/28 22:00",
+   "kickoff_unix": 1743166800,
+   "date_uk": "28/03/2025",
+   "home": "Antalyaspor",
+   "away": "Alanyaspor",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/28 22:00",
+   "kickoff_unix": 1743166800,
+   "date_uk": "28/03/2025",
+   "home": "Kayserispor",
+   "away": "Hatayspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.76,
+   "ev": -2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

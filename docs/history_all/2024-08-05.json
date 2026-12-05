@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-08-05",
+ "date": "08월 05일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/05 01:30",
+   "kickoff_unix": 1722789000,
+   "date_uk": "04/08/2024",
+   "home": "Standard",
+   "away": "Club Brugge",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.87,
+   "fair_odds": 1.95,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/05 02:15",
+   "kickoff_unix": 1722791700,
+   "date_uk": "04/08/2024",
+   "home": "Gent",
+   "away": "Dender",
+   "mkt": "AH",
+   "pick": "원정 +1.5",
+   "key": "AHA",
+   "line": 1.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.87,
+   "fair_odds": 1.95,
+   "ev": -3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

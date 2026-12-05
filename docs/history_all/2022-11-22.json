@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-22",
+ "date": "11월 22일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/22 05:00",
+   "kickoff_unix": 1669060800,
+   "date_uk": "21/11/2022",
+   "home": "Mirandes",
+   "away": "Cartagena",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}
