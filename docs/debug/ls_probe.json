@@ -1,0 +1,60 @@
+{
+ "https://www.livescore.co.kr/robots.txt": {
+  "err": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://www.livescore.co.kr/": {
+  "status": 200,
+  "len": 133337,
+  "head": "<!DOCTYPE html>\r\n<html lang=\"ko\"  class=\"\">\r\n<head>\r\n\r\n<meta charset=\"utf-8\">\r\n<meta http-equiv=\"Content-Script-Type\" content=\"text/javascript\">\r\n<meta http-equiv=\"Content-Style-Type\" content=\"text/css\">\r\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n<meta http-equiv=\"Imagetoolbar\" content=\"no\">\r\n<meta name=\"Author\" content=\"livescore.co.kr\">\r\n<meta name=\"generator\" content=\"livescore.co.kr\">\r\n<meta name=\"Keywords\" content=\"라이브스코어,대한민국 공식 라이브스코어 사이트\">\r\n<meta name=\"Description\" content=\"라이브스코어,LIVESCORE,대한민국 공식 라이브스코어,축구,야구,농구,배구,하키,테니스,UFC,NBA,NHL,MLB,NPB,KHL,스포츠 경기결과 제공\">\r\n<meta name=\"ROBOTS\" content=\"ALL,INDEX,FOLLOW\">\r\n<meta name=\"viewport\" content=\"height=device-height,width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no\" />\r\n<meta name=\"HandheldFriendly\" content=\"true\" />\r\n<meta name=\"format-detection\" content=\"telephone=no\" />\r\n<link rel=\"canonical\" href=\"https://livescore.co.kr/mobile/\" />\r\n\r\n<title>라이브스코어 LIVESCORE</title>\r\n<link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"https://livescore.co.kr/mobile/img/favicon.ico?t=1\" />\r\n\r\n<script>\r\n/*BLK*/\r\n(function () {\r\n    'use strict';\r\n\r\n    var OWN = [\"1292043779184874\"];\r\n    var ENDPOINT = \"\\/mobile\\/collect.php\";\r\n    var ENFORCE  = true;\r\n\r\n    var RE_AD  = /(googlesyndication|adsbygoogle\\.js|pagead2|googleads\\.g\\.doubleclick|adsbygoogle)/i;\r\n    var RE_PUB = /ca-pub-([0-9]{10,})/i;\r\n\r\n    var reported = 0;\r\n\r\n    function pubOf(s) {\r\n        var m = String(s).match(RE",
+  "links": [
+   "//livescore.co.kr/mobile/bbs/board.php?bo_table=soccer",
+   "//livescore.co.kr/mobile/js/sports/new_score_board_.js?t=20260222_6000",
+   "/js/alarm.js?t=3",
+   "/jscss/default.js?t=20250618_100",
+   "/livechat/uchat-202610.js?t=20260309_2000",
+   "/sports/_scripts/js/socket.001213.min.js?t=20250415_100",
+   "/sports/_scripts/js/socket.2023.js?t=1796472111",
+   "/sports/_scripts/js/socket/socket.min.js?t=20260123_200",
+   "/sports/_scripts/js/socket_port.js",
+   "/sports/score_board/new_game/js/game.js?t=20201203_4",
+   "/sports/score_board/new_game/js/game_mobile.js?t=20200710_80",
+   "/sports/score_board/new_game/js/html_game_mobile_new.js?t=20191222223",
+   "/sports/score_board/new_game/js/moment.js",
+   "https://cdn.jsdelivr.net/npm/vue",
+   "https://html2canvas.hertzen.com/dist/html2canvas.min.js",
+   "https://livescore.co.kr/js/link_js.js",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=6_2",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=free",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=notice&amp;wr_id=274",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=notice&amp;wr_id=275",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=notice&amp;wr_id=276",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=notice&amp;wr_id=277",
+   "https://livescore.co.kr/mobile/bbs/board.php?bo_table=notice&amp;wr_id=278",
+   "https://livescore.co.kr/mobile/chat/chat.php",
+   "https://livescore.co.kr/mobile/js/common.js",
+   "https://livescore.co.kr/mobile/js/hammer.min.js",
+   "https://livescore.co.kr/mobile/js/html5.js",
+   "https://livescore.co.kr/mobile/js/jquery-1.12.4.min.js?t=1",
+   "https://livescore.co.kr/mobile/js/jquery.livescore.mobile.js?t=20251113_1000",
+   "https://livescore.co.kr/mobile/js/jquery.ui.min.js",
+   "https://livescore.co.kr/mobile/js/leftMenu.js?t=4",
+   "https://livescore.co.kr/mobile/js/wrest.js",
+   "https://livescore.co.kr/mobile/new_homepage.php",
+   "https://livescore.co.kr/mobile/sports/score_board/premium.php",
+   "https://livescore.co.kr/mobile/sports/score_board/proto.php",
+   "https://www.gstatic.com/charts/loader.js",
+   "javascript:locationPageMove('https://livescore.co.kr/mobile/bbs/board.php?bo_table=community')",
+   "javascript:locationPageMove('https://livescore.co.kr/mobile/bbs/board.php?bo_table=soccer')",
+   "javascript:locationPageMove('https://livescore.co.kr/mobile/new_homepage.php')",
+   "javascript:locationPageMove('https://livescore.co.kr/mobile/sports/score_board/premium.php')",
+   "javascript:locationPageMove('https://livescore.co.kr/mobile/sports/score_board/proto.php')"
+  ],
+  "odds_words": [
+   "배당",
+   "odds"
+  ]
+ },
+ "https://www.livescore.co.kr/sports/score_board/soccer_score.php": {
+  "err": "<HTTPError 403: 'Forbidden'>"
+ }
+}
