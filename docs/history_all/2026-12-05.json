@@ -863,7 +863,10 @@
    "book": "Draft Kings",
    "event_id": "401869542",
    "sport_code": "football",
-   "league_code": "college-football"
+   "league_code": "college-football",
+   "score": "28-17",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
