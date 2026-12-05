@@ -776,6 +776,8 @@ def main():
         print("축구 외 종목 실패", repr(e)[:200])
     # 라이브스코어 전 경기 (같은 피나클 경기는 기대값 높은 쪽 하나만)
     try:
+        if os.environ.get("LS_ENABLE") != "1":      # livescore.co.kr은 허가 대상이 아니어서 꺼 둠 (허가받은 곳은 PSYNET LIVE스코어)
+            raise RuntimeError("livescore.co.kr 수집 꺼짐")
         import ls_collect
         c3 = ls_collect.collect(start)
         byp = {}
