@@ -691,7 +691,10 @@
    "book": "Draft Kings",
    "event_id": "401909801",
    "sport_code": "basketball",
-   "league_code": "mens-college-basketball"
+   "league_code": "mens-college-basketball",
+   "result": "미적중",
+   "score": "72-57",
+   "pnl": -1.0
   },
   {
    "sport": "하키",
