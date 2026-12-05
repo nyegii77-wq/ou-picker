@@ -1,0 +1,108 @@
+{
+ "https://livescore.co.kr/mobile/js/sports/new_score_board_.js": {
+  "len": 67126,
+  "process": [
+   "odds",
+   "score_board"
+  ],
+  "php": [
+   "//livescore.co.kr/sports/ajax/odds.php?process=odds&seq=",
+   "/bbs/board.php?bo_table=",
+   "/mobile/sports/premium_record/view.php?onepage&sports=",
+   "/mobile/sports/score_record/view.php?sports=",
+   "/mobile/sports/sns/view.php?sports=",
+   "/mobile/sports/view.frame.php?sports=",
+   "/score_board/list.php",
+   "/sports/ajax/ajax.alarm.php"
+  ],
+  "sports": [],
+  "odds_ctx": [
+   "iv>';\r \t\t\t\t\t\tinningBallState += '</div>';\r \t\t\t\t\t\tbreak;\r \t\t\t\t}\r \t\t\t\tvar stringOddsHtml = \"\";\r \r \t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds_data'] == 'object' && jsonData[idx]['odds_data'] != null)\r \t\t\t\t{\r \t\t\t\t\tstringOddsHtml = oddsHtml(jsonData[idx]['seq'],'0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r",
+   " \t\t\t\t\t\tbreak;\r \t\t\t\t}\r \t\t\t\tvar stringOddsHtml = \"\";\r \r \t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds_data'] == 'object' && jsonData[idx]['odds_data'] != null)\r \t\t\t\t{\r \t\t\t\t\tstringOddsHtml = oddsHtml(jsonData[idx]['seq'],'0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r \t\t\t\telse\r \t\t\t\t{\r \t\t\t\t\tif(jsonData[idx]['s",
+   " \r \t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds_data'] == 'object' && jsonData[idx]['odds_data'] != null)\r \t\t\t\t{\r \t\t\t\t\tstringOddsHtml = oddsHtml(jsonData[idx]['seq'],'0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r \t\t\t\telse\r \t\t\t\t{\r \t\t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds'] == ",
+   " jsonData[idx]['odds_data'] == 'object' && jsonData[idx]['odds_data'] != null)\r \t\t\t\t{\r \t\t\t\t\tstringOddsHtml = oddsHtml(jsonData[idx]['seq'],'0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r \t\t\t\telse\r \t\t\t\t{\r \t\t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds'] == 'object' && jsonData[idx]['odds'] != null)\r \t\t\t\t\t{\r",
+   "tml = oddsHtml(jsonData[idx]['seq'],'0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r \t\t\t\telse\r \t\t\t\t{\r \t\t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds'] == 'object' && jsonData[idx]['odds'] != null)\r \t\t\t\t\t{\r \t\t\t\t\t\tvar arrayOdds = jsonData[idx]['odds']['current'];\r \t\t\t\t\t\tstringOddsHtml += '<table class=\"tableO",
+   "0px',jsonData[idx]['odds_data'])\r \t\t\t\t}\r \t\t\t\telse\r \t\t\t\t{\r \t\t\t\t\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds'] == 'object' && jsonData[idx]['odds'] != null)\r \t\t\t\t\t{\r \t\t\t\t\t\tvar arrayOdds = jsonData[idx]['odds']['current'];\r \t\t\t\t\t\tstringOddsHtml += '<table class=\"tableOdds\"><colgroup><col width=\"23%\" /><co",
+   "\tif(jsonData[idx]['states']=='PREP' && typeof jsonData[idx]['odds'] == 'object' && jsonData[idx]['odds'] != null)\r \t\t\t\t\t{\r \t\t\t\t\t\tvar arrayOdds = jsonData[idx]['odds']['current'];\r \t\t\t\t\t\tstringOddsHtml += '<table class=\"tableOdds\"><colgroup><col width=\"23%\" /><col width=\"10%\" /><col width=\"23%\" /><col width=\"10%\" /><col wid",
+   "'' )+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '<td>'+(!(arrayOdds['home_arrow'] == '' || arrayOdds['home_arrow'] == null) ? '<img src=\"//livescore.co.kr/sports/images/odds_'+arrayOdds['home_arrow']+'.gif\">': '')+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '<td>'+(arrayOdds['draw'] != null ? arrayOdds['draw'] : '' )+'</td>';\r \t\t\t\t\t\tstringOd",
+   "'' )+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '<td>'+(!(arrayOdds['draw_arrow'] == '' || arrayOdds['draw_arrow'] == null) ? '<img src=\"//livescore.co.kr/sports/images/odds_'+arrayOdds['draw_arrow']+'.gif\">': '')+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '<td>'+(arrayOdds['away'] != null ? arrayOdds['away'] : '' )+'</td>';\r \t\t\t\t\t\tstringOd",
+   "'' )+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '<td>'+(!(arrayOdds['away_arrow'] == '' || arrayOdds['home_arrow'] == null) ? '<img src=\"//livescore.co.kr/sports/images/odds_'+arrayOdds['away_arrow']+'.gif\">': '')+'</td>';\r \t\t\t\t\t\tstringOddsHtml += '</tr>';\r \t\t\t\t\t\tstringOddsHtml += '</table>';\r \t\t\t\t\t}\r \t\t\t\t\telse\r \t\t\t\t\t{\r \t\t\t\t\t\t//str",
+   " stringSEQ = $(this).closest('figure').attr('id').replace(/game_/,'');\r \t\t}\r \t\telse\r \t\t{\r \t\t\tvar stringSEQ = $(this).closest('table').attr('id');\r \r \t\t}\r \t\tvar oddsDIV_offset = [];\r \r \t\tvar stringTeam = \"\";\r \t\tswitch($(this).index())\r \t\t{\r \t\t\tcase 0: case 1:\r \t\t\t\tstringTeam = 'h';\r \t\t\t\tbreak;\r \t\t\tcase 2: case 3:\r \t\t\t\tstrin",
+   "ase 1:\r \t\t\t\tstringTeam = 'h';\r \t\t\t\tbreak;\r \t\t\tcase 2: case 3:\r \t\t\t\tstringTeam = 'd';\r \t\t\t\tbreak;\r \t\t\tcase 4: case 5:\r \t\t\t\tstringTeam = 'a';\r \t\t\t\tbreak;\r \t\t}\r \t\toddsDIV_offset['x'] = $(window).width()/2-100;\r \t\toddsDIV_offset['y'] = $(window).height()/2;\r \r \t\t$.post('//livescore.co.kr/sports/ajax/odds.php?process=odds&seq='",
+   " 2: case 3:\r \t\t\t\tstringTeam = 'd';\r \t\t\t\tbreak;\r \t\t\tcase 4: case 5:\r \t\t\t\tstringTeam = 'a';\r \t\t\t\tbreak;\r \t\t}\r \t\toddsDIV_offset['x'] = $(window).width()/2-100;\r \t\toddsDIV_offset['y'] = $(window).height()/2;\r \r \t\t$.post('//livescore.co.kr/sports/ajax/odds.php?process=odds&seq='+stringSEQ+'&team='+stringTeam,function(data){\r \t\t",
+   "';\r \t\t\t\tbreak;\r \t\t}\r \t\toddsDIV_offset['x'] = $(window).width()/2-100;\r \t\toddsDIV_offset['y'] = $(window).height()/2;\r \r \t\t$.post('//livescore.co.kr/sports/ajax/odds.php?process=odds&seq='+stringSEQ+'&team='+stringTeam,function(data){\r \t\t\tvar stringHtml = \"\";\r \t\t\tstringHtml += \"<div id = 'oddsDIV' style='z-index:99999999;di",
+   "\t}\r \t\toddsDIV_offset['x'] = $(window).width()/2-100;\r \t\toddsDIV_offset['y'] = $(window).height()/2;\r \r \t\t$.post('//livescore.co.kr/sports/ajax/odds.php?process=odds&seq='+stringSEQ+'&team='+stringTeam,function(data){\r \t\t\tvar stringHtml = \"\";\r \t\t\tstringHtml += \"<div id = 'oddsDIV' style='z-index:99999999;display:none;top:\"+",
+   "'//livescore.co.kr/sports/ajax/odds.php?process=odds&seq='+stringSEQ+'&team='+stringTeam,function(data){\r \t\t\tvar stringHtml = \"\";\r \t\t\tstringHtml += \"<div id = 'oddsDIV' style='z-index:99999999;display:none;top:\"+oddsDIV_offset['y']+\"px;left:\"+oddsDIV_offset['x']+\"px;' >\";\r \t\t\tstringHtml += \"<table>\";\r \t\t\tstringHtml += \"<co",
+   "&seq='+stringSEQ+'&team='+stringTeam,function(data){\r \t\t\tvar stringHtml = \"\";\r \t\t\tstringHtml += \"<div id = 'oddsDIV' style='z-index:99999999;display:none;top:\"+oddsDIV_offset['y']+\"px;left:\"+oddsDIV_offset['x']+\"px;' >\";\r \t\t\tstringHtml += \"<table>\";\r \t\t\tstringHtml += \"<colgroup><col width='60%'><col width='40%'></colgroup>",
+   "gTeam,function(data){\r \t\t\tvar stringHtml = \"\";\r \t\t\tstringHtml += \"<div id = 'oddsDIV' style='z-index:99999999;display:none;top:\"+oddsDIV_offset['y']+\"px;left:\"+oddsDIV_offset['x']+\"px;' >\";\r \t\t\tstringHtml += \"<table>\";\r \t\t\tstringHtml += \"<colgroup><col width='60%'><col width='40%'></colgroup>\";\r \t\t\tstringHtml += \"<tr><th>시",
+   "dx]['arrow']+\"'>\"+jsonData[idx]['odd']+\" \"+(typeof jsonData[idx]['arrow']!='undefined' && jsonData[idx]['arrow']!=''?\"<img src='//livescore.co.kr/sports/images/odds_\"+jsonData[idx]['arrow']+\".gif'>\":\"&nbsp;-\")+\"</td></tr>\";\r \t\t\t})\r \t\t\tstringHtml += \"</table>\";\r \t\t\tstringHtml += \"</div>\";\r \t\t\t$('body').append(stringHtml)\r \t",
+   "nData[idx]['arrow']+\".gif'>\":\"&nbsp;-\")+\"</td></tr>\";\r \t\t\t})\r \t\t\tstringHtml += \"</table>\";\r \t\t\tstringHtml += \"</div>\";\r \t\t\t$('body').append(stringHtml)\r \t\t\t$('#oddsDIV').css('top',oddsDIV_offset['y']-($('#oddsDIV').height()/2))\r \t\t\t$('#oddsDIV').fadeIn()\r \t\t\tdisplayOddsDIV = true;\r \t\t\toddsClickDIV();\r \t\t})\r \t})\r }\r \r $(doc",
+   "\".gif'>\":\"&nbsp;-\")+\"</td></tr>\";\r \t\t\t})\r \t\t\tstringHtml += \"</table>\";\r \t\t\tstringHtml += \"</div>\";\r \t\t\t$('body').append(stringHtml)\r \t\t\t$('#oddsDIV').css('top',oddsDIV_offset['y']-($('#oddsDIV').height()/2))\r \t\t\t$('#oddsDIV').fadeIn()\r \t\t\tdisplayOddsDIV = true;\r \t\t\toddsClickDIV();\r \t\t})\r \t})\r }\r \r $(document).click(functio",
+   "></tr>\";\r \t\t\t})\r \t\t\tstringHtml += \"</table>\";\r \t\t\tstringHtml += \"</div>\";\r \t\t\t$('body').append(stringHtml)\r \t\t\t$('#oddsDIV').css('top',oddsDIV_offset['y']-($('#oddsDIV').height()/2))\r \t\t\t$('#oddsDIV').fadeIn()\r \t\t\tdisplayOddsDIV = true;\r \t\t\toddsClickDIV();\r \t\t})\r \t})\r }\r \r $(document).click(function(){\r \treturn;\r \tif(event",
+   "+= \"</table>\";\r \t\t\tstringHtml += \"</div>\";\r \t\t\t$('body').append(stringHtml)\r \t\t\t$('#oddsDIV').css('top',oddsDIV_offset['y']-($('#oddsDIV').height()/2))\r \t\t\t$('#oddsDIV').fadeIn()\r \t\t\tdisplayOddsDIV = true;\r \t\t\toddsClickDIV();\r \t\t})\r \t})\r }\r \r $(document).click(function(){\r \treturn;\r \tif(event.target.parentElement != null &",
+   "body').append(stringHtml)\r \t\t\t$('#oddsDIV').css('top',oddsDIV_offset['y']-($('#oddsDIV').height()/2))\r \t\t\t$('#oddsDIV').fadeIn()\r \t\t\tdisplayOddsDIV = true;\r \t\t\toddsClickDIV();\r \t\t})\r \t})\r }\r \r $(document).click(function(){\r \treturn;\r \tif(event.target.parentElement != null && typeof event.target.parentElement.className=='st",
+   "arget.parentElement.className;\r \t\tif(clickClassName.match(/scoreInfo3|tableOdds/)==null)\r \t\t{\r \t\t\tdisplayOddsToggle();\r \t\t}\r \t\t//tableOddsClick();\r \t}\r })\r var oddsClickDIV = function(){\r \t$('#oddsDIV').click(function(){\r \t\t$('#oddsDIV').remove();\r \t})\r }\r var displayOddsToggle=function(){\r \tif(displayOddsDIV == true)\r \t{\r"
+  ]
+ },
+ "https://livescore.co.kr/mobile/js/jquery.livescore.mobile.js": {
+  "len": 3675,
+  "process": [],
+  "php": [],
+  "sports": [],
+  "odds_ctx": []
+ },
+ "https://livescore.co.kr/sports/score_board/new_game/js/game.js": {
+  "err": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://livescore.co.kr/sports/score_board/new_game/js/game_mobile.js": {
+  "err": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://livescore.co.kr/sports/score_board/new_game/js/html_game_mobile_new.js": {
+  "err": "<HTTPError 404: 'Not Found'>"
+ },
+ "https://livescore.co.kr/sports/_scripts/js/socket.2023.js": {
+  "len": 17731,
+  "process": [],
+  "php": [],
+  "sports": [],
+  "odds_ctx": []
+ },
+ "https://livescore.co.kr/jscss/default.js": {
+  "len": 15630,
+  "process": [
+   "graph",
+   "odds"
+  ],
+  "php": [
+   "/mobile/sports/premium_record/view.php?onepage&sports="
+  ],
+  "sports": [],
+  "odds_ctx": [
+   "(type)\r \t{\r \t\tcase 'off':\r \t\t\t$('#'+id).addClass('none');\r \t\t\tbreak;\r \t\tcase 'on':\r \t\t\t$('#'+id).removeClass('none').css({'top':top});\r \t\t\tbreak;\r \t}\r }\r \r var oddsLayerView = function(seq,id,kind){\r \t$('#layerODDS').data('seq',seq)\r \t$('#layerODDS').data('id',id)\r \r \t$('.type1').empty();\r \t$('.type2').empty();\r \r \t$.post(",
+   "ta('seq',seq)\r \t$('#layerODDS').data('id',id)\r \r \t$('.type1').empty();\r \t$('.type2').empty();\r \r \t$.post(\"https://livescore.co.kr/developer/?new&\"+id+\"&process=odds&seq=\"+seq+\"&kind=\"+kind,function(data){\r \r \t\tvar json_data = $.parseJSON(data);\r \r \t\tif(typeof kind=='undefined' || kind=='')\r \t\t{\r \t\t\t$('#layerODDS .headerMen",
+   "]+\"'>\"+json_data['header']['away_name']+\"</div>\");\r \t\t}\r \r \t\tvar string_html = {\r \t\t\t1:\"\",\r \t\t\t2:\"\"\r \t\t};\r \t\tvar graph_data = {\r \t\t\t1:[],\r \t\t\t2:[]\r \t\t};\r \t\tvar odds_key = [];\r \r \t\tvar flag_odds_key = false;\r \t\t\r \t\t//json_data['data'].keys()\r \r \t\t$.each(string_html,function(type){\r \t\t\tswitch(kind)\r \t\t\t{\r \t\t\t\tcase 3:\r \t\t\t\t\ts",
+   "way_name']+\"</div>\");\r \t\t}\r \r \t\tvar string_html = {\r \t\t\t1:\"\",\r \t\t\t2:\"\"\r \t\t};\r \t\tvar graph_data = {\r \t\t\t1:[],\r \t\t\t2:[]\r \t\t};\r \t\tvar odds_key = [];\r \r \t\tvar flag_odds_key = false;\r \t\t\r \t\t//json_data['data'].keys()\r \r \t\t$.each(string_html,function(type){\r \t\t\tswitch(kind)\r \t\t\t{\r \t\t\t\tcase 3:\r \t\t\t\t\tstring_html[type] += \"<tr>\";\r ",
+   "g_html[type] += \"<th>홈승</th>\";\r \t\t\t\t\tstring_html[type] += \"<th>핸디캡</th>\";\r \t\t\t\t\tstring_html[type] += \"<th>홈패</th>\";\r \t\t\t\t\tstring_html[type] += \"</tr>\";\r \r \t\t\t\t\todds_key = ['h','p','a'];\r \t\t\t\t\tbreak;\r \t\t\t\tcase 4:\r \t\t\t\t\tstring_html[type] += \"<tr>\";\r \t\t\t\t\tstring_html[type] += \"<th>시간</th>\";\r \t\t\t\t\tstring_html[type] += \"<th>언더<",
+   "ing_html[type] += \"<th>언더</th>\";\r \t\t\t\t\tstring_html[type] += \"<th>기준점</th>\";\r \t\t\t\t\tstring_html[type] += \"<th>오버</th>\";\r \t\t\t\t\tstring_html[type] += \"</tr>\";\r \t\t\t\t\todds_key = ['u','p','o'];\r \t\t\t\t\tbreak;\r \t\t\t\tdefault:\r \t\t\t\t\tif(typeof json_data['data'][type] !='undefined' && (typeof json_data['data'][type][0]['v']['d'] =='undefi",
+   "ing_html[type] += \"<th>승</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>-</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>패</th>\";\r \t\t\t\t\t\tstring_html[type] += \"</tr>\";\r \t\t\t\t\t\todds_key = ['w','d','l'];\r \t\t\t\t\t\tflag_odds_key = true;\r \t\t\t\t\t}\r \t\t\t\t\telse\r \t\t\t\t\t{\r \t\t\t\t\t\tstring_html[type] += \"<tr>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>시간</th>\";\r \t\t",
+   "\tstring_html[type] += \"<th>-</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>패</th>\";\r \t\t\t\t\t\tstring_html[type] += \"</tr>\";\r \t\t\t\t\t\todds_key = ['w','d','l'];\r \t\t\t\t\t\tflag_odds_key = true;\r \t\t\t\t\t}\r \t\t\t\t\telse\r \t\t\t\t\t{\r \t\t\t\t\t\tstring_html[type] += \"<tr>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>시간</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>승</th>\";",
+   "ing_html[type] += \"<th>승</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>무</th>\";\r \t\t\t\t\t\tstring_html[type] += \"<th>패</th>\";\r \t\t\t\t\t\tstring_html[type] += \"</tr>\";\r \t\t\t\t\t\todds_key = ['w','d','l'];\r \r \t\t\t\t\t}\r \t\t\t\t\tbreak;\r \t\t\t}\r \r \r \r \t\t\tif(typeof json_data['data'] != 'undefined' && typeof json_data['data'][type] != 'undefined')\r \t\t\t{\r",
+   "\tflag_next_data = false;\r \r \t\t\t\t\tif( typeof json_data['data'][type][(idx+1)] != 'undefined' )\r \t\t\t\t\t{\r \t\t\t\t\t\tflag_next_data = true;\r \t\t\t\t\t}\r \t\t\t\t\t\r \t\t\t\t\t$.each(odds_key,function(key,idx2){\r \t\t\t\t\t\tvar odds_arrow = \"\";\r \t\t\t\t\t\tif(typeof json_data['data'][type][idx]['v'][idx2] == 'undefined')\r \t\t\t\t\t\t{\r \r \t\t\t\t\t\t\tstring_html[typ",
+   "eof json_data['data'][type][(idx+1)] != 'undefined' )\r \t\t\t\t\t{\r \t\t\t\t\t\tflag_next_data = true;\r \t\t\t\t\t}\r \t\t\t\t\t\r \t\t\t\t\t$.each(odds_key,function(key,idx2){\r \t\t\t\t\t\tvar odds_arrow = \"\";\r \t\t\t\t\t\tif(typeof json_data['data'][type][idx]['v'][idx2] == 'undefined')\r \t\t\t\t\t\t{\r \r \t\t\t\t\t\t\tstring_html[type] += \"<td> - </td>\";\r \t\t\t\t\t\t}\r \t\t\t\t\t\tel",
+   "f(flag_next_data == true)\r \t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\tif(json_data['data'][type][idx]['v'][idx2]*1 > json_data['data'][type][(idx+1)]['v'][idx2]*1)\r \t\t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\t\todds_arrow = \"oup\";\r \t\t\t\t\t\t\t\t}\r \t\t\t\t\t\t\t\telse if(json_data['data'][type][idx]['v'][idx2]*1 < json_data['data'][type][(idx+1)]['v'][idx2]*1)\r \t\t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\t\todds",
+   "odds_arrow = \"oup\";\r \t\t\t\t\t\t\t\t}\r \t\t\t\t\t\t\t\telse if(json_data['data'][type][idx]['v'][idx2]*1 < json_data['data'][type][(idx+1)]['v'][idx2]*1)\r \t\t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\t\todds_arrow = \"odown\";\r \t\t\t\t\t\t\t\t}\r \t\t\t\t\t\t\t\t//json_data['data'][type][(idx+1)]\r \t\t\t\t\t\t\t}\r \r \t\t\t\t\t\t\tstring_html[type] += \"<td class='\"+odds_arrow+\"'>\"+json_data['data'",
+   "x2]*1)\r \t\t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\t\todds_arrow = \"odown\";\r \t\t\t\t\t\t\t\t}\r \t\t\t\t\t\t\t\t//json_data['data'][type][(idx+1)]\r \t\t\t\t\t\t\t}\r \r \t\t\t\t\t\t\tstring_html[type] += \"<td class='\"+odds_arrow+\"'>\"+json_data['data'][type][idx]['v'][idx2]+\"</td>\";\r \r \t\t\t\t\t\t\tif(idx2!='p')\r \t\t\t\t\t\t\t{\r \t\t\t\t\t\t\t\tpush_data.push(Number.parseFloat(json_data['data'][type]",
+   "_data[type].push(['date','홈승','홈패']);\r \t\t\t\t\t\tbreak;\r \t\t\t\t\tcase 4:\r \t\t\t\t\t\tgraph_data[type].push(['date','언더','오버']);\r \t\t\t\t\t\tbreak;\r \t\t\t\t\tdefault:\r \t\t\t\t\t\tif(flag_odds_key == true)\r \t\t\t\t\t\t{\r \t\t\t\t\t\t\tgraph_data[type].push(['date','승','패']);\r \t\t\t\t\t\t}\r \t\t\t\t\t\telse\r \t\t\t\t\t\t{\r \t\t\t\t\t\t\tgraph_data[type].push(['date','승','무','패']);\r \t\t\t\t",
+   "\r var dataButton = function(seq,type,top){\r \tif(top=='mouse')\r \t{\r \t\ttop = ($('._'+seq).offset().top+30)+\"px\"\r \t}\r \r \tlayerSectionClick('on','layerODDS',top)\r \toddsLayerView(seq,type,\"\")\r }\r \r var oddsHtml = function(id,top,json_data){\r \tvar string_html = \"\";\r \r \tstring_html += (typeof json_data['w'] == 'undefined' ? \"\" : ",
+   "top){\r \tif(top=='mouse')\r \t{\r \t\ttop = ($('._'+seq).offset().top+30)+\"px\"\r \t}\r \r \tlayerSectionClick('on','layerODDS',top)\r \toddsLayerView(seq,type,\"\")\r }\r \r var oddsHtml = function(id,top,json_data){\r \tvar string_html = \"\";\r \r \tstring_html += (typeof json_data['w'] == 'undefined' ? \"\" : \"<div class='o\"+json_data['w']['a']+\"",
+   "ng_html += (typeof json_data['l'] == 'undefined' ? \"\" : \"<div class='o\"+json_data['l']['a']+\"'>\"+json_data['l']['v']+\"</div>\");\r \r \tstring_html = \"<div class='_odds' onclick=\\\"dataButton('\"+id+\"','seq','\"+top+\"')\\\">\"+string_html+\"</div>\";\r \r \treturn string_html;\r }\r $(document).ready(function(){\r \tif($('footer').length == ",
+   "op+\"')\\\">\"+string_html+\"</div>\";\r \r \treturn string_html;\r }\r $(document).ready(function(){\r \tif($('footer').length == 1)\r \t{\r \t\t$('footer').append(\"<div class='oddsSection'></div>\")\r \t}\r \tif($('#layerODDS').length==1)\r \t{\r \t\t$('#layerODDS .headerMenu.select>div').click(function(){\r \t\t\t$('#layerODDS .headerMenu.select>div')",
+   "ayerODDS .headerMenu.select>div').click(function(){\r \t\t\t$('#layerODDS .headerMenu.select>div').removeClass('selected');\r \t\t\t$(this).addClass('selected');\r \r \t\t\toddsLayerView($('#layerODDS').data('seq'),$('#layerODDS').data('id'),$(this).data('kind'))\r \t\t})\r \t}\r \t/*\r \tif($('.score_tbl_individual').length>=1)\r \t{\r \t\t$('.scor",
+   "id'),$(this).data('kind'))\r \t\t})\r \t}\r \t/*\r \tif($('.score_tbl_individual').length>=1)\r \t{\r \t\t$('.score_tbl_individual').each(function(){\r \r \t\t\tif($(this).find('.odds_wrap').length == 1 && $(this).find('.odds_wrap').data('odds')!='')\r \t\t\t{\r \t\t\t\tconsole.log($(this).find('.odds_wrap'))\r \t\t\t\tvar string_html = oddsHtml($(this).a",
+   " \tif($('.score_tbl_individual').length>=1)\r \t{\r \t\t$('.score_tbl_individual').each(function(){\r \r \t\t\tif($(this).find('.odds_wrap').length == 1 && $(this).find('.odds_wrap').data('odds')!='')\r \t\t\t{\r \t\t\t\tconsole.log($(this).find('.odds_wrap'))\r \t\t\t\tvar string_html = oddsHtml($(this).attr('id'),$(this).offset().top+\"px\", $(thi",
+   "_individual').length>=1)\r \t{\r \t\t$('.score_tbl_individual').each(function(){\r \r \t\t\tif($(this).find('.odds_wrap').length == 1 && $(this).find('.odds_wrap').data('odds')!='')\r \t\t\t{\r \t\t\t\tconsole.log($(this).find('.odds_wrap'))\r \t\t\t\tvar string_html = oddsHtml($(this).attr('id'),$(this).offset().top+\"px\", $(this).find('.odds_wra",
+   "vidual').each(function(){\r \r \t\t\tif($(this).find('.odds_wrap').length == 1 && $(this).find('.odds_wrap').data('odds')!='')\r \t\t\t{\r \t\t\t\tconsole.log($(this).find('.odds_wrap'))\r \t\t\t\tvar string_html = oddsHtml($(this).attr('id'),$(this).offset().top+\"px\", $(this).find('.odds_wrap').data('odds'))\r \r \t\t\t\t$(this).find('.odds_wrap'",
+   "(this).find('.odds_wrap').length == 1 && $(this).find('.odds_wrap').data('odds')!='')\r \t\t\t{\r \t\t\t\tconsole.log($(this).find('.odds_wrap'))\r \t\t\t\tvar string_html = oddsHtml($(this).attr('id'),$(this).offset().top+\"px\", $(this).find('.odds_wrap').data('odds'))\r \r \t\t\t\t$(this).find('.odds_wrap').html(string_html)\r \r \t\t\t\t//console"
+  ]
+ }
+}
