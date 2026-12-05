@@ -649,7 +649,10 @@
    "ev": -10.9,
    "event_id": "401875521",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "result": "미적중",
+   "score": "1-0",
+   "pnl": -1.0
   },
   {
    "div": "F1",
