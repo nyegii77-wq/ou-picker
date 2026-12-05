@@ -3,7 +3,7 @@
 전체픽 지난 기록 백테스트 (2021-22 시즌 ~ 실시간 운영 첫날 전날)
 - 가정: D일 경기 픽은 D-1일 23:00(KST) 전에 나왔다고 봄 → football-data의 경기 전 배당(시가 수집분) 사용
 - 이번 시즌 football-data에는 피나클이 1X2(PPH/PPD/PPA)만 있어서 1X2 옵션만 비교 가능
-- 경기마다: 피나클 공정확률 × 업체 최고배당(Max) − 1 이 가장 큰 옵션, 배당 1.25 이상 2.0 미만
+- 경기마다: 피나클 공정확률 × 업체 최고배당(Max) − 1 이 가장 큰 옵션, 배당 1.70 이상 2.0 미만
 - 결과도 같은 파일의 실제 스코어로 채점. 기록에 backtest 표시
 """
 import csv
@@ -67,6 +67,15 @@ def main():
             n += 1
         print(season, div, n)
     os.makedirs(HIST_ALL, exist_ok=True)
+    # 예전 백테스트 기록은 지우고 새로 (기준이 바뀌면 날짜 자체가 사라질 수 있어서)
+    for fn in os.listdir(HIST_ALL):
+        if fn.endswith(".json") and fn != "index.json":
+            fp = os.path.join(HIST_ALL, fn)
+            try:
+                if json.load(open(fp, encoding="utf-8")).get("backtest"):
+                    os.remove(fp)
+            except (OSError, ValueError):
+                pass
     for dk, ps in sorted(days.items()):
         path = os.path.join(HIST_ALL, f"{dk}.json")
         if os.path.exists(path) and not json.load(open(path, encoding="utf-8")).get("backtest"):
