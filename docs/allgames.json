@@ -1569,7 +1569,10 @@
    "ev": -5.5,
    "event_id": "401875526",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "result": "미적중",
+   "score": "0-0",
+   "pnl": -1
   },
   {
    "sport": "농구",
@@ -1632,7 +1635,10 @@
    "event_id": "401919208",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1641518279
+   "pin_id": 1641518279,
+   "result": "미적중",
+   "score": "84-66",
+   "pnl": -1
   },
   {
    "sport": "농구",
