@@ -1430,7 +1430,10 @@
    "event_id": "401925758",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1641508941
+   "pin_id": 1641508941,
+   "score": "77-67",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "F1",
@@ -1490,7 +1493,10 @@
    "ev": -2.7,
    "event_id": "401876674",
    "sport_code": "soccer",
-   "league_code": "fra.2"
+   "league_code": "fra.2",
+   "score": "0-0",
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "I1",
