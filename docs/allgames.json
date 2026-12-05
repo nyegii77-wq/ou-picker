@@ -161,7 +161,10 @@
    "ev": -1.2,
    "event_id": "401881230",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "2-1",
+   "pnl": 0.8
   },
   {
    "div": "E3",
@@ -181,7 +184,10 @@
    "ev": -7.3,
    "event_id": "401881337",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "0-2",
+   "pnl": 0.87
   },
   {
    "div": "EC",
@@ -281,7 +287,10 @@
    "ev": -3.2,
    "event_id": "401889159",
    "sport_code": "soccer",
-   "league_code": "eng.5"
+   "league_code": "eng.5",
+   "result": "적중",
+   "score": "0-3",
+   "pnl": 0.85
   },
   {
    "div": "SC0",
@@ -301,7 +310,10 @@
    "ev": -8.5,
    "event_id": "401878319",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "적중",
+   "score": "5-1",
+   "pnl": 0.83
   },
   {
    "div": "SC0",
@@ -321,7 +333,10 @@
    "ev": -6.5,
    "event_id": "401878318",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "미적중",
+   "score": "1-0",
+   "pnl": -1
   },
   {
    "div": "SC0",
@@ -341,7 +356,10 @@
    "ev": -4.9,
    "event_id": "401878316",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "SC1",
@@ -361,7 +379,10 @@
    "ev": -4.9,
    "event_id": "401878516",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "result": "적중",
+   "score": "1-2",
+   "pnl": 0.85
   },
   {
    "div": "SC1",
@@ -381,7 +402,10 @@
    "ev": 2.3,
    "event_id": "401878514",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "result": "적중",
+   "score": "1-1",
+   "pnl": 0.9
   },
   {
    "div": "SC1",
@@ -401,7 +425,10 @@
    "ev": -6.2,
    "event_id": "401878513",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "result": "적중",
+   "score": "1-3",
+   "pnl": 0.73
   },
   {
    "div": "SC1",
@@ -421,7 +448,10 @@
    "ev": 2.0,
    "event_id": "401878512",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "result": "적중",
+   "score": "1-0",
+   "pnl": 0.75
   },
   {
    "div": "SC2",

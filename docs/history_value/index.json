@@ -67,7 +67,10 @@
     "book": "football-data",
     "event_id": "401878514",
     "sport_code": "soccer",
-    "league_code": "sco.2"
+    "league_code": "sco.2",
+    "score": "1-1",
+    "pnl": 0.9,
+    "result": "적중"
    },
    {
     "div": "SC1",
@@ -90,7 +93,10 @@
     "book": "football-data",
     "event_id": "401878512",
     "sport_code": "soccer",
-    "league_code": "sco.2"
+    "league_code": "sco.2",
+    "score": "1-0",
+    "pnl": 0.75,
+    "result": "적중"
    },
    {
     "div": "SP2",
