@@ -375,11 +375,18 @@ function oucard(m, i, rec) {
   return box({rec, badge: s10(m), sport: m.sport, league: m.league, kickoff: m.kickoff, live: lv(m), sp: m.sport_code, lg: m.league_code, ev: m.event_id, rank: i + 1,
               home: m.home, away: m.away, pick: ouPick(m), odds: od(m, m.side), result: m.result, calc: ouCalc(m), foot: resLine(m)});
 }
+// 라이브스코어 픽: 서버가 5분마다 받아 둔 진행 스코어
+function lsLive(p) {
+  if (p.book !== "livescore") return "";
+  if (p.result) return p.score ? ` <span class="live post">종료 ${esc(p.score)}</span>` : "";
+  if (p.ls_live) return ` <span class="live in">${esc(p.ls_live)}</span>`;
+  return Date.now() / 1000 >= p.kickoff_unix ? ` <span class="live in">경기중</span>` : "";
+}
 function vcard(p, i, lite, inSlip) {
   const legacy = !!p.stake && !inSlip;
   const res = !p.result ? "" : (lite || inSlip) ? `${resTag(p.result)}${inSlip && p.score ? ` <span>결과 ${p.score}</span>` : ""}`
     : `${resTag(p.result)} <span>결과 ${p.score}${legacy ? ` · ${p.profit >= 0 ? "+" : ""}${won(p.profit ?? 0)}` : ""}</span>`;
-  return box({rec: p._rec || 0, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
+  return box({rec: p._rec || 0, badge: ev10(p), sport: p.sport || "축구", league: p.league, tag: (lite || inSlip) ? "" : (p._fold || (legacy ? "단폴더" : "")), kickoff: p.kickoff, live: lsLive(p) || lv(p), sp: p.sport_code, lg: p.league_code, ev: p.event_id, rank: i + 1,
               home: p.home, away: p.away, pick: `<span class="pick" style="color:var(--accent)">${esc(p.pick)}</span>`,
               odds: `<span class="odds">@${p.best_odds.toFixed(2)}</span>`, result: p.result, calc: vCalc(p),
               foot: res});
