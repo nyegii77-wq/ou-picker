@@ -37,7 +37,10 @@
    "league_code": "chi.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.565
+   "p_hit": 0.565,
+   "final_total": 2,
+   "final_score": "1-1",
+   "result": "미적중"
   },
   {
    "sport": "축구",
