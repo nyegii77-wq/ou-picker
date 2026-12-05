@@ -3,7 +3,7 @@
 프로토 지난 기록 백테스트 (베트맨 지난 회차 데이터)
 - 가정: D일 경기 픽은 전날 22:30(구매 마감 30분 전)에 나왔다고 봄 → 베트맨에 남은 회차 배당 사용
 - 지난 피나클 배당은 구할 수 없어서, 적중 확률은 프로토 오버/언더 배당에서 마진을 뺀 값으로 계산
-- 프로토 기준점 오버/언더만, 배당 1.70 이상 2.0 미만, 경기당 확률 높은 쪽 1개 → 날짜별 확률 높은 순 TOP3
+- 프로토 기준점 오버/언더만, 배당 1.70 이상 2.0 미만, 경기당 확률 높은 쪽 1개 → 날짜별 전 경기 저장, 확률 높은 순 앞 3개가 TOP1~3
 - 채점은 베트맨 공식 결과
 """
 import json
@@ -84,7 +84,7 @@ def main():
         path = os.path.join(HIST, f"{dk}.json")
         if os.path.exists(path):
             continue                     # 실제 운영 기록은 그대로
-        top = sorted(ps, key=lambda p: (-1 / p["fair_odds"], -p["ev"], p["best_odds"]))[:3]
+        top = sorted(ps, key=lambda p: (-1 / p["fair_odds"], -p["ev"], p["best_odds"]))     # 전 경기 (앞 3개 = TOP1~3)
         d = datetime.strptime(dk, "%Y-%m-%d")
         json.dump({"date_key": dk, "date": f"{d:%m월 %d일} ({'월화수목금토일'[d.weekday()]}) 경기", "backtest": True, "picks": top},
                   open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

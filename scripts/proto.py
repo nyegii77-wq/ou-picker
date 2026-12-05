@@ -411,7 +411,7 @@ def main():
         print("프로토 실패", repr(e)[:200])
         grade(now)
         return
-    picks = cands[:TOP_N]
+    picks = cands          # 프로토 오버/언더 전 경기 (확률 높은 순, 앞의 3개가 TOP1~3)
     date_key = start.strftime("%Y-%m-%d")
     label = f"{start:%m월 %d일} ({'월화수목금토일'[start.weekday()]}) 경기"
     try:
@@ -423,7 +423,7 @@ def main():
                matched=matched, edge=EDGE * 100, cap=CAP, all=cands)
     json.dump(out, open(os.path.join(DOCS, "proto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     save_history(date_key, rec)
-    notify(label, picks)
+    notify(label, picks[:TOP_N])
     grade(now)
     print(f"프로토 {label}: 프로토 {n_games}경기, 매칭 {matched}, 후보 {len(cands)}, 픽 {len(picks)}")
 
