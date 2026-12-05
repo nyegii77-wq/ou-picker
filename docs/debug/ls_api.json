@@ -1,0 +1,757 @@
+{
+ "mainScore|": {
+  "n": 50,
+  "sports": [
+   [
+    "soccer",
+    37
+   ],
+   [
+    "basket",
+    7
+   ],
+   [
+    "hockey",
+    4
+   ],
+   [
+    "volley",
+    2
+   ]
+  ],
+  "dates": [
+   [
+    "12.05",
+    50
+   ]
+  ],
+  "with_odds": 47,
+  "leagues": 19,
+  "keys": [
+   "sports",
+   "seq",
+   "states",
+   "date",
+   "time",
+   "type",
+   "home_seq",
+   "away_seq",
+   "Qtime",
+   "weather",
+   "home_name",
+   "away_name",
+   "home_fileName",
+   "away_fileName",
+   "home_exist_img",
+   "away_exist_img",
+   "baseCount",
+   "ballCount",
+   "power_play",
+   "power_play_text",
+   "code",
+   "stateCode",
+   "leagueName",
+   "h_s_t",
+   "a_s_t",
+   "premium_view",
+   "match_code",
+   "odds_v",
+   "odds_a",
+   "odds_data",
+   "away_imageName",
+   "home_imageName",
+   "alarm",
+   "graph",
+   "premium_free"
+  ],
+  "sample_odds": [
+   "{\"w\":\"2.15\",\"d\":\"3.55\",\"l\":\"3.15\"}",
+   "{\"w\":\"2.55\",\"d\":\"3.50\",\"l\":\"2.55\"}",
+   "{\"w\":\"1.25\",\"d\":\"5.90\",\"l\":\"10.50\"}"
+  ],
+  "odds_a": []
+ },
+ "mainScore|2026-12-06": {
+  "n": 69,
+  "sports": [
+   [
+    "soccer",
+    49
+   ],
+   [
+    "hockey",
+    12
+   ],
+   [
+    "basket",
+    6
+   ],
+   [
+    "volley",
+    2
+   ]
+  ],
+  "dates": [
+   [
+    "12.06",
+    69
+   ]
+  ],
+  "with_odds": 67,
+  "leagues": 17,
+  "keys": [
+   "sports",
+   "seq",
+   "states",
+   "date",
+   "time",
+   "type",
+   "home_seq",
+   "away_seq",
+   "Qtime",
+   "weather",
+   "home_name",
+   "away_name",
+   "home_fileName",
+   "away_fileName",
+   "home_exist_img",
+   "away_exist_img",
+   "baseCount",
+   "ballCount",
+   "power_play",
+   "power_play_text",
+   "code",
+   "stateCode",
+   "leagueName",
+   "h_s_t",
+   "a_s_t",
+   "premium_view",
+   "match_code",
+   "odds_v",
+   "odds_a",
+   "odds_data",
+   "away_imageName",
+   "home_imageName",
+   "alarm",
+   "graph"
+  ],
+  "sample_odds": [
+   "{\"w\":\"1.35\",\"d\":\"4.40\",\"l\":\"6.60\"}",
+   "{\"w\":\"3.25\",\"d\":\"3.50\",\"l\":\"1.95\"}",
+   "{\"w\":\"2.95\",\"d\":\"3.00\",\"l\":\"2.30\"}"
+  ],
+  "odds_a": []
+ },
+ "mainScore|20261206": {
+  "n": 95,
+  "sports": [
+   [
+    "soccer",
+    75
+   ],
+   [
+    "hockey",
+    12
+   ],
+   [
+    "basket",
+    6
+   ],
+   [
+    "volley",
+    2
+   ]
+  ],
+  "dates": [
+   [
+    "12.06",
+    95
+   ]
+  ],
+  "with_odds": 67,
+  "leagues": 20,
+  "keys": [
+   "sports",
+   "seq",
+   "states",
+   "date",
+   "time",
+   "type",
+   "home_seq",
+   "away_seq",
+   "Qtime",
+   "weather",
+   "home_name",
+   "away_name",
+   "home_fileName",
+   "away_fileName",
+   "home_exist_img",
+   "away_exist_img",
+   "baseCount",
+   "ballCount",
+   "power_play",
+   "power_play_text",
+   "code",
+   "stateCode",
+   "leagueName",
+   "h_s_t",
+   "a_s_t",
+   "premium_view",
+   "match_code",
+   "odds_v",
+   "odds_a",
+   "odds_data",
+   "away_imageName",
+   "home_imageName",
+   "alarm",
+   "graph"
+  ],
+  "sample_odds": [
+   "{\"w\":\"1.35\",\"d\":\"4.40\",\"l\":\"6.60\"}",
+   "{\"w\":\"3.25\",\"d\":\"3.50\",\"l\":\"1.95\"}",
+   "{\"w\":\"2.95\",\"d\":\"3.00\",\"l\":\"2.30\"}"
+  ],
+  "odds_a": []
+ },
+ "mainScore|12.06": {
+  "raw": null
+ },
+ "soccer|": {
+  "n": 802,
+  "sports": [
+   [
+    "soccer",
+    802
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-05",
+    414
+   ],
+   [
+    "2026-12-06",
+    377
+   ],
+   [
+    "2026-12-04",
+    11
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 223,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "protoLeague",
+   "weather",
+   "cctv",
+   "graph",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "soccer|2026-12-06": {
+  "n": 969,
+  "sports": [
+   [
+    "soccer",
+    969
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    969
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 251,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "protoLeague",
+   "weather",
+   "cctv",
+   "graph",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "soccer|20261206": {
+  "n": 969,
+  "sports": [
+   [
+    "soccer",
+    969
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    969
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 251,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "protoLeague",
+   "weather",
+   "cctv",
+   "graph",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "soccer|12.06": {
+  "raw": "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ) at line 1"
+ },
+ "baseball|": {
+  "raw": null
+ },
+ "baseball|2026-12-06": {
+  "raw": null
+ },
+ "baseball|20261206": {
+  "raw": null
+ },
+ "baseball|12.06": {
+  "raw": null
+ },
+ "basketball|": {
+  "raw": ""
+ },
+ "basketball|2026-12-06": {
+  "raw": ""
+ },
+ "basketball|20261206": {
+  "raw": ""
+ },
+ "basketball|12.06": {
+  "raw": ""
+ },
+ "volleyball|": {
+  "raw": ""
+ },
+ "volleyball|2026-12-06": {
+  "raw": ""
+ },
+ "volleyball|20261206": {
+  "raw": ""
+ },
+ "volleyball|12.06": {
+  "raw": ""
+ },
+ "hockey|": {
+  "n": 95,
+  "sports": [
+   [
+    "hockey",
+    95
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-05",
+    95
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 24,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "weather",
+   "cctv",
+   "graph",
+   "power_play",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "hockey|2026-12-06": {
+  "n": 95,
+  "sports": [
+   [
+    "hockey",
+    95
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    95
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 24,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "weather",
+   "cctv",
+   "graph",
+   "power_play",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "hockey|20261206": {
+  "n": 95,
+  "sports": [
+   [
+    "hockey",
+    95
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    95
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 24,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "weather",
+   "cctv",
+   "graph",
+   "power_play",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "hockey|12.06": {
+  "raw": null
+ },
+ "football|": {
+  "raw": null
+ },
+ "football|2026-12-06": {
+  "raw": null
+ },
+ "football|20261206": {
+  "raw": null
+ },
+ "football|12.06": {
+  "raw": null
+ },
+ "tennis|": {
+  "raw": null
+ },
+ "tennis|2026-12-06": {
+  "n": 5,
+  "sports": [
+   [
+    "tennis",
+    5
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    5
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 3,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "weather",
+   "cctv",
+   "graph",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "tennis|20261206": {
+  "n": 5,
+  "sports": [
+   [
+    "tennis",
+    5
+   ]
+  ],
+  "dates": [
+   [
+    "2026-12-06",
+    5
+   ]
+  ],
+  "with_odds": 0,
+  "leagues": 3,
+  "keys": [
+   "gamecast_view",
+   "seq",
+   "code",
+   "date",
+   "time",
+   "type",
+   "alarm",
+   "Qtime",
+   "news",
+   "states",
+   "statesCode",
+   "home_name",
+   "away_name",
+   "home_imageName",
+   "away_imageName",
+   "h_s_t",
+   "a_s_t",
+   "h_rank",
+   "a_rank",
+   "odds_data",
+   "line",
+   "leagueName",
+   "leagueColor",
+   "premium_view",
+   "lineup_view",
+   "premium_free",
+   "sports",
+   "weather",
+   "cctv",
+   "graph",
+   "score"
+  ],
+  "sample_odds": [],
+  "odds_a": []
+ },
+ "tennis|12.06": {
+  "raw": null
+ },
+ "esports|": {
+  "raw": ""
+ },
+ "esports|2026-12-06": {
+  "raw": ""
+ },
+ "esports|20261206": {
+  "raw": ""
+ },
+ "esports|12.06": {
+  "raw": ""
+ },
+ "handball|": {
+  "raw": null
+ },
+ "handball|2026-12-06": {
+  "raw": null
+ },
+ "handball|20261206": {
+  "raw": null
+ },
+ "handball|12.06": {
+  "raw": null
+ },
+ "ufc|": {
+  "raw": ""
+ },
+ "ufc|2026-12-06": {
+  "raw": ""
+ },
+ "ufc|20261206": {
+  "raw": ""
+ },
+ "ufc|12.06": {
+  "raw": ""
+ },
+ "all|": {
+  "raw": ""
+ },
+ "all|2026-12-06": {
+  "raw": ""
+ },
+ "all|20261206": {
+  "raw": ""
+ },
+ "all|12.06": {
+  "raw": ""
+ }
+}
