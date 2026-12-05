@@ -221,7 +221,7 @@ def build(now):
     if os.environ.get("TARGET_DATE"):
         start = datetime.strptime(os.environ["TARGET_DATE"], "%Y-%m-%d").replace(tzinfo=KST)
     end = start + timedelta(days=1)
-    events = json.loads(http(f"https://pinnwire.com/kit/v1/prematch/fixtures?sport_id=1&key={KEY}")).get("events") or []
+    events = pin_events(1)
     fx = list(csv.DictReader(io.StringIO(http("https://www.football-data.co.uk/fixtures.csv"))))
     cands, matched = [], 0
     for r in fx:
@@ -297,6 +297,19 @@ def build(now):
 
 # ---------- 축구 외 종목: 피나클 vs ESPN 제휴 업체 배당 ----------
 PIN_SPORT = {"basketball": 3, "hockey": 4, "football": 5, "baseball": 6}
+
+
+_PIN = {}
+
+
+def pin_events(sid):
+    """피나클 전 종목을 한 번에 받아(sport_id=all) 종목별로 나눠 씀 → 하루 호출 수 최소화"""
+    if not _PIN:
+        evs = json.loads(http(f"https://pinnwire.com/kit/v1/prematch/fixtures?sport_id=all&key={KEY}")).get("events") or []
+        for e in evs:
+            _PIN.setdefault(int(e.get("sport_id") or 0), []).append(e)
+        _PIN.setdefault(-1, evs)
+    return _PIN.get(int(sid), [])
 
 
 def quarter(key, line):
@@ -432,7 +445,7 @@ def build_espn(start, end):
             sid = PIN_SPORT[sport]
             if sid not in pins:
                 try:
-                    pins[sid] = json.loads(http(f"https://pinnwire.com/kit/v1/prematch/fixtures?sport_id={sid}&key={KEY}")).get("events") or []
+                    pins[sid] = pin_events(sid)
                 except Exception as e:  # noqa: BLE001
                     print("피나클 실패", sid, repr(e)[:80])
                     pins[sid] = []
