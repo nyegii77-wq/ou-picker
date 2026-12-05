@@ -2,8 +2,8 @@ name: Proto picks
 
 on:
   schedule:
-    - cron: "37 11 * * *"   # 20:37 KST (새벽 경기 구매 마감 23:00 전)
-    - cron: "7 12 * * *"    # 21:07 KST 예비 (이미 뽑았으면 건너뜀)
+    # 예약 실행은 밀려서 안 씀. 채점 루프가 22:30(KST, 마감 30분 전)에 직접 시작
+    - cron: "0 0 31 2 *"
   workflow_dispatch:
     inputs:
       force:
