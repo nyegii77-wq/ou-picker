@@ -159,23 +159,42 @@ def match(g, ts, evs, o):
             best, bs = e, sc
     if bs >= 0.72:
         return best, None
-    # 한글 이름 등: 승패 배당 모양 비교
+    # 한글 이름 등: 승패 배당 모양 + 핸디캡/언더오버 기준점이 피나클에 있는지로 판단
     m = o.get("ml") or {}
     w, d, l = fnum(m.get("w")), fnum(m.get("d")), fnum(m.get("l"))
-    if not (w and l):
-        return None, "팀명 불일치 + 승패 배당 없음"
-    mine = novig(*[x for x in (w, d, l) if x])
+    mine = novig(*[x for x in (w, d, l) if x]) if (w and l) else None
+    hl = (o.get("3") or {}).get("p")
+    tl = (o.get("4") or {}).get("p")
     scored = []
     for e in cand:
-        ml = ((e.get("periods") or {}).get("num_0") or {}).get("money_line") or {}
-        ps = [ml.get(k) for k in (("home", "draw", "away") if d else ("home", "away"))]
-        if not all(ps):
+        p0 = (e.get("periods") or {}).get("num_0") or {}
+        ml = p0.get("money_line") or {}
+        dist = None
+        if mine:
+            ps = [ml.get(k) for k in (("home", "draw", "away") if d else ("home", "away"))]
+            if all(ps):
+                dist = max(abs(a - b) for a, b in zip(mine, novig(*ps)))
+        lines = 0
+        try:
+            if hl is not None and lk(p0.get("spreads"), float(str(hl).replace("+", ""))):
+                lines += 1
+        except ValueError:
+            pass
+        try:
+            if tl and lk(p0.get("totals"), float(tl)):
+                lines += 1
+        except ValueError:
+            pass
+        if dist is None and lines == 0:
             continue
-        pin = novig(*ps)
-        scored.append((max(abs(a - b) for a, b in zip(mine, pin)), e))
+        scored.append(((dist if dist is not None else 0.05) - 0.01 * lines, dist, lines, e))
     scored.sort(key=lambda x: x[0])
-    if scored and scored[0][0] <= 0.05 and (len(scored) == 1 or scored[1][0] - scored[0][0] >= 0.04):
-        return scored[0][1], None
+    if scored:
+        b0 = scored[0]
+        ok = (b0[1] is not None and b0[1] <= 0.06) or (b0[1] is None and b0[2] == 2)
+        uniq = len(scored) == 1 or scored[1][0] - b0[0] >= 0.02
+        if ok and uniq:
+            return b0[3], None
     return None, "팀명 불일치(배당 모양으로도 확정 못함)"
 
 
@@ -244,18 +263,22 @@ def collect(start):
     return cands
 
 
-def ls_result(p):
-    """라이브스코어 경기 결과 (종료면 (홈, 원정) 점수)"""
+_BOARD = {}
+
+
+def ls_state(p):
+    """라이브스코어 경기 상태: (상태, 홈점수, 원정점수, 진행시간) — PREP/ING/STOP 등"""
     d = datetime.fromtimestamp(p["kickoff_unix"], KST).strftime("%Y-%m-%d")
-    for g in board(p.get("ls_sport", "soccer"), d):
-        if str(g.get("seq")) == p.get("ls_seq"):
-            if g.get("states") in ("END", "FIN", "FT", "AET", "PEN"):
-                try:
-                    return int(g.get("h_s_t") or 0), int(g.get("a_s_t") or 0), g.get("states")
-                except ValueError:
-                    return None
-            return None
-    return None
+    key = (p.get("ls_sport", "soccer"), d)
+    if key not in _BOARD:
+        _BOARD[key] = {str(g.get("seq")): g for g in board(*key)}
+    g = _BOARD[key].get(p.get("ls_seq"))
+    if not g:
+        return None
+    try:
+        return g.get("states"), int(g.get("h_s_t") or 0), int(g.get("a_s_t") or 0), g.get("Qtime")
+    except ValueError:
+        return None
 
 
 if __name__ == "__main__":

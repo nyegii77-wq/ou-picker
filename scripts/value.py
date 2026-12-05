@@ -630,6 +630,27 @@ def grade(now, hist=None, live="value.json"):
         rec = json.load(open(path, encoding="utf-8"))
         changed = False
         for p in rec["picks"]:
+            if p.get("book") == "livescore":           # 라이브스코어 픽: 라이브스코어 결과로 채점 + 진행 중 스코어
+                if p.get("result") or now.timestamp() < p["kickoff_unix"]:
+                    continue
+                try:
+                    import ls_collect
+                    st = ls_collect.ls_state(p)
+                except Exception:  # noqa: BLE001
+                    st = None
+                if not st:
+                    continue
+                state, hg, ag, qt = st
+                if state == "ING":
+                    live = f"{hg}-{ag}" + (f" {qt}" if qt else "")
+                    if p.get("ls_live") != live:
+                        p["ls_live"] = live
+                        changed = True
+                elif state in ("STOP", "END", "FIN") and now.timestamp() >= p["kickoff_unix"] + (100 if p.get("ls_sport") == "soccer" else 150) * 60:
+                    p.pop("ls_live", None)
+                    settle(p, hg, ag)
+                    changed = True
+                continue
             if not p.get("event_id") and not p.get("_espn_tried"):
                 try:
                     attach_espn(p)
@@ -753,6 +774,19 @@ def main():
         print(f"축구 외 종목: 매칭 {m2}, 후보 {len(c2)}")
     except Exception as e:  # noqa: BLE001
         print("축구 외 종목 실패", repr(e)[:200])
+    # 라이브스코어 전 경기 (같은 피나클 경기는 기대값 높은 쪽 하나만)
+    try:
+        import ls_collect
+        c3 = ls_collect.collect(start)
+        byp = {}
+        for c in cands + c3:
+            k = c.get("pin_id") or (c["home"], c["away"], c["kickoff_unix"])
+            if k not in byp or c["ev"] > byp[k]["ev"]:
+                byp[k] = c
+        cands = sorted(byp.values(), key=lambda c: -c["ev"])
+        print(f"라이브스코어 후보 {len(c3)} → 합친 후보 {len(cands)}")
+    except Exception as e:  # noqa: BLE001
+        print("라이브스코어 실패", repr(e)[:200])
     picks = cands            # 조건(기대값 2% 이상, 배당 2.5 이하) 넘은 경기 전부 나열, 금액·조합 없음
     bets, plan = [], {}
     for p in picks:
