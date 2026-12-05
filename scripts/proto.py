@@ -7,7 +7,7 @@
   - 피나클에서 같은 마켓·같은 기준점의 배당으로 마진을 뺀 공정 확률 계산
   - 기대값 = 공정확률 × 프로토 배당 − 1 ≥ 2%, 배당 2.0 미만, 한 경기 1개, 하루 상위 3경기
   - 픽만 기록 (금액·베팅 구성 없음)
-  - 새벽 경기는 전날 23:00에 구매 마감이라, 하루 한 번 20:37(KST)에 뽑고 다시 뽑지 않음
+  - 새벽 경기 구매 마감(23:00) 30분 전인 22:30(KST)에 하루 한 번 뽑고 다시 뽑지 않음
   - 채점은 베트맨 공식 결과(gameResult)로 함
 수익을 보장하지 않는 실험.
 """
@@ -240,6 +240,8 @@ def build(now):
             p0 = (e.get("periods") or {}).get("num_0") or {}
             opts = []
             for r in sub[gk]:
+                if r["betTypNm"] != "일반 언더오버":      # 프로토 기준점 오버/언더만
+                    continue
                 fr = fair_for(r, p0)
                 if not fr:
                     continue
@@ -248,11 +250,12 @@ def build(now):
                     if o < 1.70 or o >= CAP:
                         continue
                     ev = pf * o - 1
-                    if EDGE <= ev <= EV_MAX:
+                    if ev <= EV_MAX:
                         opts.append((ev, r, slot, pf, o))
             if not opts:
                 continue
-            ev, r, slot, pf, o = max(opts, key=lambda x: x[0])
+            # 경기당 1개: 적중 확률 가장 높은 쪽
+            ev, r, slot, pf, o = max(opts, key=lambda x: (x[3], x[0], -x[4]))
             mkt, lab = pick_label(r, slot)
             k = datetime.fromtimestamp(r["gameDate"] / 1000, KST)
             dl = datetime.fromtimestamp((r.get("endDate") or r["gameDate"]) / 1000, KST)
@@ -264,7 +267,8 @@ def build(now):
                 "mkt": mkt, "pick": lab, "slot": slot, "best_odds": round(o, 2), "fair_odds": round(1 / pf, 2),
                 "ev": round(ev * 100, 1), "gmTs": r["gmTs"], "matchSeq": r["matchSeq"], "sgl": r.get("sgl") == "1",
             })
-    cands.sort(key=lambda c: -c["ev"])
+    # 적중 확률 높은 순 (동률: 기대값↑ → 배당↓)
+    cands.sort(key=lambda c: (-1 / c["fair_odds"], -c["ev"], c["best_odds"]))
     return start, cands, len(games), n_pin, matched
 
 
