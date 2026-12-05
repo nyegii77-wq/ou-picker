@@ -955,7 +955,10 @@
    "book": "Draft Kings",
    "event_id": "401909451",
    "sport_code": "basketball",
-   "league_code": "nba"
+   "league_code": "nba",
+   "score": "122-129",
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
