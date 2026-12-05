@@ -267,7 +267,7 @@ def build(now):
                              "best": fnum(r, "MaxAHA"), "avg": fnum(r, "AvgAHA"), "key": "AHA", "line": -ahh})
         good, every = [], []
         for o in opts:
-            if not o["best"] or o["best"] >= CAP or o["best"] < MIN_ODDS:
+            if not o["best"] or o["best"] >= CAP or o["best"] < MIN_ODDS or quarter(o["key"], o.get("line")):
                 continue
             o["ev"] = o["fair"] * o["best"] - 1
             every.append(o)
@@ -297,6 +297,11 @@ def build(now):
 
 # ---------- 축구 외 종목: 피나클 vs ESPN 제휴 업체 배당 ----------
 PIN_SPORT = {"basketball": 3, "hockey": 4, "football": 5, "baseball": 6}
+
+
+def quarter(key, line):
+    """쿼터 핸디(±0.25, ±0.75, ±1.25 …)는 제외"""
+    return key in ("AHH", "AHA") and line is not None and abs(round(float(line) * 4)) % 2 == 1
 
 
 def amer(v):
@@ -451,7 +456,7 @@ def build_espn(start, end):
             p0 = (best.get("periods") or {}).get("num_0") or {}
             good, every = [], []
             for mkt, key, line, bo in espn_markets(odds[0]):
-                if not bo or bo >= CAP or bo < MIN_ODDS:
+                if not bo or bo >= CAP or bo < MIN_ODDS or quarter(key, line):
                     continue
                 f = pin_fair(p0, mkt, key, line)
                 if not f:
