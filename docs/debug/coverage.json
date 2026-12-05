@@ -1,0 +1,565 @@
+{
+ "top_keys": [
+  "sport_id",
+  "last",
+  "generated_at",
+  "events"
+ ],
+ "n_events": 2480,
+ "by_sport": [
+  [
+   "1",
+   1302
+  ],
+  [
+   "3",
+   564
+  ],
+  [
+   "10",
+   230
+  ],
+  [
+   "4",
+   214
+  ],
+  [
+   "2",
+   39
+  ],
+  [
+   "11",
+   31
+  ],
+  [
+   "8",
+   25
+  ],
+  [
+   "12",
+   25
+  ],
+  [
+   "5",
+   18
+  ],
+  [
+   "9",
+   14
+  ],
+  [
+   "7",
+   14
+  ],
+  [
+   "13",
+   4
+  ]
+ ],
+ "next36h_by_sport": [
+  [
+   "1",
+   1054
+  ],
+  [
+   "3",
+   556
+  ],
+  [
+   "10",
+   226
+  ],
+  [
+   "4",
+   208
+  ],
+  [
+   "2",
+   37
+  ],
+  [
+   "11",
+   29
+  ],
+  [
+   "8",
+   25
+  ],
+  [
+   "5",
+   16
+  ],
+  [
+   "12",
+   16
+  ],
+  [
+   "7",
+   14
+  ],
+  [
+   "9",
+   11
+  ],
+  [
+   "13",
+   3
+  ]
+ ],
+ "markets": [
+  [
+   "10|money_line",
+   189
+  ],
+  [
+   "10|spreads",
+   226
+  ],
+  [
+   "10|totals",
+   226
+  ],
+  [
+   "11|money_line",
+   29
+  ],
+  [
+   "11|spreads",
+   15
+  ],
+  [
+   "11|totals",
+   15
+  ],
+  [
+   "12|money_line",
+   25
+  ],
+  [
+   "13|money_line",
+   4
+  ],
+  [
+   "1|money_line",
+   1187
+  ],
+  [
+   "1|spreads",
+   1277
+  ],
+  [
+   "1|totals",
+   1277
+  ],
+  [
+   "2|money_line",
+   37
+  ],
+  [
+   "2|spreads",
+   30
+  ],
+  [
+   "2|totals",
+   30
+  ],
+  [
+   "3|money_line",
+   520
+  ],
+  [
+   "3|spreads",
+   564
+  ],
+  [
+   "3|totals",
+   563
+  ],
+  [
+   "4|money_line",
+   214
+  ],
+  [
+   "4|spreads",
+   52
+  ],
+  [
+   "4|totals",
+   52
+  ],
+  [
+   "5|money_line",
+   18
+  ],
+  [
+   "5|spreads",
+   18
+  ],
+  [
+   "5|totals",
+   18
+  ],
+  [
+   "7|money_line",
+   14
+  ],
+  [
+   "7|spreads",
+   14
+  ],
+  [
+   "7|totals",
+   14
+  ],
+  [
+   "8|money_line",
+   25
+  ],
+  [
+   "8|totals",
+   14
+  ],
+  [
+   "9|money_line",
+   14
+  ]
+ ],
+ "top_leagues": [
+  [
+   "3|NCAA",
+   79
+  ],
+  [
+   "1|Spain - Tercera Division",
+   77
+  ],
+  [
+   "1|Spain - Segunda Federacion",
+   42
+  ],
+  [
+   "1|England - Premier League",
+   20
+  ],
+  [
+   "1|Spain - La Liga",
+   19
+  ],
+  [
+   "1|Italy - Serie A",
+   19
+  ],
+  [
+   "1|Spain - Primera Federacion",
+   19
+  ],
+  [
+   "1|Spain - U19 League",
+   19
+  ],
+  [
+   "1|UEFA - Champions League",
+   18
+  ],
+  [
+   "1|England - FA Cup",
+   18
+  ],
+  [
+   "1|UEFA - Conference League",
+   18
+  ],
+  [
+   "1|UEFA - Europa League",
+   18
+  ],
+  [
+   "3|Italy - Serie B",
+   18
+  ],
+  [
+   "1|Germany - Bundesliga",
+   17
+  ],
+  [
+   "1|France - Ligue 1",
+   17
+  ],
+  [
+   "10|Germany - Bundesliga 2",
+   16
+  ],
+  [
+   "1|Mexico - Liga TDP",
+   15
+  ],
+  [
+   "3|Spain - Segunda FEB",
+   14
+  ],
+  [
+   "8|UFC",
+   14
+  ],
+  [
+   "9|Boxing Matches",
+   14
+  ],
+  [
+   "1|Belgium - First Amateur Division",
+   13
+  ],
+  [
+   "4|Sweden - HockeyEttan",
+   13
+  ],
+  [
+   "4|USA - American Hockey League",
+   13
+  ],
+  [
+   "5|NFL",
+   13
+  ],
+  [
+   "10|Germany - Bundesliga",
+   13
+  ],
+  [
+   "1|England - National League North",
+   12
+  ],
+  [
+   "3|Japan - B.League One",
+   12
+  ],
+  [
+   "10|European Championships - Women",
+   12
+  ],
+  [
+   "10|Czech Republic - Extraliga",
+   12
+  ],
+  [
+   "1|England - Championship",
+   11
+  ],
+  [
+   "1|England - National League",
+   11
+  ],
+  [
+   "1|Spain - Segunda Division",
+   11
+  ],
+  [
+   "1|England - League 1",
+   11
+  ],
+  [
+   "3|Portugal - Nacional 1.Division",
+   11
+  ],
+  [
+   "8|Cage Warriors",
+   11
+  ],
+  [
+   "1|England - Southern Premier League Central",
+   11
+  ],
+  [
+   "1|England - Isthmian Premier League",
+   11
+  ],
+  [
+   "1|England - Northern Premier League",
+   11
+  ],
+  [
+   "4|NHL",
+   11
+  ],
+  [
+   "1|France - National 2",
+   11
+  ],
+  [
+   "1|France - National 1",
+   11
+  ],
+  [
+   "4|Canada - Western Hockey League",
+   11
+  ],
+  [
+   "1|England - National League South",
+   10
+  ],
+  [
+   "1|England - League 2",
+   10
+  ],
+  [
+   "1|Turkey - 1st League",
+   10
+  ],
+  [
+   "1|Egypt - Premier League",
+   10
+  ],
+  [
+   "3|Italy - Serie A2",
+   10
+  ],
+  [
+   "3|Italy - Serie A2 Women",
+   10
+  ],
+  [
+   "1|Italy - Serie C Group B",
+   9
+  ],
+  [
+   "1|Italy - Serie C Group A",
+   9
+  ],
+  [
+   "1|Germany - 3. Liga",
+   9
+  ],
+  [
+   "1|Portugal - Liga 3",
+   9
+  ],
+  [
+   "1|Italy - Serie B",
+   9
+  ],
+  [
+   "1|Italy - Serie C Group C",
+   9
+  ],
+  [
+   "1|Netherlands - Eerste Divisie",
+   9
+  ],
+  [
+   "3|Lithuania - National Basketball League",
+   9
+  ],
+  [
+   "4|Russia - Junior Hockey League (MHL)",
+   9
+  ],
+  [
+   "3|Germany - Pro B",
+   9
+  ],
+  [
+   "1|Wales - Championship",
+   9
+  ],
+  [
+   "1|England - Southern Premier League South",
+   9
+  ],
+  [
+   "12|DP World - Nedbank Golf Challenge - 3rd Round",
+   9
+  ],
+  [
+   "12|PGA - Hero World Challenge - 3rd Round",
+   9
+  ],
+  [
+   "1|Portugal - Primeira Liga",
+   8
+  ],
+  [
+   "1|Chile - Primera Division",
+   8
+  ],
+  [
+   "1|FIFA - World Cup Qualifiers Europe Women",
+   8
+  ],
+  [
+   "1|France - Ligue 3",
+   8
+  ],
+  [
+   "1|Netherlands - Eredivisie",
+   8
+  ],
+  [
+   "3|Switzerland - NLB",
+   8
+  ],
+  [
+   "3|Poland - 1. Liga",
+   8
+  ],
+  [
+   "3|ABA - Adriatic League",
+   8
+  ],
+  [
+   "3|Spain - Liga FEB",
+   8
+  ],
+  [
+   "3|Spain - Liga Women",
+   8
+  ],
+  [
+   "3|Germany - Pro A",
+   8
+  ],
+  [
+   "3|Turkey - TBL First League",
+   8
+  ],
+  [
+   "3|Portugal - Proliga",
+   8
+  ],
+  [
+   "4|Canada - Ontario Hockey League",
+   8
+  ],
+  [
+   "4|Russia - Kontinental Hockey League",
+   8
+  ],
+  [
+   "10|Spain - Liga Asobal",
+   8
+  ],
+  [
+   "1|Netherlands - Tweede Divisie",
+   8
+  ],
+  [
+   "3|Portugal - Nacional 2.Division",
+   8
+  ]
+ ],
+ "sample_keys": [
+  "event_id",
+  "sport_id",
+  "league_id",
+  "league_name",
+  "home",
+  "away",
+  "starts",
+  "start_ts",
+  "event_type",
+  "units",
+  "parent_id",
+  "is_have_odds",
+  "is_have_periods",
+  "periods"
+ ]
+}
