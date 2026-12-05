@@ -1735,7 +1735,10 @@
    "ev": -2.9,
    "event_id": "401885382",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "score": "3-2",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "sport": "하키",
