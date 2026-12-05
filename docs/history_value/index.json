@@ -44,7 +44,10 @@
     "book": "football-data",
     "event_id": "401880120",
     "sport_code": "soccer",
-    "league_code": "eng.2"
+    "league_code": "eng.2",
+    "score": "2-1",
+    "pnl": 0.95,
+    "result": "적중"
    },
    {
     "div": "SC1",
