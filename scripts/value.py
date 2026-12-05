@@ -289,7 +289,7 @@ def build(now):
             "kickoff_unix": int(kk.timestamp()), "date_uk": r["Date"], "home": r["HomeTeam"], "away": r["AwayTeam"],
             "mkt": o["mkt"], "pick": o["pick"], "key": o["key"], "line": o.get("line"),
             "best_odds": round(o["best"], 2), "avg_odds": round(o["avg"], 2) if o.get("avg") else None, "pin_odds": round(o["pin"], 3), "fair_odds": round(1 / o["fair"], 2),
-            "ev": round(o["ev"] * 100, 1),
+            "ev": round(o["ev"] * 100, 1), "pin_id": e.get("event_id"), "book": "football-data",
         })
     cands.sort(key=lambda c: -c["ev"])
     return start, cands, len(events), matched
@@ -490,7 +490,7 @@ def build_espn(start, end):
                 "home": (cs["home"].get("team") or {}).get("displayName", ""), "away": (cs["away"].get("team") or {}).get("displayName", ""),
                 "mkt": mkt, "pick": lab, "key": key, "line": line, "best_odds": round(bo, 2), "pin_odds": round(po, 3),
                 "fair_odds": round(1 / pf, 2), "ev": round(ev_ * 100, 1), "book": ((odds[0].get("provider") or {}).get("name") or ""),
-                "event_id": str(ev.get("id")), "sport_code": sport, "league_code": code,
+                "event_id": str(ev.get("id")), "sport_code": sport, "league_code": code, "pin_id": best.get("event_id"),
             })
             if not good:          # 조건 미달 → 모든경기에만
                 EVERY.append(cands.pop())
