@@ -4,17 +4,17 @@
  "by_sport": {
   "축구": {
    "total": 969,
-   "odds": 282,
-   "pin_matched": 63,
-   "compared": 62,
-   "picks": 1
+   "odds": 284,
+   "pin_matched": 91,
+   "compared": 90,
+   "picks": 2
   },
   "농구": {
    "total": 85,
    "odds": 39,
-   "pin_matched": 26,
-   "compared": 26,
-   "picks": 3
+   "pin_matched": 30,
+   "compared": 30,
+   "picks": 5
   },
   "하키": {
    "total": 95,
@@ -25,7 +25,7 @@
   },
   "배구": {
    "total": 96,
-   "odds": 11,
+   "odds": 12,
    "pin_matched": 2,
    "compared": 1,
    "picks": 0
@@ -39,15 +39,15 @@
   }
  },
  "missing": {
-  "라이브스코어 배당 없음": 866,
-  "팀명 불일치(배당 모양으로도 확정 못함)": 260,
+  "라이브스코어 배당 없음": 863,
+  "팀명 불일치(배당 모양으로도 확정 못함)": 230,
   "같은 마켓·기준점 피나클 배당 없음": 29,
-  "피나클에 같은 시간 경기 없음": 6
+  "피나클에 같은 시간 경기 없음": 7
  },
- "odds": 384,
- "pin_matched": 118,
- "compared": 89,
- "picks": 4,
- "coverage_pct": 7.1,
- "generated_at": "2026-12-05 21:26 KST"
+ "odds": 387,
+ "pin_matched": 150,
+ "compared": 121,
+ "picks": 7,
+ "coverage_pct": 9.7,
+ "generated_at": "2026-12-05 21:49 KST"
 }
