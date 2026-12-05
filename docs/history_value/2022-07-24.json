@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-07-24",
+ "date": "07월 24일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/24 03:45",
+   "kickoff_unix": 1658601900,
+   "date_uk": "23/07/2022",
+   "home": "St Truiden",
+   "away": "St. Gilloise",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.94,
+   "pin_odds": 1.82,
+   "fair_odds": 1.88,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

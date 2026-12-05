@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-18",
+ "date": "03월 18일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "03/18 02:30",
+   "kickoff_unix": 1710696600,
+   "date_uk": "17/03/2024",
+   "home": "Westerlo",
+   "away": "Genk",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.82,
+   "fair_odds": 1.89,
+   "ev": 4.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-11-27",
+ "date": "11월 27일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/27 04:45",
+   "kickoff_unix": 1732650300,
+   "date_uk": "26/11/2024",
+   "home": "Norwich",
+   "away": "Plymouth",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.6,
+   "fair_odds": 1.65,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "6-1",
+   "pnl": 0.7,
+   "result": "적중"
+  },
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "11/27 04:45",
+   "kickoff_unix": 1732650300,
+   "date_uk": "26/11/2024",
+   "home": "Cambridge",
+   "away": "Bolton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.77,
+   "fair_odds": 1.84,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

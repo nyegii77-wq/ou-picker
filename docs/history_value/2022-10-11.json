@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-11",
+ "date": "10월 11일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/11 03:45",
+   "kickoff_unix": 1665427500,
+   "date_uk": "10/10/2022",
+   "home": "Sochaux",
+   "away": "St Etienne",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.96,
+   "pin_odds": 1.83,
+   "fair_odds": 1.9,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

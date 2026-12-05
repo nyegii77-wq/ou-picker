@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-10",
+ "date": "05월 10일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "05/10 03:45",
+   "kickoff_unix": 1746816300,
+   "date_uk": "09/05/2025",
+   "home": "Charleroi",
+   "away": "Westerlo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": 9.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-3",
+   "pnl": 0.91,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-24",
+ "date": "04월 24일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/24 01:30",
+   "kickoff_unix": 1745425800,
+   "date_uk": "23/04/2025",
+   "home": "Parma",
+   "away": "Juventus",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

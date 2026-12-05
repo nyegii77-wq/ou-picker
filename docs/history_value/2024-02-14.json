@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-14",
+ "date": "02월 14일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "02/14 04:45",
+   "kickoff_unix": 1707853500,
+   "date_uk": "13/02/2024",
+   "home": "Barrow",
+   "away": "Forest Green",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.61,
+   "fair_odds": 1.67,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-11-23",
+ "date": "11월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "11/23 22:30",
+   "kickoff_unix": 1763904600,
+   "date_uk": "23/11/2025",
+   "home": "Feyenoord",
+   "away": "Nijmegen",
+   "mkt": "AH",
+   "pick": "원정 +1.5",
+   "key": "AHA",
+   "line": 1.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.75,
+   "fair_odds": 1.83,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-4",
+   "pnl": 0.89,
+   "result": "적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/23 23:00",
+   "kickoff_unix": 1763906400,
+   "date_uk": "23/11/2025",
+   "home": "Alanyaspor",
+   "away": "Kasimpasa",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.98,
+   "pin_odds": 1.83,
+   "fair_odds": 1.93,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

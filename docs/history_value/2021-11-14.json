@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-14",
+ "date": "11월 14일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "11/14 00:00",
+   "kickoff_unix": 1636815600,
+   "date_uk": "13/11/2021",
+   "home": "Scunthorpe",
+   "away": "Salford",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

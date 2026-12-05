@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-10-30",
+ "date": "10월 30일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "10/30 00:15",
+   "kickoff_unix": 1698592500,
+   "date_uk": "29/10/2023",
+   "home": "Palermo",
+   "away": "Lecco",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.86,
+   "pin_odds": 1.76,
+   "fair_odds": 1.81,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "10/30 03:15",
+   "kickoff_unix": 1698603300,
+   "date_uk": "29/10/2023",
+   "home": "Kortrijk",
+   "away": "Genk",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

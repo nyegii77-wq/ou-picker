@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-18",
+ "date": "10월 18일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/18 03:45",
+   "kickoff_unix": 1666032300,
+   "date_uk": "17/10/2022",
+   "home": "Bastia",
+   "away": "Bordeaux",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

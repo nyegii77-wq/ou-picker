@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-29",
+ "date": "09월 29일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/29 03:45",
+   "kickoff_unix": 1632854700,
+   "date_uk": "28/09/2021",
+   "home": "Hull",
+   "away": "Blackpool",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

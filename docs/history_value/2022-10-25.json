@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-25",
+ "date": "10월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/25 04:00",
+   "kickoff_unix": 1666638000,
+   "date_uk": "24/10/2022",
+   "home": "Celta",
+   "away": "Getafe",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.79,
+   "fair_odds": 1.84,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

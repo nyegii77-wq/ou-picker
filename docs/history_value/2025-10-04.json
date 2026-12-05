@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-10-04",
+ "date": "10월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/04 03:00",
+   "kickoff_unix": 1759514400,
+   "date_uk": "03/10/2025",
+   "home": "Amiens",
+   "away": "Boulogne",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/04 03:00",
+   "kickoff_unix": 1759514400,
+   "date_uk": "03/10/2025",
+   "home": "Guingamp",
+   "away": "Nancy",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.56,
+   "fair_odds": 1.61,
+   "ev": 13.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

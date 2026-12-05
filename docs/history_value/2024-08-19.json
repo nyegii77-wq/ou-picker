@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-19",
+ "date": "08월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/19 04:30",
+   "kickoff_unix": 1724009400,
+   "date_uk": "18/08/2024",
+   "home": "Mallorca",
+   "away": "Real Madrid",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.91,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": 4.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

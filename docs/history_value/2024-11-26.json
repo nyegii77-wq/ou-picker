@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-26",
+ "date": "11월 26일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "11/26 04:45",
+   "kickoff_unix": 1732563900,
+   "date_uk": "25/11/2024",
+   "home": "Dunkerque",
+   "away": "Ajaccio",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-18",
+ "date": "10월 18일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "10/18 00:30",
+   "kickoff_unix": 1634484600,
+   "date_uk": "17/10/2021",
+   "home": "Augsburg",
+   "away": "Bielefeld",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-12",
+ "date": "02월 12일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "02/12 22:00",
+   "kickoff_unix": 1644670800,
+   "date_uk": "12/02/2022",
+   "home": "Cittadella",
+   "away": "Cremonese",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

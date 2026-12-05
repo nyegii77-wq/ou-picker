@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-11",
+ "date": "03월 11일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "03/11 05:15",
+   "kickoff_unix": 1741637700,
+   "date_uk": "10/03/2025",
+   "home": "Famalicao",
+   "away": "Rio Ave",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.68,
+   "fair_odds": 1.76,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

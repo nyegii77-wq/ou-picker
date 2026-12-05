@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-16",
+ "date": "05월 16일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/16 04:00",
+   "kickoff_unix": 1684177200,
+   "date_uk": "15/05/2023",
+   "home": "Levante",
+   "away": "Ibiza",
+   "mkt": "AH",
+   "pick": "원정 +1.5",
+   "key": "AHA",
+   "line": 1.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.72,
+   "fair_odds": 1.8,
+   "ev": 4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

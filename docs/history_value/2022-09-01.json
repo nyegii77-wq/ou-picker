@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-01",
+ "date": "09월 01일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "09/01 04:00",
+   "kickoff_unix": 1661972400,
+   "date_uk": "31/08/2022",
+   "home": "Toulouse",
+   "away": "Paris SG",
+   "mkt": "AH",
+   "pick": "홈 +2",
+   "key": "AHH",
+   "line": 2.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-08-15",
+ "date": "08월 15일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/15 04:45",
+   "kickoff_unix": 1692042300,
+   "date_uk": "14/08/2023",
+   "home": "Boavista",
+   "away": "Benfica",
+   "mkt": "AH",
+   "pick": "원정 -1.5",
+   "key": "AHA",
+   "line": -1.5,
+   "best_odds": 1.97,
+   "pin_odds": 1.86,
+   "fair_odds": 1.92,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

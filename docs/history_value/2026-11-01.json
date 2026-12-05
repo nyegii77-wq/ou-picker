@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-01",
+ "date": "11월 01일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "11/01 05:00",
+   "kickoff_unix": 1793476800,
+   "date_uk": "31/10/2026",
+   "home": "Ajax",
+   "away": "AZ Alkmaar",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.62,
+   "fair_odds": 1.76,
+   "ev": 3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

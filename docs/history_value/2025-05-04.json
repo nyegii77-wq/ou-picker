@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-05-04",
+ "date": "05월 04일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "05/04 01:00",
+   "kickoff_unix": 1746288000,
+   "date_uk": "03/05/2025",
+   "home": "Lecce",
+   "away": "Napoli",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.97,
+   "pin_odds": 1.8,
+   "fair_odds": 1.87,
+   "ev": 5.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.97,
+   "result": "적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "05/04 22:00",
+   "kickoff_unix": 1746363600,
+   "date_uk": "04/05/2025",
+   "home": "Samsunspor",
+   "away": "Eyupspor",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.66,
+   "fair_odds": 1.75,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

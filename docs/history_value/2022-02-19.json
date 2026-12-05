@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-02-19",
+ "date": "02월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/19 04:45",
+   "kickoff_unix": 1645213500,
+   "date_uk": "18/02/2022",
+   "home": "Juventus",
+   "away": "Torino",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.69,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "02/19 23:00",
+   "kickoff_unix": 1645279200,
+   "date_uk": "19/02/2022",
+   "home": "Northampton",
+   "away": "Colchester",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.63,
+   "fair_odds": 1.71,
+   "ev": 3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-10-04",
+ "date": "10월 04일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "10/04 01:30",
+   "kickoff_unix": 1633278600,
+   "date_uk": "03/10/2021",
+   "home": "Antwerp",
+   "away": "Gent",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.94,
+   "pin_odds": 1.83,
+   "fair_odds": 1.9,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/04 04:00",
+   "kickoff_unix": 1633287600,
+   "date_uk": "03/10/2021",
+   "home": "Granada",
+   "away": "Sevilla",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.86,
+   "pin_odds": 1.78,
+   "fair_odds": 1.82,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

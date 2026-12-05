@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-06",
+ "date": "11월 06일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "11/06 05:00",
+   "kickoff_unix": 1636142400,
+   "date_uk": "05/11/2021",
+   "home": "Lens",
+   "away": "Troyes",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.81,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.81,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-05-14",
+ "date": "05월 14일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "05/14 20:15",
+   "kickoff_unix": 1652526900,
+   "date_uk": "14/05/2022",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "mkt": "AH",
+   "pick": "홈 -2",
+   "key": "AHH",
+   "line": -2.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.81,
+   "fair_odds": 1.87,
+   "ev": 4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "6-0",
+   "pnl": 0.95,
+   "result": "적중"
+  },
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "05/14 22:30",
+   "kickoff_unix": 1652535000,
+   "date_uk": "14/05/2022",
+   "home": "Wolfsburg",
+   "away": "Bayern Munich",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.9,
+   "pin_odds": 1.81,
+   "fair_odds": 1.86,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

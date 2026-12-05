@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-23",
+ "date": "11월 23일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "11/23 02:30",
+   "kickoff_unix": 1637602200,
+   "date_uk": "22/11/2021",
+   "home": "Lamia",
+   "away": "Panathinaikos",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

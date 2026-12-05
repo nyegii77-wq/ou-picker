@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-15",
+ "date": "09월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/15 23:00",
+   "kickoff_unix": 1726408800,
+   "date_uk": "15/09/2024",
+   "home": "Portsmouth",
+   "away": "West Brom",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.86,
+   "fair_odds": 1.94,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

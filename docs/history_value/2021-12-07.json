@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-07",
+ "date": "12월 07일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "12/07 04:45",
+   "kickoff_unix": 1638819900,
+   "date_uk": "06/12/2021",
+   "home": "Cagliari",
+   "away": "Torino",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-04-06",
+ "date": "04월 06일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/06 03:45",
+   "kickoff_unix": 1649184300,
+   "date_uk": "05/04/2022",
+   "home": "Peterboro",
+   "away": "Luton",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.76,
+   "fair_odds": 1.81,
+   "ev": 4.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/06 03:45",
+   "kickoff_unix": 1649184300,
+   "date_uk": "05/04/2022",
+   "home": "Sheffield United",
+   "away": "QPR",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-16",
+ "date": "08월 16일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "08/16 00:30",
+   "kickoff_unix": 1629041400,
+   "date_uk": "15/08/2021",
+   "home": "Tottenham",
+   "away": "Man City",
+   "mkt": "AH",
+   "pick": "홈 +1",
+   "key": "AHH",
+   "line": 1.0,
+   "best_odds": 1.86,
+   "pin_odds": 1.76,
+   "fair_odds": 1.8,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.86,
+   "result": "적중"
+  }
+ ]
+}

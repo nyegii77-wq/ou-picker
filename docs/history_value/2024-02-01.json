@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-01",
+ "date": "02월 01일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "02/01 05:00",
+   "kickoff_unix": 1706731200,
+   "date_uk": "31/01/2024",
+   "home": "Standard",
+   "away": "Antwerp",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

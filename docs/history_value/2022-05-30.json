@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-30",
+ "date": "05월 30일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/30 03:00",
+   "kickoff_unix": 1653847200,
+   "date_uk": "29/05/2022",
+   "home": "Burgos",
+   "away": "Girona",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.61,
+   "fair_odds": 1.68,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

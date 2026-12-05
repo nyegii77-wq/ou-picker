@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-09-19",
+ "date": "09월 19일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/19 21:00",
+   "kickoff_unix": 1632052800,
+   "date_uk": "19/09/2021",
+   "home": "Huesca",
+   "away": "Fuenlabrada",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.97,
+   "pin_odds": 1.84,
+   "fair_odds": 1.92,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "09/19 23:00",
+   "kickoff_unix": 1632060000,
+   "date_uk": "19/09/2021",
+   "home": "Livingston",
+   "away": "Celtic",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.87,
+   "fair_odds": 1.92,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

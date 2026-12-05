@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-09-25",
+ "date": "09월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/25 02:15",
+   "kickoff_unix": 1695575700,
+   "date_uk": "24/09/2023",
+   "home": "Gent",
+   "away": "Eupen",
+   "mkt": "AH",
+   "pick": "홈 -1.5",
+   "key": "AHH",
+   "line": -1.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

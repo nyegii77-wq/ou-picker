@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-05",
+ "date": "11월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "11/05 23:00",
+   "kickoff_unix": 1699192800,
+   "date_uk": "05/11/2023",
+   "home": "Nantes",
+   "away": "Reims",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.94,
+   "pin_odds": 1.76,
+   "fair_odds": 1.82,
+   "ev": 6.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

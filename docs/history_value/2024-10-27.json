@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-27",
+ "date": "10월 27일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/27 23:00",
+   "kickoff_unix": 1730037600,
+   "date_uk": "27/10/2024",
+   "home": "Lazio",
+   "away": "Genoa",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.89,
+   "fair_odds": 1.94,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

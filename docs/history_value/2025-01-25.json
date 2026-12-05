@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-25",
+ "date": "01월 25일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "01/25 04:00",
+   "kickoff_unix": 1737745200,
+   "date_uk": "24/01/2025",
+   "home": "Heracles",
+   "away": "Utrecht",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.86,
+   "pin_odds": 1.76,
+   "fair_odds": 1.82,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

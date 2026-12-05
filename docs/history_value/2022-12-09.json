@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-09",
+ "date": "12월 09일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/09 02:30",
+   "kickoff_unix": 1670520600,
+   "date_uk": "08/12/2022",
+   "home": "Ibiza",
+   "away": "Santander",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.94,
+   "pin_odds": 1.82,
+   "fair_odds": 1.89,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

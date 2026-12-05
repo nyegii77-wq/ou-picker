@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-03",
+ "date": "02월 03일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/03 04:30",
+   "kickoff_unix": 1643830200,
+   "date_uk": "02/02/2022",
+   "home": "Apollon",
+   "away": "PAOK",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.9,
+   "pin_odds": 1.76,
+   "fair_odds": 1.85,
+   "ev": 2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.9,
+   "result": "적중"
+  }
+ ]
+}

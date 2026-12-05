@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-27",
+ "date": "01월 27일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/27 03:00",
+   "kickoff_unix": 1643220000,
+   "date_uk": "26/01/2022",
+   "home": "Quevilly Rouen",
+   "away": "Amiens",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.7,
+   "fair_odds": 1.77,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

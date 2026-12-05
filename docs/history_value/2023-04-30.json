@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-04-30",
+ "date": "04월 30일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "04/30 02:00",
+   "kickoff_unix": 1682787600,
+   "date_uk": "29/04/2023",
+   "home": "Valenciennes",
+   "away": "Bordeaux",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.79,
+   "fair_odds": 1.85,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.91,
+   "result": "적중"
+  },
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "04/30 22:00",
+   "kickoff_unix": 1682859600,
+   "date_uk": "30/04/2023",
+   "home": "Clermont",
+   "away": "Reims",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.97,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.97,
+   "result": "적중"
+  }
+ ]
+}

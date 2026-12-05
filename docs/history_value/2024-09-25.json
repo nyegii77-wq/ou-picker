@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-25",
+ "date": "09월 25일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/25 04:00",
+   "kickoff_unix": 1727204400,
+   "date_uk": "24/09/2024",
+   "home": "Real Madrid",
+   "away": "Alaves",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.86,
+   "fair_odds": 1.92,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

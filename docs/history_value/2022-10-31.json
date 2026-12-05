@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-31",
+ "date": "10월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/31 00:15",
+   "kickoff_unix": 1667142900,
+   "date_uk": "30/10/2022",
+   "home": "Real Madrid",
+   "away": "Girona",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.85,
+   "fair_odds": 1.89,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

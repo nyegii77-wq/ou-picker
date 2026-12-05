@@ -24,6 +24,7 @@ jobs:
       - name: Backfill
         run: |
           python scripts/backfill_all.py
+          python scripts/derive_value_history.py
           GRADE_ONLY=1 python -c "import sys; sys.path.insert(0,'scripts'); import value; from datetime import datetime; value.grade(datetime.now(value.KST), value.HIST_ALL, 'allgames.json')"
       - name: Commit
         run: |

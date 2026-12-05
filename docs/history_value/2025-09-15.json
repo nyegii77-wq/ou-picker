@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-15",
+ "date": "09월 15일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/15 01:30",
+   "kickoff_unix": 1757867400,
+   "date_uk": "14/09/2025",
+   "home": "Osasuna",
+   "away": "Vallecano",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.86,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.86,
+   "result": "적중"
+  }
+ ]
+}

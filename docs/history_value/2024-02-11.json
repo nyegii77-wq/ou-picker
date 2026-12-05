@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-11",
+ "date": "02월 11일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/11 23:00",
+   "kickoff_unix": 1707660000,
+   "date_uk": "11/02/2024",
+   "home": "Monza",
+   "away": "Verona",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

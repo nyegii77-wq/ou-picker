@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-16",
+ "date": "03월 16일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "03/16 00:00",
+   "kickoff_unix": 1742050800,
+   "date_uk": "15/03/2025",
+   "home": "Hamilton",
+   "away": "Morton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.65,
+   "fair_odds": 1.75,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

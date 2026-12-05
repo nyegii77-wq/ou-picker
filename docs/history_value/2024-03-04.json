@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-04",
+ "date": "03월 04일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "03/04 04:00",
+   "kickoff_unix": 1709492400,
+   "date_uk": "03/03/2024",
+   "home": "Heracles",
+   "away": "Almere City",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.84,
+   "fair_odds": 1.89,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

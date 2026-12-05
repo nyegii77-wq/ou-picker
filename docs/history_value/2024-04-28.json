@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-04-28",
+ "date": "04월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "04/28 02:00",
+   "kickoff_unix": 1714237200,
+   "date_uk": "27/04/2024",
+   "home": "Panetolikos",
+   "away": "Atromitos",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.92,
+   "result": "적중"
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "04/28 02:00",
+   "kickoff_unix": 1714237200,
+   "date_uk": "27/04/2024",
+   "home": "Volos NFC",
+   "away": "Panserraikos",
+   "mkt": "AH",
+   "pick": "홈 -1.5",
+   "key": "AHH",
+   "line": -1.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.71,
+   "fair_odds": 1.84,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-08-28",
+ "date": "08월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/28 01:15",
+   "kickoff_unix": 1661616900,
+   "date_uk": "27/08/2022",
+   "home": "Cercle Brugge",
+   "away": "Waregem",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": 2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "08/28 01:30",
+   "kickoff_unix": 1661617800,
+   "date_uk": "27/08/2022",
+   "home": "Juventus",
+   "away": "Roma",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.78,
+   "fair_odds": 1.83,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

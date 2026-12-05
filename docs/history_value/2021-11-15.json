@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-15",
+ "date": "11월 15일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/15 02:15",
+   "kickoff_unix": 1636910100,
+   "date_uk": "14/11/2021",
+   "home": "Leganes",
+   "away": "Oviedo",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.92,
+   "pin_odds": 1.78,
+   "fair_odds": 1.85,
+   "ev": 3.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.92,
+   "result": "적중"
+  }
+ ]
+}

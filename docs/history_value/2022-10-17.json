@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-17",
+ "date": "10월 17일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/17 00:30",
+   "kickoff_unix": 1665934200,
+   "date_uk": "16/10/2022",
+   "home": "Liverpool",
+   "away": "Man City",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.96,
+   "pin_odds": 1.88,
+   "fair_odds": 1.92,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

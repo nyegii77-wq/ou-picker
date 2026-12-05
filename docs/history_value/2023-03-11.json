@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-03-11",
+ "date": "03월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "03/11 05:15",
+   "kickoff_unix": 1678479300,
+   "date_uk": "10/03/2023",
+   "home": "Porto",
+   "away": "Estoril",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.92,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.92,
+   "result": "적중"
+  },
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "03/11 23:00",
+   "kickoff_unix": 1678543200,
+   "date_uk": "11/03/2023",
+   "home": "Sochaux",
+   "away": "Bordeaux",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

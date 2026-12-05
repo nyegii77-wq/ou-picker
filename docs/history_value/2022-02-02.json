@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-02",
+ "date": "02월 02일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/02 22:00",
+   "kickoff_unix": 1643806800,
+   "date_uk": "02/02/2022",
+   "home": "Asteras Tripolis",
+   "away": "Giannina",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.75,
+   "fair_odds": 1.84,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.9,
+   "result": "적중"
+  }
+ ]
+}

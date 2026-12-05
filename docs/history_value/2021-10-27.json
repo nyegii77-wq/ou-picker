@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-10-27",
+ "date": "10월 27일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/27 03:45",
+   "kickoff_unix": 1635273900,
+   "date_uk": "26/10/2021",
+   "home": "Milan",
+   "away": "Torino",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.67,
+   "fair_odds": 1.71,
+   "ev": 4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.79,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/27 04:30",
+   "kickoff_unix": 1635276600,
+   "date_uk": "26/10/2021",
+   "home": "Villarreal",
+   "away": "Cadiz",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.73,
+   "fair_odds": 1.78,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-3",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

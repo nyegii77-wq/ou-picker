@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-02-23",
+ "date": "02월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "02/23 00:00",
+   "kickoff_unix": 1740236400,
+   "date_uk": "22/02/2025",
+   "home": "Arsenal",
+   "away": "West Ham",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.69,
+   "fair_odds": 1.76,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/23 05:30",
+   "kickoff_unix": 1740256200,
+   "date_uk": "22/02/2025",
+   "home": "Estoril",
+   "away": "Rio Ave",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.9,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

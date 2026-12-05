@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-18",
+ "date": "02월 18일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "02/18 22:00",
+   "kickoff_unix": 1708261200,
+   "date_uk": "18/02/2024",
+   "home": "Gaziantep",
+   "away": "Samsunspor",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.89,
+   "pin_odds": 1.81,
+   "fair_odds": 1.85,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

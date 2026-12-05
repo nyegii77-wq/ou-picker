@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-23",
+ "date": "10월 23일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/23 03:45",
+   "kickoff_unix": 1729622700,
+   "date_uk": "22/10/2024",
+   "home": "Bristol Rvs",
+   "away": "Shrewsbury",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.84,
+   "fair_odds": 1.9,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

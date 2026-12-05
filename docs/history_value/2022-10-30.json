@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-10-30",
+ "date": "10월 30일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/30 22:00",
+   "kickoff_unix": 1667134800,
+   "date_uk": "30/10/2022",
+   "home": "Osasuna",
+   "away": "Valladolid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.82,
+   "result": "적중"
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "10/30 23:30",
+   "kickoff_unix": 1667140200,
+   "date_uk": "30/10/2022",
+   "home": "Levadeiakos",
+   "away": "Atromitos",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.97,
+   "pin_odds": 1.83,
+   "fair_odds": 1.92,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

@@ -120,7 +120,7 @@
 <main>
   <h1>스포츠 분석기</h1>
   <div class="tabs">
-    <button id="t-every" class="on" onclick="show('every')">모든픽</button>
+    <button id="t-every" class="on" onclick="show('every')">가치픽</button>
   </div>
 
 
@@ -140,8 +140,8 @@
     <button class="calbtn" id="acalbtn" onclick="toggleCal('a')">📅 날짜 선택</button>
     <div id="acal"></div>
     <div id="astats"></div>
-    <h2 id="atitle">모든픽</h2>
-    <div class="meta" style="margin:-6px 0 10px">피나클 대비 우위(기대값 +2% 이상)인 경기만, 경기마다 가장 좋은 픽 1개 · 쿼터 핸디(0.25/0.75) 제외</div>
+    <h2 id="atitle">가치픽</h2>
+    <div class="meta" style="margin:-6px 0 10px">피나클 대비 우위(기대값 +2% 이상)인 경기만, 경기마다 가장 좋은 픽 1개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
     <div id="apicks"></div>
   </section>
 
@@ -459,7 +459,7 @@ function showADay(key) {
   document.getElementById("acalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
   const d = (ATODAY && ATODAY.date_key === key) ? ATODAY : AH.find(x => x.date_key === key);
   if (needDay(d, key, () => { if (ASEL === key) showADay(key); })) { document.getElementById("apicks").innerHTML = `<div class="empty">불러오는 중…</div>`; return; }
-  document.getElementById("atitle").textContent = key === todayKST() ? "오늘의 모든픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 모든픽`;
+  document.getElementById("atitle").textContent = key === todayKST() ? "오늘의 가치픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 가치픽`;
   const ps = (d && d.picks) || [], c = countRes(ps);
   const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";
   document.getElementById("astats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
@@ -467,7 +467,7 @@ function showADay(key) {
     <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
-  document.getElementById("apicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:00 전 배당 기준으로 다시 계산 (이 기간은 승무패만 비교 가능)</div>` : "")
+  document.getElementById("apicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:30 기준(경기 전 배당)으로 다시 계산 · 승무패+오버언더+핸디</div>` : "")
     + (ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 피나클 대비 우위인 경기가 없어요.</div>`);
   setTimeout(fitNames, 50);
 }

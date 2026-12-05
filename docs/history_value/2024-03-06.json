@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-06",
+ "date": "03월 06일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "03/06 04:45",
+   "kickoff_unix": 1709667900,
+   "date_uk": "05/03/2024",
+   "home": "Dunfermline",
+   "away": "Airdrie Utd",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.84,
+   "pin_odds": 1.73,
+   "fair_odds": 1.8,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

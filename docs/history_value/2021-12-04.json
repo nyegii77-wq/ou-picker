@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-12-04",
+ "date": "12월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "12/04 21:30",
+   "kickoff_unix": 1638621000,
+   "date_uk": "04/12/2021",
+   "home": "Hansa Rostock",
+   "away": "Ingolstadt",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.94,
+   "pin_odds": 1.85,
+   "fair_odds": 1.89,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  },
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "12/04 23:00",
+   "kickoff_unix": 1638626400,
+   "date_uk": "04/12/2021",
+   "home": "Milan",
+   "away": "Salernitana",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.89,
+   "pin_odds": 1.79,
+   "fair_odds": 1.84,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

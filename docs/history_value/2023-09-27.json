@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-09-27",
+ "date": "09월 27일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "09/27 03:30",
+   "kickoff_unix": 1695753000,
+   "date_uk": "26/09/2023",
+   "home": "Reggiana",
+   "away": "Pisa",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.89,
+   "pin_odds": 1.8,
+   "fair_odds": 1.85,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

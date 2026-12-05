@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-01-20",
+ "date": "01월 20일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/20 03:00",
+   "kickoff_unix": 1642615200,
+   "date_uk": "19/01/2022",
+   "home": "Amiens",
+   "away": "Ajaccio",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.61,
+   "fair_odds": 1.68,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.73,
+   "result": "적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/20 05:30",
+   "kickoff_unix": 1642624200,
+   "date_uk": "19/01/2022",
+   "home": "Valencia",
+   "away": "Sevilla",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.6,
+   "fair_odds": 1.66,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-01",
+ "date": "05월 01일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "05/01 02:00",
+   "kickoff_unix": 1651338000,
+   "date_uk": "30/04/2022",
+   "home": "Niort",
+   "away": "Dijon",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.82,
+   "pin_odds": 1.7,
+   "fair_odds": 1.78,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

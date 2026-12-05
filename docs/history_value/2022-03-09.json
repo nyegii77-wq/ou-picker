@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-09",
+ "date": "03월 09일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/09 04:45",
+   "kickoff_unix": 1646768700,
+   "date_uk": "08/03/2022",
+   "home": "Swansea",
+   "away": "Fulham",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-5",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

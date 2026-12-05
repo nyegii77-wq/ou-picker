@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-01",
+ "date": "04월 01일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "04/01 22:00",
+   "kickoff_unix": 1680354000,
+   "date_uk": "01/04/2023",
+   "home": "St Etienne",
+   "away": "Niort",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.79,
+   "fair_odds": 1.88,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

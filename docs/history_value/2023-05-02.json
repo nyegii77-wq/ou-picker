@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-02",
+ "date": "05월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "05/02 03:45",
+   "kickoff_unix": 1682966700,
+   "date_uk": "01/05/2023",
+   "home": "Sochaux",
+   "away": "Dijon",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

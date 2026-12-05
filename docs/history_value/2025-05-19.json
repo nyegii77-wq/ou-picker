@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-19",
+ "date": "05월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/19 02:00",
+   "kickoff_unix": 1747587600,
+   "date_uk": "18/05/2025",
+   "home": "Sevilla",
+   "away": "Real Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.8,
+   "fair_odds": 1.87,
+   "ev": 2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.92,
+   "result": "적중"
+  }
+ ]
+}

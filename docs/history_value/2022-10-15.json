@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-10-15",
+ "date": "10월 15일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/15 23:00",
+   "kickoff_unix": 1665842400,
+   "date_uk": "15/10/2022",
+   "home": "Cheltenham",
+   "away": "Bristol Rvs",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "10/15 23:15",
+   "kickoff_unix": 1665843300,
+   "date_uk": "15/10/2022",
+   "home": "Bari",
+   "away": "Ascoli",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

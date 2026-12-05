@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-04-23",
+ "date": "04월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "04/23 20:30",
+   "kickoff_unix": 1682249400,
+   "date_uk": "23/04/2023",
+   "home": "Regensburg",
+   "away": "Kaiserslautern",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.79,
+   "fair_odds": 1.85,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.89,
+   "result": "적중"
+  },
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "04/23 20:30",
+   "kickoff_unix": 1682249400,
+   "date_uk": "23/04/2023",
+   "home": "Sandhausen",
+   "away": "Paderborn",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

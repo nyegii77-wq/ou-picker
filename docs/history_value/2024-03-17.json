@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-17",
+ "date": "03월 17일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "03/17 05:00",
+   "kickoff_unix": 1710619200,
+   "date_uk": "16/03/2024",
+   "home": "Vitesse",
+   "away": "Almere City",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.76,
+   "fair_odds": 1.82,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

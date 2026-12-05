@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-08-23",
+ "date": "08월 23일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "08/23 02:30",
+   "kickoff_unix": 1629653400,
+   "date_uk": "22/08/2021",
+   "home": "Eibar",
+   "away": "Ponferradina",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/23 05:00",
+   "kickoff_unix": 1629662400,
+   "date_uk": "22/08/2021",
+   "home": "Levante",
+   "away": "Real Madrid",
+   "mkt": "AH",
+   "pick": "홈 +1",
+   "key": "AHH",
+   "line": 1.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.77,
+   "fair_odds": 1.81,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-3",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

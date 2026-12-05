@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-02",
+ "date": "12월 02일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/02 03:30",
+   "kickoff_unix": 1733077800,
+   "date_uk": "01/12/2024",
+   "home": "Panathinaikos",
+   "away": "Atromitos",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.93,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

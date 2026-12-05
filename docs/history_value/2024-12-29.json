@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-29",
+ "date": "12월 29일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/29 23:00",
+   "kickoff_unix": 1735480800,
+   "date_uk": "29/12/2024",
+   "home": "Sassuolo",
+   "away": "Cosenza",
+   "mkt": "AH",
+   "pick": "원정 +1.5",
+   "key": "AHA",
+   "line": 1.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.9,
+   "result": "적중"
+  }
+ ]
+}

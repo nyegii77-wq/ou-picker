@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-18",
+ "date": "12월 18일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/18 22:00",
+   "kickoff_unix": 1671368400,
+   "date_uk": "18/12/2022",
+   "home": "Modena",
+   "away": "Benevento",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.73,
+   "fair_odds": 1.79,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

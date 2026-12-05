@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-27",
+ "date": "09월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/27 04:00",
+   "kickoff_unix": 1664218800,
+   "date_uk": "26/09/2022",
+   "home": "Cartagena",
+   "away": "Alaves",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.84,
+   "fair_odds": 1.9,
+   "ev": 4.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

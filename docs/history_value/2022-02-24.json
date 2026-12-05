@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-02-24",
+ "date": "02월 24일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/24 00:30",
+   "kickoff_unix": 1645630200,
+   "date_uk": "23/02/2022",
+   "home": "Lamia",
+   "away": "Asteras Tripolis",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.93,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.93,
+   "result": "적중"
+  },
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "02/24 02:30",
+   "kickoff_unix": 1645637400,
+   "date_uk": "23/02/2022",
+   "home": "Frosinone",
+   "away": "Reggina",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

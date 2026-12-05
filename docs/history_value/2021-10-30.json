@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-10-30",
+ "date": "10월 30일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "10/30 03:30",
+   "kickoff_unix": 1635532200,
+   "date_uk": "29/10/2021",
+   "home": "Hoffenheim",
+   "away": "Hertha",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.74,
+   "fair_odds": 1.78,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.82,
+   "result": "적중"
+  },
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/30 23:00",
+   "kickoff_unix": 1635602400,
+   "date_uk": "30/10/2021",
+   "home": "Derby",
+   "away": "Blackburn",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.97,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.97,
+   "result": "적중"
+  }
+ ]
+}

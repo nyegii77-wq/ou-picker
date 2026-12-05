@@ -1,0 +1,51 @@
+{
+ "date_key": "2025-09-13",
+ "date": "09월 13일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "09/13 22:30",
+   "kickoff_unix": 1757770200,
+   "date_uk": "13/09/2025",
+   "home": "Wolfsburg",
+   "away": "FC Koln",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.89,
+   "fair_odds": 1.94,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-3",
+   "pnl": 0.98,
+   "result": "적중"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "09/13 23:00",
+   "kickoff_unix": 1757772000,
+   "date_uk": "13/09/2025",
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

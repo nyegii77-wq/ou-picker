@@ -1,0 +1,51 @@
+{
+ "date_key": "2021-09-13",
+ "date": "09월 13일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/13 02:00",
+   "kickoff_unix": 1631466000,
+   "date_uk": "12/09/2021",
+   "home": "Goztep",
+   "away": "Buyuksehyr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.8,
+   "fair_odds": 1.86,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/13 02:00",
+   "kickoff_unix": 1631466000,
+   "date_uk": "12/09/2021",
+   "home": "Trabzonspor",
+   "away": "Galatasaray",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.81,
+   "fair_odds": 1.87,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.91,
+   "result": "적중"
+  }
+ ]
+}

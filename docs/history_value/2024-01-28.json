@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-01-28",
+ "date": "01월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/28 03:00",
+   "kickoff_unix": 1706378400,
+   "date_uk": "27/01/2024",
+   "home": "Caen",
+   "away": "Troyes",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.88,
+   "fair_odds": 1.93,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.98,
+   "result": "적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "01/28 04:45",
+   "kickoff_unix": 1706384700,
+   "date_uk": "27/01/2024",
+   "home": "Charleroi",
+   "away": "Club Brugge",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.87,
+   "fair_odds": 1.93,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

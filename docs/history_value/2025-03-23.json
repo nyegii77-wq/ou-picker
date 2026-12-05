@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-23",
+ "date": "03월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "03/23 00:00",
+   "kickoff_unix": 1742655600,
+   "date_uk": "22/03/2025",
+   "home": "Northampton",
+   "away": "Blackpool",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.72,
+   "fair_odds": 1.81,
+   "ev": 3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

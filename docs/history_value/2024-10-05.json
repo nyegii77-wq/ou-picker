@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-05",
+ "date": "10월 05일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/05 23:00",
+   "kickoff_unix": 1728136800,
+   "date_uk": "05/10/2024",
+   "home": "Coventry",
+   "away": "Sheffield Weds",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.81,
+   "fair_odds": 1.91,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

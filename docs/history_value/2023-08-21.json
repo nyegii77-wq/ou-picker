@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-08-21",
+ "date": "08월 21일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "08/21 03:45",
+   "kickoff_unix": 1692557100,
+   "date_uk": "20/08/2023",
+   "home": "Udinese",
+   "away": "Juventus",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.85,
+   "fair_odds": 1.89,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

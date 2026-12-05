@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-09",
+ "date": "10월 09일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "10/09 23:00",
+   "kickoff_unix": 1633788000,
+   "date_uk": "09/10/2021",
+   "home": "Barrow",
+   "away": "Leyton Orient",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.75,
+   "fair_odds": 1.83,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

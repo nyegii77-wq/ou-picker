@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-11-13",
+ "date": "11월 13일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/13 00:00",
+   "kickoff_unix": 1668265200,
+   "date_uk": "12/11/2022",
+   "home": "Tottenham",
+   "away": "Leeds",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.91,
+   "pin_odds": 1.8,
+   "fair_odds": 1.85,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-3",
+   "pnl": 0.0,
+   "result": "적특"
+  },
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "11/13 00:30",
+   "kickoff_unix": 1668267000,
+   "date_uk": "12/11/2022",
+   "home": "Volendam",
+   "away": "Utrecht",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-4",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

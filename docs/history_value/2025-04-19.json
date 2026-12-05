@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-19",
+ "date": "04월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/19 23:00",
+   "kickoff_unix": 1745071200,
+   "date_uk": "19/04/2025",
+   "home": "Hamilton",
+   "away": "Queens Park",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.74,
+   "fair_odds": 1.86,
+   "ev": 4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

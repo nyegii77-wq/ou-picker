@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-26",
+ "date": "10월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/26 03:00",
+   "kickoff_unix": 1729879200,
+   "date_uk": "25/10/2024",
+   "home": "Metz",
+   "away": "Guingamp",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.86,
+   "pin_odds": 1.72,
+   "fair_odds": 1.79,
+   "ev": 4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.86,
+   "result": "적중"
+  }
+ ]
+}

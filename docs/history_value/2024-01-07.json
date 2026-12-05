@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-07",
+ "date": "01월 07일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "01/07 00:00",
+   "kickoff_unix": 1704553200,
+   "date_uk": "06/01/2024",
+   "home": "Cheltenham",
+   "away": "Portsmouth",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.84,
+   "fair_odds": 1.9,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

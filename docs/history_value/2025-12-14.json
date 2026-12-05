@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-14",
+ "date": "12월 14일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "12/14 23:00",
+   "kickoff_unix": 1765720800,
+   "date_uk": "14/12/2025",
+   "home": "Lyon",
+   "away": "Le Havre",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.92,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

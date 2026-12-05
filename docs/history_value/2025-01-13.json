@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-13",
+ "date": "01월 13일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/13 00:30",
+   "kickoff_unix": 1736695800,
+   "date_uk": "12/01/2025",
+   "home": "Nacional",
+   "away": "Porto",
+   "mkt": "AH",
+   "pick": "홈 +1.5",
+   "key": "AHH",
+   "line": 1.5,
+   "best_odds": 1.94,
+   "pin_odds": 1.8,
+   "fair_odds": 1.85,
+   "ev": 4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.94,
+   "result": "적중"
+  }
+ ]
+}

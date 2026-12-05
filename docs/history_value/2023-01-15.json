@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-01-15",
+ "date": "01월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "01/15 00:00",
+   "kickoff_unix": 1673708400,
+   "date_uk": "14/01/2023",
+   "home": "Ayr",
+   "away": "Arbroath",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.78,
+   "fair_odds": 1.88,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "01/15 23:00",
+   "kickoff_unix": 1673791200,
+   "date_uk": "15/01/2023",
+   "home": "AEK",
+   "away": "Panetolikos",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.59,
+   "fair_odds": 1.69,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

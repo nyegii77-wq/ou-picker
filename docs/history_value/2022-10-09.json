@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-09",
+ "date": "10월 09일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "10/09 22:30",
+   "kickoff_unix": 1665322200,
+   "date_uk": "09/10/2022",
+   "home": "Levadeiakos",
+   "away": "PAOK",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.62,
+   "fair_odds": 1.7,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

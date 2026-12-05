@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-09",
+ "date": "08월 09일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "08/09 23:00",
+   "kickoff_unix": 1754748000,
+   "date_uk": "09/08/2025",
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.8,
+   "fair_odds": 1.9,
+   "ev": 2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

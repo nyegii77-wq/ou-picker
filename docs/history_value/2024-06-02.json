@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-06-02",
+ "date": "06월 02일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "06/02 23:15",
+   "kickoff_unix": 1717337700,
+   "date_uk": "02/06/2024",
+   "home": "Huesca",
+   "away": "Levante",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.7,
+   "fair_odds": 1.81,
+   "ev": 4.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

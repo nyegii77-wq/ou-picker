@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-07",
+ "date": "02월 07일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "02/07 01:00",
+   "kickoff_unix": 1644163200,
+   "date_uk": "06/02/2022",
+   "home": "Rennes",
+   "away": "Brest",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.92,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.92,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-19",
+ "date": "01월 19일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "01/19 23:00",
+   "kickoff_unix": 1737295200,
+   "date_uk": "19/01/2025",
+   "home": "Sassuolo",
+   "away": "Sudtirol",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.84,
+   "fair_odds": 1.91,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-3",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

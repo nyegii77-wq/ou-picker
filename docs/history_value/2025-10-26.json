@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-26",
+ "date": "10월 26일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "10/26 20:30",
+   "kickoff_unix": 1761478200,
+   "date_uk": "26/10/2025",
+   "home": "Antalyaspor",
+   "away": "Buyuksehyr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.97,
+   "pin_odds": 1.85,
+   "fair_odds": 1.93,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

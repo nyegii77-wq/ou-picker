@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-19",
+ "date": "12월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/19 05:00",
+   "kickoff_unix": 1671393600,
+   "date_uk": "18/12/2022",
+   "home": "Malaga",
+   "away": "Alaves",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

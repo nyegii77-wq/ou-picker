@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-06",
+ "date": "10월 06일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/06 01:30",
+   "kickoff_unix": 1759681800,
+   "date_uk": "05/10/2025",
+   "home": "Santander",
+   "away": "Malaga",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": 3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.9,
+   "result": "적중"
+  }
+ ]
+}

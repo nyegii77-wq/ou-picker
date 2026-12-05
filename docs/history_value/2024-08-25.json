@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-25",
+ "date": "08월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/25 23:00",
+   "kickoff_unix": 1724594400,
+   "date_uk": "25/08/2024",
+   "home": "St Truiden",
+   "away": "St. Gilloise",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.8,
+   "fair_odds": 1.88,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

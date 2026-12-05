@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-03",
+ "date": "08월 03일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "08/03 03:45",
+   "kickoff_unix": 1627929900,
+   "date_uk": "02/08/2021",
+   "home": "Auxerre",
+   "away": "Grenoble",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.86,
+   "pin_odds": 1.73,
+   "fair_odds": 1.8,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-20",
+ "date": "10월 20일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "10/20 23:45",
+   "kickoff_unix": 1729435500,
+   "date_uk": "20/10/2024",
+   "home": "Zwolle",
+   "away": "NAC Breda",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.76,
+   "fair_odds": 1.85,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

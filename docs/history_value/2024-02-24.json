@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-02-24",
+ "date": "02월 24일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "02/24 04:45",
+   "kickoff_unix": 1708717500,
+   "date_uk": "23/02/2024",
+   "home": "Partick",
+   "away": "Dunfermline",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.92,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": 4.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.92,
+   "result": "적중"
+  },
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "02/24 21:00",
+   "kickoff_unix": 1708776000,
+   "date_uk": "24/02/2024",
+   "home": "Cambridge",
+   "away": "Peterboro",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.9,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

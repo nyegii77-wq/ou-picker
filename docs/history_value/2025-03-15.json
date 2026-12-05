@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-15",
+ "date": "03월 15일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "03/15 04:00",
+   "kickoff_unix": 1741978800,
+   "date_uk": "14/03/2025",
+   "home": "Ajaccio",
+   "away": "Red Star",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.86,
+   "fair_odds": 1.92,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

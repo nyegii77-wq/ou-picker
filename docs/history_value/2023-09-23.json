@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-09-23",
+ "date": "09월 23일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/23 02:00",
+   "kickoff_unix": 1695402000,
+   "date_uk": "22/09/2023",
+   "home": "Gaziantep",
+   "away": "Istanbulspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.99,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": 2.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.99,
+   "result": "적중"
+  },
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/23 23:00",
+   "kickoff_unix": 1695477600,
+   "date_uk": "23/09/2023",
+   "home": "Pendikspor",
+   "away": "Karagumruk",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.84,
+   "fair_odds": 1.88,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

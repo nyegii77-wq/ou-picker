@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-10-29",
+ "date": "10월 29일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/29 22:00",
+   "kickoff_unix": 1698584400,
+   "date_uk": "29/10/2023",
+   "home": "Sheffield Weds",
+   "away": "Rotherham",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.89,
+   "fair_odds": 1.94,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

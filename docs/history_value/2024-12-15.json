@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-15",
+ "date": "12월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/15 22:30",
+   "kickoff_unix": 1734269400,
+   "date_uk": "15/12/2024",
+   "home": "Aris",
+   "away": "Panserraikos",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.84,
+   "fair_odds": 1.92,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

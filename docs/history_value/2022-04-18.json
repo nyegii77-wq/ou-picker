@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-18",
+ "date": "04월 18일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "04/18 23:00",
+   "kickoff_unix": 1650290400,
+   "date_uk": "18/04/2022",
+   "home": "Port Vale",
+   "away": "Bristol Rvs",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.87,
+   "pin_odds": 1.74,
+   "fair_odds": 1.82,
+   "ev": 2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

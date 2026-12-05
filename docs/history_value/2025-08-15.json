@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-15",
+ "date": "08월 15일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/15 23:30",
+   "kickoff_unix": 1755268200,
+   "date_uk": "15/08/2025",
+   "home": "AVS",
+   "away": "Casa Pia",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.84,
+   "fair_odds": 1.88,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

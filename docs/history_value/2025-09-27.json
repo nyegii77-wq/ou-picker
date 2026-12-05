@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-27",
+ "date": "09월 27일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "09/27 23:00",
+   "kickoff_unix": 1758981600,
+   "date_uk": "27/09/2025",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.84,
+   "fair_odds": 1.91,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-10",
+ "date": "03월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/10 19:30",
+   "kickoff_unix": 1710066600,
+   "date_uk": "10/03/2024",
+   "home": "Kayserispor",
+   "away": "Hatayspor",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.85,
+   "fair_odds": 1.94,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.98,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-15",
+ "date": "03월 15일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "03/15 05:00",
+   "kickoff_unix": 1710446400,
+   "date_uk": "14/03/2024",
+   "home": "Salford",
+   "away": "Stockport",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.82,
+   "fair_odds": 1.91,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

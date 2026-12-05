@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-10",
+ "date": "02월 10일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "02/10 21:30",
+   "kickoff_unix": 1707568200,
+   "date_uk": "10/02/2024",
+   "home": "Man City",
+   "away": "Everton",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

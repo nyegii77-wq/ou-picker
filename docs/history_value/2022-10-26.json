@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-10-26",
+ "date": "10월 26일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/26 03:45",
+   "kickoff_unix": 1666723500,
+   "date_uk": "25/10/2022",
+   "home": "Charlton",
+   "away": "Milton Keynes Dons",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "10/26 03:45",
+   "kickoff_unix": 1666723500,
+   "date_uk": "25/10/2022",
+   "home": "Tranmere",
+   "away": "Rochdale",
+   "mkt": "AH",
+   "pick": "홈 -0.5",
+   "key": "AHH",
+   "line": -0.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": 4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

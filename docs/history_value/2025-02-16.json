@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-16",
+ "date": "02월 16일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "02/16 03:00",
+   "kickoff_unix": 1739642400,
+   "date_uk": "15/02/2025",
+   "home": "Monaco",
+   "away": "Nantes",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.99,
+   "pin_odds": 1.9,
+   "fair_odds": 1.95,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "7-1",
+   "pnl": 0.99,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-01",
+ "date": "11월 01일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "11/01 05:15",
+   "kickoff_unix": 1761941700,
+   "date_uk": "31/10/2025",
+   "home": "Sp Lisbon",
+   "away": "Alverca",
+   "mkt": "AH",
+   "pick": "원정 +2.5",
+   "key": "AHA",
+   "line": 2.5,
+   "best_odds": 1.92,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": 3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.92,
+   "result": "적중"
+  }
+ ]
+}

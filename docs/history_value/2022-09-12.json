@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-09-12",
+ "date": "09월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/12 02:00",
+   "kickoff_unix": 1662915600,
+   "date_uk": "11/09/2022",
+   "home": "Kayserispor",
+   "away": "Antalyaspor",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.85,
+   "fair_odds": 1.9,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.96,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/12 04:00",
+   "kickoff_unix": 1662922800,
+   "date_uk": "11/09/2022",
+   "home": "Huesca",
+   "away": "Malaga",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.94,
+   "pin_odds": 1.84,
+   "fair_odds": 1.9,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

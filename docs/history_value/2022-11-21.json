@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-21",
+ "date": "11월 21일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/21 03:00",
+   "kickoff_unix": 1668967200,
+   "date_uk": "20/11/2022",
+   "home": "Eibar",
+   "away": "Alaves",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-19",
+ "date": "02월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "02/19 00:15",
+   "kickoff_unix": 1708269300,
+   "date_uk": "18/02/2024",
+   "home": "Leganes",
+   "away": "Alcorcon",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

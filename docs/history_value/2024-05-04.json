@@ -1,0 +1,51 @@
+{
+ "date_key": "2024-05-04",
+ "date": "05월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "05/04 03:00",
+   "kickoff_unix": 1714759200,
+   "date_uk": "03/05/2024",
+   "home": "Quevilly Rouen",
+   "away": "Dunkerque",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.85,
+   "fair_odds": 1.9,
+   "ev": 2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.95,
+   "result": "적중"
+  },
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/04 03:30",
+   "kickoff_unix": 1714761000,
+   "date_uk": "03/05/2024",
+   "home": "Villarreal B",
+   "away": "Levante",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

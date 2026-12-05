@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-22",
+ "date": "11월 22일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "11/22 04:00",
+   "kickoff_unix": 1637521200,
+   "date_uk": "21/11/2021",
+   "home": "Cambuur",
+   "away": "Utrecht",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

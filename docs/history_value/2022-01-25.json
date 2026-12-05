@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-25",
+ "date": "01월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/25 04:45",
+   "kickoff_unix": 1643053500,
+   "date_uk": "24/01/2022",
+   "home": "Caen",
+   "away": "Ajaccio",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.86,
+   "fair_odds": 1.93,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

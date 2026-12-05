@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-05",
+ "date": "02월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "02/05 23:00",
+   "kickoff_unix": 1675605600,
+   "date_uk": "05/02/2023",
+   "home": "Lorient",
+   "away": "Angers",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.99,
+   "pin_odds": 1.9,
+   "fair_odds": 1.95,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

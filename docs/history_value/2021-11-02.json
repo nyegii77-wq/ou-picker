@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-02",
+ "date": "11월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "11/02 04:45",
+   "kickoff_unix": 1635795900,
+   "date_uk": "01/11/2021",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.81,
+   "fair_odds": 1.85,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.91,
+   "result": "적중"
+  }
+ ]
+}

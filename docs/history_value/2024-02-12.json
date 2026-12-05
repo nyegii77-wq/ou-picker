@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-12",
+ "date": "02월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "02/12 23:00",
+   "kickoff_unix": 1707746400,
+   "date_uk": "12/02/2024",
+   "home": "Trabzonspor",
+   "away": "Hatayspor",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.97,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.97,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-21",
+ "date": "02월 21일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/21 02:30",
+   "kickoff_unix": 1676914200,
+   "date_uk": "20/02/2023",
+   "home": "OFI Crete",
+   "away": "Aris",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.7,
+   "fair_odds": 1.79,
+   "ev": 3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

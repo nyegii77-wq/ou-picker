@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-26",
+ "date": "04월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/26 03:45",
+   "kickoff_unix": 1745606700,
+   "date_uk": "25/04/2025",
+   "home": "Partick",
+   "away": "Falkirk",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.83,
+   "fair_odds": 1.91,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

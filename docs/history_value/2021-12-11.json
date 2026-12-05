@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-11",
+ "date": "12월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "12/11 05:00",
+   "kickoff_unix": 1639166400,
+   "date_uk": "10/12/2021",
+   "home": "Nantes",
+   "away": "Lens",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": 3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

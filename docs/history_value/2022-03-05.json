@@ -1,0 +1,51 @@
+{
+ "date_key": "2022-03-05",
+ "date": "03월 05일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/05 02:00",
+   "kickoff_unix": 1646413200,
+   "date_uk": "04/03/2022",
+   "home": "Yeni Malatyaspor",
+   "away": "Ad. Demirspor",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.78,
+   "fair_odds": 1.83,
+   "ev": 6.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  },
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "03/05 21:30",
+   "kickoff_unix": 1646483400,
+   "date_uk": "05/03/2022",
+   "home": "Harrogate",
+   "away": "Hartlepool",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.78,
+   "fair_odds": 1.84,
+   "ev": 3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

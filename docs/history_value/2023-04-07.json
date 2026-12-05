@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-07",
+ "date": "04월 07일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "04/07 23:00",
+   "kickoff_unix": 1680876000,
+   "date_uk": "07/04/2023",
+   "home": "Bristol Rvs",
+   "away": "Charlton",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.82,
+   "fair_odds": 1.89,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

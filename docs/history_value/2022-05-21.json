@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-21",
+ "date": "05월 21일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/21 04:00",
+   "kickoff_unix": 1653073200,
+   "date_uk": "20/05/2022",
+   "home": "Vallecano",
+   "away": "Levante",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.99,
+   "pin_odds": 1.89,
+   "fair_odds": 1.95,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

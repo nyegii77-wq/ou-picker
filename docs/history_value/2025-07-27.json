@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-07-27",
+ "date": "07월 27일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/27 03:45",
+   "kickoff_unix": 1753555500,
+   "date_uk": "26/07/2025",
+   "home": "RAAL La Louviere",
+   "away": "Standard",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

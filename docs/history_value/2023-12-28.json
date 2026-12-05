@@ -1,0 +1,51 @@
+{
+ "date_key": "2023-12-28",
+ "date": "12월 28일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "12/28 02:30",
+   "kickoff_unix": 1703698200,
+   "date_uk": "27/12/2023",
+   "home": "Standard",
+   "away": "St Truiden",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.83,
+   "fair_odds": 1.91,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.95,
+   "result": "적중"
+  },
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "12/28 04:45",
+   "kickoff_unix": 1703706300,
+   "date_uk": "27/12/2023",
+   "home": "Charleroi",
+   "away": "Mechelen",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.93,
+   "pin_odds": 1.8,
+   "fair_odds": 1.88,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

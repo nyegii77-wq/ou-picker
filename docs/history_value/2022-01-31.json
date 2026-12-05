@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-31",
+ "date": "01월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "01/31 00:15",
+   "kickoff_unix": 1643555700,
+   "date_uk": "30/01/2022",
+   "home": "AEK",
+   "away": "Volos NFC",
+   "mkt": "AH",
+   "pick": "원정 +1.5",
+   "key": "AHA",
+   "line": 1.5,
+   "best_odds": 1.87,
+   "pin_odds": 1.74,
+   "fair_odds": 1.83,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

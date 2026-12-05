@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-09",
+ "date": "03월 09일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "03/09 04:45",
+   "kickoff_unix": 1709927100,
+   "date_uk": "08/03/2024",
+   "home": "Napoli",
+   "away": "Torino",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.78,
+   "fair_odds": 1.83,
+   "ev": 4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

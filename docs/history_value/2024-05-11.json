@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-11",
+ "date": "05월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/11 20:30",
+   "kickoff_unix": 1715427000,
+   "date_uk": "11/05/2024",
+   "home": "Fulham",
+   "away": "Man City",
+   "mkt": "AH",
+   "pick": "홈 +2",
+   "key": "AHH",
+   "line": 2.0,
+   "best_odds": 1.96,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-4",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

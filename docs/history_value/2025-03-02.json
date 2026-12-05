@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-02",
+ "date": "03월 02일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/02 22:00",
+   "kickoff_unix": 1740920400,
+   "date_uk": "02/03/2025",
+   "home": "Kasimpasa",
+   "away": "Galatasaray",
+   "mkt": "AH",
+   "pick": "홈 +1",
+   "key": "AHH",
+   "line": 1.0,
+   "best_odds": 1.93,
+   "pin_odds": 1.76,
+   "fair_odds": 1.87,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-3",
+   "pnl": 0.93,
+   "result": "적중"
+  }
+ ]
+}

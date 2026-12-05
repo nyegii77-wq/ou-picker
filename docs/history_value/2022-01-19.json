@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-19",
+ "date": "01월 19일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/19 04:00",
+   "kickoff_unix": 1642532400,
+   "date_uk": "18/01/2022",
+   "home": "Betis",
+   "away": "Alaves",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.92,
+   "pin_odds": 1.78,
+   "fair_odds": 1.85,
+   "ev": 3.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.92,
+   "result": "적중"
+  }
+ ]
+}
