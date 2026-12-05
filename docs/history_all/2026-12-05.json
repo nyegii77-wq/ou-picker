@@ -751,7 +751,10 @@
    "book": "Draft Kings",
    "event_id": "401869546",
    "sport_code": "football",
-   "league_code": "college-football"
+   "league_code": "college-football",
+   "score": "41-17",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -817,7 +820,10 @@
    "book": "Draft Kings",
    "event_id": "401892856",
    "sport_code": "hockey",
-   "league_code": "nhl"
+   "league_code": "nhl",
+   "score": "3-0",
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
