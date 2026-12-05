@@ -26,28 +26,6 @@
    "result": "미적중"
   },
   {
-   "div": "F1",
-   "league": "리그1",
-   "kickoff": "04/23 03:45",
-   "kickoff_unix": 1745347500,
-   "date_uk": "22/04/2025",
-   "home": "Nantes",
-   "away": "Paris SG",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.45,
-   "pin_odds": 1.42,
-   "fair_odds": 1.46,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-1",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "E0",
    "league": "EPL",
    "kickoff": "04/23 04:00",
@@ -67,28 +45,6 @@
    "_espn_tried": true,
    "score": "2-1",
    "pnl": 0.88,
-   "result": "적중"
-  },
-  {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "04/23 04:30",
-   "kickoff_unix": 1745350200,
-   "date_uk": "22/04/2025",
-   "home": "Barcelona",
-   "away": "Mallorca",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.25,
-   "pin_odds": 1.23,
-   "fair_odds": 1.28,
-   "ev": -2.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.25,
    "result": "적중"
   }
  ]

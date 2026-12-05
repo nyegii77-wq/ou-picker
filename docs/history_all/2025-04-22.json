@@ -46,28 +46,6 @@
    "score": "2-2",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "F2",
-   "league": "프랑스 2부",
-   "kickoff": "04/22 03:45",
-   "kickoff_unix": 1745261100,
-   "date_uk": "21/04/2025",
-   "home": "Annecy",
-   "away": "Lorient",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.62,
-   "pin_odds": 1.58,
-   "fair_odds": 1.68,
-   "ev": -3.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-0",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

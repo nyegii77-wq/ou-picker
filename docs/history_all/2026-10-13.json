@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "10/13 01:30",
-   "kickoff_unix": 1791822600,
-   "date_uk": "12/10/2026",
-   "home": "Atalanta",
-   "away": "Venezia",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.57,
-   "pin_odds": 1.5,
-   "fair_odds": 1.65,
-   "ev": -4.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-1",
-   "pnl": 0.57,
-   "result": "적중"
-  },
-  {
    "div": "T1",
    "league": "튀르키예 1부",
    "kickoff": "10/13 02:00",

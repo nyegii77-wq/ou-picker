@@ -24,28 +24,6 @@
    "score": "0-2",
    "pnl": 0.95,
    "result": "적중"
-  },
-  {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "11/08 05:00",
-   "kickoff_unix": 1699387200,
-   "date_uk": "07/11/2023",
-   "home": "Rotherham",
-   "away": "Ipswich",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.54,
-   "pin_odds": 1.53,
-   "fair_odds": 1.58,
-   "ev": -2.4,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-2",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

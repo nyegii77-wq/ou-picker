@@ -24,28 +24,6 @@
    "score": "3-2",
    "pnl": 0.72,
    "result": "적중"
-  },
-  {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "09/15 04:00",
-   "kickoff_unix": 1663182000,
-   "date_uk": "14/09/2022",
-   "home": "West Brom",
-   "away": "Birmingham",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.48,
-   "pin_odds": 1.45,
-   "fair_odds": 1.49,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

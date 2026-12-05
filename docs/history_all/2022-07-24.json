@@ -68,28 +68,6 @@
    "score": "0-3",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "D2",
-   "league": "독일 2부",
-   "kickoff": "07/24 20:30",
-   "kickoff_unix": 1658662200,
-   "date_uk": "24/07/2022",
-   "home": "Hamburg",
-   "away": "Hansa Rostock",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.53,
-   "pin_odds": 1.52,
-   "fair_odds": 1.57,
-   "ev": -2.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-1",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

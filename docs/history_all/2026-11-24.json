@@ -46,28 +46,6 @@
    "score": "2-3",
    "pnl": 0.98,
    "result": "적중"
-  },
-  {
-   "div": "F2",
-   "league": "프랑스 2부",
-   "kickoff": "11/24 04:45",
-   "kickoff_unix": 1795463100,
-   "date_uk": "23/11/2026",
-   "home": "Nantes",
-   "away": "Grenoble",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.5,
-   "pin_odds": 1.44,
-   "fair_odds": 1.58,
-   "ev": -5.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.5,
-   "result": "적중"
   }
  ]
 }

@@ -46,28 +46,6 @@
    "score": "1-2",
    "pnl": 0.71,
    "result": "적중"
-  },
-  {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "12/06 05:15",
-   "kickoff_unix": 1701807300,
-   "date_uk": "05/12/2023",
-   "home": "Luton",
-   "away": "Arsenal",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.25,
-   "pin_odds": 1.22,
-   "fair_odds": 1.26,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-4",
-   "pnl": 0.25,
-   "result": "적중"
   }
  ]
 }

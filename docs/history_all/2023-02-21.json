@@ -26,28 +26,6 @@
    "result": "적중"
   },
   {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "02/21 04:00",
-   "kickoff_unix": 1676919600,
-   "date_uk": "20/02/2023",
-   "home": "Chaves",
-   "away": "Sp Lisbon",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.5,
-   "pin_odds": 1.49,
-   "fair_odds": 1.55,
-   "ev": -3.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": 0.5,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "02/21 04:45",

@@ -46,28 +46,6 @@
    "score": "3-0",
    "pnl": 0.84,
    "result": "적중"
-  },
-  {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "01/05 05:30",
-   "kickoff_unix": 1704400200,
-   "date_uk": "04/01/2024",
-   "home": "Las Palmas",
-   "away": "Barcelona",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.61,
-   "pin_odds": 1.57,
-   "fair_odds": 1.63,
-   "ev": -1.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-2",
-   "pnl": 0.61,
-   "result": "적중"
   }
  ]
 }

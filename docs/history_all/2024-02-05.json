@@ -48,28 +48,6 @@
    "result": "미적중"
   },
   {
-   "div": "D1",
-   "league": "분데스리가",
-   "kickoff": "02/05 01:30",
-   "kickoff_unix": 1707064200,
-   "date_uk": "04/02/2024",
-   "home": "RB Leipzig",
-   "away": "Union Berlin",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.44,
-   "pin_odds": 1.4,
-   "fair_odds": 1.46,
-   "ev": -1.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-0",
-   "pnl": 0.44,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "02/05 02:30",
@@ -136,28 +114,6 @@
    "result": "적중"
   },
   {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "02/05 03:30",
-   "kickoff_unix": 1707071400,
-   "date_uk": "04/02/2024",
-   "home": "Atromitos",
-   "away": "PAOK",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.5,
-   "pin_odds": 1.43,
-   "fair_odds": 1.52,
-   "ev": -1.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-2",
-   "pnl": 0.5,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "02/05 04:45",
@@ -200,28 +156,6 @@
    "score": "1-1",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "02/05 05:30",
-   "kickoff_unix": 1707078600,
-   "date_uk": "04/02/2024",
-   "home": "Sp Braga",
-   "away": "Moreirense",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.54,
-   "pin_odds": 1.5,
-   "fair_odds": 1.55,
-   "ev": -0.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.54,
-   "result": "적중"
   }
  ]
 }

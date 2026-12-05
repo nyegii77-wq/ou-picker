@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "05/15 04:00",
-   "kickoff_unix": 1715713200,
-   "date_uk": "14/05/2024",
-   "home": "Tottenham",
-   "away": "Man City",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.41,
-   "pin_odds": 1.36,
-   "fair_odds": 1.41,
-   "ev": 0.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-2",
-   "pnl": 0.41,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "05/15 05:00",

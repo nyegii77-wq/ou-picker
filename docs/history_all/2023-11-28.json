@@ -24,28 +24,6 @@
    "score": "4-1",
    "pnl": 0.83,
    "result": "적중"
-  },
-  {
-   "div": "SP2",
-   "league": "스페인 2부",
-   "kickoff": "11/28 05:00",
-   "kickoff_unix": 1701115200,
-   "date_uk": "27/11/2023",
-   "home": "Sp Gijon",
-   "away": "Eldense",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.69,
-   "pin_odds": 1.67,
-   "fair_odds": 1.73,
-   "ev": -2.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-0",
-   "pnl": 0.69,
-   "result": "적중"
   }
  ]
 }

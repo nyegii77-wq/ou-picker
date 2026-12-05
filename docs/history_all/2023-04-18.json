@@ -48,28 +48,6 @@
    "result": "미적중"
   },
   {
-   "div": "SP2",
-   "league": "스페인 2부",
-   "kickoff": "04/18 04:00",
-   "kickoff_unix": 1681758000,
-   "date_uk": "17/04/2023",
-   "home": "Levante",
-   "away": "Mirandes",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.6,
-   "pin_odds": 1.57,
-   "fair_odds": 1.65,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-2",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "P1",
    "league": "포르투갈 1부",
    "kickoff": "04/18 04:15",

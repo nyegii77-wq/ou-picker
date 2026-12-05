@@ -48,28 +48,6 @@
    "result": "적중"
   },
   {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "08/25 03:45",
-   "kickoff_unix": 1787597100,
-   "date_uk": "24/08/2026",
-   "home": "Roma",
-   "away": "Fiorentina",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.58,
-   "pin_odds": 1.57,
-   "fair_odds": 1.68,
-   "ev": -5.8,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-0",
-   "pnl": 0.58,
-   "result": "적중"
-  },
-  {
    "div": "E0",
    "league": "EPL",
    "kickoff": "08/25 04:00",

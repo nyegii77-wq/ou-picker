@@ -46,28 +46,6 @@
    "score": "2-1",
    "pnl": 0.86,
    "result": "적중"
-  },
-  {
-   "div": "I2",
-   "league": "세리에B",
-   "kickoff": "05/01 22:00",
-   "kickoff_unix": 1714568400,
-   "date_uk": "01/05/2024",
-   "home": "Como",
-   "away": "Cittadella",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.6,
-   "pin_odds": 1.58,
-   "fair_odds": 1.64,
-   "ev": -2.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.6,
-   "result": "적중"
   }
  ]
 }

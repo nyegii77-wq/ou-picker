@@ -26,28 +26,6 @@
    "result": "적중"
   },
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "11/22 21:30",
-   "kickoff_unix": 1763814600,
-   "date_uk": "22/11/2025",
-   "home": "Burnley",
-   "away": "Chelsea",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.52,
-   "pin_odds": 1.49,
-   "fair_odds": 1.55,
-   "ev": -1.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-2",
-   "pnl": 0.52,
-   "result": "적중"
-  },
-  {
    "div": "D1",
    "league": "분데스리가",
    "kickoff": "11/22 23:30",

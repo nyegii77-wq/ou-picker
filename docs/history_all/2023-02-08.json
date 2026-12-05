@@ -46,28 +46,6 @@
    "score": "0-2",
    "pnl": 0.87,
    "result": "적중"
-  },
-  {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "02/08 04:45",
-   "kickoff_unix": 1675799100,
-   "date_uk": "07/02/2023",
-   "home": "Salernitana",
-   "away": "Juventus",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.55,
-   "pin_odds": 1.52,
-   "fair_odds": 1.56,
-   "ev": -0.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-3",
-   "pnl": 0.55,
-   "result": "적중"
   }
  ]
 }

@@ -48,28 +48,6 @@
    "result": "적중"
   },
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "12/13 22:00",
-   "kickoff_unix": 1765630800,
-   "date_uk": "13/12/2025",
-   "home": "Ath Madrid",
-   "away": "Valencia",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.33,
-   "pin_odds": 1.33,
-   "fair_odds": 1.38,
-   "ev": -3.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.33,
-   "result": "적중"
-  },
-  {
    "div": "D1",
    "league": "분데스리가",
    "kickoff": "12/13 23:30",

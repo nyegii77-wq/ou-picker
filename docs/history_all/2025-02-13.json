@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "02/13 04:30",
-   "kickoff_unix": 1739388600,
-   "date_uk": "12/02/2025",
-   "home": "Everton",
-   "away": "Liverpool",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.46,
-   "pin_odds": 1.45,
-   "fair_odds": 1.5,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-2",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "E1",
    "league": "잉글랜드 챔피언십",
    "kickoff": "02/13 04:45",

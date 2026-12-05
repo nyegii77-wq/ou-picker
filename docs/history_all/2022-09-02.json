@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "N1",
-   "league": "에레디비시",
-   "kickoff": "09/02 03:00",
-   "kickoff_unix": 1662055200,
-   "date_uk": "01/09/2022",
-   "home": "AZ Alkmaar",
-   "away": "Nijmegen",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.5,
-   "pin_odds": 1.48,
-   "fair_odds": 1.53,
-   "ev": -1.8,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-1",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "09/02 03:45",

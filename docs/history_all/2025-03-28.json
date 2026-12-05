@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "03/28 05:00",
-   "kickoff_unix": 1743105600,
-   "date_uk": "27/03/2025",
-   "home": "Barcelona",
-   "away": "Osasuna",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.31,
-   "pin_odds": 1.28,
-   "fair_odds": 1.33,
-   "ev": -1.8,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.31,
-   "result": "적중"
-  },
-  {
    "div": "T1",
    "league": "튀르키예 1부",
    "kickoff": "03/28 22:00",

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "03/14 04:30",
-   "kickoff_unix": 1710358200,
-   "date_uk": "13/03/2024",
-   "home": "Bournemouth",
-   "away": "Luton",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.55,
-   "pin_odds": 1.51,
-   "fair_odds": 1.56,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-3",
-   "pnl": 0.55,
-   "result": "적중"
-  },
-  {
    "div": "SC0",
    "league": "스코틀랜드 1부",
    "kickoff": "03/14 04:45",

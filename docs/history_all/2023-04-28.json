@@ -26,28 +26,6 @@
    "result": "적중"
   },
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "04/28 02:30",
-   "kickoff_unix": 1682616600,
-   "date_uk": "27/04/2023",
-   "home": "Villarreal",
-   "away": "Espanol",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.64,
-   "pin_odds": 1.6,
-   "fair_odds": 1.65,
-   "ev": -0.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-2",
-   "pnl": 0.64,
-   "result": "적중"
-  },
-  {
    "div": "E0",
    "league": "EPL",
    "kickoff": "04/28 03:45",

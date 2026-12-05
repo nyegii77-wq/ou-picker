@@ -26,28 +26,6 @@
    "result": "미적중"
   },
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "08/12 03:30",
-   "kickoff_unix": 1754937000,
-   "date_uk": "11/08/2025",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.6,
-   "pin_odds": 1.58,
-   "fair_odds": 1.67,
-   "ev": -4.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.6,
-   "result": "적중"
-  },
-  {
    "div": "F2",
    "league": "프랑스 2부",
    "kickoff": "08/12 03:45",
@@ -68,28 +46,6 @@
    "score": "2-2",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "08/12 04:45",
-   "kickoff_unix": 1754941500,
-   "date_uk": "11/08/2025",
-   "home": "Porto",
-   "away": "Guimaraes",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.62,
-   "pin_odds": 1.56,
-   "fair_odds": 1.65,
-   "ev": -1.8,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.62,
-   "result": "적중"
   }
  ]
 }

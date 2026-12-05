@@ -26,28 +26,6 @@
    "result": "미적중"
   },
   {
-   "div": "F2",
-   "league": "프랑스 2부",
-   "kickoff": "08/01 02:00",
-   "kickoff_unix": 1627750800,
-   "date_uk": "31/07/2021",
-   "home": "Paris FC",
-   "away": "Dunkerque",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.67,
-   "pin_odds": 1.64,
-   "fair_odds": 1.71,
-   "ev": -2.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.67,
-   "result": "적중"
-  },
-  {
    "div": "SC0",
    "league": "스코틀랜드 1부",
    "kickoff": "08/01 04:00",

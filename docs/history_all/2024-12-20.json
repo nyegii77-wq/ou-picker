@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "12/20 02:00",
-   "kickoff_unix": 1734627600,
-   "date_uk": "19/12/2024",
-   "home": "Nacional",
-   "away": "Benfica",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.26,
-   "pin_odds": 1.23,
-   "fair_odds": 1.31,
-   "ev": -3.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-2",
-   "pnl": 0.26,
-   "result": "적중"
-  },
-  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "12/20 03:00",

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "03/07 02:30",
-   "kickoff_unix": 1678123800,
-   "date_uk": "06/03/2023",
-   "home": "Panathinaikos",
-   "away": "Panetolikos",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.25,
-   "pin_odds": 1.19,
-   "fair_odds": 1.26,
-   "ev": -1.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-0",
-   "pnl": 0.25,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "03/07 02:30",

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "SC0",
-   "league": "스코틀랜드 1부",
-   "kickoff": "12/21 05:00",
-   "kickoff_unix": 1671566400,
-   "date_uk": "20/12/2022",
-   "home": "Aberdeen",
-   "away": "Rangers",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.54,
-   "pin_odds": 1.53,
-   "fair_odds": 1.58,
-   "ev": -2.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": 0.54,
-   "result": "적중"
-  },
-  {
    "div": "G1",
    "league": "그리스 1부",
    "kickoff": "12/21 22:00",

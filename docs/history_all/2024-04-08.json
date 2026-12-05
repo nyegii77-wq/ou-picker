@@ -92,28 +92,6 @@
    "result": "적중"
   },
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "04/08 01:30",
-   "kickoff_unix": 1712507400,
-   "date_uk": "07/04/2024",
-   "home": "Sheffield United",
-   "away": "Chelsea",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.46,
-   "pin_odds": 1.42,
-   "fair_odds": 1.48,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-2",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "G1",
    "league": "그리스 1부",
    "kickoff": "04/08 01:30",
@@ -155,28 +133,6 @@
    "_espn_tried": true,
    "score": "2-1",
    "pnl": 0.82,
-   "result": "적중"
-  },
-  {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "04/08 02:00",
-   "kickoff_unix": 1712509200,
-   "date_uk": "07/04/2024",
-   "home": "Tottenham",
-   "away": "Nott'm Forest",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.46,
-   "pin_odds": 1.39,
-   "fair_odds": 1.44,
-   "ev": 1.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-1",
-   "pnl": 0.46,
    "result": "적중"
   },
   {
@@ -244,28 +200,6 @@
    "score": "1-0",
    "pnl": 0.89,
    "result": "적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "04/08 04:30",
-   "kickoff_unix": 1712518200,
-   "date_uk": "07/04/2024",
-   "home": "Porto",
-   "away": "Guimaraes",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.39,
-   "pin_odds": 1.36,
-   "fair_odds": 1.41,
-   "ev": -1.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-2",
-   "pnl": -1,
-   "result": "미적중"
   }
  ]
 }

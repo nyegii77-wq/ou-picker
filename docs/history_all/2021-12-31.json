@@ -70,28 +70,6 @@
    "result": "미적중"
   },
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "12/31 05:15",
-   "kickoff_unix": 1640895300,
-   "date_uk": "30/12/2021",
-   "home": "Man United",
-   "away": "Burnley",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.42,
-   "pin_odds": 1.38,
-   "fair_odds": 1.44,
-   "ev": -1.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-1",
-   "pnl": 0.42,
-   "result": "적중"
-  },
-  {
    "div": "P1",
    "league": "포르투갈 1부",
    "kickoff": "12/31 06:00",

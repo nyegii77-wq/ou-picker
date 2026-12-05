@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "EC",
-   "league": "잉글랜드 내셔널리그",
-   "kickoff": "01/01 00:00",
-   "kickoff_unix": 1735657200,
-   "date_uk": "31/12/2024",
-   "home": "Solihull",
-   "away": "Tamworth",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.62,
-   "pin_odds": 1.6,
-   "fair_odds": 1.72,
-   "ev": -5.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-0",
-   "pnl": 0.62,
-   "result": "적중"
-  },
-  {
    "div": "E1",
    "league": "잉글랜드 챔피언십",
    "kickoff": "01/01 21:30",

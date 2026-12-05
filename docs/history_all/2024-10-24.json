@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "10/24 03:45",
-   "kickoff_unix": 1729709100,
-   "date_uk": "23/10/2024",
-   "home": "Millwall",
-   "away": "Plymouth",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.65,
-   "pin_odds": 1.6,
-   "fair_odds": 1.69,
-   "ev": -2.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.65,
-   "result": "적중"
-  },
-  {
    "div": "EC",
    "league": "잉글랜드 내셔널리그",
    "kickoff": "10/24 03:45",

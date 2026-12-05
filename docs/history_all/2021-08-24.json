@@ -26,28 +26,6 @@
    "result": "적중"
   },
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "08/24 03:45",
-   "kickoff_unix": 1629744300,
-   "date_uk": "23/08/2021",
-   "home": "Galatasaray",
-   "away": "Hatayspor",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.53,
-   "pin_odds": 1.48,
-   "fair_odds": 1.54,
-   "ev": -0.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.53,
-   "result": "적중"
-  },
-  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "08/24 05:00",

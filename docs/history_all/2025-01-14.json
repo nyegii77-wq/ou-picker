@@ -26,28 +26,6 @@
    "result": "적중"
   },
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "01/14 02:00",
-   "kickoff_unix": 1736787600,
-   "date_uk": "13/01/2025",
-   "home": "Konyaspor",
-   "away": "Fenerbahce",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.54,
-   "pin_odds": 1.49,
-   "fair_odds": 1.57,
-   "ev": -2.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": 0.54,
-   "result": "적중"
-  },
-  {
    "div": "I2",
    "league": "세리에B",
    "kickoff": "01/14 04:30",

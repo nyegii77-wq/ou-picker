@@ -68,28 +68,6 @@
    "score": "2-0",
    "pnl": 0.76,
    "result": "적중"
-  },
-  {
-   "div": "E3",
-   "league": "잉글랜드 리그2",
-   "kickoff": "10/14 23:00",
-   "kickoff_unix": 1697292000,
-   "date_uk": "14/10/2023",
-   "home": "Wrexham",
-   "away": "Salford",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.53,
-   "pin_odds": 1.53,
-   "fair_odds": 1.59,
-   "ev": -3.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-2",
-   "pnl": 0.53,
-   "result": "적중"
   }
  ]
 }

@@ -70,28 +70,6 @@
    "result": "미적중"
   },
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "04/07 01:00",
-   "kickoff_unix": 1743955200,
-   "date_uk": "06/04/2025",
-   "home": "Fenerbahce",
-   "away": "Trabzonspor",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.43,
-   "pin_odds": 1.39,
-   "fair_odds": 1.47,
-   "ev": -2.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-1",
-   "pnl": 0.43,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "04/07 01:30",

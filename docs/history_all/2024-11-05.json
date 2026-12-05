@@ -46,28 +46,6 @@
    "score": "0-1",
    "pnl": -1,
    "result": "미적중"
-  },
-  {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "11/05 04:45",
-   "kickoff_unix": 1730749500,
-   "date_uk": "04/11/2024",
-   "home": "Lazio",
-   "away": "Cagliari",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.56,
-   "pin_odds": 1.51,
-   "fair_odds": 1.59,
-   "ev": -2.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.56,
-   "result": "적중"
   }
  ]
 }

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "N1",
-   "league": "에레디비시",
-   "kickoff": "09/09 01:45",
-   "kickoff_unix": 1788885900,
-   "date_uk": "08/09/2026",
-   "home": "Nijmegen",
-   "away": "Excelsior",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.63,
-   "pin_odds": 1.6,
-   "fair_odds": 1.76,
-   "ev": -7.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-2",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "E1",
    "league": "잉글랜드 챔피언십",
    "kickoff": "09/09 03:45",
@@ -45,28 +23,6 @@
    "_espn_tried": true,
    "score": "3-1",
    "pnl": 0.88,
-   "result": "적중"
-  },
-  {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "09/09 04:00",
-   "kickoff_unix": 1788894000,
-   "date_uk": "08/09/2026",
-   "home": "Bolton",
-   "away": "West Ham",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.65,
-   "pin_odds": 1.57,
-   "fair_odds": 1.71,
-   "ev": -3.3,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-3",
-   "pnl": 0.65,
    "result": "적중"
   }
  ]

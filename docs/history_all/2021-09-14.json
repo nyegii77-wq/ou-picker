@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "09/14 01:30",
-   "kickoff_unix": 1631550600,
-   "date_uk": "13/09/2021",
-   "home": "Aris",
-   "away": "OFI Crete",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.5,
-   "pin_odds": 1.37,
-   "fair_odds": 1.48,
-   "ev": 1.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-0",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "09/14 03:00",

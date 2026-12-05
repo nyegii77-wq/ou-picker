@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "05/14 03:45",
-   "kickoff_unix": 1715625900,
-   "date_uk": "13/05/2024",
-   "home": "Fiorentina",
-   "away": "Monza",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.61,
-   "pin_odds": 1.55,
-   "fair_odds": 1.64,
-   "ev": -1.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.61,
-   "result": "적중"
-  },
-  {
    "div": "E0",
    "league": "EPL",
    "kickoff": "05/14 04:00",

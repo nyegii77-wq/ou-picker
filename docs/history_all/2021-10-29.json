@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "10/29 03:45",
-   "kickoff_unix": 1635446700,
-   "date_uk": "28/10/2021",
-   "home": "Napoli",
-   "away": "Bologna",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.38,
-   "pin_odds": 1.37,
-   "fair_odds": 1.4,
-   "ev": -1.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.38,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "10/29 04:30",

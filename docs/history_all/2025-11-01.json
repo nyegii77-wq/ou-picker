@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "D1",
-   "league": "분데스리가",
-   "kickoff": "11/01 04:30",
-   "kickoff_unix": 1761939000,
-   "date_uk": "31/10/2025",
-   "home": "Augsburg",
-   "away": "Dortmund",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.61,
-   "pin_odds": 1.61,
-   "fair_odds": 1.67,
-   "ev": -3.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "0-1",
-   "pnl": 0.61,
-   "result": "적중"
-  },
-  {
    "div": "SP1",
    "league": "라리가",
    "kickoff": "11/01 22:00",

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "03/16 04:30",
-   "kickoff_unix": 1678908600,
-   "date_uk": "15/03/2023",
-   "home": "Brighton",
-   "away": "Crystal Palace",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.49,
-   "pin_odds": 1.47,
-   "fair_odds": 1.52,
-   "ev": -1.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.49,
-   "result": "적중"
-  },
-  {
    "div": "E1",
    "league": "잉글랜드 챔피언십",
    "kickoff": "03/16 04:45",

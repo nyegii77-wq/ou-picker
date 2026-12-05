@@ -46,28 +46,6 @@
    "score": "2-1",
    "pnl": 0.84,
    "result": "적중"
-  },
-  {
-   "div": "SP2",
-   "league": "스페인 2부",
-   "kickoff": "12/05 05:00",
-   "kickoff_unix": 1670184000,
-   "date_uk": "04/12/2022",
-   "home": "Levante",
-   "away": "Malaga",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.65,
-   "pin_odds": 1.58,
-   "fair_odds": 1.66,
-   "ev": -0.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.65,
-   "result": "적중"
   }
  ]
 }

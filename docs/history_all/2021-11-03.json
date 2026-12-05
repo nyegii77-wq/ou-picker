@@ -70,28 +70,6 @@
    "result": "미적중"
   },
   {
-   "div": "EC",
-   "league": "잉글랜드 내셔널리그",
-   "kickoff": "11/03 04:45",
-   "kickoff_unix": 1635882300,
-   "date_uk": "02/11/2021",
-   "home": "Southend",
-   "away": "Dover Athletic",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.62,
-   "pin_odds": 1.58,
-   "fair_odds": 1.66,
-   "ev": -2.2,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-1",
-   "pnl": 0.62,
-   "result": "적중"
-  },
-  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "11/03 05:15",

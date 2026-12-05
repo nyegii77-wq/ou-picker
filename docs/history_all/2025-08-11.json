@@ -46,28 +46,6 @@
    "score": "3-1",
    "pnl": 0.95,
    "result": "적중"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "08/11 04:30",
-   "kickoff_unix": 1754854200,
-   "date_uk": "10/08/2025",
-   "home": "Sp Braga",
-   "away": "Tondela",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.4,
-   "pin_odds": 1.36,
-   "fair_odds": 1.44,
-   "ev": -2.5,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.4,
-   "result": "적중"
   }
  ]
 }

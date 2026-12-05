@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "I1",
-   "league": "세리에A",
-   "kickoff": "02/25 04:45",
-   "kickoff_unix": 1740426300,
-   "date_uk": "24/02/2025",
-   "home": "Roma",
-   "away": "Monza",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.34,
-   "pin_odds": 1.33,
-   "fair_odds": 1.38,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "4-0",
-   "pnl": 0.34,
-   "result": "적중"
-  },
-  {
    "div": "E1",
    "league": "잉글랜드 챔피언십",
    "kickoff": "02/25 05:00",

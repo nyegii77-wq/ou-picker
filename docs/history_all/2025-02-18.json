@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "02/18 02:00",
-   "kickoff_unix": 1739811600,
-   "date_uk": "17/02/2025",
-   "home": "Rizespor",
-   "away": "Galatasaray",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.69,
-   "pin_odds": 1.64,
-   "fair_odds": 1.73,
-   "ev": -2.4,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-2",
-   "pnl": 0.69,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "02/18 04:45",
@@ -45,28 +23,6 @@
    "_espn_tried": true,
    "score": "2-0",
    "pnl": 0.94,
-   "result": "적중"
-  },
-  {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "02/18 05:00",
-   "kickoff_unix": 1739822400,
-   "date_uk": "17/02/2025",
-   "home": "Leeds",
-   "away": "Sunderland",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.58,
-   "pin_odds": 1.54,
-   "fair_odds": 1.63,
-   "ev": -2.9,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.58,
    "result": "적중"
   }
  ]

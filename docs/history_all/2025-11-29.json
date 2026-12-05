@@ -92,28 +92,6 @@
    "result": "적중"
   },
   {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "11/29 05:00",
-   "kickoff_unix": 1764360000,
-   "date_uk": "28/11/2025",
-   "home": "Oxford",
-   "away": "Ipswich",
-   "mkt": "1X2",
-   "pick": "원정승",
-   "key": "A",
-   "line": null,
-   "best_odds": 1.65,
-   "pin_odds": 1.65,
-   "fair_odds": 1.71,
-   "ev": -3.6,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "P1",
    "league": "포르투갈 1부",
    "kickoff": "11/29 05:15",

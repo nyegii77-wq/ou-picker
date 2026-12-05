@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "11/23 02:00",
-   "kickoff_unix": 1637600400,
-   "date_uk": "22/11/2021",
-   "home": "Trabzonspor",
-   "away": "Gaziantep",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.6,
-   "pin_odds": 1.56,
-   "fair_odds": 1.62,
-   "ev": -1.0,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-0",
-   "pnl": 0.6,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "11/23 02:30",

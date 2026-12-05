@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "T1",
-   "league": "튀르키예 1부",
-   "kickoff": "12/24 02:00",
-   "kickoff_unix": 1640278800,
-   "date_uk": "23/12/2021",
-   "home": "Besiktas",
-   "away": "Goztep",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.67,
-   "pin_odds": 1.64,
-   "fair_odds": 1.69,
-   "ev": -1.1,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "2-1",
-   "pnl": 0.67,
-   "result": "적중"
-  },
-  {
    "div": "N1",
    "league": "에레디비시",
    "kickoff": "12/24 05:00",

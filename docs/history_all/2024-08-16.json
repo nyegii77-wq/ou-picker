@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "08/16 02:00",
-   "kickoff_unix": 1723741200,
-   "date_uk": "15/08/2024",
-   "home": "Ath Bilbao",
-   "away": "Getafe",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.58,
-   "pin_odds": 1.48,
-   "fair_odds": 1.54,
-   "ev": 2.7,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-1",
-   "pnl": -1,
-   "result": "미적중"
-  },
-  {
    "div": "SP2",
    "league": "스페인 2부",
    "kickoff": "08/16 03:30",

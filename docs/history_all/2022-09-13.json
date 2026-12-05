@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "09/13 01:00",
-   "kickoff_unix": 1662998400,
-   "date_uk": "12/09/2022",
-   "home": "PAOK",
-   "away": "Lamia",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.25,
-   "pin_odds": 1.18,
-   "fair_odds": 1.26,
-   "ev": -0.8,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "1-0",
-   "pnl": 0.25,
-   "result": "적중"
-  },
-  {
    "div": "I1",
    "league": "세리에A",
    "kickoff": "09/13 03:45",

@@ -4,28 +4,6 @@
  "backtest": true,
  "picks": [
   {
-   "div": "EC",
-   "league": "잉글랜드 내셔널리그",
-   "kickoff": "10/08 03:45",
-   "kickoff_unix": 1759862700,
-   "date_uk": "07/10/2025",
-   "home": "Scunthorpe",
-   "away": "Morecambe",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.33,
-   "pin_odds": 1.34,
-   "fair_odds": 1.42,
-   "ev": -6.4,
-   "backtest": true,
-   "_espn_tried": true,
-   "score": "3-1",
-   "pnl": 0.33,
-   "result": "적중"
-  },
-  {
    "div": "SC2",
    "league": "스코틀랜드 3부",
    "kickoff": "10/08 03:45",
