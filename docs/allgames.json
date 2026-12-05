@@ -726,7 +726,10 @@
    "book": "Draft Kings",
    "event_id": "401892855",
    "sport_code": "hockey",
-   "league_code": "nhl"
+   "league_code": "nhl",
+   "result": "미적중",
+   "score": "2-3",
+   "pnl": -1
   },
   {
    "sport": "미식축구",
