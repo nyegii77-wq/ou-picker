@@ -16,11 +16,16 @@ def board(sp, dt):
 
 
 out = {}
-for sp in ("soccer", "hockey", "basket", "volley", "base", "baseball", "tennis", "football", "esport", "handball"):
+for sp in ("soccer", "hockey", "basket", "volley", "tennis", "base", "baseball", "football", "amfootball", "esport", "esports", "handball", "ufc", "mma", "boxing", "golf", "rugby", "cricket", "pingpong", "badminton", "futsal", "lol"):
     try:
         g = board(sp, "2026-12-06")
+    except json.JSONDecodeError:
+        g = None
     except Exception as e:  # noqa: BLE001
         out[sp] = {"board_err": repr(e)[:120]}
+        continue
+    if not isinstance(g, list):
+        out[sp] = {"board": str(g)[:100]}
         continue
     out[sp] = {"n": len(g), "games": []}
     for x in g[:3]:
