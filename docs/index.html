@@ -29,6 +29,10 @@
                 color:var(--sub); font:600 13px inherit; font-family:inherit; }
   .seg button.on { background:var(--text); color:var(--bg); border-color:var(--text); }
   .meta { color:var(--sub); font-size:12px; margin-bottom:16px; }
+  .sortbar { display:flex; gap:6px; margin:0 0 14px; }
+  .sortb { flex:0 0 auto; padding:6px 14px; border-radius:999px; border:1px solid var(--line); background:transparent;
+           color:var(--sub); font:700 12px inherit; font-family:inherit; cursor:pointer; }
+  .sortb.on { background:var(--accent); color:#000; border-color:var(--accent); }
   h2 { font-size:15px; margin:22px 0 10px; }
   .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:6px; color:#000; white-space:nowrap; }
   .tag.OVER { background:var(--over); } .tag.UNDER { background:var(--under); }
@@ -135,6 +139,7 @@
     <div id="vstats"></div>
     <h2 id="vtitle">전체픽</h2>
     <div class="meta" style="margin:-6px 0 10px">그날 경기 전부, 경기마다 피나클 대비 가장 좋은 픽 1개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
+    <div id="vsort" class="sortbar"></div>
     <div id="vpicks"></div>
   </section>
 
@@ -144,6 +149,7 @@
     <div id="astats"></div>
     <h2 id="atitle">가치픽</h2>
     <div class="meta" style="margin:-6px 0 10px">피나클 대비 우위(기대값 +2% 이상)인 경기만, 경기마다 가장 좋은 픽 1개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
+    <div id="asort" class="sortbar"></div>
     <div id="apicks"></div>
   </section>
 
@@ -271,6 +277,20 @@ function kt(m) {
   return Date.UTC(y, x[1] - 1, x[2], x[3] - 9, x[4]) / 1000;
 }
 const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
+// ---- 경기 정렬 설정 (시간순 / 적중확률순), 날짜 넘겨도·앱 다시 켜도 유지 ----
+let SORT = (() => { try { return localStorage.getItem("oupick_sort") || "time"; } catch (e) { return "time"; } })();
+const sortPicks = ps => SORT === "prob"
+  ? ps.slice().sort((a, b) => probOf(b) - probOf(a) || (b.ev || 0) - (a.ev || 0) || oddsOf(a) - oddsOf(b))
+  : byTime(ps);
+const sortBtns = () => `<button class="sortb${SORT === "time" ? " on" : ""}" onclick="setSort('time')">시간순</button><button class="sortb${SORT === "prob" ? " on" : ""}" onclick="setSort('prob')">적중확률순</button>`;
+function drawSortBtns() { for (const id of ["asort", "vsort"]) { const el = document.getElementById(id); if (el) el.innerHTML = sortBtns(); } }
+function setSort(s) {
+  SORT = s;
+  try { localStorage.setItem("oupick_sort", s); } catch (e) {}
+  if (!document.getElementById("v-every").hidden && ASEL) showADay(ASEL);
+  else if (!document.getElementById("v-val").hidden && VSEL) showVDay(VSEL);
+  else drawSortBtns();
+}
 function mergedList(ou, vrec, withFoot) {
   const f = vrec && vrec.bets && vrec.bets.length ? vrec.bets[0].fold : "단폴더";
   const vp = (vrec && vrec.picks) || [];
@@ -340,7 +360,8 @@ function showVDay(key) {
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
   document.getElementById("vpicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:30 기준(경기 전 배당)으로 다시 계산 · 승무패+오버언더+핸디</div>` : "")
-    + (ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 경기가 없어요.</div>`);
+    + (ps.length ? sortPicks(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 경기가 없어요.</div>`);
+  drawSortBtns();
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
@@ -471,7 +492,8 @@ function showADay(key) {
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
   document.getElementById("apicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:30 기준(경기 전 배당)으로 다시 계산 · 승무패+오버언더+핸디</div>` : "")
-    + (ps.length ? byTime(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 피나클 대비 우위인 경기가 없어요.</div>`);
+    + (ps.length ? sortPicks(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 피나클 대비 우위인 경기가 없어요.</div>`);
+  drawSortBtns();
   setTimeout(fitNames, 50);
 }
 function loadAllGames() {
