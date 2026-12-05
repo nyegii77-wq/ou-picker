@@ -26,7 +26,10 @@
     "sgl": false,
     "event_id": "401876379",
     "sport_code": "soccer",
-    "league_code": "fra.1"
+    "league_code": "fra.1",
+    "score": "0-2",
+    "pnl": 0.7,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -51,7 +54,10 @@
     "sgl": true,
     "event_id": "401878747",
     "sport_code": "soccer",
-    "league_code": "eng.1"
+    "league_code": "eng.1",
+    "score": "0-0",
+    "pnl": 0.84,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -170,7 +176,10 @@
     "sgl": true,
     "event_id": "401882783",
     "sport_code": "soccer",
-    "league_code": "esp.1"
+    "league_code": "esp.1",
+    "score": "4-1",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
@@ -245,7 +254,10 @@
     "sgl": false,
     "event_id": "401875523",
     "sport_code": "soccer",
-    "league_code": "ned.1"
+    "league_code": "ned.1",
+    "score": "0-3",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
@@ -320,7 +332,10 @@
     "sgl": true,
     "event_id": "401882777",
     "sport_code": "soccer",
-    "league_code": "esp.1"
+    "league_code": "esp.1",
+    "score": "3-1",
+    "pnl": 0.82,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -345,7 +360,10 @@
     "sgl": false,
     "event_id": "401876384",
     "sport_code": "soccer",
-    "league_code": "fra.1"
+    "league_code": "fra.1",
+    "score": "1-1",
+    "pnl": 0.85,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -370,7 +388,10 @@
     "sgl": true,
     "event_id": "401884714",
     "sport_code": "soccer",
-    "league_code": "ger.1"
+    "league_code": "ger.1",
+    "score": "2-1",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
@@ -395,7 +416,10 @@
     "sgl": true,
     "event_id": "401882779",
     "sport_code": "soccer",
-    "league_code": "esp.1"
+    "league_code": "esp.1",
+    "score": "2-1",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
