@@ -27,6 +27,9 @@ KEY = os.environ.get("PINNWIRE_KEY", "")
 EDGE = float(os.environ.get("VALUE_EDGE", "0.02"))
 CAP = float(os.environ.get("VALUE_CAP", "2.0"))   # 배당 2.0 이상은 제외
 MIN_ODDS = float(os.environ.get("MIN_ODDS", "1.70"))   # 배당 1.70 미만 제외 (사용자 설정)
+# ESPN이 실시간 점수를 안 다루는 아주 하위 리그는 픽에서 제외 (결과가 하루 늦게 뜨는 문제)
+#   EC=잉글랜드 내셔널리그(5부), SC2=스코틀랜드 3부, SC3=스코틀랜드 4부
+EXCLUDE_DIV = set(x for x in os.environ.get("EXCLUDE_DIV", "EC,SC2,SC3").split(",") if x)
 TOP_N = int(os.environ.get("VALUE_TOP_N", "3"))        # 베팅 조합 계산에 넣을 최대 경기 수 (실제로 쓸지는 계산이 정함)
 PLAN_FOLD = int(os.environ.get("PLAN_FOLD", "3"))      # 최대 몇 폴더까지 후보로 볼지
 STAKE = int(os.environ.get("VALUE_STAKE", "100000"))   # (예전 단폴 기록용)
@@ -225,6 +228,8 @@ def build(now):
     fx = list(csv.DictReader(io.StringIO(http("https://www.football-data.co.uk/fixtures.csv"))))
     cands, matched = [], 0
     for r in fx:
+        if r.get("Div") in EXCLUDE_DIV:   # ESPN 미중계 하위 리그 제외
+            continue
         try:
             k = datetime.strptime(f"{r['Date']} {r.get('Time') or '15:00'}", "%d/%m/%Y %H:%M").replace(tzinfo=UK)
         except (KeyError, ValueError):
