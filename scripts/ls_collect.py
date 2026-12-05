@@ -132,13 +132,22 @@ def match(g, ts, evs, o):
     """같은 종목 피나클 경기 중 시작 ±20분, 팀명 유사도 → 안 되면 승패 배당 모양으로"""
     cand = []
     for e in evs:
-        st = e.get("start_ts")
+        st = e.get("_ts")
         if st is None:
-            try:
-                st = datetime.fromisoformat(e["starts"].replace("Z", "+00:00")).timestamp()
-            except (KeyError, ValueError):
+            for v in (e.get("start_ts"), e.get("starts")):
+                try:
+                    st = float(v)
+                    break
+                except (TypeError, ValueError):
+                    try:
+                        st = datetime.fromisoformat(str(v).replace("Z", "+00:00")).timestamp()
+                        break
+                    except ValueError:
+                        st = None
+            if st is None:
                 continue
-        if abs(float(st) - ts) <= 20 * 60:
+            e["_ts"] = st
+        if abs(st - ts) <= 20 * 60:
             cand.append(e)
     if not cand:
         return None, "피나클에 같은 시간 경기 없음"
