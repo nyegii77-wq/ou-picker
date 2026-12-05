@@ -70,9 +70,9 @@ def proto_rounds():
     return [g["gmTs"] for g in d.get("protoGames") or [] if g.get("gmId") == "G101"]
 
 
-def proto_rows(gmts):
+def proto_rows(gmts, tries=6):
     d = http_json(BASE + "/buyPsblGame/gameInfoInq.do",
-                  {"gmId": "G101", "gmTs": gmts, "gameYear": "", "_sbmInfo": {"debugMode": "false"}})
+                  {"gmId": "G101", "gmTs": gmts, "gameYear": "", "_sbmInfo": {"debugMode": "false"}}, tries=tries)
     cs = d.get("compSchedules") or {}
     keys = cs.get("keys") or []
     rows = [dict(zip(keys, r)) for r in cs.get("datas") or []]

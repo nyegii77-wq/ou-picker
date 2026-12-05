@@ -27,7 +27,7 @@ def main():
         for rn in range(1, 400):
             gmts = yy * 10000 + rn
             try:
-                rows = proto_rows(gmts)
+                rows = proto_rows(gmts, tries=2)
             except Exception as e:  # noqa: BLE001
                 print("실패", gmts, repr(e)[:60], flush=True)
                 rows = []
@@ -69,26 +69,26 @@ def main():
                     "fair_odds": round(1 / pf, 2), "ev": round((pf * odd - 1) * 100, 1), "gmTs": gmts, "matchSeq": r["matchSeq"],
                     "score": base.get((r["homeName"], r["awayName"], r["gameDate"])),
                     "result": "적중" if win else "미적중", "pnl": round(odd - 1, 4) if win else -1.0, "backtest": True})
+            if rn % 20 == 0:
+                print("회차", gmts, "날짜", len(days), flush=True)
             time.sleep(0.3)
         print("year", yy, "rounds so far", n_rounds, flush=True)
+        write(days)
+        days = {}
+    print("회차", n_rounds)
+
+
+def write(days):
     os.makedirs(HIST, exist_ok=True)
-    for fn in os.listdir(HIST):          # 예전 백테스트는 지우고 새로
-        fp = os.path.join(HIST, fn)
-        if fn.endswith(".json") and fn != "index.json":
-            try:
-                if json.load(open(fp, encoding="utf-8")).get("backtest"):
-                    os.remove(fp)
-            except (OSError, ValueError):
-                pass
     for dk, ps in sorted(days.items()):
         path = os.path.join(HIST, f"{dk}.json")
-        if os.path.exists(path):
+        if os.path.exists(path) and not json.load(open(path, encoding="utf-8")).get("backtest"):
             continue                     # 실제 운영 기록은 그대로
         top = sorted(ps, key=lambda p: (-1 / p["fair_odds"], -p["ev"], p["best_odds"]))     # 전 경기 (앞 3개 = TOP1~3)
         d = datetime.strptime(dk, "%Y-%m-%d")
         json.dump({"date_key": dk, "date": f"{d:%m월 %d일} ({'월화수목금토일'[d.weekday()]}) 경기", "backtest": True, "picks": top},
                   open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("회차", n_rounds, "날짜", len(days))
+    print("저장 날짜", len(days), flush=True)
 
 
 if __name__ == "__main__":

@@ -2,9 +2,10 @@ name: Backfill proto
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - scripts/backfill_proto.py
+    inputs:
+      years:
+        description: "연도 (예: 26 또는 25,24)"
+        default: "26"
 
 permissions:
   contents: write
@@ -24,7 +25,7 @@ jobs:
       - name: Backfill
         timeout-minutes: 90
         run: |
-          python scripts/backfill_proto.py
+          BP_YEARS="${{ github.event.inputs.years || '26' }}" python scripts/backfill_proto.py
           GRADE_ONLY=1 python -c "import sys; sys.path.insert(0,'scripts'); import proto; from datetime import datetime; proto.grade(datetime.now(proto.KST))"
       - name: Commit
         run: |
