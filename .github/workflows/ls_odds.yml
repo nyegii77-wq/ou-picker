@@ -1,0 +1,37 @@
+name: Livescore odds probe
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/ls/probe_odds.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe
+        run: python scripts/ls/probe_odds.py
+      - name: Commit
+        run: |
+          git config user.name "picks-bot"
+          git config user.email "picks-bot@users.noreply.github.com"
+          git add docs/debug || true
+          git diff --cached --quiet || git commit -m "livescore network probe"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs -q || { git rebase --abort; git pull --rebase -X theirs -q; }
+            git push -q && break
+            sleep 7
+          done
