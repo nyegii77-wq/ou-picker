@@ -1,0 +1,554 @@
+{
+ "pages": {
+  "https://www.livescore.co.kr/": {
+   "requests": [
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/jquery-1.12.4.min.js?t=1",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/common.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/wrest.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/hammer.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/jquery.livescore.mobile.js?t=20251113_1000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://cdnjs.cloudflare.com/ajax/libs/mustache.js/2.2.1/mustache.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.google.com/jsapi",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.google.com/jsapi?autoload={%27modules%27:[{%20%20%27name%27:%27visualization%27,%20%20%27version%27:%271%27,%20%20%27packages%27:[%27corechart%27]}]%20%20}",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/sports/new_score_board_.js?t=20260222_6000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/link_js.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/leftMenu.js?t=4",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/jquery.ui.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/sports/_scripts/js/socket/socket.min.js?t=20260123_200",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://html2canvas.hertzen.com/dist/html2canvas.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/jscss/default.js?t=20250618_100",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/uchat-202610.js?t=20260309_2000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/sports/_scripts/js/socket_port.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/alarm.js?t=3",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js?autoload={%27modules%27:[{%20%20%27name%27:%27visualization%27,%20%20%27version%27:%271%27,%20%20%27packages%27:[%27corechart%27]}]%20%20}",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://livescore.co.kr/developer/?process=score_board&what_phone=android&sports=mainScore&date=&reg_id=&data=",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://w1.livescore.co.kr/sports/jsonFile/soccer/soccer_time_count.json?_=1796472467530",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a652eeb30e3fc366",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/skin/view.php?skin=basic-darkmode&name=index&t=20260303_1000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/scripts/jsd/8eb8d769d22a/main.js?ray=a652eeb30e3fc366",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.4388253908575006:1796470533:ge6dWghe0Lj5RPw9WFZQToA4TCLSFE5zqtUWitsUPUY/a652eeb30e3fc366",
+     "post": "wp9Sv7+Dw7+GtrCy4Bgk1I7W-xa6F4AMXGlSZoSiKmONLCAmB4UcrWwqfFWKXGf3f5vw2J7+Lu9i+KZlJhmPf4yCcuNAv7Qclqk-lY9e3tl3E$BDTeymhWhmC8DhqPt2vDXY8kVWpWGD5KyylOm69pV8wbLj8mgYW8K8T5bQVUR+5JHZynXGnHj--eMvd5aAzEVQHK+k+hMqt0MmqnIoW6P1rxLKZ7CooPRgJdKm-1Cxdyax0PAMQYm-eq1u4a6rurzeALKkvHizq83nGSG50qLrmjN13N944w0MVFNywnxz"
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://w1.livescore.co.kr/sports/jsonFile/soccer/new_soccer_time.json?_=1796472467531",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/darkmode.frame.js?t=100",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/key.php?room=main",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/chat_recommend.js",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://livescore.co.kr/topleft.get.php",
+     "post": ""
+    }
+   ],
+   "ws": [
+    {
+     "u": "wss://realtime321.livescore.co.kr:2053/",
+     "recv": [
+      "t|1796472467"
+     ],
+     "sent": [
+      "time",
+      "j|mainScore"
+     ]
+    },
+    {
+     "u": "wss://chat.livescore.co.kr:2096/",
+     "recv": [],
+     "sent": []
+    }
+   ],
+   "responses": [
+    {
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.4388253908575006:1796470533:ge6dWghe0Lj5RPw9WFZQToA4TCLSFE5zqtUWitsUPUY/a652eeb30e3fc366",
+     "status": 200,
+     "len": 0,
+     "head": ""
+    },
+    {
+     "u": "https://livescore.co.kr/developer/?process=score_board&what_phone=android&sports=mainScore&date=&reg_id=&data=",
+     "status": 200,
+     "len": 44978,
+     "head": "[{\"sports\":\"soccer\",\"seq\":\"16582674\",\"states\":\"PREP\",\"date\":\"12.05\",\"time\":\"21:30\",\"type\":\"22\",\"home_seq\":\"8945649\",\"away_seq\":\"8110\",\"Qtime\":null,\"weather\":null,\"home_name\":\"\\ubcfc\\ud134 \\uc6d0\\ub354\\ub7ec\\uc2a4 FC\",\"away_name\":\"\\ube14\\ub799\\ubc88 \\ub85c\\ubc84\\uc2a4\",\"home_fileName\":\"8945649\",\"away_fileName\":\"8110\",\"home_exist_img\":\"0\",\"away_exist_img\":\"1\",\"baseCount\":null,\"ballCount\":null,\"power_play\":null,\"power_play_text\":null,\"code\":\"15271518\",\"stateCode\":\"14\",\"leagueName\":\"ENG LCH\",\"h_s_t\":\"0\",\"a_s_t\":\"0\",\"premium_view\":\"Y\",\"match_code\":null,\"odds_v\":\"{\\\"w\\\":\\\"2.15\\\",\\\"d\\\":\\\"3.55\\\",\\\"l\\\":\\\"3.15\\\"}\",\"odds_a\":\"\",\"odds_data\":{\"w\":{\"a\":\"down\",\"v\":\"2.15\"},\"d\":{\"a\":\"up\",\"v\":\"3.55\"},\"l\":{\"a\":\"up\",\"v\":\"3.15\"}},\"away_imageName\":\"\\/sports\\/images\\/logo\\/SOCCER\\/\\/\\/8110.png?t=20260724_5\",\"home_imageName\":\"\\/sports\\/images\\/logo\\/SOCCER\\/\\/\\/8945649.png?t=20260724_5\",\"alarm\":false,\"graph\":\"\",\"premium_free\":0},{\"sports\":\"soccer\",\"seq\":\"16582675\",\"states\":\"PREP\",\"date\":\"12.05\",\"time\":\"21:30\",\"type\":\"22\",\"home_seq\":\"6755\",\"away_seq\":\"5776\",\"Qtime\":null,\"weather\":null,\"home_name\":\"\\ube0c\\ub9ac\\uc2a4\\ud1a8 \\uc2dc\\ud2f0 FC\",\"away_name\":\"\\uc2a4\\uc644\\uc9c0 \\uc2dc\\ud2f0 AFC\",\"home_fileName\":\"6755\",\"away_fileName\":\"5776\",\"home_exist_img\":\"1\",\"away_exist_img\":\"1\",\"baseCount\":null,\"ballCount\":null,\"power_play\":null,\"power_play_text\":null,\"code\":\"15271524\",\"stateCode\":\"14\",\"leagueName\":\"ENG LCH\",\"h_s_t\":\"0\",\"a_s_t\":\"0\",\"premium_view\":\"Y\",\"match_code\":null,\"odds_v\":\"{\\\"w\\\":\\\"2.55\\\",\\\"d\\\":\\\"3.5"
+    },
+    {
+     "u": "https://livescore.co.kr/topleft.get.php",
+     "status": 200,
+     "len": 45,
+     "head": "{\"notice\":true,\"TEXT\":[\"예측중계 금지. 응원글은 한줄로.\"]}"
+    }
+   ],
+   "final_url": "https://livescore.co.kr/mobile/",
+   "title": "라이브스코어 LIVESCORE",
+   "text": "스코어\n \n경기속보\n \n상대전적\n \n라인업\n \n프리미엄\n홈\n라이브스코어\n채팅\n경기공유\n프리미엄\n라스랭킹\n프로토\n커뮤니티\n라스마켓\n고객센터\n배당알림\n \n0\n \n0\n \n축구 [선발명단] 서비스 출시 안내\n서버 증설 작업으로 인한 점검 안내\n라스 마켓 재오픈 안내\n라스 랭킹 서비스 출시 및 레벨업 아…\nPC 야간모드 지원안내\n2026년 12월 05일(토)\n[축구]⚜️12월 05일 - 06일 [ 5대리그 25경기 \"선발 라인업/결장\" 정보 ]⚜️(1)\n[축구]⭐12월05일 오후 해외축구 22경기 | 수익 프로젝트 부스터픽대통령⭐(0)\nENG LCH\n\n볼턴 원더러스 FC\n\n경기전\n21:30\n\n블랙번 로버스\n\n2.15\n3.55\n3.15\n\n브리스톨 시티 FC\n\n경기전\n21:30\n\n스완지 시티 AFC\n\n2.55\n3.50\n2.55\n\n미들즈브러 FC\n\n경기전\n21:30\n\n더비 카운티 FC\n\n1.25\n5.90\n10.50\n\n왓포드 FC\n\n경기전\n21:30\n\n밀월 FC\n\n3.15\n3.45\n2.17\nENG PR\n\n첼시 FC\n\n경기전\n21:30\n\n리버풀 FC\n\nSPA D1\n\n라싱 산탄데르\n\n경기전\n22:00\n\n데포르티보 라코루냐\n\n2.30\n3.75\n2.90\nITA D1\n\nAC 몬차\n\n경기전\n23:00\n\n코모 1907\n\n6.70\n4.70\n1.45\nGER D1\n\nFC 아우크스부르크\n\n경기전\n23:30\n\nFC 쾰른\n\n1.95\n4.00\n3.50\n\n바이어 04 레버쿠젠\n\n경기전\n23:30\n\n보루시아 묀헨글라트바흐\n\n1.35\n5.80\n7.40\n\nSC 프라이부르크\n\n경기전\n23:30\n\nTSG 1899 호펜하임\n\n1.80\n4.05\n4.15\n\nRB 라이프치히\n\n경기전\n23:30\n\n마인츠\n\n1.55\n4.80\n5.30\n\n유니온 베를린\n\n경기전\n23:30\n\n함부르크 SV\n\n2.45\n3.40\n2.85\nNOR D1\n\n몰데 FK\n\n경기종료\n\n3 - 5\n\n바이킹 FK\n\nHOL D1\n\nSC 텔스타\n\n경기종료\n\n1 - 1\n\nFC 흐로닝언\n\nENG FAC\n\n윔본 타운 FC\n\n경기종료\n\n0 - 2\n\n브래드퍼드 시티 AFC\n\nGER D1\n\nFC 바이에른 뮌헨\n\n경기종료\n\n1 - 0\n\nSC 파더보른 07\n\nENG FAC\n\n위컴 원더러스 FC\n\n경기종료\n\n0 - 2\n\n밀턴케인스 던스 FC\n\nFRA D1\n\n툴루즈 FC\n\n경기종료\n\n0 - 2\n\n파리 생제르맹 FC\n\nITA D1\n\n볼로냐 FC 1909\n\n경기종료\n\n1 - 0\n\nAS 로마\n\nENG LCH\n\n셰필드 유나이티드 FC\n\n경기종료\n\n1 - 1\n\n웨스트햄 유나이티드\n\nSPA D1\n\n알라베스\n\n경기종료\n\n2 - 2\n\nRCD 에스파뇰\n\nNHL\n\n뉴욕 아일랜더스\n\n경기종료\n\n2 - 3\n\n산호세 샤크스\n\nNBA\n\n애틀랜타 호크스\n\n경기종료\n\n107 - 98\n\n필라델피아 세븐티식서스\n\nNHL\n\n세인트루이스 블루스\n\n경기종료\n\n3 - 0\n\n시카고 블랙호크스\n\n밴쿠버 커넉스\n\n경기종료\n\n4 - 6\n\n버팔로 세이버스\n\nNBA\n\n댈러스 매버릭스\n\n경기종료\n\n122 - 129\n\n샌안토니오 스퍼스\n\nNHL\n\n애너하임 덕스\n\n경기종료\n\n7 - 4\n\n시애틀 크라켄\n\nJPN D1\n\n제프 유나이티드 이치하라 지바\n\n경기종료\n\n3 - 2\n\n가시마 앤틀러스\n\nKBL\n\n고양 소노\n\n경기종료\n\n68 - 91\n\n안양 정관장\n\n창원 LG\n\n경기종료\n\n58 - 73\n\n대구 한국가스공사\n\nWKBL\n\n신한은행\n\n경기종료\n\n74 - 56\n\nBNK 썸\n\nV리그\n\n우리카드\n\n경기종료\n\n3 - 2\n\nOK저축은행\n\nJPN D1\n\n우라와 레드 다이아몬즈\n\n경기종료\n\n0 - 0\n\n나고야 그램퍼스\n\n도쿄 베르디\n\n경기종료\n\n1 - 0\n\n교토 상가 FC\n\nJPN D2\n\n후지에다 MYFC\n\n경기종료\n\n1 - 0\n\n블라우블리츠 아키타\n\n콘사도레 삿포로\n\n경기종료\n\n0 - 1\n\n알비렉스 니가타\n\n반포레 고후\n\n경기종료\n\n1 - 3\n\n사간 도스\n\n도치기 시티 FC\n\n경기종료\n\n0 - 1\n\n테게바자로 미야자키\n\n도쿠시마 보르티스\n\n경기종료\n\n1 - 1\n\n주빌로 이와타\n\n요코하마 FC\n\n경기종료\n\n3 - 1\n\n반라우레 하치노헤\n\nKOR D1\n\nFC 안양\n\n경기종료\n\n1 - 0\n\n광주 FC\n\n김천 상무 FC\n\n경기종료\n\n4 - 1\n\n포항 스틸러스\n\n제주 SK FC\n\n경기종료\n\n3 - 0\n\n부천 FC 1995\n\nJPN D1\n\n세레소 오사카\n\n경기종료\n\n1 - 1\n\n미토 홀리호크\n\nV-파렌 나가사키\n\n경기종료\n\n2 - 2\n\n시미즈 에스펄스\n\nWKBL\n\nKB스타즈\n\n경기종료\n\n63 - 59\n\n하나원큐\n\nV리그\n\n정관장\n\n경기종료\n\n0 - 3\n\n현대건설\n\nKBL\n\n원주 DB\n\n경기종료\n\n65 - 82\n\n서울 SK\n\nKOR D2\n\n서울 이랜드 FC\n\n경기종료\n\n0 - 2\n\n대구 FC\n\nAUS D1\n\n웨스턴 시드니 원더러스 FC\n\n경기종료\n\n1 - 0\n\n퍼스 글로리 FC\n\n[축구]⚜️12월 05일 - 06일 [ 5대리그 25경기 \"선발 라인업/결장\" 정보 ]⚜️(1)\n라이브스코어 공식 앱 다운로드\nX\n채팅\nwww.livescore.co.kr\n\n채팅 닫기\n\n홈\n라이브스코어\n채팅\n경기공유\n프리미엄\n프로토\n커뮤니티\n라스마켓"
+  },
+  "https://livescore.co.kr/mobile/new_homepage.php": {
+   "requests": [
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/jquery-1.12.4.min.js?t=1",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/common.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/wrest.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/hammer.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/jquery.livescore.mobile.js?t=20251113_1000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://cdnjs.cloudflare.com/ajax/libs/mustache.js/2.2.1/mustache.min.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.google.com/jsapi",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.google.com/jsapi?autoload={%27modules%27:[{%20%20%27name%27:%27visualization%27,%20%20%27version%27:%271%27,%20%20%27packages%27:[%27corechart%27]}]%20%20}",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/sports/new_score_board_.js?t=20260222_6000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/link_js.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/leftMenu.js?t=4",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/mobile/js/board_json.js?20150416_2",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/jscss/default.js?t=20250618_100",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/uchat-202610.js?t=20260309_2000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/sports/_scripts/js/socket_port.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/alarm.js?t=3",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://www.gstatic.com/charts/loader.js?autoload={%27modules%27:[{%20%20%27name%27:%27visualization%27,%20%20%27version%27:%271%27,%20%20%27packages%27:[%27corechart%27]}]%20%20}",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/pick_new2.json?_=1796472493193",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/injury.json?_=1796472493194",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/starting.json?_=1796472493195",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/powerball_new2.json?_=1796472493196",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/community_new3.json?_=1796472493197",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/skin/view.php?skin=basic-darkmode&name=index&t=20260303_1000",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/js/darkmode.frame.js?t=100",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://bbs.livescore.co.kr/chat_recommend.js",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://livescore.co.kr/topleft.get.php",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/livechat/key.php?room=main",
+     "post": ""
+    }
+   ],
+   "ws": [
+    {
+     "u": "wss://chat.livescore.co.kr:2096/",
+     "recv": [],
+     "sent": []
+    }
+   ],
+   "responses": [
+    {
+     "u": "https://livescore.co.kr/topleft.get.php",
+     "status": 200,
+     "len": 45,
+     "head": "{\"notice\":true,\"TEXT\":[\"예측중계 금지. 응원글은 한줄로.\"]}"
+    }
+   ],
+   "final_url": "https://livescore.co.kr/mobile/new_homepage.php",
+   "title": "라이브스코어 LIVESCORE",
+   "text": "홈\n라이브스코어\n채팅\n경기공유\n프리미엄\n라스랭킹\n프로토\n커뮤니티\n라스마켓\n고객센터\n배당알림\n \n0\n \n0\n \n축구 [선발명단] 서비스 출시 안내\n서버 증설 작업으로 인한 점검 안내\n라스 마켓 재오픈 안내\n라스 랭킹 서비스 출시 및 레벨업 아…\nPC 야간모드 지원안내\n배당알림\n \n0\n \n0\n공지/업데이트 탭\n공지/업데이트\n라스 마켓 재오픈 안내\n라스 랭킹 서비스 출시 및 레벨업 아…\nPC 야간모드 지원안내\n축구 [선발명단] 서비스 출시 안내\n서버 증설 작업으로 인한 점검 안내\n공유\n선발\n공유\n[축구]⚜️12월 05일 - 06일 [ 5대리그 25경기 \"선발 라인업...(1)\n[축구]⚜️12월 05일 적중PD [ 해외축구 14경기 ] 오늘도 적중 예약⚜️...(1)\n[하키]⚜️12월 05일 적중PD [ 아이스하키 KHL 2경기 ] 오늘도 적중 ...\n[축구]✅ 전승황의 해축 빠른경기 100% 적중 분석✅\n[축구]⭐12월05일 오후 해외축구 22경기 | 수익 프로젝트 부스터픽대통령⭐...\n커뮤니티\n자유\n[자유]안녕하세요 테스트 글입니다\n[유머]비트코인 덕분에 초역세권으로 이사갑니다!!!\n[유머][미스터리] 현관문 초인종 옆 표식\n[자유]좋은밤되세요 ###(1)\n[유머]충격적인 뽀로로 신캐 근황\n실시간 전세계에서 몰리는 경기 순위\n2026-12-05\n축구\n야구\n농구\n배구\n하키\n미식축구\n순위\t팀\t오즈\n데이터가 없습니다\n라이브스코어 공식 앱 다운로드\nX\n채팅\nwww.livescore.co.kr\n\n채팅 닫기\n\n홈\n라이브스코어\n채팅\n경기공유\n프리미엄\n프로토\n커뮤니티\n라스마켓"
+  },
+  "https://livescore.co.kr/mobile/sports/score_board/premium.php": {
+   "requests": [
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a652effb1d35754b",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://livescore.co.kr/8eec569c-0790-41d1-881e-8fba62099f63",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "https://challenges.cloudflare.com/turnstile/v0/g/8eb8d769d22a/api.js?onload=_74955cace7a5a7efc65a1961&render=explicit",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/fo/2719909409:1796470525:TddW97PpZN_0GYJsG1LNTzvqeIViRh-HcGWVlZI69Ww/a652effb1d35754b/CtC9JOZULhC4qdvrvuq4JAEneRklL2AJXTFnDD6gEI4ehjTEwkl9rTVtLRnJPiu2Xz357GQrQx4ssY4OmBIf6uuyVdqYBrQwzqh8iIYuFmaNq_ACiKuiLtAHrYu2iPzI",
+     "post": "$D4YYInE2HL787e9JUabf$eB1Qi91fpod82$gbgrR2pzXRL$HdXn4lrAKC3FCK-c+nsljNvD0zke$Yj6KyrPM0cIn08DWyTID823b+JHjEhwHTnQWw$JAyRUzDQZ-CxfjqwZf6MJkCFr7cc$sHrVsNhx8Tsz9y1F8c6TfIQ9mV$9vkrmUcisEk$ZvKiscjFepSKnKfwGj3Tvr7BzUfMfyr9DRk-Em+XWSryb9U$ABB8cz-VBJpDgymT1T2$svw55tJkzENQdblLG4NG87gR3yFUaKGKdBoLKWDx5U+74h4XC"
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://livescore.co.kr/0da845d2-382d-42ca-8c72-9796c4bf333e",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://challenges.cloudflare.com/07643df8-a23f-455f-9b59-95c2929b8553",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1789959229:1796470528:1bVHTbuEgXW3Y6gH47k6I4znC6TMsxT8DLVIA1D-yQc/a652effd8a518e2a/CkqQf298yc79GaXMDWmty3JEvjRvTqpZHt8ITtFTNsFol9XyD8Xh8kjIWUQyd_db0mcRZoXFMNUGYDP5zXG3rCI2UuCv6ZsqEaRpXdsoqecUHL8pBIbgcU8-Ntf_8L-vog",
+     "post": "qjOYVDiJ7nt7KZx6M378Ny2gurPBvGFEXu07ZlGBPelm$SqYM3fmwx+60QDLC$6DacaiNgf6M0baN7ZlPpUOe+BAYvmGvlyA0gVbBnQBvJaUGSIYb17xY1+3SWUylT-cAKPPgN4g4WWOmguAajE+SbNwQfLkPmXDikmSkYYAMGIQGmx+SIOKGI6dG0oPJ30P1kfhaWyyhkONaDqpO0EMQJAWWj20P0zMN2$qSmjRK7dBzNGp1ASIN6cQGO$UoPjLSeg38iO-63DKqybSqrVYsmlzqQ8r4jlTB1Y7nRBPUgGQ"
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://challenges.cloudflare.com/6db673fe-92dd-4d4f-b649-7624dff078ed",
+     "post": ""
+    },
+    {
+     "t": "fetch",
+     "m": "GET",
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a652effd8a518e2a/1796472519504/c91fd431445b32713ab01a9a6f715f8a1811ad7daa8e326e93d28fc9867841e8/Cre1n4-y2yv9SzRlSoKiv3CBbfnYQvxD90xNOuerbVl1y6uIWXIEAOcZer0aurjI69AiMvVw7wX63WJe5ia5ovL2_AThfW8VS2G3KtOvJJsfoAGiNcAqVqq1DMocdOwJeG5s06V",
+     "post": ""
+    },
+    {
+     "t": "fetch",
+     "m": "GET",
+     "u": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a652effd8a518e2a/CkqQf298yc79GaXMDWmty3JEvjRvTqpZHt8ITtFTNsFol9XyD8Xh8kjIWUQyd_db0mcRZoXFMNUGYDP5zXG3rCI2UuCv6ZsqEaRpXdsoqecUHL8pBIbgcU8-Ntf_8L-vog",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://challenges.cloudflare.com/6db673fe-92dd-4d4f-b649-7624dff078ed",
+     "post": ""
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://challenges.cloudflare.com/6db673fe-92dd-4d4f-b649-7624dff078ed",
+     "post": ""
+    },
+    {
+     "t": "xhr",
+     "m": "POST",
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1789959229:1796470528:1bVHTbuEgXW3Y6gH47k6I4znC6TMsxT8DLVIA1D-yQc/a652effd8a518e2a/CkqQf298yc79GaXMDWmty3JEvjRvTqpZHt8ITtFTNsFol9XyD8Xh8kjIWUQyd_db0mcRZoXFMNUGYDP5zXG3rCI2UuCv6ZsqEaRpXdsoqecUHL8pBIbgcU8-Ntf_8L-vog",
+     "post": "qjOYVDiJ7nt7KZx6M378Ny2gurPBvGFEXu07ZlGBPelm$SqYM3fmwx+60QDLC$6DacaiNgf6M0baN7ZlPpUOe+BAYvmGvlyA0gVbBnQBvJaUGSIYb17xY1+3SWUylT-cAKPPgN4g4WWOmguAajE+SbNwQfLkPmXDikmSkYYAMGIj2YbOskOQ76DKgwSfvz-1Jt-vy8PuznIcjA-1ZkednOCPwCiOhyo7uhQnQPmduGPBYfmqgWXDAZZc0XK4nRQj3ew2H0bDh4FpEYX1m3BVw$s+Vvfv8nZ4gnDJWjdGVEmR"
+    },
+    {
+     "t": "script",
+     "m": "GET",
+     "u": "blob:https://challenges.cloudflare.com/050f7225-5919-4abf-a4b1-265cd1010ce4",
+     "post": ""
+    }
+   ],
+   "ws": [],
+   "responses": [
+    {
+     "u": "https://livescore.co.kr/cdn-cgi/challenge-platform/h/g/fo/2719909409:1796470525:TddW97PpZN_0GYJsG1LNTzvqeIViRh-HcGWVlZI69Ww/a652effb1d35754b/CtC9JOZULhC4qdvrvuq4JAEneRklL2AJXTFnDD6gEI4ehjTEwkl9rTVtLRnJPiu2Xz357GQrQx4ssY4OmBIf6uuyVdqYBrQwzqh8iIYuFmaNq_ACiKuiLtAHrYu2iPzI",
+     "status": 200,
+     "len": 234952,
+     "head": "a5RwW5KVXXmZfH1sdWGBb6iHpKFrpGl8ka1ribFutKijh4+jkJWxsnl4r7yhmaaakKeamM2roJetkZqyv6+spLank8rX27efmb/L19DP2eO73bmk5rfjysnp0vPg7azm5MT32s7n9N/6/c+/Avb2wdzy6/UHv9vK+9/d4OzO8M7T+fPS8t338yD8IBf+J9goIyAdKR8vIeoS6u/zHiMA8goKDDIvH/4dLzf5DDBFIx4GPRhHRz4OCiAoRytCMRIOMSYoJzY5SRw3U10kQB4xM2FUU11VPGNZK1xmKzJLUGpLc1t4UHpNPjp6XXZEhHpdgXRTdYZgj42Nj4eOZ3Nqc5ONlHJyXpJsWH2TmG57Y3qRdoiVlaWtmGiAipJ9gaqzp7W6ipGJrMG5rrfBnIOVkoSHlbq/l4ekisvQjsG3uMLDkNLYm5uqoOLKo6LS4Z3Yv+qdwtbspqvC3+PA1ub26M+6uem0y/sBAPzZu9rF+9cA1fgHy+TFD/vaChMJ3/YZ69rw7BUR2fb+Dff1IOEeHx0kGSsYECDrMBQl6jQGDzT3Ng4FDRf8GRQ1MzZBJv4FGxUfFghBQT8NKB4/K1UVOS9UFjsvWSwwWitYIkIZPT5iVClWYyo6SlJKX0MydE90Sk46b296Oldta31VQUWHR1+Dgn2Me1lkTWlfbWRpaZOUjIxdVphpbJaSnI59eIScq6qCX6JrZq2kj6Wqj7OpuoaqeoV6iq2iw7iSwcacfsW2prfKnY6fwcapn8ONpcOtw8iwl9rKyczC4Nu+35/dodjnrMfr5qLhybCzy7SwwLT11/nT8bG739MC5NTA9tro/NzZ7QDcAwrNBOnuExTPBwMU8xkHFBf24Q4f3hMdJOgYCxjp+OzvLgY1/BEC8g3rEvIGBxf2Hfs/ODo6Az48AiQKRgcPBkIOBQoOM0IOQhQNKVg9VxJKVyA6Wl8lVB9hKU1VTV48O0pqQT01LzhneDdoOHdRPDNedIRxPlFgaop2YEiNRYBxiHONjmJqc5WKmZGQhn6hanOTnYRlopmFiKmXralqhnyci7B0l3GppoN3l2++kpSJncGlrbm7hLu6hKfKns+sm5ygqNO2l7iLstWrucq+t7uZtJu+4trl1qWd7MrqwcHKwuevzfLVy+W189r4tO3t3QL1++PA3djT49m+5s3v3879Bs3eBfbs6e7a+c/Z9dn9FBXa7uDy3/Ua/PYM+yXrKwoTDirzNSMkCzw2PvgOLv4zEjA/GxYyOzcgTSkcCh8cSUwoLyMgEikqNx00WktQXi8WHmM4UEdhZkxmLVsmLE5TYTV3X0BLUFlrTU9ffDhrXn5xeUVgQUFVaktfXpBecIxRc2+JdJaae4pZnl93bpVic3abn4lgh2F9lqV6pYuAhrKkaKV0uIayknqeuLCNm4KTrY6ms52CmqCltomgjq+n07C/qrfFo7rXqruR18K6nryy26bEvaLBzeDBwNHHz+PG0sWu6uPE57nN7Njo"
+    },
+    {
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a652effd8a518e2a/1796472519504/c91fd431445b32713ab01a9a6f715f8a1811ad7daa8e326e93d28fc9867841e8/Cre1n4-y2yv9SzRlSoKiv3CBbfnYQvxD90xNOuerbVl1y6uIWXIEAOcZer0aurjI69AiMvVw7wX63WJe5ia5ovL2_AThfW8VS2G3KtOvJJsfoAGiNcAqVqq1DMocdOwJeG5s06V",
+     "status": 401,
+     "len": 0,
+     "head": ""
+    },
+    {
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1789959229:1796470528:1bVHTbuEgXW3Y6gH47k6I4znC6TMsxT8DLVIA1D-yQc/a652effd8a518e2a/CkqQf298yc79GaXMDWmty3JEvjRvTqpZHt8ITtFTNsFol9XyD8Xh8kjIWUQyd_db0mcRZoXFMNUGYDP5zXG3rCI2UuCv6ZsqEaRpXdsoqecUHL8pBIbgcU8-Ntf_8L-vog",
+     "status": 200,
+     "len": 2129612,
+     "head": "mL6pubzCm42Ahb3Sj63VtKekp6iXqMjN0c6ay7HWrrCwtseo36i5zeDqzMKqqczJxt/u9s3pzLrRzrfN3wIDu73CCPH1xerpAf35AN8H5f3R5A4TFPLOFujtItzYFvzt5fUj5iMMHQQALiMt8TER8TA5D/AO8TMJ/Dv3CgMxIxz+GiMVASw+PiorQTosIDA1FSEnV1UsHB0VF0wqI2BlHCBBalsrKEhtKF9ORz1KTkhwS1kwRnR8dXA+XFGDWG5RhYJTSIhfgUuLY29LjmV1YGlXY3KGaWpUbmp0mKKDkZCVdqCiYXt7apikbHqUjmuNqJOMlnOQnKeHiZC7sqy2mJKmsoi3ra6Ml8asusTIvbS2yaeXy8rbu9HLsbLk072et6LAubamwtvA2cDg68Cxwc3p8Mzl0MbUz9j3+dzP7wLV0uD5x+nDxQb98gHi3swS9+HX8hIaC9UZFCDy1SQVGeUl4xYn4x4dJe3wACItFygyFxsvJvoUOQ9CNiMvJA8kMQkiBBVOLiAbCE8JDCUvSQ4YNFxRXFktVjhXOTIxYx5TIjxaVCRDPyxqP2xMa2JDUzQ0dUx+bDpaT398d3GEUFtURnxFh2lifHJLTZBkdXF4iFl5WE+Km49qdG+Ok2FvpZirmpmXmmWLh6qutZWDgYe1kK+SlLB2lYuawrahv3+Du5LDzLa6xYzBzKHBsZ7Qss+7rrjZpqqX2rbE2rmjs7WjurbAyKnCyKOqxObTtuLJ5Lrj0PcA8bnW8/ndAgjj9OP42sYACNvq8v0KAPbwAdHrGOXcDfTu8xft1RrXBt4c4/snGALpHyUDICseCO0SBSP57SkLPTT6NhdCHQ4FEgk0PiAoIEhEGxAeLw0rKRJUU1k0DxhOGkweMR4gHCYwH1hlPjc3Qz89U01QNG41UzZCdVBHezUySlaDT01dPT5TZUt1eEh+SYNOZWyFVZJTdmOJd1VxaKBYgpaEgpiolpifgK2CrGWri45zfK+1j5KMm4Wwiq2ul5aZoHzGm5O1tYCWwImEqsbE0afOtaqXp8jVqKrNtN2st63SsNS02Lno6Nnqw6Tq4rDRrvTV9a7XyLTH8OvR0t4ButHgv9Le+dfB7NzKBN/uBs7g6gAV5wrR8vvsFNzy/iDa8fYfGfYa9gcN/CTnDiHtBAw0Ew0ZFjEMKgzvJxch9xcuHxQGRiI0HAc1HD4NEFAcTS0UI1Y2EjA9GR0sXyE3ViwhJCZbKV1aNmggTVpLY3RCSFJjZG03O3RxWU9dcVNyPG5XgD9/hWGIW2JBY4FKiY6LbpdXmWdwVZ1scYtrmZyDV29/dHR0f4yNqXpwf5qnsm+Mtbmpdo9ymJ2xdoC3kZ2uu5vJh7bIjH+Wrr3OsaDTza7Yy9Ovw8+Pvd6r3L7cnNvD3sHj1KTr6dbDyqPkveDMrciy5fu71r23/ena/vjhAufj1NPJAuAEDcbm0crT8vQR5u3Y7PXZGfzcEQH1Ee/i9PsYAisI6v0L"
+    },
+    {
+     "u": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1789959229:1796470528:1bVHTbuEgXW3Y6gH47k6I4znC6TMsxT8DLVIA1D-yQc/a652effd8a518e2a/CkqQf298yc79GaXMDWmty3JEvjRvTqpZHt8ITtFTNsFol9XyD8Xh8kjIWUQyd_db0mcRZoXFMNUGYDP5zXG3rCI2UuCv6ZsqEaRpXdsoqecUHL8pBIbgcU8-Ntf_8L-vog",
+     "status": 200,
+     "len": 276840,
+     "head": "mL6pubzCm42Ahb3Sj63VtKekspGWzsjL1Nevu5ysoLad4aTRqMjbvr3gxOW/rvXL7NToybrSt8rGu7v2usvUwtrV1rvqyQgO2AfbyuTT6un0CQ3L6PDp29noAvEc+/rv5t0Y9fIC5fwhCh0PAywrMfUmEPczFg86IPotGPoWFxkVIyNKGD4mGgkiHxxREzAQFiVZNUgwL1wXUj0yHzc5R10wQ2s2Kzo2b01LRWJTMz9vWWNKSnB7dnU6eGxegFpOVYeHcl6MSEVgkH+FZISTjWmKY2dymIhzdmlqcm6TdZZkdmVkoH9+ppetn6GvgYaQrYettLh2d3mgjpqffrORo56/poWpvZe2oo+bpMmetpKwzs2Tys/azc/Z16Gb2rSwmbfctrTJ2MDsruLM3LDU89Hiyczm0tz8vtbK1fn9wQjX37/+6MTJ7voS7uvMxhfSzRMQ8M3U/RMI9wryAw/7Iwfz9Oj5BBsr7R0MLwU0DhLtNBMrBwj1PDcTHCAv+vs2+RgdJkA9TE8jMU8lST0+EUdTGhRbUTk0LFEYND8/QSdaalhGNUcrKz1MMUBAUkwtdE0zSnB5NHp/f186UIJRhUNchVRsi0WGWWd7lFGEcVVRllNUdmp/eaCPjHmbhlyFhJShpZijmmpwpY2en592rLSVl5GRdpF9vZaCtpWambqfuoahnautwJ+amtOqpZG3ybPWo5q9uZjPs9HNsb+wttzV6rrBrMCmyePQv7Pg8fXs5rW0s7z+sdDa0L/85MLVA9HX9evbDs3Q7wzrDuUSCNbuCNvn8BgO9RsO3CYn4uQa4h/o4vsoKA8PLxMfLPLuOjTsHDDzDgs9PQ4b9i5BET0gQzgJCk1KJ0g8I0QuRShBSlIrSC4ROFJXXiFRM2FVYDxBWGRMQyo/cXFcSHYyL0owSVFJR0iAVXRDfnRBd1Z3RV1UVUt5imOSc39SVUmZlG1te5CVn42WiqSSgWWReKSpaWyCiK2ogJOyjoa2o4OUmLCRvX18dnyXfnyDtLq4qpyhy7mgyq6lsKLRoKvMrqPTl5qnyN6rqbWe1NvcpL7Z59Ojqe/Fos7pv+a+tuz1s9Tu8ebc3dTV2c/+5dED1/j92ff69+0LCgrS/gDg0NLP5ub0Bwcc3x4eFR8c9P33BgAFGisOKysaIy7yAggr6gMoD/gaQDPy+xM3HUMyQDohOz5HIRobUQ0wRx0PSE5OWFdMMBhTWDg8LiA4ITtjHzYoJ0pGX2M9Wk11XWFBQ0N1VWtvSn10PFVAPVNhcGFzXlZUh3qKgGqEaVxHalZRklqRc1WOV3hffaRxmXh6kZ2fl6Oll3qrgKNytYdvo5eNcXWqnpuvdr+KlbajwKOZyrOqtsOgmLnRvavFvY60qNrbxqaU1NzIsrzUsbTB59alqdq9udbZ7MWpsuvE1dXg8Pjvtb3r+N717NPa2QbE0MABxenlBeQL+e7jDw/q7wnu1tTS0xnY6hwgHdbiKPsqAOHqAv0J"
+    }
+   ],
+   "final_url": "https://livescore.co.kr/mobile/sports/score_board/premium.php?__cf_chl_rt_tk=ClmpHHArbd2TiTHyMOPndcyTmizROmXsVoVFJL6EVviOMxOValxVHJkAveVH9Tb_8NpHdSzOnEG__VJhQhv0GlvR4bzaXWEMj84hvJNX2dwMAIxq_W2a-FwjdqDnWY05Yq1gFqthzCBu_iW2GA2qcP7Zzw",
+   "title": "잠시만 기다리십시오…",
+   "text": "livescore.co.kr\n보안 확인 수행 중\n\n이 웹 사이트는 보안 서비스를 사용하여 악의적인 봇으로부터 보호합니다. 이 페이지는 웹 사이트에서 사용자가 봇이 아님을 확인하는 동안에만 표시됩니다.\n\nRay ID: a652effb1d35754b\nCloudflare의 성능 및 보안\n개인 정보"
+  }
+ }
+}
