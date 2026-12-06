@@ -235,7 +235,10 @@
     "sgl": true,
     "event_id": "401877521",
     "sport_code": "soccer",
-    "league_code": "jpn.1"
+    "league_code": "jpn.1",
+    "score": "1-0",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
