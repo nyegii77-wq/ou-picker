@@ -81,7 +81,10 @@
    "ev": -2.5,
    "event_id": "401885378",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "N1",
@@ -101,7 +104,10 @@
    "ev": -3.2,
    "event_id": "401875529",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "result": "취소",
+   "pnl": 0.0,
+   "score": "-"
   },
   {
    "div": "G1",
