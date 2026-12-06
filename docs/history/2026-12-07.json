@@ -77,7 +77,10 @@
    "league_code": "ecu.1",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.59
+   "p_hit": 0.59,
+   "final_total": 3,
+   "final_score": "2-1",
+   "result": "미적중"
   }
  ]
 }
