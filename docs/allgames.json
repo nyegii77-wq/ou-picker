@@ -130,7 +130,10 @@
    "ev": 3.6,
    "event_id": "401896805",
    "sport_code": "soccer",
-   "league_code": "gre.1"
+   "league_code": "gre.1",
+   "result": "미적중",
+   "score": "2-0",
+   "pnl": -1.0
   },
   {
    "div": "T1",
@@ -150,7 +153,10 @@
    "ev": -13.5,
    "event_id": "401888366",
    "sport_code": "soccer",
-   "league_code": "tur.1"
+   "league_code": "tur.1",
+   "result": "미적중",
+   "score": "3-0",
+   "pnl": -1.0
   },
   {
    "div": "F1",

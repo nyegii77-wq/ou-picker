@@ -38,7 +38,10 @@
    "favorite": true,
    "rank": 1,
    "p_hit": 0.623,
-   "top": true
+   "top": true,
+   "final_total": 1,
+   "final_score": "1-0",
+   "result": "미적중"
   },
   {
    "sport": "축구",
