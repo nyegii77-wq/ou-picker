@@ -176,7 +176,10 @@
    "ev": -3.4,
    "event_id": "401876380",
    "sport_code": "soccer",
-   "league_code": "fra.1"
+   "league_code": "fra.1",
+   "score": "4-3",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "I2",
