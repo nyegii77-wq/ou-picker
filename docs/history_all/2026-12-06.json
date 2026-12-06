@@ -2002,7 +2002,10 @@
    "event_id": "401869545",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641376901
+   "pin_id": 1641376901,
+   "score": "34-17",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
