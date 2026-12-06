@@ -106,7 +106,10 @@
    "book": "football-data",
    "event_id": "401885380",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "result": "미적중",
+   "score": "3-1",
+   "pnl": -1
   }
  ],
  "bets": [],
