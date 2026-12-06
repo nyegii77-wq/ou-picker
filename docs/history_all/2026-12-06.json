@@ -3578,7 +3578,10 @@
    "ev": -5.0,
    "event_id": "401875528",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "score": "4-0",
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "N1",
