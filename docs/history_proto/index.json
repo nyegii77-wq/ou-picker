@@ -316,7 +316,10 @@
     "sgl": false,
     "event_id": "401875524",
     "sport_code": "soccer",
-    "league_code": "ned.1"
+    "league_code": "ned.1",
+    "score": "2-1",
+    "pnl": 0.8,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -503,7 +506,10 @@
     "sgl": true,
     "event_id": "401875017",
     "sport_code": "soccer",
-    "league_code": "ita.1"
+    "league_code": "ita.1",
+    "score": "2-2",
+    "pnl": 0.98,
+    "result": "적중"
    }
   ]
  }
