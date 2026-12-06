@@ -38,7 +38,10 @@
    "favorite": true,
    "rank": 1,
    "p_hit": 0.582,
-   "top": true
+   "top": true,
+   "final_total": 0,
+   "final_score": "0-0",
+   "result": "적중"
   }
  ]
 }

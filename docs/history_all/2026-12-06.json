@@ -3509,7 +3509,10 @@
    "ev": -2.2,
    "event_id": "401896806",
    "sport_code": "soccer",
-   "league_code": "gre.1"
+   "league_code": "gre.1",
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SP1",
@@ -3529,7 +3532,10 @@
    "ev": -2.7,
    "event_id": "401882781",
    "sport_code": "soccer",
-   "league_code": "esp.1"
+   "league_code": "esp.1",
+   "score": "2-0",
+   "pnl": 0.75,
+   "result": "적중"
   },
   {
    "div": "T1",
@@ -3549,7 +3555,10 @@
    "ev": -4.7,
    "event_id": "401888233",
    "sport_code": "soccer",
-   "league_code": "tur.1"
+   "league_code": "tur.1",
+   "score": "0-0",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "N1",
