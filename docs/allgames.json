@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-07",
  "date": "12월 07일 (월) 경기",
- "generated_at": "2026-12-06 19:14 KST",
+ "generated_at": "2026-12-07 03:46 KST",
  "picks": [
   {
    "div": "SP1",
@@ -18,7 +18,8 @@
    "best_odds": 1.95,
    "pin_odds": 1.877,
    "fair_odds": 1.92,
-   "ev": 1.8
+   "ev": 1.8,
+   "_espn_tried": true
   },
   {
    "div": "SP2",
@@ -39,9 +40,9 @@
    "event_id": "401883099",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "result": "적중",
    "score": "2-0",
-   "pnl": 0.73
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "div": "P1",
@@ -62,9 +63,9 @@
    "event_id": "401885383",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "미적중",
    "score": "1-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "P1",
@@ -85,9 +86,9 @@
    "event_id": "401885378",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "미적중",
    "score": "2-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "N1",
@@ -109,8 +110,8 @@
    "sport_code": "soccer",
    "league_code": "ned.1",
    "result": "취소",
-   "score": "-",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "score": "-"
   },
   {
    "div": "G1",
@@ -131,9 +132,9 @@
    "event_id": "401896805",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "result": "미적중",
    "score": "2-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "T1",
@@ -154,9 +155,9 @@
    "event_id": "401888366",
    "sport_code": "soccer",
    "league_code": "tur.1",
-   "result": "미적중",
    "score": "3-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "F1",
@@ -177,9 +178,9 @@
    "event_id": "401876380",
    "sport_code": "soccer",
    "league_code": "fra.1",
-   "result": "미적중",
    "score": "4-3",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "I2",
@@ -200,9 +201,9 @@
    "event_id": "401899516",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "적중",
    "score": "2-2",
-   "pnl": 0.73
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "div": "D1",
@@ -223,9 +224,9 @@
    "event_id": "401884710",
    "sport_code": "soccer",
    "league_code": "ger.1",
-   "result": "미적중",
    "score": "5-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E0",
@@ -246,9 +247,9 @@
    "event_id": "401879209",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "I1",
@@ -791,6 +792,27 @@
    "pin_id": 1641583586
   },
   {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/07 04:00",
+   "kickoff_unix": 1796583600,
+   "home": "Air Force Falcons",
+   "away": "Navy Midshipmen",
+   "mkt": "OU",
+   "pick": "오버 150.5",
+   "key": "O",
+   "line": 150.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.82,
+   "fair_odds": 1.91,
+   "ev": -0.3,
+   "book": "DraftKings",
+   "event_id": "401911340",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641583584
+  },
+  {
    "div": "F1",
    "league": "리그1",
    "kickoff": "12/07 04:45",
@@ -825,7 +847,8 @@
    "best_odds": 1.83,
    "pin_odds": 2.1,
    "fair_odds": 2.16,
-   "ev": -15.2
+   "ev": -15.2,
+   "_espn_tried": true
   },
   {
    "div": "SP2",
@@ -954,6 +977,27 @@
   {
    "sport": "농구",
    "league": "NCAA 남자농구",
+   "kickoff": "12/07 05:30",
+   "kickoff_unix": 1796589000,
+   "home": "Central Connecticut Blue Devils",
+   "away": "Brown Bears",
+   "mkt": "AH",
+   "pick": "원정 -4.5",
+   "key": "AHA",
+   "line": -4.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.84,
+   "fair_odds": 1.92,
+   "ev": 0.3,
+   "book": "DraftKings",
+   "event_id": "401911315",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641577103
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
    "kickoff": "12/07 06:00",
    "kickoff_unix": 1796590800,
    "home": "Washington State Cougars",
@@ -1055,6 +1099,69 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641579922
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/07 06:00",
+   "kickoff_unix": 1796590800,
+   "home": "North Texas Mean Green",
+   "away": "Mississippi Valley State Delta Devils",
+   "mkt": "AH",
+   "pick": "홈 -22.5",
+   "key": "AHH",
+   "line": -22.5,
+   "best_odds": 1.9,
+   "pin_odds": 1.87,
+   "fair_odds": 1.95,
+   "ev": -2.5,
+   "book": "DraftKings",
+   "event_id": "401925833",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641579921
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/07 06:00",
+   "kickoff_unix": 1796590800,
+   "home": "James Madison Dukes",
+   "away": "Longwood Lancers",
+   "mkt": "AH",
+   "pick": "원정 +9.5",
+   "key": "AHA",
+   "line": 9.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.926,
+   "fair_odds": 2.0,
+   "ev": -3.7,
+   "book": "DraftKings",
+   "event_id": "401922050",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641577106
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/07 06:00",
+   "kickoff_unix": 1796590800,
+   "home": "Texas A&M Aggies",
+   "away": "Arkansas-Pine Bluff Golden Lions",
+   "mkt": "OU",
+   "pick": "오버 169.5",
+   "key": "O",
+   "line": 169.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.917,
+   "fair_odds": 2.02,
+   "ev": -4.1,
+   "book": "DraftKings",
+   "event_id": "401920812",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641577104
   },
   {
    "sport": "미식축구",

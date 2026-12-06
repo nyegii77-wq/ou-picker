@@ -79,6 +79,29 @@
    "score": "2-0",
    "pnl": -1.0,
    "result": "미적중"
+  },
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/07 05:30",
+   "kickoff_unix": 1796589000,
+   "date_uk": "06/12/2026",
+   "home": "Famalicao",
+   "away": "Academico Viseu",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "avg_odds": 1.77,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": 3.6,
+   "pin_id": 1641376925,
+   "book": "football-data",
+   "event_id": "401885380",
+   "sport_code": "soccer",
+   "league_code": "por.1"
   }
  ]
 }
