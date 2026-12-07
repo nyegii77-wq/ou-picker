@@ -18,7 +18,10 @@
    "pin_odds": 1.877,
    "fair_odds": 1.92,
    "ev": 1.8,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "SP2",
@@ -931,7 +934,10 @@
    "pin_odds": 2.1,
    "fair_odds": 2.16,
    "ev": -15.2,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "5-6",
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "SP2",
