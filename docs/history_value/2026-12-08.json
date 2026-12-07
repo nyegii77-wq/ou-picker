@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-12-08",
+ "date": "12월 08일 (화) 경기",
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/08 02:00",
+   "kickoff_unix": 1796662800,
+   "date_uk": "07/12/2026",
+   "home": "Panetolikos",
+   "away": "Atromitos",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "avg_odds": 1.66,
+   "pin_odds": 1.571,
+   "fair_odds": 1.64,
+   "ev": 3.9,
+   "pin_id": 1640973217,
+   "book": "football-data",
+   "event_id": "401896715",
+   "sport_code": "soccer",
+   "league_code": "gre.1"
+  }
+ ]
+}

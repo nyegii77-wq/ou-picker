@@ -1,0 +1,43 @@
+{
+ "date_key": "2026-12-08",
+ "date": "12월 08일 (화) 경기",
+ "picks": [
+  {
+   "sport": "축구",
+   "league": "덴마크 1부",
+   "progress": 77,
+   "kickoff": "12/08 03:00",
+   "kickoff_unix": 1796666400,
+   "home": "Viborg",
+   "away": "Sønderjyske",
+   "home_n": 8,
+   "away_n": 7,
+   "home_scored": "1.62",
+   "home_conceded": "0.75",
+   "home_total": "2.62",
+   "away_scored": "1.00",
+   "away_conceded": "2.57",
+   "away_total": "3.32",
+   "home_diff": -0.88,
+   "away_diff": -0.18,
+   "goal_sum": "2.62",
+   "concede_sum": "3.32",
+   "goal_diff": -0.88,
+   "concede_diff": -0.18,
+   "line": 3.5,
+   "line_src": "book",
+   "side": "UNDER",
+   "score": 0.66,
+   "odds_over": 2.05,
+   "odds_under": 1.74,
+   "pick_odds": 1.74,
+   "provider": "DraftKings",
+   "event_id": "401874729",
+   "sport_code": "soccer",
+   "league_code": "den.1",
+   "favorite": true,
+   "rank": 1,
+   "p_hit": 0.597
+  }
+ ]
+}
