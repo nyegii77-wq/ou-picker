@@ -90,7 +90,10 @@
    "ev": -15.2,
    "event_id": "401875011",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "result": "적중",
+   "score": "2-1",
+   "pnl": 0.77
   },
   {
    "div": "SP2",
@@ -110,7 +113,10 @@
    "ev": -2.2,
    "event_id": "401883098",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "result": "적중",
+   "score": "4-1",
+   "pnl": 0.75
   },
   {
    "sport": "하키",
