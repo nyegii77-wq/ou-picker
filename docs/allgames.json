@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-08",
  "date": "12월 08일 (화) 경기",
- "generated_at": "2026-12-07 23:33 KST",
+ "generated_at": "2026-12-08 07:39 KST",
  "picks": [
   {
    "div": "SP2",
@@ -22,9 +22,9 @@
    "event_id": "401882293",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "result": "미적중",
    "score": "4-3",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "G1",
@@ -45,9 +45,9 @@
    "event_id": "401896715",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "result": "미적중",
    "score": "2-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "T1",
@@ -68,9 +68,9 @@
    "event_id": "401888235",
    "sport_code": "soccer",
    "league_code": "tur.1",
-   "result": "적특",
    "score": "1-1",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "div": "I1",
@@ -91,9 +91,9 @@
    "event_id": "401875011",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "div": "SP2",
@@ -114,9 +114,9 @@
    "event_id": "401883098",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "result": "적중",
    "score": "4-1",
-   "pnl": 0.75
+   "pnl": 0.75,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -138,9 +138,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641442211,
-   "result": "적중",
    "score": "1-2",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "I1",
@@ -161,9 +161,9 @@
    "event_id": "401875107",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "result": "적중",
    "score": "3-1",
-   "pnl": 0.73
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "div": "SP1",
@@ -184,9 +184,9 @@
    "event_id": "401882778",
    "sport_code": "soccer",
    "league_code": "esp.1",
-   "result": "적중",
    "score": "6-1",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "P1",
@@ -207,9 +207,9 @@
    "event_id": "401885384",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "미적중",
    "score": "4-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
