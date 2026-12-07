@@ -277,6 +277,8 @@ function kt(m) {
   return Date.UTC(y, x[1] - 1, x[2], x[3] - 9, x[4]) / 1000;
 }
 const byTime = a => a.slice().sort((p, q) => kt(p) - kt(q));
+// 라이브 운영 시작일 — 이 날짜 이후 기록만 표시 (이전 백테스트는 데이터만 보관, 화면엔 숨김)
+const SINCE = "2026-12-06";
 // ---- 경기 정렬 설정 (시간순 / 적중확률순), 날짜 넘겨도·앱 다시 켜도 유지 ----
 let SORT = (() => { try { return localStorage.getItem("oupick_sort") || "time"; } catch (e) { return "time"; } })();
 const sortPicks = ps => SORT === "prob"
@@ -339,7 +341,8 @@ function drawCal(md = "v") {
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
-  document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')">‹</button>
+  const prevOff = (md === "a" || md === "v") && ym <= SINCE.slice(0, 7);   // 12월 이전으론 못 넘어감
+  document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button ${prevOff ? "disabled style='opacity:.25'" : `onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')"`}>‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
     <div class="meta" style="margin:8px 0 0">● 초록: 적중 많음 · 빨강: 미적중 많음 · 노랑: 대기/같음</div></div>`;
@@ -462,7 +465,7 @@ function loadVal() {
   Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_all/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     VTODAY = v;
-    VH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);
+    VH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     VREADY = true;
     showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : [])));
   });
@@ -501,7 +504,7 @@ function loadAllGames() {
   Promise.all([fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     ATODAY = v;
-    AH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);
+    AH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     AREADY = true;
     showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : [])));
   });
