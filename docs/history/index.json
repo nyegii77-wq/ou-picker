@@ -3,10 +3,10 @@
   "date_key": "2026-12-08",
   "date": "12월 08일 (화) 경기",
   "picks": {
-   "hit": 0,
+   "hit": 1,
    "miss": 0,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "축구",
@@ -43,7 +43,10 @@
      "league_code": "den.1",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.597
+     "p_hit": 0.597,
+     "final_total": 2,
+     "final_score": "2-0",
+     "result": "적중"
     }
    ]
   }
