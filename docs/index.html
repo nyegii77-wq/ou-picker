@@ -336,7 +336,7 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : (r.picks ? (c2 => c2.h - c2.m)(countRes(r.picks)) : (r.h != null ? r.h - r.m : 0));
+    const sc = !r ? 0 : (r.picks ? (c2 => c2.h - c2.m)(countRes(md === "a" ? topPicks(r.picks) : r.picks)) : (r.h != null ? r.h - r.m : 0));   // 가치픽('a') 달력은 TOP1 기준
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
