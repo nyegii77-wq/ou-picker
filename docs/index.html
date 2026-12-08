@@ -148,8 +148,7 @@
     <div id="acal"></div>
     <div id="astats"></div>
     <h2 id="atitle">가치픽</h2>
-    <div class="meta" style="margin:-6px 0 10px">피나클 대비 우위(기대값 +2% 이상)인 경기만, 경기마다 가장 좋은 픽 1개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
-    <div id="asort" class="sortbar"></div>
+    <div class="meta" style="margin:-6px 0 10px">기대값 +2% 이상 경기 중 적중확률 가장 높은 TOP1 한 개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
     <div id="apicks"></div>
   </section>
 
@@ -285,7 +284,7 @@ const sortPicks = ps => SORT === "prob"
   ? ps.slice().sort((a, b) => probOf(b) - probOf(a) || (b.ev || 0) - (a.ev || 0) || oddsOf(a) - oddsOf(b))
   : byTime(ps);
 const sortBtns = () => `<button class="sortb${SORT === "time" ? " on" : ""}" onclick="setSort('time')">시간순</button><button class="sortb${SORT === "prob" ? " on" : ""}" onclick="setSort('prob')">적중확률순</button>`;
-function drawSortBtns() { for (const id of ["asort", "vsort"]) { const el = document.getElementById(id); if (el) el.innerHTML = sortBtns(); } }
+function drawSortBtns() { const el = document.getElementById("vsort"); if (el) el.innerHTML = sortBtns(); }   // 정렬 토글은 전체픽만 (가치픽은 TOP1 하나)
 function setSort(s) {
   SORT = s;
   try { localStorage.setItem("oupick_sort", s); } catch (e) {}
@@ -487,7 +486,7 @@ function showADay(key) {
   const d = (ATODAY && ATODAY.date_key === key) ? ATODAY : AH.find(x => x.date_key === key);
   if (needDay(d, key, () => { if (ASEL === key) showADay(key); })) { document.getElementById("apicks").innerHTML = `<div class="empty">불러오는 중…</div>`; return; }
   document.getElementById("atitle").textContent = key === todayKST() ? "오늘의 가치픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 가치픽`;
-  const ps = (d && d.picks) || [], c = countRes(ps);
+  const ps = (d && d.picks) || [], top = topPicks(ps), c = countRes(top);   // 가치픽은 TOP1만
   const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";
   document.getElementById("astats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
     ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
@@ -495,8 +494,7 @@ function showADay(key) {
     <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
   document.getElementById("apicks").innerHTML = (d && d.backtest ? `<div class="meta" style="margin:-4px 0 10px">📊 백테스트 기록: 전날 23:30 기준(경기 전 배당)으로 다시 계산 · 승무패+오버언더+핸디</div>` : "")
-    + (ps.length ? sortPicks(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 피나클 대비 우위인 경기가 없어요.</div>`);
-  drawSortBtns();
+    + (top.length ? top.map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 가치픽이 없어요.</div>`);
   setTimeout(fitNames, 50);
 }
 function loadAllGames() {
