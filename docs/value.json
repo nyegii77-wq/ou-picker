@@ -1,9 +1,9 @@
 {
  "date": "12월 08일 (화) 경기",
  "date_key": "2026-12-08",
- "generated_at": "2026-12-08 07:39 KST",
- "pinnacle_events": 994,
- "matched": 21,
+ "generated_at": "2026-12-08 16:53 KST",
+ "pinnacle_events": 726,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -53,9 +53,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1641427436,
-   "result": "적중",
    "score": "138-110",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -77,55 +77,12 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641619067,
-   "result": "미적중",
    "score": "86-45",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/08 11:00",
-   "kickoff_unix": 1796695200,
-   "home": "Oklahoma Sooners",
-   "away": "Alabama State Hornets",
-   "mkt": "AH",
-   "pick": "원정 +25.5",
-   "key": "AHA",
-   "line": 25.5,
-   "best_odds": 1.93,
-   "pin_odds": 1.769,
-   "fair_odds": 1.85,
-   "ev": 4.3,
-   "book": "DraftKings",
-   "event_id": "401906810",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1641619067
-  },
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/08 09:00",
-   "kickoff_unix": 1796688000,
-   "home": "Indiana Pacers",
-   "away": "Miami Heat",
-   "mkt": "AH",
-   "pick": "홈 -2.5",
-   "key": "AHH",
-   "line": -2.5,
-   "best_odds": 1.89,
-   "pin_odds": 1.769,
-   "fair_odds": 1.82,
-   "ev": 4.1,
-   "book": "DraftKings",
-   "event_id": "401937103",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1641427436
-  }
- ]
+ "all": []
 }
