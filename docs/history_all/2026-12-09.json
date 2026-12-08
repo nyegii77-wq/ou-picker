@@ -89,7 +89,10 @@
    "ev": -2.8,
    "event_id": "401880110",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -109,7 +112,10 @@
    "ev": -4.5,
    "event_id": "401880108",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "1-2",
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -129,7 +135,10 @@
    "ev": -8.0,
    "event_id": "401880107",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "1-1",
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "E1",
