@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-09",
  "date": "12월 09일 (수) 경기",
- "generated_at": "2026-12-08 23:31 KST",
+ "generated_at": "2026-12-09 04:53 KST",
  "picks": [
   {
    "div": "I2",
@@ -22,9 +22,9 @@
    "event_id": "401899508",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "미적중",
    "score": "3-3",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "I2",
@@ -186,6 +186,27 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641842895
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/09 08:30",
+   "kickoff_unix": 1796772600,
+   "home": "St. John's Red Storm",
+   "away": "Wagner Seahawks",
+   "mkt": "OU",
+   "pick": "언더 142.5",
+   "key": "U",
+   "line": 142.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.909,
+   "fair_odds": 2.0,
+   "ev": -3.7,
+   "book": "DraftKings",
+   "event_id": "401920684",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641717599
   },
   {
    "sport": "농구",
@@ -585,6 +606,48 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507651
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/09 09:00",
+   "kickoff_unix": 1796774400,
+   "home": "Manhattan Jaspers",
+   "away": "Loyola Maryland Greyhounds",
+   "mkt": "AH",
+   "pick": "홈 -5.5",
+   "key": "AHH",
+   "line": -5.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.855,
+   "fair_odds": 1.93,
+   "ev": -2.0,
+   "book": "DraftKings",
+   "event_id": "401921269",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641717601
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/09 09:00",
+   "kickoff_unix": 1796774400,
+   "home": "Saint Joseph's Hawks",
+   "away": "Boston University Terriers",
+   "mkt": "OU",
+   "pick": "언더 145.5",
+   "key": "U",
+   "line": 145.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.833,
+   "fair_odds": 1.92,
+   "ev": 0.7,
+   "book": "DraftKings",
+   "event_id": "401920198",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641718201
   },
   {
    "sport": "농구",
@@ -1026,6 +1089,27 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718229
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/09 11:00",
+   "kickoff_unix": 1796781600,
+   "home": "Colorado State Rams",
+   "away": "Queens University Royals",
+   "mkt": "OU",
+   "pick": "오버 165.5",
+   "key": "O",
+   "line": 165.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.833,
+   "fair_odds": 1.93,
+   "ev": -1.7,
+   "book": "DraftKings",
+   "event_id": "401922234",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641795241
   },
   {
    "sport": "농구",
