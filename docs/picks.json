@@ -1,12 +1,14 @@
 {
- "date": "12월 08일 (화) 경기",
- "generated_at": "2026-12-08 16:52 KST",
- "total_matches": 56,
- "analysed": 13,
+ "date": "12월 09일 (수) 경기",
+ "generated_at": "2026-12-08 23:30 KST",
+ "total_matches": 108,
+ "analysed": 70,
  "sports": [
-  "축구"
+  "농구",
+  "축구",
+  "하키"
  ],
- "date_key": "2026-12-08",
+ "date_key": "2026-12-09",
  "min_progress": 50,
  "picks": [],
  "all": []
