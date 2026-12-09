@@ -126,6 +126,7 @@
   <div class="tabs">
     <button id="t-every" class="on" onclick="show('every')">가치픽</button>
     <button id="t-val" onclick="show('val')">전체픽</button>
+    <button id="t-hockey" onclick="show('hockey')">하키</button>
   </div>
 
 
@@ -165,6 +166,15 @@
     <div id="dstats"></div>
     <div id="hist"><div class="empty">불러오는 중…</div></div>
   </section>
+  <section id="v-hockey" hidden>
+    <button class="calbtn" id="kcalbtn" onclick="toggleCal('k')">📅 날짜 선택</button>
+    <div id="kcal"></div>
+    <div id="kstats"></div>
+    <h2 id="ktitle">하키</h2>
+    <div class="meta" style="margin:-6px 0 10px">하키(NHL) 경기만 모아보기 · 경기마다 피나클 대비 가장 좋은 픽 1개 · 승무패+핸디+오버언더</div>
+    <div id="ksort" class="sortbar"></div>
+    <div id="kpicks"></div>
+  </section>
 </main>
 <script>
 const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
@@ -189,7 +199,7 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["all", "hist", "val", "pro", "every"]) {
+  for (const k of ["all", "hist", "val", "pro", "every", "hockey"]) {
     if (!document.getElementById("t-" + k)) { document.getElementById("v-" + k).hidden = true; continue; }
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
@@ -200,8 +210,10 @@ function show(v) {
   if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []))); else loadVal(); }
   if (v === "every") { if (allLoaded && AREADY) showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : []))); else loadAllGames(); }
   if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []))); else loadPro(); }
+  if (v === "hockey") { if (hkLoaded && HKREADY) showHKDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : []))); else loadHockey(); }
 }
-let HREADY = false, VREADY = false, PREADY = false;
+let HREADY = false, VREADY = false, PREADY = false, HKREADY = false;
+let hkLoaded = false, HKH = [], HKTODAY = null, HKSEL = null, HKCALM = null;
 function latestKey(list) {
   const ks = list.map(x => x.date_key).filter(Boolean).sort();
   return ks.length ? ks[ks.length - 1] : todayKST();
@@ -284,12 +296,13 @@ const sortPicks = ps => SORT === "prob"
   ? ps.slice().sort((a, b) => probOf(b) - probOf(a) || (b.ev || 0) - (a.ev || 0) || oddsOf(a) - oddsOf(b))
   : byTime(ps);
 const sortBtns = () => `<button class="sortb${SORT === "time" ? " on" : ""}" onclick="setSort('time')">시간순</button><button class="sortb${SORT === "prob" ? " on" : ""}" onclick="setSort('prob')">적중확률순</button>`;
-function drawSortBtns() { const el = document.getElementById("vsort"); if (el) el.innerHTML = sortBtns(); }   // 정렬 토글은 전체픽만 (가치픽은 TOP1 하나)
+function drawSortBtns() { for (const id of ["vsort", "ksort"]) { const el = document.getElementById(id); if (el) el.innerHTML = sortBtns(); } }   // 정렬 토글: 전체픽·하키 (가치픽은 TOP1 하나라 제외)
 function setSort(s) {
   SORT = s;
   try { localStorage.setItem("oupick_sort", s); } catch (e) {}
   if (!document.getElementById("v-every").hidden && ASEL) showADay(ASEL);
   else if (!document.getElementById("v-val").hidden && VSEL) showVDay(VSEL);
+  else if (!document.getElementById("v-hockey").hidden && HKSEL) showHKDay(HKSEL);
   else drawSortBtns();
 }
 function mergedList(ou, vrec, withFoot) {
@@ -311,7 +324,7 @@ function countRes(list) {
 }
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
 // 달력 공통: v = 추천픽, p = 프로토
-const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}, a: {cal: "acal", btn: "acalbtn", title: "atitle"}};
+const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}, a: {cal: "acal", btn: "acalbtn", title: "atitle"}, k: {cal: "kcal", btn: "kcalbtn", title: "ktitle"}};
 let AH = [], ATODAY = null, ASEL = null, ACALM = null, allLoaded = false, AREADY = false;
 let HH = [], HSEL = null, HCALM = null;
 let PH = [], PTODAY = null, PSEL = null, PCALM = null;
@@ -323,11 +336,12 @@ function toggleCal(md = "v") {
   if (md === "p") PCALM = (PSEL || todayKST()).slice(0, 7);
   else if (md === "h") HCALM = (HSEL || todayKST()).slice(0, 7);
   else if (md === "a") ACALM = (ASEL || todayKST()).slice(0, 7);
+  else if (md === "k") HKCALM = (HKSEL || todayKST()).slice(0, 7);
   else CALM = (VSEL || todayKST()).slice(0, 7);
   drawCal(md);
 }
 function drawCal(md = "v") {
-  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"], a: [ACALM, AH, ATODAY, ASEL, "showADay", "ACALM"]}[md];
+  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"], a: [ACALM, AH, ATODAY, ASEL, "showADay", "ACALM"], k: [HKCALM, HKH, HKTODAY, HKSEL, "showHKDay", "HKCALM"]}[md];
   const [ym, H, T, SEL, showFn, mv] = M, c = CX[md];
   const [y, m] = ym.split("-").map(Number);
   const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), nd = new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -340,7 +354,7 @@ function drawCal(md = "v") {
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
-  const prevOff = (md === "a" || md === "v") && ym <= SINCE.slice(0, 7);   // 12월 이전으론 못 넘어감
+  const prevOff = (md === "a" || md === "v" || md === "k") && ym <= SINCE.slice(0, 7);   // 12월 이전으론 못 넘어감
   document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button ${prevOff ? "disabled style='opacity:.25'" : `onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')"`}>‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
@@ -468,6 +482,34 @@ function loadVal() {
     VREADY = true;
     showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : [])));
   });
+}
+
+// ---- 하키: 전체픽을 하키로만 거른 뷰 (라이브 12/6~, 과거 백테스트엔 하키 없음) ----
+function loadHockey() {
+  if (hkLoaded) return; hkLoaded = true;
+  Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
+               fetch("history_hockey/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
+    HKTODAY = v ? {date_key: v.date_key, picks: (v.picks || []).filter(p => p.sport_code === "hockey")} : null;
+    HKH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
+    HKREADY = true;
+    showHKDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : [])));
+  });
+}
+function showHKDay(key) {
+  HKSEL = key;
+  document.getElementById("kcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
+  const d = (HKTODAY && HKTODAY.date_key === key) ? HKTODAY : HKH.find(x => x.date_key === key);
+  document.getElementById("ktitle").textContent = key === todayKST() ? "오늘의 하키" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 하키`;
+  const ps = (d && d.picks) || [], c = countRes(ps);
+  const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";
+  document.getElementById("kstats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
+    ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
+    <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
+    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
+    <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
+  document.getElementById("kpicks").innerHTML = ps.length ? sortPicks(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 하키 경기가 없어요.</div>`;
+  drawSortBtns();
+  setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
 

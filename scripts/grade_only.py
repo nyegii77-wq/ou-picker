@@ -18,4 +18,10 @@ try:
     proto.grade(now)
 except Exception as e:  # noqa: BLE001
     print('프로토 채점 실패', repr(e)[:100])
+# 종목별(하키) 기록을 전체픽에서 다시 뽑아 최신화
+try:
+    import derive_sport_history  # noqa: E402
+    derive_sport_history.main()
+except Exception as e:  # noqa: BLE001
+    print('하키 기록 갱신 실패', repr(e)[:100])
 print("채점 완료", now)
