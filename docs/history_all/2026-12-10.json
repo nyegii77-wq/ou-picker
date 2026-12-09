@@ -252,7 +252,10 @@
    "ev": 9.0,
    "event_id": "401883122",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "score": "1-0",
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "div": "SP2",
@@ -272,7 +275,10 @@
    "ev": -9.6,
    "event_id": "401883120",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SP2",
@@ -292,7 +298,10 @@
    "ev": -0.9,
    "event_id": "401883142",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "score": "0-2",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
