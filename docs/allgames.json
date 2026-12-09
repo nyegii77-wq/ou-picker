@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-10",
  "date": "12월 10일 (목) 경기",
- "generated_at": "2026-12-09 23:34 KST",
+ "generated_at": "2026-12-10 03:10 KST",
  "picks": [
   {
    "sport": "농구",
@@ -603,6 +603,27 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641576998
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/10 09:00",
+   "kickoff_unix": 1796860800,
+   "home": "East Carolina Pirates",
+   "away": "Coastal Carolina Chanticleers",
+   "mkt": "AH",
+   "pick": "홈 -5.5",
+   "key": "AHH",
+   "line": -5.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.893,
+   "fair_odds": 1.96,
+   "ev": -2.8,
+   "book": "DraftKings",
+   "event_id": "401918982",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641797935
   },
   {
    "sport": "농구",
