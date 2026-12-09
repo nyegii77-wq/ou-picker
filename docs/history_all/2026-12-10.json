@@ -87,7 +87,10 @@
    "ev": -3.3,
    "event_id": "401899505",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "I2",
@@ -107,7 +110,10 @@
    "ev": 1.5,
    "event_id": "401899504",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "I2",
@@ -127,7 +133,10 @@
    "ev": 0.8,
    "event_id": "401899501",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
