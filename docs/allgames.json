@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-09",
  "date": "12월 09일 (수) 경기",
- "generated_at": "2026-12-09 04:53 KST",
+ "generated_at": "2026-12-09 13:23 KST",
  "picks": [
   {
    "div": "I2",
@@ -45,9 +45,9 @@
    "event_id": "401899500",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "적중",
    "score": "1-0",
-   "pnl": 0.7
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -68,9 +68,9 @@
    "event_id": "401880111",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "2-2",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -91,9 +91,9 @@
    "event_id": "401880110",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "미적중",
    "score": "2-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -114,9 +114,9 @@
    "event_id": "401880108",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-2",
-   "pnl": 0.83
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -137,9 +137,9 @@
    "event_id": "401880107",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.85
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -160,9 +160,9 @@
    "event_id": "401880105",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "2-0",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -183,9 +183,9 @@
    "event_id": "401880106",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "미적중",
    "score": "0-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -207,9 +207,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641842895,
-   "result": "적중",
    "score": "84-78",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -231,9 +231,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717599,
-   "result": "적중",
    "score": "85-55",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -255,9 +255,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1641804922,
-   "result": "적중",
    "score": "97-111",
-   "pnl": 0.85
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -279,9 +279,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718200,
-   "result": "적중",
    "score": "77-91",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -303,9 +303,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718199,
-   "result": "미적중",
    "score": "70-42",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -327,9 +327,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641713750,
-   "result": "미적중",
    "score": "67-76",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -351,9 +351,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717609,
-   "result": "적중",
    "score": "88-82",
-   "pnl": 0.96
+   "pnl": 0.96,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -375,9 +375,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718202,
-   "result": "적중",
    "score": "68-73",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -399,9 +399,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641846102,
-   "result": "적중",
    "score": "59-69",
-   "pnl": 0.9
+   "pnl": 0.9,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -423,9 +423,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641846103,
-   "result": "미적중",
    "score": "89-70",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -447,9 +447,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718203,
-   "result": "미적중",
    "score": "93-64",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -471,9 +471,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641713749,
-   "result": "적중",
    "score": "80-46",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -495,9 +495,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641713752,
-   "result": "미적중",
    "score": "62-68",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -519,9 +519,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717600,
-   "result": "적중",
    "score": "106-64",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -543,9 +543,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718198,
-   "result": "미적중",
    "score": "81-57",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -567,9 +567,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641713751,
-   "result": "미적중",
    "score": "93-56",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -591,9 +591,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507649,
-   "result": "적중",
    "score": "3-5",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -615,9 +615,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641508918,
-   "result": "적중",
    "score": "6-1",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -639,9 +639,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507650,
-   "result": "적중",
    "score": "7-3",
-   "pnl": 0.74
+   "pnl": 0.74,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -663,9 +663,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507523,
-   "result": "적중",
    "score": "6-0",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -687,9 +687,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507651,
-   "result": "적중",
    "score": "4-3",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -711,9 +711,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717601,
-   "result": "적중",
    "score": "74-63",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -735,9 +735,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718201,
-   "result": "적중",
    "score": "74-63",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -759,9 +759,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718217,
-   "result": "미적중",
    "score": "79-38",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -783,9 +783,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717612,
-   "result": "미적중",
    "score": "75-42",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -807,9 +807,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717611,
-   "result": "미적중",
    "score": "74-57",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -831,9 +831,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641508928,
-   "result": "미적중",
    "score": "5-3",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -855,9 +855,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717618,
-   "result": "적중",
    "score": "83-41",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -879,9 +879,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718222,
-   "result": "적중",
    "score": "69-98",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -903,9 +903,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718219,
-   "result": "미적중",
    "score": "60-70",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -927,9 +927,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717619,
-   "result": "미적중",
    "score": "84-76",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -951,9 +951,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718225,
-   "result": "미적중",
    "score": "57-51",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -975,9 +975,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641713768,
-   "result": "미적중",
    "score": "88-51",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -999,9 +999,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641518266,
-   "result": "미적중",
    "score": "5-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1023,9 +1023,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641518265,
-   "result": "적중",
    "score": "6-5",
-   "pnl": 0.74
+   "pnl": 0.74,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -1047,9 +1047,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641507546,
-   "result": "적중",
    "score": "1-5",
-   "pnl": 0.74
+   "pnl": 0.74,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1092,9 +1092,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718236,
-   "result": "미적중",
    "score": "91-64",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1116,9 +1116,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641849776,
-   "result": "적중",
    "score": "93-68",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1140,9 +1140,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641791328,
-   "result": "미적중",
    "score": "58-65",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1164,9 +1164,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641725662,
-   "result": "적중",
    "score": "62-65",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1188,9 +1188,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717624,
-   "result": "적중",
    "score": "70-54",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1212,9 +1212,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641717622,
-   "result": "적중",
    "score": "81-66",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1236,9 +1236,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641718229,
-   "result": "미적중",
    "score": "74-52",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1260,9 +1260,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641795241,
-   "result": "적중",
    "score": "88-85",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "sport": "농구",
