@@ -127,6 +127,7 @@
     <button id="t-every" class="on" onclick="show('every')">가치픽</button>
     <button id="t-val" onclick="show('val')">전체픽</button>
     <button id="t-hockey" onclick="show('hockey')">하키</button>
+    <button id="t-hockval" onclick="show('hockval')">하키 가치픽</button>
   </div>
 
 
@@ -175,6 +176,14 @@
     <div id="ksort" class="sortbar"></div>
     <div id="kpicks"></div>
   </section>
+  <section id="v-hockval" hidden>
+    <button class="calbtn" id="kvcalbtn" onclick="toggleCal('kv')">📅 날짜 선택</button>
+    <div id="kvcal"></div>
+    <div id="kvstats"></div>
+    <h2 id="kvtitle">하키 가치픽</h2>
+    <div class="meta" style="margin:-6px 0 10px">하키 경기 중 적중확률(피나클 공정확률) 가장 높은 TOP1 한 경기</div>
+    <div id="kvpicks"></div>
+  </section>
 </main>
 <script>
 const f = n => (n > 0 ? "+" : "") + n.toFixed(2);
@@ -199,7 +208,7 @@ const resTag = r => !r ? `<span class="tag wait">대기</span>`
   : `<span class="tag push">${esc(r)}</span>`;
 
 function show(v) {
-  for (const k of ["all", "hist", "val", "pro", "every", "hockey"]) {
+  for (const k of ["all", "hist", "val", "pro", "every", "hockey", "hockval"]) {
     if (!document.getElementById("t-" + k)) { document.getElementById("v-" + k).hidden = true; continue; }
     document.getElementById("v-" + k).hidden = k !== v;
     document.getElementById("t-" + k).classList.toggle("on", k === v);
@@ -210,10 +219,11 @@ function show(v) {
   if (v === "val") { if (valLoaded && VREADY) showVDay(latestKey(VH.concat(VTODAY ? [VTODAY] : []))); else loadVal(); }
   if (v === "every") { if (allLoaded && AREADY) showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : []))); else loadAllGames(); }
   if (v === "pro") { if (proLoaded && PREADY) showPDay(latestKey(PH.concat(PTODAY ? [PTODAY] : []))); else loadPro(); }
-  if (v === "hockey") { if (hkLoaded && HKREADY) showHKDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : []))); else loadHockey(); }
+  if (v === "hockey") ensureHockey(() => showHKDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : []))));
+  if (v === "hockval") ensureHockey(() => showHKVDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : []))));
 }
 let HREADY = false, VREADY = false, PREADY = false, HKREADY = false;
-let hkLoaded = false, HKH = [], HKTODAY = null, HKSEL = null, HKCALM = null;
+let hkLoaded = false, HKH = [], HKTODAY = null, HKSEL = null, HKCALM = null, HKVSEL = null, HKVCALM = null;
 function latestKey(list) {
   const ks = list.map(x => x.date_key).filter(Boolean).sort();
   return ks.length ? ks[ks.length - 1] : todayKST();
@@ -324,7 +334,7 @@ function countRes(list) {
 }
 let valLoaded = false, VH = [], VSEL = null, CALM = null;
 // 달력 공통: v = 추천픽, p = 프로토
-const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}, a: {cal: "acal", btn: "acalbtn", title: "atitle"}, k: {cal: "kcal", btn: "kcalbtn", title: "ktitle"}};
+const CX = {v: {cal: "vcal", btn: "vcalbtn", title: "vtitle"}, p: {cal: "pcal", btn: "pcalbtn", title: "ptitle"}, h: {cal: "hcal", btn: "hcalbtn", title: "dstats"}, a: {cal: "acal", btn: "acalbtn", title: "atitle"}, k: {cal: "kcal", btn: "kcalbtn", title: "ktitle"}, kv: {cal: "kvcal", btn: "kvcalbtn", title: "kvtitle"}};
 let AH = [], ATODAY = null, ASEL = null, ACALM = null, allLoaded = false, AREADY = false;
 let HH = [], HSEL = null, HCALM = null;
 let PH = [], PTODAY = null, PSEL = null, PCALM = null;
@@ -337,11 +347,12 @@ function toggleCal(md = "v") {
   else if (md === "h") HCALM = (HSEL || todayKST()).slice(0, 7);
   else if (md === "a") ACALM = (ASEL || todayKST()).slice(0, 7);
   else if (md === "k") HKCALM = (HKSEL || todayKST()).slice(0, 7);
+  else if (md === "kv") HKVCALM = (HKVSEL || todayKST()).slice(0, 7);
   else CALM = (VSEL || todayKST()).slice(0, 7);
   drawCal(md);
 }
 function drawCal(md = "v") {
-  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"], a: [ACALM, AH, ATODAY, ASEL, "showADay", "ACALM"], k: [HKCALM, HKH, HKTODAY, HKSEL, "showHKDay", "HKCALM"]}[md];
+  const M = {v: [CALM, VH, VTODAY, VSEL, "showVDay", "CALM"], p: [PCALM, PH, PTODAY, PSEL, "showPDay", "PCALM"], h: [HCALM, HH, null, HSEL, "showDay", "HCALM"], a: [ACALM, AH, ATODAY, ASEL, "showADay", "ACALM"], k: [HKCALM, HKH, HKTODAY, HKSEL, "showHKDay", "HKCALM"], kv: [HKVCALM, HKH, HKTODAY, HKVSEL, "showHKVDay", "HKVCALM"]}[md];
   const [ym, H, T, SEL, showFn, mv] = M, c = CX[md];
   const [y, m] = ym.split("-").map(Number);
   const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), nd = new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -350,11 +361,11 @@ function drawCal(md = "v") {
   for (let i = 0; i < first; i++) cells += `<div></div>`;
   for (let d = 1; d <= nd; d++) {
     const k = `${ym}-${String(d).padStart(2, "0")}`, r = map[k];
-    const sc = !r ? 0 : (r.picks ? (c2 => c2.h - c2.m)(countRes(md === "a" ? topPicks(r.picks) : r.picks)) : (r.h != null ? r.h - r.m : 0));   // 가치픽('a') 달력은 TOP1 기준
+    const sc = !r ? 0 : (r.picks ? (c2 => c2.h - c2.m)(countRes(md === "a" || md === "kv" ? topPicks(r.picks) : r.picks)) : (r.h != null ? r.h - r.m : 0));   // 가치픽('a')·하키가치픽('kv') 달력은 TOP1 기준
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
-  const prevOff = (md === "a" || md === "v" || md === "k") && ym <= SINCE.slice(0, 7);   // 12월 이전으론 못 넘어감
+  const prevOff = (md === "a" || md === "v" || md === "k" || md === "kv") && ym <= SINCE.slice(0, 7);   // 12월 이전으론 못 넘어감
   document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button ${prevOff ? "disabled style='opacity:.25'" : `onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')"`}>‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
@@ -485,14 +496,17 @@ function loadVal() {
 }
 
 // ---- 하키: 전체픽을 하키로만 거른 뷰 (라이브 12/6~, 과거 백테스트엔 하키 없음) ----
-function loadHockey() {
-  if (hkLoaded) return; hkLoaded = true;
+// 하키·하키가치픽 두 메뉴가 같은 데이터(HKH/HKTODAY)를 공유
+function ensureHockey(cb) {
+  if (HKREADY) { cb(); return; }
+  if (hkLoaded) { setTimeout(() => ensureHockey(cb), 200); return; }   // 로딩 중이면 대기
+  hkLoaded = true;
   Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_hockey/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     HKTODAY = v ? {date_key: v.date_key, picks: (v.picks || []).filter(p => p.sport_code === "hockey")} : null;
     HKH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     HKREADY = true;
-    showHKDay(latestKey(HKH.concat(HKTODAY ? [HKTODAY] : [])));
+    cb();
   });
 }
 function showHKDay(key) {
@@ -509,6 +523,22 @@ function showHKDay(key) {
     <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
   document.getElementById("kpicks").innerHTML = ps.length ? sortPicks(ps).map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 하키 경기가 없어요.</div>`;
   drawSortBtns();
+  setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
+}
+// ---- 하키 가치픽: 하키 중 적중확률 1위 한 경기만 ----
+function showHKVDay(key) {
+  HKVSEL = key;
+  document.getElementById("kvcalbtn").textContent = `📅 ${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 (${WD[new Date(Date.parse(key + "T12:00:00Z")).getUTCDay()]}) ▾`;
+  const d = (HKTODAY && HKTODAY.date_key === key) ? HKTODAY : HKH.find(x => x.date_key === key);
+  document.getElementById("kvtitle").textContent = key === todayKST() ? "오늘의 하키 가치픽" : `${+key.slice(5, 7)}월 ${+key.slice(8, 10)}일 하키 가치픽`;
+  const top = topPicks((d && d.picks) || []), c = countRes(top);
+  const rate = c.h + c.m ? Math.round(c.h / (c.h + c.m) * 100) + "%" : "–";
+  document.getElementById("kvstats").innerHTML = `<div class="stats" style="margin-top:12px${c.w ? ";grid-template-columns:repeat(4,1fr)" : ""}">
+    ${c.w ? `<div class="stat"><b>${c.w}</b><span>대기</span></div>` : ""}
+    <div class="stat"><b style="color:var(--hit)">${c.h}</b><span>적중</span></div>
+    <div class="stat"><b style="color:var(--miss)">${c.m}</b><span>미적중</span></div>
+    <div class="stat"><b style="color:var(--accent)">${rate}</b><span>적중률</span></div></div>`;
+  document.getElementById("kvpicks").innerHTML = top.length ? top.map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 하키 경기가 없어요.</div>`;
   setTimeout(fitNames, 50); setTimeout(liveUpdate, 100);
 }
 
