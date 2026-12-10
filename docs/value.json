@@ -1,9 +1,9 @@
 {
  "date": "12월 10일 (목) 경기",
  "date_key": "2026-12-10",
- "generated_at": "2026-12-10 03:10 KST",
- "pinnacle_events": 945,
- "matched": 46,
+ "generated_at": "2026-12-10 16:37 KST",
+ "pinnacle_events": 640,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -29,9 +29,9 @@
    "event_id": "401899501",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "미적중",
    "score": "2-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -55,9 +55,9 @@
    "event_id": "401880104",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "미적중",
    "score": "3-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SP2",
@@ -81,9 +81,9 @@
    "event_id": "401883122",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "result": "적중",
    "score": "1-0",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -105,82 +105,12 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641797974,
-   "result": "미적중",
    "score": "77-80",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "div": "E1",
-   "league": "잉글랜드 챔피언십",
-   "kickoff": "12/10 04:45",
-   "kickoff_unix": 1796845500,
-   "date_uk": "09/12/2026",
-   "home": "Derby",
-   "away": "Bristol City",
-   "mkt": "OU",
-   "pick": "언더 2.5",
-   "key": "U",
-   "line": null,
-   "best_odds": 1.91,
-   "avg_odds": 1.82,
-   "pin_odds": 1.654,
-   "fair_odds": 1.71,
-   "ev": 11.7,
-   "pin_id": 1641561910,
-   "book": "football-data",
-   "event_id": "401880104",
-   "sport_code": "soccer",
-   "league_code": "eng.2"
-  },
-  {
-   "div": "SP2",
-   "league": "스페인 2부",
-   "kickoff": "12/10 05:00",
-   "kickoff_unix": 1796846400,
-   "date_uk": "09/12/2026",
-   "home": "Andorra",
-   "away": "Mallorca",
-   "mkt": "OU",
-   "pick": "언더 2.5",
-   "key": "U",
-   "line": null,
-   "best_odds": 1.91,
-   "avg_odds": 1.75,
-   "pin_odds": 1.699,
-   "fair_odds": 1.76,
-   "ev": 8.6,
-   "pin_id": 1641454431,
-   "book": "football-data",
-   "event_id": "401883122",
-   "sport_code": "soccer",
-   "league_code": "esp.2"
-  },
-  {
-   "div": "I2",
-   "league": "세리에B",
-   "kickoff": "12/10 04:00",
-   "kickoff_unix": 1796842800,
-   "date_uk": "09/12/2026",
-   "home": "Palermo",
-   "away": "Cremonese",
-   "mkt": "1X2",
-   "pick": "홈승",
-   "key": "H",
-   "line": null,
-   "best_odds": 1.88,
-   "avg_odds": 1.82,
-   "pin_odds": 1.714,
-   "fair_odds": 1.77,
-   "ev": 6.1,
-   "pin_id": 1640982323,
-   "book": "football-data",
-   "event_id": "401899501",
-   "sport_code": "soccer",
-   "league_code": "ita.2"
-  }
- ]
+ "all": []
 }
