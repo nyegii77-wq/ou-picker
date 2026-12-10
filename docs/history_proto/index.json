@@ -23,7 +23,10 @@
     "ev": -11.8,
     "gmTs": 260146,
     "matchSeq": 8284,
-    "sgl": true
+    "sgl": true,
+    "score": "86-81",
+    "pnl": 0.71,
+    "result": "적중"
    }
   ]
  },
