@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-11",
+ "date": "12월 11일 (금) 경기",
+ "picks": [
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/11 09:00",
+   "kickoff_unix": 1796947200,
+   "home": "Fordham Rams",
+   "away": "Bryant Bulldogs",
+   "mkt": "AH",
+   "pick": "원정 +13.5",
+   "key": "AHA",
+   "line": 13.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.84,
+   "fair_odds": 1.92,
+   "ev": 3.1,
+   "book": "DraftKings",
+   "event_id": "401911206",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641842810
+  }
+ ]
+}
