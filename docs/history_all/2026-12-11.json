@@ -722,6 +722,27 @@
    "pin_id": 1641631033
   },
   {
+   "sport": "농구",
+   "league": "NBA",
+   "kickoff": "12/11 11:00",
+   "kickoff_unix": 1796954400,
+   "home": "Phoenix Suns",
+   "away": "Oklahoma City Thunder",
+   "mkt": "OU",
+   "pick": "언더 222.5",
+   "key": "U",
+   "line": 222.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.926,
+   "fair_odds": 1.99,
+   "ev": -2.8,
+   "book": "Draft Kings",
+   "event_id": "401937113",
+   "sport_code": "basketball",
+   "league_code": "nba",
+   "pin_id": 1641415924
+  },
+  {
    "sport": "하키",
    "league": "NHL",
    "kickoff": "12/11 11:30",

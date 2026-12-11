@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-11",
  "date": "12월 11일 (금) 경기",
- "generated_at": "2026-12-10 23:34 KST",
+ "generated_at": "2026-12-11 09:39 KST",
  "picks": [
   {
    "div": "E2",
@@ -22,9 +22,9 @@
    "event_id": "401880702",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "적중",
    "score": "2-0",
-   "pnl": 0.7
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -46,9 +46,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1641837581,
-   "result": "적중",
    "score": "88-79",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -721,6 +721,27 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641631033
+  },
+  {
+   "sport": "농구",
+   "league": "NBA",
+   "kickoff": "12/11 11:00",
+   "kickoff_unix": 1796954400,
+   "home": "Phoenix Suns",
+   "away": "Oklahoma City Thunder",
+   "mkt": "OU",
+   "pick": "언더 222.5",
+   "key": "U",
+   "line": 222.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.926,
+   "fair_odds": 1.99,
+   "ev": -2.8,
+   "book": "Draft Kings",
+   "event_id": "401937113",
+   "sport_code": "basketball",
+   "league_code": "nba",
+   "pin_id": 1641415924
   },
   {
    "sport": "하키",

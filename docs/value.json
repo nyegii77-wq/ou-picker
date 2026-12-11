@@ -1,9 +1,9 @@
 {
  "date": "12월 11일 (금) 경기",
  "date_key": "2026-12-11",
- "generated_at": "2026-12-10 23:34 KST",
- "pinnacle_events": 1329,
- "matched": 41,
+ "generated_at": "2026-12-11 09:39 KST",
+ "pinnacle_events": 1391,
+ "matched": 19,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -31,27 +31,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/11 09:00",
-   "kickoff_unix": 1796947200,
-   "home": "Fordham Rams",
-   "away": "Bryant Bulldogs",
-   "mkt": "AH",
-   "pick": "원정 +13.5",
-   "key": "AHA",
-   "line": 13.5,
-   "best_odds": 1.98,
-   "pin_odds": 1.84,
-   "fair_odds": 1.92,
-   "ev": 3.1,
-   "book": "DraftKings",
-   "event_id": "401911206",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1641842810
-  }
- ]
+ "all": []
 }
