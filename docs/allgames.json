@@ -741,7 +741,10 @@
    "event_id": "401873109",
    "sport_code": "football",
    "league_code": "nfl",
-   "pin_id": 1641065557
+   "pin_id": 1641065557,
+   "result": "적중",
+   "score": "9-10",
+   "pnl": 0.96
   },
   {
    "sport": "농구",
