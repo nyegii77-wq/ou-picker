@@ -222,7 +222,10 @@
    "event_id": "401920385",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1641841003
+   "pin_id": 1641841003,
+   "result": "적중",
+   "score": "83-51",
+   "pnl": 0.91
   },
   {
    "sport": "농구",
