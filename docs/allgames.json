@@ -105,7 +105,10 @@
    "ev": -5.5,
    "event_id": "401876672",
    "sport_code": "soccer",
-   "league_code": "fra.2"
+   "league_code": "fra.2",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "F2",
