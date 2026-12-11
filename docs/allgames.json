@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-12",
  "date": "12월 12일 (토) 경기",
- "generated_at": "2026-12-11 23:31 KST",
+ "generated_at": "2026-12-12 00:47 KST",
  "picks": [
   {
    "div": "T1",
@@ -18,7 +18,8 @@
    "best_odds": 1.8,
    "pin_odds": 1.769,
    "fair_odds": 1.83,
-   "ev": -1.7
+   "ev": -1.7,
+   "_espn_tried": true
   },
   {
    "div": "D2",
@@ -445,6 +446,27 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1641717584
+  },
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/12 09:00",
+   "kickoff_unix": 1797033600,
+   "home": "NC State Wolfpack",
+   "away": "UNC Greensboro Spartans",
+   "mkt": "AH",
+   "pick": "홈 -23.5",
+   "key": "AHH",
+   "line": -23.5,
+   "best_odds": 1.93,
+   "pin_odds": 1.901,
+   "fair_odds": 1.97,
+   "ev": -2.4,
+   "book": "DraftKings",
+   "event_id": "401918963",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1641876622
   },
   {
    "sport": "농구",
@@ -1052,7 +1074,8 @@
    "best_odds": 1.91,
    "pin_odds": 1.893,
    "fair_odds": 1.96,
-   "ev": -2.3
+   "ev": -2.3,
+   "_espn_tried": true
   }
  ]
 }
