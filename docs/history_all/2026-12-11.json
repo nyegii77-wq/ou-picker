@@ -929,7 +929,10 @@
    "event_id": "401937116",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1641427431
+   "pin_id": 1641427431,
+   "score": "109-106",
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
