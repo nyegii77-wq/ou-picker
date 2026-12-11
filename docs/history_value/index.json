@@ -1,5 +1,34 @@
 [
  {
+  "date_key": "2026-12-12",
+  "date": "12월 12일 (토) 경기",
+  "picks": [
+   {
+    "div": "SP2",
+    "league": "스페인 2부",
+    "kickoff": "12/12 04:30",
+    "kickoff_unix": 1797017400,
+    "date_uk": "11/12/2026",
+    "home": "Almeria",
+    "away": "Albacete",
+    "mkt": "1X2",
+    "pick": "홈승",
+    "key": "H",
+    "line": null,
+    "best_odds": 1.95,
+    "avg_odds": 1.88,
+    "pin_odds": 1.833,
+    "fair_odds": 1.89,
+    "ev": 3.0,
+    "pin_id": 1641689056,
+    "book": "football-data",
+    "event_id": "401883094",
+    "sport_code": "soccer",
+    "league_code": "esp.2"
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-11",
   "date": "12월 11일 (금) 경기",
   "picks": [
