@@ -254,7 +254,10 @@
    "book": "football-data",
    "event_id": "401899492",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "result": "적중",
+   "score": "2-1",
+   "pnl": 0.84
   },
   {
    "sport": "농구",
