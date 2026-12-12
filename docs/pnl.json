@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-13 03:51 KST",
+ "updated_at": "2026-12-13 03:56 KST",
  "summary": {
-  "staked": 88000000,
-  "returned": 95258000,
-  "hit": 472,
+  "staked": 88100000,
+  "returned": 95456000,
+  "hit": 473,
   "miss": 340,
   "push": 68,
-  "wait": 9,
+  "wait": 8,
   "bets": 889,
-  "profit": 7258000,
-  "roi": 8.2
+  "profit": 7356000,
+  "roi": 8.3
  },
  "days": [
   {
@@ -2642,9 +2642,9 @@
   },
   {
    "date": "2026-12-13",
-   "staked": 400000,
-   "profit": -205000,
-   "cum": 7258000
+   "staked": 500000,
+   "profit": -107000,
+   "cum": 7356000
   }
  ]
 }

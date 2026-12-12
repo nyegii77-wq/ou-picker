@@ -132,7 +132,10 @@
    "book": "football-data",
    "event_id": "401874982",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "result": "적중",
+   "score": "0-1",
+   "pnl": 0.98
   },
   {
    "div": "B1",
