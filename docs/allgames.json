@@ -1787,7 +1787,10 @@
    "ev": -0.0,
    "event_id": "401878920",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "result": "적중",
+   "score": "4-2",
+   "pnl": 0.9
   },
   {
    "div": "F1",
@@ -1807,7 +1810,10 @@
    "ev": 0.4,
    "event_id": "401876376",
    "sport_code": "soccer",
-   "league_code": "fra.1"
+   "league_code": "fra.1",
+   "result": "적중",
+   "score": "1-0",
+   "pnl": 0.98
   },
   {
    "div": "F1",
@@ -1827,7 +1833,10 @@
    "ev": 0.5,
    "event_id": "401876374",
    "sport_code": "soccer",
-   "league_code": "fra.1"
+   "league_code": "fra.1",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "F1",
