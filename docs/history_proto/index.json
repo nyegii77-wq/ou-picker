@@ -264,7 +264,10 @@
     "ev": -10.0,
     "gmTs": 260147,
     "matchSeq": 8706,
-    "sgl": true
+    "sgl": true,
+    "score": "4-1",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
@@ -401,7 +404,10 @@
     "sgl": true,
     "event_id": "401874820",
     "sport_code": "soccer",
-    "league_code": "ita.1"
+    "league_code": "ita.1",
+    "score": "0-0",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
@@ -482,7 +488,10 @@
     "sgl": true,
     "event_id": "401884701",
     "sport_code": "soccer",
-    "league_code": "ger.1"
+    "league_code": "ger.1",
+    "score": "1-4",
+    "pnl": 0.98,
+    "result": "적중"
    },
    {
     "sport": "축구",
