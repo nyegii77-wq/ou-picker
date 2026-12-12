@@ -999,7 +999,10 @@
    "ev": -3.7,
    "event_id": "401876667",
    "sport_code": "soccer",
-   "league_code": "fra.2"
+   "league_code": "fra.2",
+   "score": "3-3",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "F2",
@@ -1019,7 +1022,10 @@
    "ev": -3.2,
    "event_id": "401876666",
    "sport_code": "soccer",
-   "league_code": "fra.2"
+   "league_code": "fra.2",
+   "score": "1-0",
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "div": "SP1",
@@ -1039,7 +1045,10 @@
    "ev": -2.6,
    "event_id": "401882771",
    "sport_code": "soccer",
-   "league_code": "esp.1"
+   "league_code": "esp.1",
+   "score": "3-3",
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "div": "SP2",
@@ -1059,7 +1068,10 @@
    "ev": -1.7,
    "event_id": "401883089",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "score": "3-3",
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "T1",
