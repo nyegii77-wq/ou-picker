@@ -871,7 +871,10 @@
    "event_id": "401909520",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1641897767
+   "pin_id": 1641897767,
+   "result": "적중",
+   "score": "71-79",
+   "pnl": 0.89
   },
   {
    "div": "B1",
@@ -891,7 +894,10 @@
    "ev": 3.0,
    "event_id": "401878922",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "result": "미적중",
+   "score": "2-2",
+   "pnl": -1
   },
   {
    "div": "E0",
