@@ -50,7 +50,10 @@
     "book": "football-data",
     "event_id": "401874761",
     "sport_code": "soccer",
-    "league_code": "ita.1"
+    "league_code": "ita.1",
+    "score": "1-0",
+    "pnl": 0.88,
+    "result": "적중"
    },
    {
     "div": "G1",
@@ -73,7 +76,10 @@
     "book": "football-data",
     "event_id": "401896713",
     "sport_code": "soccer",
-    "league_code": "gre.1"
+    "league_code": "gre.1",
+    "score": "4-0",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "div": "SP2",
