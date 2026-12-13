@@ -232,7 +232,10 @@
     "sgl": false,
     "event_id": "401875514",
     "sport_code": "soccer",
-    "league_code": "ned.1"
+    "league_code": "ned.1",
+    "score": "4-1",
+    "pnl": 0.89,
+    "result": "적중"
    },
    {
     "sport": "축구",
