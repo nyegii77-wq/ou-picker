@@ -3742,7 +3742,10 @@
    "ev": -3.5,
    "event_id": "401875518",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "score": "6-5",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "N1",
@@ -3762,7 +3765,10 @@
    "ev": -6.9,
    "event_id": "401875512",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "div": "E0",
