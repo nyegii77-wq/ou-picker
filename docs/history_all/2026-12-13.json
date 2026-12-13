@@ -3609,7 +3609,10 @@
    "ev": -5.3,
    "event_id": "401878919",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "3-0",
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "D2",
@@ -3652,7 +3655,10 @@
    "ev": -5.1,
    "event_id": "401885021",
    "sport_code": "soccer",
-   "league_code": "ger.2"
+   "league_code": "ger.2",
+   "score": "0-0",
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "SP1",
