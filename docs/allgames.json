@@ -153,7 +153,10 @@
    "ev": 0.0,
    "event_id": "401899499",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "result": "미적중",
+   "score": "4-3",
+   "pnl": -1
   },
   {
    "div": "D1",
