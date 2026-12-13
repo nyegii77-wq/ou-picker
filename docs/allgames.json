@@ -764,7 +764,10 @@
    "ev": -9.2,
    "event_id": "401876368",
    "sport_code": "soccer",
-   "league_code": "fra.1"
+   "league_code": "fra.1",
+   "result": "적중",
+   "score": "1-2",
+   "pnl": 0.73
   },
   {
    "div": "I1",
@@ -784,7 +787,10 @@
    "ev": -3.4,
    "event_id": "401875028",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "result": "미적중",
+   "score": "1-1",
+   "pnl": -1
   },
   {
    "div": "SP1",
