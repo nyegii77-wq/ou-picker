@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-13 19:09 KST",
+ "updated_at": "2026-12-13 19:14 KST",
  "summary": {
   "staked": 88900000,
   "returned": 96215000,
   "hit": 477,
   "miss": 344,
   "push": 68,
-  "wait": 2,
-  "bets": 891,
+  "wait": 6,
+  "bets": 895,
   "profit": 7315000,
   "roi": 8.2
  },
