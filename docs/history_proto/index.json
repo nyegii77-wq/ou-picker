@@ -23,7 +23,10 @@
     "ev": -6.2,
     "gmTs": 260147,
     "matchSeq": 8860,
-    "sgl": true
+    "sgl": true,
+    "score": "123-137",
+    "pnl": 0.74,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -70,7 +73,10 @@
     "ev": -10.0,
     "gmTs": 260147,
     "matchSeq": 8864,
-    "sgl": true
+    "sgl": true,
+    "score": "114-121",
+    "pnl": 0.73,
+    "result": "적중"
    },
    {
     "sport": "농구",
@@ -92,7 +98,10 @@
     "ev": -10.6,
     "gmTs": 260147,
     "matchSeq": 8856,
-    "sgl": true
+    "sgl": true,
+    "score": "119-131",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "농구",
@@ -114,7 +123,10 @@
     "ev": -10.5,
     "gmTs": 260147,
     "matchSeq": 8848,
-    "sgl": true
+    "sgl": true,
+    "score": "106-116",
+    "pnl": 0.75,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -236,7 +248,10 @@
     "ev": -17.0,
     "gmTs": 260147,
     "matchSeq": 8868,
-    "sgl": true
+    "sgl": true,
+    "score": "1-0",
+    "pnl": 0.98,
+    "result": "적중"
    }
   ]
  },
