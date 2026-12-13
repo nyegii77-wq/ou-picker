@@ -41,7 +41,10 @@
    "ev": 7.8,
    "event_id": "401878311",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "적중",
+   "score": "3-0",
+   "pnl": 0.85
   },
   {
    "div": "SP1",
