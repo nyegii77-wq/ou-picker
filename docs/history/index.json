@@ -3,10 +3,10 @@
   "date_key": "2026-12-14",
   "date": "12월 14일 (월) 경기",
   "picks": {
-   "hit": 1,
+   "hit": 2,
    "miss": 0,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "미식축구",
@@ -43,7 +43,10 @@
      "league_code": "nfl",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.652
+     "p_hit": 0.652,
+     "final_total": 52,
+     "final_score": "23-29",
+     "result": "적중"
     },
     {
      "sport": "축구",
