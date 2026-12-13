@@ -74,7 +74,10 @@
    "league_code": "nor.1",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.641
+   "p_hit": 0.641,
+   "final_total": 1,
+   "final_score": "1-0",
+   "result": "적중"
   }
  ]
 }
