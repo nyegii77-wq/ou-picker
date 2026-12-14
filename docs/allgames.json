@@ -88,7 +88,10 @@
    "ev": 0.9,
    "event_id": "401882289",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "result": "미적중",
+   "score": "1-2",
+   "pnl": -1
   },
   {
    "div": "F2",
