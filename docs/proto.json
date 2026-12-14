@@ -91,7 +91,10 @@
    "ev": -13.2,
    "gmTs": 260148,
    "matchSeq": 9081,
-   "sgl": true
+   "sgl": true,
+   "score": "110-122",
+   "pnl": 0.72,
+   "result": "적중"
   }
  ],
  "generated_at": "2026-12-14 08:42 KST",
