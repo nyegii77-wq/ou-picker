@@ -529,13 +529,10 @@ def save_history(date_key, date_label, picks, bets=None, plan=None, hist=None):
     hist = hist or HIST
     os.makedirs(hist, exist_ok=True)
     path = os.path.join(hist, f"{date_key}.json")
-    old = []
+    # 이미 생성된 날짜는 고정: 재실행해도 그 날 픽을 바꾸지 않음 (전날 23:30 스냅샷 유지)
     if os.path.exists(path) and os.environ.get("REWRITE_HISTORY") != "1":
-        old = json.load(open(path, encoding="utf-8")).get("picks", [])
-    key = lambda p: (p["home"], p["away"], p["kickoff_unix"])  # noqa: E731
-    have = {key(p) for p in old}
-    merged = old + [p for p in picks if key(p) not in have]
-    merged.sort(key=lambda p: p["kickoff_unix"])
+        return json.load(open(path, encoding="utf-8")).get("picks", [])
+    merged = sorted(picks, key=lambda p: p["kickoff_unix"])
     rec = {"date_key": date_key, "date": date_label, "picks": merged}
     json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return merged
