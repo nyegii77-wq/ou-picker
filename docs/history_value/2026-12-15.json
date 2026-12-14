@@ -1,5 +1,27 @@
 {
  "date_key": "2026-12-15",
  "date": "12월 15일 (화) 경기",
- "picks": []
+ "picks": [
+  {
+   "sport": "농구",
+   "league": "NBA",
+   "kickoff": "12/15 10:00",
+   "kickoff_unix": 1797296400,
+   "home": "Chicago Bulls",
+   "away": "Miami Heat",
+   "mkt": "OU",
+   "pick": "언더 233.5",
+   "key": "U",
+   "line": 233.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.8,
+   "fair_odds": 1.87,
+   "ev": 2.1,
+   "book": "Draft Kings",
+   "event_id": "401910108",
+   "sport_code": "basketball",
+   "league_code": "nba",
+   "pin_id": 1641423795
+  }
+ ]
 }
