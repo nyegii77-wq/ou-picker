@@ -1213,7 +1213,10 @@
    "event_id": "401920729",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1641978887
+   "pin_id": 1641978887,
+   "score": "76-49",
+   "pnl": 0.9,
+   "result": "적중"
   },
   {
    "sport": "하키",
