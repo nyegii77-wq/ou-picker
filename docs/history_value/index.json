@@ -314,7 +314,10 @@
     "fair_odds": 1.8,
     "ev": 6.3,
     "pin_id": 1641782023,
-    "book": "football-data"
+    "book": "football-data",
+    "score": "2-1",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "div": "P1",
@@ -506,7 +509,10 @@
     "fair_odds": 1.84,
     "ev": 2.2,
     "pin_id": 1641388442,
-    "book": "football-data"
+    "book": "football-data",
+    "score": "2-2",
+    "pnl": 0.88,
+    "result": "적중"
    }
   ]
  },

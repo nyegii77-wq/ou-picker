@@ -963,7 +963,10 @@
    "pin_odds": 1.746,
    "fair_odds": 1.8,
    "ev": 6.3,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -3676,7 +3679,10 @@
    "pin_odds": 1.826,
    "fair_odds": 1.87,
    "ev": 0.3,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "div": "SP2",

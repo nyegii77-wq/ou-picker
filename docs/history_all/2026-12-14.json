@@ -64,7 +64,10 @@
    "pin_odds": 1.952,
    "fair_odds": 2.0,
    "ev": -3.5,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SP2",
