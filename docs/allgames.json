@@ -160,7 +160,10 @@
    "ev": -2.7,
    "event_id": "401879205",
    "sport_code": "soccer",
-   "league_code": "eng.1"
+   "league_code": "eng.1",
+   "result": "적중",
+   "score": "2-0",
+   "pnl": 0.91
   },
   {
    "div": "SP1",
@@ -180,7 +183,10 @@
    "ev": -3.1,
    "event_id": "401882772",
    "sport_code": "soccer",
-   "league_code": "esp.1"
+   "league_code": "esp.1",
+   "result": "적중",
+   "score": "1-1",
+   "pnl": 0.73
   },
   {
    "sport": "농구",
