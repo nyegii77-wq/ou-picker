@@ -23,7 +23,10 @@
     "ev": -3.0,
     "gmTs": 260148,
     "matchSeq": 9077,
-    "sgl": true
+    "sgl": true,
+    "score": "111-106",
+    "pnl": 0.75,
+    "result": "적중"
    },
    {
     "sport": "농구",
