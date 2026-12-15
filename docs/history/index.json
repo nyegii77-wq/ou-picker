@@ -4,9 +4,9 @@
   "date": "12월 15일 (화) 경기",
   "picks": {
    "hit": 0,
-   "miss": 0,
+   "miss": 1,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "미식축구",
@@ -43,7 +43,10 @@
      "league_code": "nfl",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.596
+     "p_hit": 0.596,
+     "final_total": 36,
+     "final_score": "27-9",
+     "result": "미적중"
     }
    ]
   }
