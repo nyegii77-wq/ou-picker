@@ -219,8 +219,10 @@ def find_pin(events, ts, home, away):
 
 def build(now):
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    if now.hour >= 18:
-        start += timedelta(days=1)
+    nxt = start + timedelta(days=1)
+    # '내일' 픽은 23:30 KST 이후에만 생성. 단 이미 생성된 날이면 계속 그 날을 보여줌(되돌리지 않음)
+    if (now.hour, now.minute) >= (23, 30) or os.path.exists(os.path.join(HIST_ALL, nxt.strftime("%Y-%m-%d") + ".json")):
+        start = nxt
     if os.environ.get("TARGET_DATE"):
         start = datetime.strptime(os.environ["TARGET_DATE"], "%Y-%m-%d").replace(tzinfo=KST)
     end = start + timedelta(days=1)
