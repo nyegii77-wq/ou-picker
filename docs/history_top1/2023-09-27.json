@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-09-27",
+ "date": "09월 27일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "09/27 03:30",
+   "kickoff_unix": 1695753000,
+   "date_uk": "26/09/2023",
+   "home": "Ascoli",
+   "away": "Ternana",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

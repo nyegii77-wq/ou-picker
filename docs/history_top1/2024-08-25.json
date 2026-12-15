@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-25",
+ "date": "08월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "08/25 03:45",
+   "kickoff_unix": 1724525100,
+   "date_uk": "24/08/2024",
+   "home": "Monza",
+   "away": "Genoa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

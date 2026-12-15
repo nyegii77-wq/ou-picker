@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-15",
+ "date": "02월 15일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/15 05:15",
+   "kickoff_unix": 1644869700,
+   "date_uk": "14/02/2022",
+   "home": "Arouca",
+   "away": "Maritimo",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

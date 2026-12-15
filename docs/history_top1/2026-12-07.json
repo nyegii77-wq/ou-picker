@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-07",
+ "date": "12월 07일 (월) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/07 00:15",
+   "kickoff_unix": 1796570100,
+   "date_uk": "06/12/2026",
+   "home": "Castellon",
+   "away": "Almeria",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.629,
+   "fair_odds": 1.69,
+   "ev": 2.6,
+   "event_id": "401883099",
+   "sport_code": "soccer",
+   "league_code": "esp.2",
+   "score": "2-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-19",
+ "date": "04월 19일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "04/19 02:30",
+   "kickoff_unix": 1650303000,
+   "date_uk": "18/04/2022",
+   "home": "Galatasaray",
+   "away": "Yeni Malatyaspor",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

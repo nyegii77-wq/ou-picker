@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-25",
+ "date": "09월 25일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "09/25 04:00",
+   "kickoff_unix": 1632510000,
+   "date_uk": "24/09/2021",
+   "home": "Pau FC",
+   "away": "Dunkerque",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

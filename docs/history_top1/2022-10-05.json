@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-05",
+ "date": "10월 05일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/05 04:00",
+   "kickoff_unix": 1664910000,
+   "date_uk": "04/10/2022",
+   "home": "Cardiff",
+   "away": "Blackburn",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.69,
+   "fair_odds": 1.74,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-28",
+ "date": "03월 28일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/28 04:00",
+   "kickoff_unix": 1648407600,
+   "date_uk": "27/03/2022",
+   "home": "Almeria",
+   "away": "Girona",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.89,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-25",
+ "date": "12월 25일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "12/25 22:00",
+   "kickoff_unix": 1640437200,
+   "date_uk": "25/12/2021",
+   "home": "Galatasaray",
+   "away": "Antalyaspor",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.77,
+   "fair_odds": 1.82,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

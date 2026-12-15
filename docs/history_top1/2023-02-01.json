@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-01",
+ "date": "02월 01일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "02/01 04:45",
+   "kickoff_unix": 1675194300,
+   "date_uk": "31/01/2023",
+   "home": "Sochaux",
+   "away": "Valenciennes",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

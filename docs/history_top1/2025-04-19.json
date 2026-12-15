@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-19",
+ "date": "04월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "04/19 23:30",
+   "kickoff_unix": 1745073000,
+   "date_uk": "19/04/2025",
+   "home": "Nacional",
+   "away": "Gil Vicente",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.71,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

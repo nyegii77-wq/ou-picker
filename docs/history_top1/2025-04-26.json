@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-26",
+ "date": "04월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/26 23:00",
+   "kickoff_unix": 1745676000,
+   "date_uk": "26/04/2025",
+   "home": "Hamilton",
+   "away": "Livingston",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.6,
+   "fair_odds": 1.72,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

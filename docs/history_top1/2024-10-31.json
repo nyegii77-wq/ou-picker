@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-31",
+ "date": "10월 31일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "10/31 04:30",
+   "kickoff_unix": 1730316600,
+   "date_uk": "30/10/2024",
+   "home": "Cittadella",
+   "away": "Sampdoria",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.69,
+   "fair_odds": 1.76,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

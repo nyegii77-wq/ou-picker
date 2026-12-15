@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-22",
+ "date": "12월 22일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "12/22 05:00",
+   "kickoff_unix": 1766347200,
+   "date_uk": "21/12/2025",
+   "home": "Betis",
+   "away": "Getafe",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

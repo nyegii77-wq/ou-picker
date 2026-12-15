@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-08-31",
+ "date": "08월 31일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "08/31 03:30",
+   "kickoff_unix": 1693420200,
+   "date_uk": "30/08/2023",
+   "home": "Ternana",
+   "away": "Cremonese",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

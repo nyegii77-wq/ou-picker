@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-30",
+ "date": "11월 30일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "11/30 04:30",
+   "kickoff_unix": 1732908600,
+   "date_uk": "29/11/2024",
+   "home": "Reggiana",
+   "away": "Sassuolo",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": 3.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

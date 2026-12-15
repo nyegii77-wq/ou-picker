@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-20",
+ "date": "11월 20일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "11/20 21:30",
+   "kickoff_unix": 1637411400,
+   "date_uk": "20/11/2021",
+   "home": "Hamburg",
+   "away": "Regensburg",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": 5.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

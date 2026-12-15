@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-08",
+ "date": "11월 08일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/08 00:00",
+   "kickoff_unix": 1794063600,
+   "date_uk": "07/11/2026",
+   "home": "QPR",
+   "away": "Lincoln",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

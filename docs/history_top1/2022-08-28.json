@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-28",
+ "date": "08월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "08/28 23:45",
+   "kickoff_unix": 1661697900,
+   "date_uk": "28/08/2022",
+   "home": "Cambuur",
+   "away": "AZ Alkmaar",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

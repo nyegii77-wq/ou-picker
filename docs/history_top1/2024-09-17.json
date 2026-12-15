@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-17",
+ "date": "09월 17일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "09/17 02:00",
+   "kickoff_unix": 1726506000,
+   "date_uk": "16/09/2024",
+   "home": "Antalyaspor",
+   "away": "Ad. Demirspor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.72,
+   "fair_odds": 1.82,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

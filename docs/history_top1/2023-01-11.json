@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-11",
+ "date": "01월 11일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/11 04:45",
+   "kickoff_unix": 1673379900,
+   "date_uk": "10/01/2023",
+   "home": "Amiens",
+   "away": "Guingamp",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

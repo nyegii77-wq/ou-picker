@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-20",
+ "date": "09월 20일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/20 03:30",
+   "kickoff_unix": 1758306600,
+   "date_uk": "19/09/2025",
+   "home": "La Coruna",
+   "away": "Huesca",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

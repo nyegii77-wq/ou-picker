@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-26",
+ "date": "03월 26일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/26 04:30",
+   "kickoff_unix": 1711395000,
+   "date_uk": "25/03/2024",
+   "home": "Albacete",
+   "away": "Ferrol",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.97,
+   "pin_odds": 1.91,
+   "fair_odds": 1.96,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.97,
+   "result": "적중"
+  }
+ ]
+}

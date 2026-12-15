@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-12",
+ "date": "12월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/12 00:00",
+   "kickoff_unix": 1639234800,
+   "date_uk": "11/12/2021",
+   "home": "Stoke",
+   "away": "Middlesbrough",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

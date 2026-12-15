@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-18",
+ "date": "02월 18일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/18 05:00",
+   "kickoff_unix": 1708200000,
+   "date_uk": "17/02/2024",
+   "home": "Valencia",
+   "away": "Sevilla",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

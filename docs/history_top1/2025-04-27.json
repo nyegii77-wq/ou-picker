@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-27",
+ "date": "04월 27일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/27 19:30",
+   "kickoff_unix": 1745749800,
+   "date_uk": "27/04/2025",
+   "home": "Como",
+   "away": "Genoa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": 6.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

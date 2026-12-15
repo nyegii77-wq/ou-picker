@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-21",
+ "date": "04월 21일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "04/21 02:30",
+   "kickoff_unix": 1745170200,
+   "date_uk": "20/04/2025",
+   "home": "St Pauli",
+   "away": "Leverkusen",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

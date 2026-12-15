@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-29",
+ "date": "03월 29일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/29 04:00",
+   "kickoff_unix": 1648494000,
+   "date_uk": "28/03/2022",
+   "home": "Las Palmas",
+   "away": "Leganes",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.84,
+   "pin_odds": 1.83,
+   "fair_odds": 1.89,
+   "ev": -2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

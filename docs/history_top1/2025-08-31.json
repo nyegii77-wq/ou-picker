@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-31",
+ "date": "08월 31일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "08/31 22:00",
+   "kickoff_unix": 1756645200,
+   "date_uk": "31/08/2025",
+   "home": "Nott'm Forest",
+   "away": "West Ham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

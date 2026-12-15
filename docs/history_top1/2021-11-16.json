@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-16",
+ "date": "11월 16일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/16 05:00",
+   "kickoff_unix": 1637006400,
+   "date_uk": "15/11/2021",
+   "home": "Malaga",
+   "away": "Tenerife",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.83,
+   "fair_odds": 1.9,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

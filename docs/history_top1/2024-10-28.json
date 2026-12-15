@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-28",
+ "date": "10월 28일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "10/28 01:00",
+   "kickoff_unix": 1730044800,
+   "date_uk": "27/10/2024",
+   "home": "Fenerbahce",
+   "away": "Bodrumspor",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-26",
+ "date": "11월 26일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "11/26 04:00",
+   "kickoff_unix": 1795633200,
+   "date_uk": "25/11/2026",
+   "home": "Mantova",
+   "away": "Arezzo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.79,
+   "ev": -4.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

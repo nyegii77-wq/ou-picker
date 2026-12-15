@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-24",
+ "date": "05월 24일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "05/24 03:45",
+   "kickoff_unix": 1748025900,
+   "date_uk": "23/05/2025",
+   "home": "Napoli",
+   "away": "Cagliari",
+   "mkt": "AH",
+   "pick": "원정 +2",
+   "key": "AHA",
+   "line": 2.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.85,
+   "fair_odds": 1.9,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

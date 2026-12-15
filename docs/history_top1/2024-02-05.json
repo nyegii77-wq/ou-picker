@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-05",
+ "date": "02월 05일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/05 04:45",
+   "kickoff_unix": 1707075900,
+   "date_uk": "04/02/2024",
+   "home": "Inter",
+   "away": "Juventus",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

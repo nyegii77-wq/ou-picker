@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-27",
+ "date": "08월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "08/27 03:45",
+   "kickoff_unix": 1724697900,
+   "date_uk": "26/08/2024",
+   "home": "Verona",
+   "away": "Juventus",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.72,
+   "fair_odds": 1.79,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

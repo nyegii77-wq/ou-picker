@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-20",
+ "date": "10월 20일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/20 04:00",
+   "kickoff_unix": 1666206000,
+   "date_uk": "19/10/2022",
+   "home": "Millwall",
+   "away": "Watford",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

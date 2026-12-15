@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-17",
+ "date": "05월 17일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/17 04:00",
+   "kickoff_unix": 1652727600,
+   "date_uk": "16/05/2022",
+   "home": "Oviedo",
+   "away": "Zaragoza",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.82,
+   "pin_odds": 1.75,
+   "fair_odds": 1.82,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-3",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

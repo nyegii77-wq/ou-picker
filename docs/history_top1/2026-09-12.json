@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-12",
+ "date": "09월 12일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "09/12 23:00",
+   "kickoff_unix": 1789221600,
+   "date_uk": "12/09/2026",
+   "home": "Plymouth",
+   "away": "Barnsley",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

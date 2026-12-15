@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-24",
+ "date": "08월 24일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "08/24 02:00",
+   "kickoff_unix": 1787504400,
+   "date_uk": "23/08/2026",
+   "home": "Pisa",
+   "away": "Padova",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.7,
+   "fair_odds": 1.87,
+   "ev": -5.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

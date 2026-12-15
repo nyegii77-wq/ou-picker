@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-04",
+ "date": "12월 04일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "12/04 00:00",
+   "kickoff_unix": 1670079600,
+   "date_uk": "03/12/2022",
+   "home": "Arbroath",
+   "away": "Morton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.74,
+   "ev": -2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

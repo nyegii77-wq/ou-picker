@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-10",
+ "date": "11월 10일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/10 03:00",
+   "kickoff_unix": 1668016800,
+   "date_uk": "09/11/2022",
+   "home": "Sevilla",
+   "away": "Sociedad",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

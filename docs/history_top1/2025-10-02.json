@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-02",
+ "date": "10월 02일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/02 03:45",
+   "kickoff_unix": 1759344300,
+   "date_uk": "01/10/2025",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.77,
+   "fair_odds": 1.85,
+   "ev": -5.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

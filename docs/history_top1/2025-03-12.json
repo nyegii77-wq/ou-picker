@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-12",
+ "date": "03월 12일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/12 04:45",
+   "kickoff_unix": 1741722300,
+   "date_uk": "11/03/2025",
+   "home": "Sunderland",
+   "away": "Preston",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.73,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

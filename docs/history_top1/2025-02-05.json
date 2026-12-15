@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-05",
+ "date": "02월 05일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "02/05 04:45",
+   "kickoff_unix": 1738698300,
+   "date_uk": "04/02/2025",
+   "home": "Burnley",
+   "away": "Oxford",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

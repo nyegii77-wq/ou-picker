@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-23",
+ "date": "01월 23일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/23 00:15",
+   "kickoff_unix": 1674400500,
+   "date_uk": "22/01/2023",
+   "home": "Elche",
+   "away": "Osasuna",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

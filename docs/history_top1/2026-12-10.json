@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-10",
+ "date": "12월 10일 (목) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/10 04:45",
+   "kickoff_unix": 1796845500,
+   "date_uk": "09/12/2026",
+   "home": "Derby",
+   "away": "Bristol City",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.645,
+   "fair_odds": 1.7,
+   "ev": 12.4,
+   "event_id": "401880104",
+   "sport_code": "soccer",
+   "league_code": "eng.2",
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

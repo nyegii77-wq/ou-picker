@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-09",
+ "date": "12월 09일 (수) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/09 03:30",
+   "kickoff_unix": 1796754600,
+   "date_uk": "08/12/2026",
+   "home": "Sampdoria",
+   "away": "Modena",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.699,
+   "fair_odds": 1.76,
+   "ev": -3.3,
+   "event_id": "401899500",
+   "sport_code": "soccer",
+   "league_code": "ita.2",
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

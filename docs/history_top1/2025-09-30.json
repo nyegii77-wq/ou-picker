@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-30",
+ "date": "09월 30일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "09/30 04:00",
+   "kickoff_unix": 1759172400,
+   "date_uk": "29/09/2025",
+   "home": "Everton",
+   "away": "West Ham",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-25",
+ "date": "02월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/25 04:45",
+   "kickoff_unix": 1740426300,
+   "date_uk": "24/02/2025",
+   "home": "Roma",
+   "away": "Monza",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.73,
+   "fair_odds": 1.79,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

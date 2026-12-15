@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-24",
+ "date": "11월 24일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/24 00:00",
+   "kickoff_unix": 1732374000,
+   "date_uk": "23/11/2024",
+   "home": "Fulham",
+   "away": "Wolves",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

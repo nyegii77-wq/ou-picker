@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-24",
+ "date": "04월 24일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "04/24 03:45",
+   "kickoff_unix": 1682275500,
+   "date_uk": "23/04/2023",
+   "home": "Lyon",
+   "away": "Marseille",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

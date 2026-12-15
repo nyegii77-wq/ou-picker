@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-05",
+ "date": "03월 05일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "03/05 21:30",
+   "kickoff_unix": 1646483400,
+   "date_uk": "05/03/2022",
+   "home": "Schalke 04",
+   "away": "Hansa Rostock",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

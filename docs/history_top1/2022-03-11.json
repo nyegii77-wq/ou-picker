@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-11",
+ "date": "03월 11일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "03/11 04:30",
+   "kickoff_unix": 1646940600,
+   "date_uk": "10/03/2022",
+   "home": "Wolves",
+   "away": "Watford",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.67,
+   "ev": 2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

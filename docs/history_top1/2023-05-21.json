@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-21",
+ "date": "05월 21일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/21 01:30",
+   "kickoff_unix": 1684600200,
+   "date_uk": "20/05/2023",
+   "home": "Nott'm Forest",
+   "away": "Arsenal",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.61,
+   "fair_odds": 1.66,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

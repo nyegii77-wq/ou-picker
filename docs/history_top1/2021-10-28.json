@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-28",
+ "date": "10월 28일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/28 02:00",
+   "kickoff_unix": 1635354000,
+   "date_uk": "27/10/2021",
+   "home": "Mallorca",
+   "away": "Sevilla",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-26",
+ "date": "02월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "02/26 22:00",
+   "kickoff_unix": 1645880400,
+   "date_uk": "26/02/2022",
+   "home": "Cosenza",
+   "away": "Alessandria",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

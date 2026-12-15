@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-12",
+ "date": "03월 12일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "03/12 05:00",
+   "kickoff_unix": 1647028800,
+   "date_uk": "11/03/2022",
+   "home": "Lille",
+   "away": "St Etienne",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.72,
+   "fair_odds": 1.76,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

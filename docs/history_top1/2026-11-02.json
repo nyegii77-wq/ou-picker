@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-02",
+ "date": "11월 02일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "11/02 05:30",
+   "kickoff_unix": 1793565000,
+   "date_uk": "01/11/2026",
+   "home": "Sp Braga",
+   "away": "Famalicao",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.85,
+   "pin_odds": 1.75,
+   "fair_odds": 1.88,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

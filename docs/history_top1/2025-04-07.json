@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-07",
+ "date": "04월 07일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/07 03:45",
+   "kickoff_unix": 1743965100,
+   "date_uk": "06/04/2025",
+   "home": "Roma",
+   "away": "Juventus",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

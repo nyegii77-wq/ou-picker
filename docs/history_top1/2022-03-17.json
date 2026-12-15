@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-17",
+ "date": "03월 17일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "03/17 02:30",
+   "kickoff_unix": 1647451800,
+   "date_uk": "16/03/2022",
+   "home": "Mainz",
+   "away": "Dortmund",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.7,
+   "fair_odds": 1.75,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

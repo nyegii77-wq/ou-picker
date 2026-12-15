@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-23",
+ "date": "01월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/23 22:00",
+   "kickoff_unix": 1642942800,
+   "date_uk": "23/01/2022",
+   "home": "Burgos",
+   "away": "Leganes",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.6,
+   "fair_odds": 1.67,
+   "ev": 1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

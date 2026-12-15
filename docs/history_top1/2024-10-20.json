@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-20",
+ "date": "10월 20일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "10/20 03:45",
+   "kickoff_unix": 1729363500,
+   "date_uk": "19/10/2024",
+   "home": "St. Gilloise",
+   "away": "Gent",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.63,
+   "fair_odds": 1.73,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

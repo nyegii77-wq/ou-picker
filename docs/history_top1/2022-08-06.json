@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-06",
+ "date": "08월 06일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "08/06 23:00",
+   "kickoff_unix": 1659794400,
+   "date_uk": "06/08/2022",
+   "home": "Reading",
+   "away": "Cardiff",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

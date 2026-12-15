@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-09",
+ "date": "09월 09일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/09 03:45",
+   "kickoff_unix": 1788893100,
+   "date_uk": "08/09/2026",
+   "home": "Southampton",
+   "away": "Swansea",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.8,
+   "fair_odds": 1.93,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

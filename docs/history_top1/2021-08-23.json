@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-23",
+ "date": "08월 23일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "08/23 03:45",
+   "kickoff_unix": 1629657900,
+   "date_uk": "22/08/2021",
+   "home": "Fenerbahce",
+   "away": "Antalyaspor",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

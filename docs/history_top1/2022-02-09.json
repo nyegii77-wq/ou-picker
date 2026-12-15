@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-09",
+ "date": "02월 09일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "02/09 05:00",
+   "kickoff_unix": 1644350400,
+   "date_uk": "08/02/2022",
+   "home": "Burnley",
+   "away": "Man United",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.62,
+   "fair_odds": 1.66,
+   "ev": 4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

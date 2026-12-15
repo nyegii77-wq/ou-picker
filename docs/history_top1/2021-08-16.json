@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-16",
+ "date": "08월 16일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/16 00:30",
+   "kickoff_unix": 1629041400,
+   "date_uk": "15/08/2021",
+   "home": "Celta",
+   "away": "Ath Madrid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": 1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

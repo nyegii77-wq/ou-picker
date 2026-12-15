@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-05",
+ "date": "12월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/05 00:15",
+   "kickoff_unix": 1638630900,
+   "date_uk": "04/12/2021",
+   "home": "Lecce",
+   "away": "Reggina",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

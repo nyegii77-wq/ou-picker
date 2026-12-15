@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-22",
+ "date": "09월 22일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "09/22 22:00",
+   "kickoff_unix": 1727010000,
+   "date_uk": "22/09/2024",
+   "home": "Monza",
+   "away": "Bologna",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

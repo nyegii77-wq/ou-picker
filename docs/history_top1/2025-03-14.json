@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-14",
+ "date": "03월 14일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "03/14 05:00",
+   "kickoff_unix": 1741896000,
+   "date_uk": "13/03/2025",
+   "home": "Bromley",
+   "away": "Walsall",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.83,
+   "pin_odds": 1.82,
+   "fair_odds": 1.91,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

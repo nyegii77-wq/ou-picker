@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-14",
+ "date": "04월 14일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "04/14 22:30",
+   "kickoff_unix": 1713101400,
+   "date_uk": "14/04/2024",
+   "home": "Darmstadt",
+   "away": "Freiburg",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-06",
+ "date": "09월 06일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "09/06 03:45",
+   "kickoff_unix": 1788633900,
+   "date_uk": "05/09/2026",
+   "home": "Roma",
+   "away": "Atalanta",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.7,
+   "fair_odds": 1.82,
+   "ev": -3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

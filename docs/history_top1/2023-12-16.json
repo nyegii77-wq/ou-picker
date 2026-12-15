@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-16",
+ "date": "12월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "12/16 02:30",
+   "kickoff_unix": 1702661400,
+   "date_uk": "15/12/2023",
+   "home": "Paderborn",
+   "away": "Hansa Rostock",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

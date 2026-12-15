@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-25",
+ "date": "10월 25일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/25 02:00",
+   "kickoff_unix": 1729789200,
+   "date_uk": "24/10/2024",
+   "home": "Almeria",
+   "away": "Albacete",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.73,
+   "fair_odds": 1.82,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

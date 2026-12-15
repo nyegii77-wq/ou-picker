@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-21",
+ "date": "05월 21일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "05/21 04:00",
+   "kickoff_unix": 1747767600,
+   "date_uk": "20/05/2025",
+   "home": "Crystal Palace",
+   "away": "Wolves",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.89,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

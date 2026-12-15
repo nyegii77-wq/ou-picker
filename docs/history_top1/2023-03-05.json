@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-03-05",
+ "date": "03월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "03/05 00:00",
+   "kickoff_unix": 1677942000,
+   "date_uk": "04/03/2023",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

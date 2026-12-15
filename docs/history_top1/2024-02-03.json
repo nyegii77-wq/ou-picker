@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-03",
+ "date": "02월 03일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/03 23:00",
+   "kickoff_unix": 1706968800,
+   "date_uk": "03/02/2024",
+   "home": "Empoli",
+   "away": "Genoa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.55,
+   "fair_odds": 1.6,
+   "ev": 14.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

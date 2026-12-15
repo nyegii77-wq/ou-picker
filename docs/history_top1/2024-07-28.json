@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-07-28",
+ "date": "07월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/28 23:00",
+   "kickoff_unix": 1722175200,
+   "date_uk": "28/07/2024",
+   "home": "Kortrijk",
+   "away": "Gent",
+   "mkt": "AH",
+   "pick": "홈 +1",
+   "key": "AHH",
+   "line": 1.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.79,
+   "fair_odds": 1.87,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

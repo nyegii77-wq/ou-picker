@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-01-02",
+ "date": "01월 02일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "01/02 00:00",
+   "kickoff_unix": 1767279600,
+   "date_uk": "01/01/2026",
+   "home": "Bristol City",
+   "away": "Portsmouth",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.69,
+   "fair_odds": 1.78,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

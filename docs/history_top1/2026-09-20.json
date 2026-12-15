@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-20",
+ "date": "09월 20일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/20 23:00",
+   "kickoff_unix": 1789912800,
+   "date_uk": "20/09/2026",
+   "home": "St Truiden",
+   "away": "Westerlo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.6,
+   "fair_odds": 1.76,
+   "ev": -3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

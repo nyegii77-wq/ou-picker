@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-06",
+ "date": "01월 06일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/06 00:30",
+   "kickoff_unix": 1736091000,
+   "date_uk": "05/01/2025",
+   "home": "Santa Clara",
+   "away": "Farense",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.67,
+   "fair_odds": 1.76,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

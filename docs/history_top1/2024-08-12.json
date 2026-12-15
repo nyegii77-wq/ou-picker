@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-12",
+ "date": "08월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/12 02:00",
+   "kickoff_unix": 1723395600,
+   "date_uk": "11/08/2024",
+   "home": "Farense",
+   "away": "Moreirense",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.81,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": -1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.81,
+   "result": "적중"
+  }
+ ]
+}

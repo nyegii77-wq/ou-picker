@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-15",
+ "date": "08월 15일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "08/15 23:00",
+   "kickoff_unix": 1786802400,
+   "date_uk": "15/08/2026",
+   "home": "Bradford",
+   "away": "Peterboro",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

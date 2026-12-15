@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-24",
+ "date": "12월 24일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "12/24 05:00",
+   "kickoff_unix": 1640289600,
+   "date_uk": "23/12/2021",
+   "home": "Sparta Rotterdam",
+   "away": "Waalwijk",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.9,
+   "pin_odds": 1.83,
+   "fair_odds": 1.88,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.9,
+   "result": "적중"
+  }
+ ]
+}

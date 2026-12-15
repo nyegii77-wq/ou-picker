@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-02",
+ "date": "05월 02일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "05/02 01:00",
+   "kickoff_unix": 1714579200,
+   "date_uk": "01/05/2024",
+   "home": "Bari",
+   "away": "Parma",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.74,
+   "fair_odds": 1.79,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

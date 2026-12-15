@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-16",
+ "date": "03월 16일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "03/16 21:30",
+   "kickoff_unix": 1742128200,
+   "date_uk": "16/03/2025",
+   "home": "Celtic",
+   "away": "Rangers",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.61,
+   "fair_odds": 1.7,
+   "ev": 1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

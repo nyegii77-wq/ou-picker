@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-04",
+ "date": "01월 04일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "01/04 23:00",
+   "kickoff_unix": 1672840800,
+   "date_uk": "04/01/2023",
+   "home": "Kasimpasa",
+   "away": "Alanyaspor",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

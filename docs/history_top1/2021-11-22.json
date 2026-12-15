@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-22",
+ "date": "11월 22일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/22 02:15",
+   "kickoff_unix": 1637514900,
+   "date_uk": "21/11/2021",
+   "home": "Tenerife",
+   "away": "Alcorcon",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

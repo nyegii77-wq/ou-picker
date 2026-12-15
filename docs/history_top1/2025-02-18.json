@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-18",
+ "date": "02월 18일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/18 05:15",
+   "kickoff_unix": 1739823300,
+   "date_uk": "17/02/2025",
+   "home": "Gil Vicente",
+   "away": "Famalicao",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.81,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

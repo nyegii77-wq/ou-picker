@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-24",
+ "date": "01월 24일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "01/24 23:00",
+   "kickoff_unix": 1706104800,
+   "date_uk": "24/01/2024",
+   "home": "Ankaragucu",
+   "away": "Karagumruk",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

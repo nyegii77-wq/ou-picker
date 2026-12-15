@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-09",
+ "date": "11월 09일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/09 00:00",
+   "kickoff_unix": 1762614000,
+   "date_uk": "08/11/2025",
+   "home": "Everton",
+   "away": "Fulham",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

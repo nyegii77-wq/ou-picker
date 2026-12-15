@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-29",
+ "date": "03월 29일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/29 21:30",
+   "kickoff_unix": 1711715400,
+   "date_uk": "29/03/2024",
+   "home": "Bristol City",
+   "away": "Leicester",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.93,
+   "fair_odds": 1.99,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-30",
+ "date": "10월 30일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "10/30 05:05",
+   "kickoff_unix": 1761768300,
+   "date_uk": "29/10/2025",
+   "home": "Nantes",
+   "away": "Monaco",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-5",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

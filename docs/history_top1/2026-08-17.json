@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-17",
+ "date": "08월 17일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/17 04:30",
+   "kickoff_unix": 1786908600,
+   "date_uk": "16/08/2026",
+   "home": "Famalicao",
+   "away": "Maritimo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.8,
+   "fair_odds": 1.93,
+   "ev": -5.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

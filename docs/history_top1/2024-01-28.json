@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-28",
+ "date": "01월 28일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/28 03:00",
+   "kickoff_unix": 1706378400,
+   "date_uk": "27/01/2024",
+   "home": "Rodez",
+   "away": "Laval",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

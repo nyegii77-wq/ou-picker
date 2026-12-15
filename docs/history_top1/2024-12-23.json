@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-23",
+ "date": "12월 23일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "12/23 04:45",
+   "kickoff_unix": 1734896700,
+   "date_uk": "22/12/2024",
+   "home": "Monza",
+   "away": "Juventus",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

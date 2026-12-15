@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-11",
+ "date": "01월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/11 05:00",
+   "kickoff_unix": 1736539200,
+   "date_uk": "10/01/2025",
+   "home": "Vallecano",
+   "away": "Celta",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

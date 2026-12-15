@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-26",
+ "date": "10월 26일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/26 23:00",
+   "kickoff_unix": 1729951200,
+   "date_uk": "26/10/2024",
+   "home": "Brentford",
+   "away": "Ipswich",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-3",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

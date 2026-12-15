@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-23",
+ "date": "03월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/23 02:30",
+   "kickoff_unix": 1742664600,
+   "date_uk": "22/03/2025",
+   "home": "Mirandes",
+   "away": "Santander",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.69,
+   "fair_odds": 1.76,
+   "ev": -3.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

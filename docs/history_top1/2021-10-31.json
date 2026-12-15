@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-31",
+ "date": "10월 31일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/31 02:00",
+   "kickoff_unix": 1635613200,
+   "date_uk": "30/10/2021",
+   "home": "Caen",
+   "away": "Grenoble",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.6,
+   "fair_odds": 1.67,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

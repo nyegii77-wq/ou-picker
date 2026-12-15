@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-12",
+ "date": "08월 12일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "08/12 03:45",
+   "kickoff_unix": 1754937900,
+   "date_uk": "11/08/2025",
+   "home": "Amiens",
+   "away": "Reims",
+   "mkt": "AH",
+   "pick": "원정 -0.5",
+   "key": "AHA",
+   "line": -0.5,
+   "best_odds": 1.8,
+   "pin_odds": 1.74,
+   "fair_odds": 1.82,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

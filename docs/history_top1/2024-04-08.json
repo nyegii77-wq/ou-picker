@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-08",
+ "date": "04월 08일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "04/08 01:30",
+   "kickoff_unix": 1712507400,
+   "date_uk": "07/04/2024",
+   "home": "Espanol",
+   "away": "Albacete",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.66,
+   "fair_odds": 1.75,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

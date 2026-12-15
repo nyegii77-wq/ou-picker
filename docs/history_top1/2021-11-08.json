@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-08",
+ "date": "11월 08일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "11/08 00:45",
+   "kickoff_unix": 1636299900,
+   "date_uk": "07/11/2021",
+   "home": "Vitesse",
+   "away": "Utrecht",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-12",
+ "date": "10월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/12 01:30",
+   "kickoff_unix": 1760200200,
+   "date_uk": "11/10/2025",
+   "home": "Sociedad B",
+   "away": "Andorra",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.75,
+   "fair_odds": 1.83,
+   "ev": -4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

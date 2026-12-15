@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-22",
+ "date": "09월 22일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/22 02:30",
+   "kickoff_unix": 1632245400,
+   "date_uk": "21/09/2021",
+   "home": "Getafe",
+   "away": "Ath Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.7,
+   "fair_odds": 1.74,
+   "ev": 7.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

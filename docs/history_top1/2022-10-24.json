@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-24",
+ "date": "10월 24일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "10/24 04:00",
+   "kickoff_unix": 1666551600,
+   "date_uk": "23/10/2022",
+   "home": "Oostende",
+   "away": "Waregem",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

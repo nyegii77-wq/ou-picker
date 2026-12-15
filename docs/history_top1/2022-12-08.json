@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-08",
+ "date": "12월 08일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/08 23:00",
+   "kickoff_unix": 1670508000,
+   "date_uk": "08/12/2022",
+   "home": "Cosenza",
+   "away": "Brescia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

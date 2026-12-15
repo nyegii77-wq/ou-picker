@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-03-14",
+ "date": "03월 14일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "03/14 05:00",
+   "kickoff_unix": 1678737600,
+   "date_uk": "13/03/2023",
+   "home": "Girona",
+   "away": "Ath Madrid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

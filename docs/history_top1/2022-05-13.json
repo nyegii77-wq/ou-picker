@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-13",
+ "date": "05월 13일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/13 02:00",
+   "kickoff_unix": 1652374800,
+   "date_uk": "12/05/2022",
+   "home": "Sociedad",
+   "away": "Cadiz",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

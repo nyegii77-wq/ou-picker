@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-10",
+ "date": "08월 10일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/10 04:30",
+   "kickoff_unix": 1786303800,
+   "date_uk": "09/08/2026",
+   "home": "Moreirense",
+   "away": "Sp Braga",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.67,
+   "fair_odds": 1.8,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

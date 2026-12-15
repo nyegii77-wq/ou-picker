@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-29",
+ "date": "11월 29일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/29 00:00",
+   "kickoff_unix": 1795878000,
+   "date_uk": "28/11/2026",
+   "home": "West Brom",
+   "away": "Bristol City",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

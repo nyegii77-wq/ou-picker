@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-25",
+ "date": "02월 25일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/25 03:00",
+   "kickoff_unix": 1677261600,
+   "date_uk": "24/02/2023",
+   "home": "Volos NFC",
+   "away": "Lamia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

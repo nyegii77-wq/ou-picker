@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-08",
+ "date": "03월 08일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "03/08 04:00",
+   "kickoff_unix": 1741374000,
+   "date_uk": "07/03/2025",
+   "home": "Caen",
+   "away": "Laval",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

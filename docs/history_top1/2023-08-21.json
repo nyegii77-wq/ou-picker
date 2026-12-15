@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-08-21",
+ "date": "08월 21일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "08/21 05:00",
+   "kickoff_unix": 1692561600,
+   "date_uk": "20/08/2023",
+   "home": "Albacete",
+   "away": "Amorebieta",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

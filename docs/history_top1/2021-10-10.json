@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-10",
+ "date": "10월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/10 21:00",
+   "kickoff_unix": 1633867200,
+   "date_uk": "10/10/2021",
+   "home": "Sociedad B",
+   "away": "Ponferradina",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": -2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

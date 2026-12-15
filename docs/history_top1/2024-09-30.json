@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-30",
+ "date": "09월 30일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/30 01:30",
+   "kickoff_unix": 1727627400,
+   "date_uk": "29/09/2024",
+   "home": "Betis",
+   "away": "Espanol",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

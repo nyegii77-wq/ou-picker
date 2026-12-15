@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-29",
+ "date": "11월 29일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "11/29 23:30",
+   "kickoff_unix": 1764426600,
+   "date_uk": "29/11/2025",
+   "home": "Union Berlin",
+   "away": "Heidenheim",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

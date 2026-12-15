@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-14",
+ "date": "02월 14일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "02/14 05:00",
+   "kickoff_unix": 1739476800,
+   "date_uk": "13/02/2025",
+   "home": "Port Vale",
+   "away": "Notts County",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.95,
+   "pin_odds": 1.88,
+   "fair_odds": 1.97,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.95,
+   "result": "적중"
+  }
+ ]
+}

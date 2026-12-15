@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-13",
+ "date": "11월 13일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/13 02:30",
+   "kickoff_unix": 1699810200,
+   "date_uk": "12/11/2023",
+   "home": "Tenerife",
+   "away": "Villarreal B",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

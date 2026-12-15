@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-20",
+ "date": "10월 20일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/20 01:00",
+   "kickoff_unix": 1760889600,
+   "date_uk": "19/10/2025",
+   "home": "Atalanta",
+   "away": "Lazio",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

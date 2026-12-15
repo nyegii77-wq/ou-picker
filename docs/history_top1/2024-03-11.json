@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-11",
+ "date": "03월 11일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "03/11 00:15",
+   "kickoff_unix": 1710083700,
+   "date_uk": "10/03/2024",
+   "home": "Las Palmas",
+   "away": "Ath Bilbao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

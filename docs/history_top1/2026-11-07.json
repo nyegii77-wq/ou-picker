@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-07",
+ "date": "11월 07일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/07 05:00",
+   "kickoff_unix": 1793995200,
+   "date_uk": "06/11/2026",
+   "home": "Everton",
+   "away": "Coventry",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.76,
+   "ev": -3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

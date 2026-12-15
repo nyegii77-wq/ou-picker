@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-03",
+ "date": "11월 03일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/03 19:30",
+   "kickoff_unix": 1730629800,
+   "date_uk": "03/11/2024",
+   "home": "Konyaspor",
+   "away": "Buyuksehyr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

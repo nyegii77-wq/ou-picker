@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-03",
+ "date": "05월 03일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "05/03 23:30",
+   "kickoff_unix": 1746282600,
+   "date_uk": "03/05/2025",
+   "home": "Farense",
+   "away": "Famalicao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.72,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

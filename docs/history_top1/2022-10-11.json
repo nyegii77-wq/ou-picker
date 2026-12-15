@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-11",
+ "date": "10월 11일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/11 04:00",
+   "kickoff_unix": 1665428400,
+   "date_uk": "10/10/2022",
+   "home": "Elche",
+   "away": "Mallorca",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.84,
+   "pin_odds": 1.79,
+   "fair_odds": 1.83,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

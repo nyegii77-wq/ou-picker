@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-06",
+ "date": "02월 06일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "02/06 02:30",
+   "kickoff_unix": 1644082200,
+   "date_uk": "05/02/2022",
+   "home": "Panetolikos",
+   "away": "Giannina",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.57,
+   "fair_odds": 1.66,
+   "ev": 2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-19",
+ "date": "11월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/19 05:00",
+   "kickoff_unix": 1668801600,
+   "date_uk": "18/11/2022",
+   "home": "Granada",
+   "away": "Albacete",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

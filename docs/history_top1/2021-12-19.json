@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-19",
+ "date": "12월 19일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "12/19 05:00",
+   "kickoff_unix": 1639857600,
+   "date_uk": "18/12/2021",
+   "home": "Zwolle",
+   "away": "Twente",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

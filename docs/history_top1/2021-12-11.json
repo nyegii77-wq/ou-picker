@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-11",
+ "date": "12월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/11 21:30",
+   "kickoff_unix": 1639225800,
+   "date_uk": "11/12/2021",
+   "home": "Huddersfield",
+   "away": "Coventry",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

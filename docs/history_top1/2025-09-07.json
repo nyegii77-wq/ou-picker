@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-07",
+ "date": "09월 07일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/07 01:30",
+   "kickoff_unix": 1757176200,
+   "date_uk": "06/09/2025",
+   "home": "Zaragoza",
+   "away": "Valladolid",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.85,
+   "fair_odds": 1.91,
+   "ev": -3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

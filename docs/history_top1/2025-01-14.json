@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-14",
+ "date": "01월 14일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "01/14 01:00",
+   "kickoff_unix": 1736784000,
+   "date_uk": "13/01/2025",
+   "home": "OFI Crete",
+   "away": "Levadeiakos",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.61,
+   "fair_odds": 1.7,
+   "ev": 1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

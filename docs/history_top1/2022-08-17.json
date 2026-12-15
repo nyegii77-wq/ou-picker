@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-17",
+ "date": "08월 17일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "08/17 03:45",
+   "kickoff_unix": 1660675500,
+   "date_uk": "16/08/2022",
+   "home": "Swansea",
+   "away": "Millwall",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

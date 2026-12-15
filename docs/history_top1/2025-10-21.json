@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-21",
+ "date": "10월 21일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "10/21 02:00",
+   "kickoff_unix": 1760979600,
+   "date_uk": "20/10/2025",
+   "home": "Eyupspor",
+   "away": "Kasimpasa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.76,
+   "fair_odds": 1.85,
+   "ev": -5.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

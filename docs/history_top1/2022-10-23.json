@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-23",
+ "date": "10월 23일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/23 21:00",
+   "kickoff_unix": 1666526400,
+   "date_uk": "23/10/2022",
+   "home": "Espanol",
+   "away": "Elche",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.7,
+   "fair_odds": 1.74,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-06",
+ "date": "03월 06일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "03/06 04:45",
+   "kickoff_unix": 1709667900,
+   "date_uk": "05/03/2024",
+   "home": "Morton",
+   "away": "Dundee United",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.76,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

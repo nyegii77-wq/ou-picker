@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-07",
+ "date": "12월 07일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/07 03:00",
+   "kickoff_unix": 1670349600,
+   "date_uk": "06/12/2022",
+   "home": "Oviedo",
+   "away": "Las Palmas",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

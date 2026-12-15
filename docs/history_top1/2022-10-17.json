@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-17",
+ "date": "10월 17일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "10/17 04:00",
+   "kickoff_unix": 1665946800,
+   "date_uk": "16/10/2022",
+   "home": "Oostende",
+   "away": "St. Gilloise",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.7,
+   "fair_odds": 1.78,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-6",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

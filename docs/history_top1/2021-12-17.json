@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-17",
+ "date": "12월 17일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/17 00:00",
+   "kickoff_unix": 1639666800,
+   "date_uk": "16/12/2021",
+   "home": "OFI Crete",
+   "away": "Aris",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.61,
+   "fair_odds": 1.7,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-28",
+ "date": "11월 28일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/28 00:00",
+   "kickoff_unix": 1669561200,
+   "date_uk": "27/11/2022",
+   "home": "Leganes",
+   "away": "Granada",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.81,
+   "pin_odds": 1.79,
+   "fair_odds": 1.86,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.81,
+   "result": "적중"
+  }
+ ]
+}

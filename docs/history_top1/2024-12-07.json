@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-07",
+ "date": "12월 07일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "12/07 03:00",
+   "kickoff_unix": 1733508000,
+   "date_uk": "06/12/2024",
+   "home": "Lille",
+   "away": "Brest",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

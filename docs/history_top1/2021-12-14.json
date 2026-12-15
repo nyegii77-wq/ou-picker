@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-14",
+ "date": "12월 14일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "12/14 05:00",
+   "kickoff_unix": 1639425600,
+   "date_uk": "13/12/2021",
+   "home": "Cadiz",
+   "away": "Granada",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

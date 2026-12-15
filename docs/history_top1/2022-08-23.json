@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-23",
+ "date": "08월 23일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "08/23 01:30",
+   "kickoff_unix": 1661185800,
+   "date_uk": "22/08/2022",
+   "home": "Roma",
+   "away": "Cremonese",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

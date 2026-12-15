@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-25",
+ "date": "10월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "10/25 04:00",
+   "kickoff_unix": 1635102000,
+   "date_uk": "24/10/2021",
+   "home": "Ath Madrid",
+   "away": "Sociedad",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.69,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

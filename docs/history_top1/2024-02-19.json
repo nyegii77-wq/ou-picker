@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-19",
+ "date": "02월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "02/19 00:30",
+   "kickoff_unix": 1708270200,
+   "date_uk": "18/02/2024",
+   "home": "Casa Pia",
+   "away": "Arouca",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

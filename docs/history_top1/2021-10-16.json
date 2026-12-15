@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-16",
+ "date": "10월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "10/16 23:00",
+   "kickoff_unix": 1634392800,
+   "date_uk": "16/10/2021",
+   "home": "Hibernian",
+   "away": "Dundee United",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

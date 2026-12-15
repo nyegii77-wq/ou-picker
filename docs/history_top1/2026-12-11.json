@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-11",
+ "date": "12월 11일 (금) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "12/11 05:00",
+   "kickoff_unix": 1796932800,
+   "date_uk": "10/12/2026",
+   "home": "Leicester",
+   "away": "Sheffield Weds",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.61,
+   "fair_odds": 1.67,
+   "ev": 1.5,
+   "event_id": "401880702",
+   "sport_code": "soccer",
+   "league_code": "eng.3",
+   "score": "2-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

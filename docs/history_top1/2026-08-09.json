@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-09",
+ "date": "08월 09일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "08/09 19:15",
+   "kickoff_unix": 1786270500,
+   "date_uk": "09/08/2026",
+   "home": "Sparta Rotterdam",
+   "away": "Feyenoord",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.62,
+   "fair_odds": 1.79,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

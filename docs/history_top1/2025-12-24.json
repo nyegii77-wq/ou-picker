@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-24",
+ "date": "12월 24일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/24 05:45",
+   "kickoff_unix": 1766522700,
+   "date_uk": "23/12/2025",
+   "home": "Guimaraes",
+   "away": "Sp Lisbon",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.93,
+   "fair_odds": 2.01,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

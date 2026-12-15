@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-15",
+ "date": "05월 15일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/15 04:00",
+   "kickoff_unix": 1684090800,
+   "date_uk": "14/05/2023",
+   "home": "Espanol",
+   "away": "Barcelona",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-4",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

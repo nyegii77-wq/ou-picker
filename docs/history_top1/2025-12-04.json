@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-04",
+ "date": "12월 04일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/04 04:30",
+   "kickoff_unix": 1764790200,
+   "date_uk": "03/12/2025",
+   "home": "Wolves",
+   "away": "Nott'm Forest",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.75,
+   "fair_odds": 1.81,
+   "ev": -3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

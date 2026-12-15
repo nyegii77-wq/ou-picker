@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-14",
+ "date": "12월 14일 (월) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "12/14 02:30",
+   "kickoff_unix": 1797183000,
+   "date_uk": "13/12/2026",
+   "home": "Mallorca",
+   "away": "Burgos",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.575,
+   "fair_odds": 1.63,
+   "ev": 7.5,
+   "event_id": "401883088",
+   "sport_code": "soccer",
+   "league_code": "esp.2",
+   "score": "1-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

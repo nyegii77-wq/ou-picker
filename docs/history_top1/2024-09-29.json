@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-29",
+ "date": "09월 29일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "09/29 19:30",
+   "kickoff_unix": 1727605800,
+   "date_uk": "29/09/2024",
+   "home": "Torino",
+   "away": "Lazio",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

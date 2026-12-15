@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-30",
+ "date": "10월 30일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/30 02:30",
+   "kickoff_unix": 1730223000,
+   "date_uk": "29/10/2024",
+   "home": "Lecce",
+   "away": "Verona",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

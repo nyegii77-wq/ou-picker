@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-10",
+ "date": "11월 10일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "11/10 00:30",
+   "kickoff_unix": 1762702200,
+   "date_uk": "09/11/2025",
+   "home": "Estrela",
+   "away": "Nacional",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.67,
+   "fair_odds": 1.75,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

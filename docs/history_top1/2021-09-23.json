@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-23",
+ "date": "09월 23일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/23 02:30",
+   "kickoff_unix": 1632331800,
+   "date_uk": "22/09/2021",
+   "home": "Sevilla",
+   "away": "Valencia",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.69,
+   "ev": 2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

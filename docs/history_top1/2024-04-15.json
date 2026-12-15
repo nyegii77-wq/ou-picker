@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-15",
+ "date": "04월 15일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "04/15 01:30",
+   "kickoff_unix": 1713112200,
+   "date_uk": "14/04/2024",
+   "home": "Zaragoza",
+   "away": "Elche",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.81,
+   "pin_odds": 1.78,
+   "fair_odds": 1.82,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

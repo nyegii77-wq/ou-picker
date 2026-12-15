@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-04",
+ "date": "01월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/04 23:00",
+   "kickoff_unix": 1735999200,
+   "date_uk": "04/01/2025",
+   "home": "Venezia",
+   "away": "Empoli",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

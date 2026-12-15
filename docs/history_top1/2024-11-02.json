@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-02",
+ "date": "11월 02일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "11/02 04:00",
+   "kickoff_unix": 1730487600,
+   "date_uk": "01/11/2024",
+   "home": "Troyes",
+   "away": "Laval",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

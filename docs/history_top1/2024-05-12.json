@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-12",
+ "date": "05월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "05/12 22:30",
+   "kickoff_unix": 1715520600,
+   "date_uk": "12/05/2024",
+   "home": "Darmstadt",
+   "away": "Hoffenheim",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-6",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

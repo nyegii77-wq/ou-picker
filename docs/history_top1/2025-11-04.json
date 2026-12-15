@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-04",
+ "date": "11월 04일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/04 05:00",
+   "kickoff_unix": 1762200000,
+   "date_uk": "03/11/2025",
+   "home": "Oviedo",
+   "away": "Osasuna",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.78,
+   "pin_odds": 1.81,
+   "fair_odds": 1.86,
+   "ev": -4.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

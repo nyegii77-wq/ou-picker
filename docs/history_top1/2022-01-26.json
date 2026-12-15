@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-26",
+ "date": "01월 26일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "01/26 04:45",
+   "kickoff_unix": 1643139900,
+   "date_uk": "25/01/2022",
+   "home": "Coventry",
+   "away": "Stoke",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

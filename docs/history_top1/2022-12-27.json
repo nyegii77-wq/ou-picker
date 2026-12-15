@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-27",
+ "date": "12월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/27 02:30",
+   "kickoff_unix": 1672075800,
+   "date_uk": "26/12/2022",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

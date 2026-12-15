@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-11",
+ "date": "11월 11일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/11 03:00",
+   "kickoff_unix": 1668103200,
+   "date_uk": "10/11/2022",
+   "home": "Vallecano",
+   "away": "Celta",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

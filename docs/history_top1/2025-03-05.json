@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-05",
+ "date": "03월 05일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "03/05 04:45",
+   "kickoff_unix": 1741117500,
+   "date_uk": "04/03/2025",
+   "home": "Queens Park",
+   "away": "Ayr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.69,
+   "fair_odds": 1.77,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-07-30",
+ "date": "07월 30일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "07/30 23:00",
+   "kickoff_unix": 1659189600,
+   "date_uk": "30/07/2022",
+   "home": "Millwall",
+   "away": "Stoke",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

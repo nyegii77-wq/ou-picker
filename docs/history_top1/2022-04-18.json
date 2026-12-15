@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-18",
+ "date": "04월 18일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/18 23:00",
+   "kickoff_unix": 1650290400,
+   "date_uk": "18/04/2022",
+   "home": "Cardiff",
+   "away": "Luton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

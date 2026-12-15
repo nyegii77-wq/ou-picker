@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-13",
+ "date": "05월 13일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "05/13 01:30",
+   "kickoff_unix": 1747067400,
+   "date_uk": "12/05/2025",
+   "home": "Venezia",
+   "away": "Fiorentina",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

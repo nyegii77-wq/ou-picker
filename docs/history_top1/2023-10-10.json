@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-10-10",
+ "date": "10월 10일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/10 04:00",
+   "kickoff_unix": 1696878000,
+   "date_uk": "09/10/2023",
+   "home": "Burton",
+   "away": "Cambridge",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": -2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

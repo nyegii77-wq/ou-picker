@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-16",
+ "date": "08월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/16 23:30",
+   "kickoff_unix": 1755354600,
+   "date_uk": "16/08/2025",
+   "home": "Tondela",
+   "away": "Famalicao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.75,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

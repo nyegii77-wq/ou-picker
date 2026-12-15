@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-09",
+ "date": "05월 09일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/09 01:15",
+   "kickoff_unix": 1652026500,
+   "date_uk": "08/05/2022",
+   "home": "Ibiza",
+   "away": "Lugo",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.68,
+   "fair_odds": 1.75,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

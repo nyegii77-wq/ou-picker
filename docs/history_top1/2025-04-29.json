@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-29",
+ "date": "04월 29일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "04/29 00:00",
+   "kickoff_unix": 1745852400,
+   "date_uk": "28/04/2025",
+   "home": "Levadeiakos",
+   "away": "Lamia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.71,
+   "fair_odds": 1.8,
+   "ev": -4.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

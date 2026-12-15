@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-12",
+ "date": "04월 12일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/12 23:00",
+   "kickoff_unix": 1744466400,
+   "date_uk": "12/04/2025",
+   "home": "QPR",
+   "away": "Bristol City",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.64,
+   "fair_odds": 1.71,
+   "ev": 0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

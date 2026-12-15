@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-31",
+ "date": "01월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/31 02:15",
+   "kickoff_unix": 1643562900,
+   "date_uk": "30/01/2022",
+   "home": "Mirandes",
+   "away": "Malaga",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.72,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

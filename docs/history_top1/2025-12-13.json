@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-13",
+ "date": "12월 13일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "12/13 23:30",
+   "kickoff_unix": 1765636200,
+   "date_uk": "13/12/2025",
+   "home": "Hoffenheim",
+   "away": "Hamburg",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

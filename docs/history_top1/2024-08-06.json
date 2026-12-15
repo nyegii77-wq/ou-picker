@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-06",
+ "date": "08월 06일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "08/06 04:00",
+   "kickoff_unix": 1722884400,
+   "date_uk": "05/08/2024",
+   "home": "St Johnstone",
+   "away": "Aberdeen",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.83,
+   "fair_odds": 1.91,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

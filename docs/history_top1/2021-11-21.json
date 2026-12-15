@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-21",
+ "date": "11월 21일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "11/21 03:00",
+   "kickoff_unix": 1637431200,
+   "date_uk": "20/11/2021",
+   "home": "Pau FC",
+   "away": "Guingamp",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.61,
+   "fair_odds": 1.69,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

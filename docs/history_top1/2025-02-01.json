@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-01",
+ "date": "02월 01일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "02/01 23:00",
+   "kickoff_unix": 1738418400,
+   "date_uk": "01/02/2025",
+   "home": "Sampdoria",
+   "away": "Cosenza",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.71,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

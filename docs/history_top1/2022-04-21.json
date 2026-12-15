@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-21",
+ "date": "04월 21일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "04/21 03:45",
+   "kickoff_unix": 1650480300,
+   "date_uk": "20/04/2022",
+   "home": "Newcastle",
+   "away": "Crystal Palace",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-19",
+ "date": "12월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/19 04:45",
+   "kickoff_unix": 1671392700,
+   "date_uk": "18/12/2022",
+   "home": "Genoa",
+   "away": "Frosinone",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

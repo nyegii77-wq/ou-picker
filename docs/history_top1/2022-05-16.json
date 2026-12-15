@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-16",
+ "date": "05월 16일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/16 02:30",
+   "kickoff_unix": 1652635800,
+   "date_uk": "15/05/2022",
+   "home": "Celta",
+   "away": "Elche",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

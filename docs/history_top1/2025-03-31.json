@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-31",
+ "date": "03월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "03/31 00:30",
+   "kickoff_unix": 1743348600,
+   "date_uk": "30/03/2025",
+   "home": "Dortmund",
+   "away": "Mainz",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

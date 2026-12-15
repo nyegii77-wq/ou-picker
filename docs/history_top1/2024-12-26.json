@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-26",
+ "date": "12월 26일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/26 23:00",
+   "kickoff_unix": 1735221600,
+   "date_uk": "26/12/2024",
+   "home": "Reggiana",
+   "away": "Juve Stabia",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.78,
+   "fair_odds": 1.85,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

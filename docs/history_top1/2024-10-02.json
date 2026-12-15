@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-02",
+ "date": "10월 02일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/02 03:45",
+   "kickoff_unix": 1727808300,
+   "date_uk": "01/10/2024",
+   "home": "Luton",
+   "away": "Oxford",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

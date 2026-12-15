@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-27",
+ "date": "04월 27일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "04/27 03:00",
+   "kickoff_unix": 1682532000,
+   "date_uk": "26/04/2023",
+   "home": "AEK",
+   "away": "PAOK",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.69,
+   "fair_odds": 1.77,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-30",
+ "date": "01월 30일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "01/30 02:30",
+   "kickoff_unix": 1675013400,
+   "date_uk": "29/01/2023",
+   "home": "Waregem",
+   "away": "Club Brugge",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.61,
+   "fair_odds": 1.69,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

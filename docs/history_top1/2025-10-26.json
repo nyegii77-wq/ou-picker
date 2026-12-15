@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-26",
+ "date": "10월 26일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/26 23:00",
+   "kickoff_unix": 1761487200,
+   "date_uk": "26/10/2025",
+   "home": "Wolves",
+   "away": "Burnley",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-21",
+ "date": "09월 21일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "09/21 22:00",
+   "kickoff_unix": 1726923600,
+   "date_uk": "21/09/2024",
+   "home": "Reggiana",
+   "away": "Salernitana",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.72,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

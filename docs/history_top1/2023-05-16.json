@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-16",
+ "date": "05월 16일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "05/16 04:15",
+   "kickoff_unix": 1684178100,
+   "date_uk": "15/05/2023",
+   "home": "Estoril",
+   "away": "Arouca",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

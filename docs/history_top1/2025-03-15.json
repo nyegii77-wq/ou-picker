@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-15",
+ "date": "03월 15일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "03/15 22:00",
+   "kickoff_unix": 1742043600,
+   "date_uk": "15/03/2025",
+   "home": "Laval",
+   "away": "Paris FC",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

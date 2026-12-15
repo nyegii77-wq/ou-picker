@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-16",
+ "date": "04월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "04/16 22:30",
+   "kickoff_unix": 1650115800,
+   "date_uk": "16/04/2022",
+   "home": "Freiburg",
+   "away": "Bochum",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.71,
+   "fair_odds": 1.75,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

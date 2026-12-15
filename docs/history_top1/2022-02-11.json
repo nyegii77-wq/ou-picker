@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-11",
+ "date": "02월 11일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "02/11 04:45",
+   "kickoff_unix": 1644522300,
+   "date_uk": "10/02/2022",
+   "home": "Wolves",
+   "away": "Arsenal",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

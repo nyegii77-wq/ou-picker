@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-25",
+ "date": "03월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/25 04:30",
+   "kickoff_unix": 1742844600,
+   "date_uk": "24/03/2025",
+   "home": "Zaragoza",
+   "away": "Cordoba",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.77,
+   "fair_odds": 1.85,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-11",
+ "date": "08월 11일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/11 04:15",
+   "kickoff_unix": 1786389300,
+   "date_uk": "10/08/2026",
+   "home": "Santa Clara",
+   "away": "Nacional",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.91,
+   "pin_odds": 1.85,
+   "fair_odds": 1.98,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

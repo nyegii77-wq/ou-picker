@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-27",
+ "date": "09월 27일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/27 01:30",
+   "kickoff_unix": 1790440200,
+   "date_uk": "26/09/2026",
+   "home": "Tenerife",
+   "away": "Cadiz",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.95,
+   "pin_odds": 1.9,
+   "fair_odds": 2.09,
+   "ev": -6.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

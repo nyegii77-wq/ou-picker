@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-24",
+ "date": "10월 24일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "10/24 02:00",
+   "kickoff_unix": 1635008400,
+   "date_uk": "23/10/2021",
+   "home": "Grenoble",
+   "away": "Dijon",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.7,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

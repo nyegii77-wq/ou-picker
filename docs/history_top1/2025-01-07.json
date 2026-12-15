@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-07",
+ "date": "01월 07일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "01/07 05:00",
+   "kickoff_unix": 1736193600,
+   "date_uk": "06/01/2025",
+   "home": "QPR",
+   "away": "Luton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": 1.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

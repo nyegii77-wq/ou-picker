@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-10",
+ "date": "02월 10일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "02/10 04:45",
+   "kickoff_unix": 1707507900,
+   "date_uk": "09/02/2024",
+   "home": "Notts County",
+   "away": "Gillingham",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.7,
+   "fair_odds": 1.77,
+   "ev": -2.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-3",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

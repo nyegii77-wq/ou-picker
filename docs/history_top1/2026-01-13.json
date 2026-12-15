@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-01-13",
+ "date": "01월 13일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/13 02:30",
+   "kickoff_unix": 1768239000,
+   "date_uk": "12/01/2026",
+   "home": "Genoa",
+   "away": "Cagliari",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.77,
+   "pin_odds": 1.81,
+   "fair_odds": 1.85,
+   "ev": -4.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

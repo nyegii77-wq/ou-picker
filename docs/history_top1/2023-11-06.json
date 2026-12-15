@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-06",
+ "date": "11월 06일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "11/06 01:30",
+   "kickoff_unix": 1699201800,
+   "date_uk": "05/11/2023",
+   "home": "Heidenheim",
+   "away": "Stuttgart",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

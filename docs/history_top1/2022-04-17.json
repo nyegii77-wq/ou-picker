@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-17",
+ "date": "04월 17일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "04/17 22:00",
+   "kickoff_unix": 1650200400,
+   "date_uk": "17/04/2022",
+   "home": "Metz",
+   "away": "Clermont",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

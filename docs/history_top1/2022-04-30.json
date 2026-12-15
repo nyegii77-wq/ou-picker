@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-30",
+ "date": "04월 30일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "04/30 04:00",
+   "kickoff_unix": 1651258800,
+   "date_uk": "29/04/2022",
+   "home": "Sevilla",
+   "away": "Cadiz",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.65,
+   "fair_odds": 1.69,
+   "ev": 4.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

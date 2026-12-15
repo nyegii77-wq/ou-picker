@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-29",
+ "date": "09월 29일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "09/29 00:30",
+   "kickoff_unix": 1759073400,
+   "date_uk": "28/09/2025",
+   "home": "Newcastle",
+   "away": "Arsenal",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.74,
+   "fair_odds": 1.79,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

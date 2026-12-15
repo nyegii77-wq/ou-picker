@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-02",
+ "date": "11월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "11/02 05:00",
+   "kickoff_unix": 1635796800,
+   "date_uk": "01/11/2021",
+   "home": "Wolves",
+   "away": "Everton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

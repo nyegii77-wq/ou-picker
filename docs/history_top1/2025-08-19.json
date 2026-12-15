@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-19",
+ "date": "08월 19일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/19 04:00",
+   "kickoff_unix": 1755543600,
+   "date_uk": "18/08/2025",
+   "home": "Elche",
+   "away": "Betis",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

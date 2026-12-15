@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-25",
+ "date": "04월 25일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/25 03:45",
+   "kickoff_unix": 1682361900,
+   "date_uk": "24/04/2023",
+   "home": "Atalanta",
+   "away": "Roma",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

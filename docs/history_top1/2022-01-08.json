@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-08",
+ "date": "01월 08일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/08 22:00",
+   "kickoff_unix": 1641646800,
+   "date_uk": "08/01/2022",
+   "home": "Levante",
+   "away": "Mallorca",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.8,
+   "result": "적중"
+  }
+ ]
+}

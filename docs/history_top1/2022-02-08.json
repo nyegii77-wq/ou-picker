@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-08",
+ "date": "02월 08일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/08 05:00",
+   "kickoff_unix": 1644264000,
+   "date_uk": "07/02/2022",
+   "home": "Ath Bilbao",
+   "away": "Espanol",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.76,
+   "fair_odds": 1.83,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

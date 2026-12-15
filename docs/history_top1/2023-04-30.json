@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-30",
+ "date": "04월 30일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "04/30 23:30",
+   "kickoff_unix": 1682865000,
+   "date_uk": "30/04/2023",
+   "home": "Estoril",
+   "away": "Santa Clara",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

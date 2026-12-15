@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-29",
+ "date": "03월 29일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/29 21:30",
+   "kickoff_unix": 1743251400,
+   "date_uk": "29/03/2025",
+   "home": "Hull",
+   "away": "Luton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

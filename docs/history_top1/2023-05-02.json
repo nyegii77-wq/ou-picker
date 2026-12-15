@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-02",
+ "date": "05월 02일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "05/02 03:30",
+   "kickoff_unix": 1682965800,
+   "date_uk": "01/05/2023",
+   "home": "Frosinone",
+   "away": "Reggina",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

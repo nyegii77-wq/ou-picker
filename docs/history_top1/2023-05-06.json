@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-06",
+ "date": "05월 06일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "05/06 03:30",
+   "kickoff_unix": 1683311400,
+   "date_uk": "05/05/2023",
+   "home": "Mainz",
+   "away": "Schalke 04",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

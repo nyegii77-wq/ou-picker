@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-17",
+ "date": "01월 17일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "01/17 05:00",
+   "kickoff_unix": 1737057600,
+   "date_uk": "16/01/2025",
+   "home": "Shrewsbury",
+   "away": "Wrexham",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.63,
+   "fair_odds": 1.71,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

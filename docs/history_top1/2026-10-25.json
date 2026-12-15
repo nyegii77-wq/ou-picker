@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-10-25",
+ "date": "10월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "10/25 21:00",
+   "kickoff_unix": 1792929600,
+   "date_uk": "25/10/2026",
+   "home": "Hibernian",
+   "away": "Celtic",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

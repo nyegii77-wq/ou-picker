@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-09",
+ "date": "01월 09일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "01/09 04:45",
+   "kickoff_unix": 1736365500,
+   "date_uk": "08/01/2025",
+   "home": "Kilmarnock",
+   "away": "Motherwell",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.86,
+   "fair_odds": 1.92,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

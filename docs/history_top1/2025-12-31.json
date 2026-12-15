@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-31",
+ "date": "12월 31일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/31 04:30",
+   "kickoff_unix": 1767123000,
+   "date_uk": "30/12/2025",
+   "home": "Chelsea",
+   "away": "Bournemouth",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.84,
+   "fair_odds": 1.88,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

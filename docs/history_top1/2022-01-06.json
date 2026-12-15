@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-06",
+ "date": "01월 06일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "01/06 00:15",
+   "kickoff_unix": 1641395700,
+   "date_uk": "05/01/2022",
+   "home": "Lamia",
+   "away": "AEK",
+   "mkt": "AH",
+   "pick": "홈 +1",
+   "key": "AHH",
+   "line": 1.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.78,
+   "fair_odds": 1.86,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

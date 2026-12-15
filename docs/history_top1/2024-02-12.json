@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-12",
+ "date": "02월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/12 02:00",
+   "kickoff_unix": 1707670800,
+   "date_uk": "11/02/2024",
+   "home": "Genoa",
+   "away": "Atalanta",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-19",
+ "date": "09월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "09/19 23:00",
+   "kickoff_unix": 1789826400,
+   "date_uk": "19/09/2026",
+   "home": "Barnet",
+   "away": "Fleetwood Town",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.75,
+   "ev": -2.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

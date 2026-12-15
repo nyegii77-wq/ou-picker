@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-01",
+ "date": "05월 01일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "05/01 22:00",
+   "kickoff_unix": 1746104400,
+   "date_uk": "01/05/2025",
+   "home": "Palermo",
+   "away": "Sudtirol",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.67,
+   "fair_odds": 1.75,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

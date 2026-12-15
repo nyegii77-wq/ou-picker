@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-03",
+ "date": "03월 03일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "03/03 05:00",
+   "kickoff_unix": 1709409600,
+   "date_uk": "02/03/2024",
+   "home": "Valencia",
+   "away": "Real Madrid",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

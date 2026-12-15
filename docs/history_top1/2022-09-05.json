@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-05",
+ "date": "09월 05일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "09/05 02:00",
+   "kickoff_unix": 1662310800,
+   "date_uk": "04/09/2022",
+   "home": "Santa Clara",
+   "away": "Maritimo",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-29",
+ "date": "12월 29일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/29 00:00",
+   "kickoff_unix": 1640703600,
+   "date_uk": "28/12/2021",
+   "home": "Crystal Palace",
+   "away": "Norwich",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.87,
+   "pin_odds": 1.72,
+   "fair_odds": 1.77,
+   "ev": 5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

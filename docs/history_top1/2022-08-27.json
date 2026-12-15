@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-27",
+ "date": "08월 27일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "08/27 05:00",
+   "kickoff_unix": 1661544000,
+   "date_uk": "26/08/2022",
+   "home": "Cartagena",
+   "away": "Zaragoza",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.61,
+   "fair_odds": 1.66,
+   "ev": 3.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

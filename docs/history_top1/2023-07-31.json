@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-07-31",
+ "date": "07월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "07/31 02:15",
+   "kickoff_unix": 1690737300,
+   "date_uk": "30/07/2023",
+   "home": "St Truiden",
+   "away": "Standard",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.99,
+   "pin_odds": 1.93,
+   "fair_odds": 2.0,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

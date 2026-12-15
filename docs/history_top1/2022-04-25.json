@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-25",
+ "date": "04월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "04/25 22:00",
+   "kickoff_unix": 1650891600,
+   "date_uk": "25/04/2022",
+   "home": "Alessandria",
+   "away": "Reggina",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

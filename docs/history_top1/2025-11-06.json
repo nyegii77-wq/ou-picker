@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-06",
+ "date": "11월 06일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/06 04:00",
+   "kickoff_unix": 1762369200,
+   "date_uk": "05/11/2025",
+   "home": "Sociedad B",
+   "away": "Huesca",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.78,
+   "pin_odds": 1.96,
+   "fair_odds": 2.01,
+   "ev": -11.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

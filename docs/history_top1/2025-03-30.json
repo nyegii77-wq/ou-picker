@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-30",
+ "date": "03월 30일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/30 23:15",
+   "kickoff_unix": 1743344100,
+   "date_uk": "30/03/2025",
+   "home": "Oviedo",
+   "away": "Malaga",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.71,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

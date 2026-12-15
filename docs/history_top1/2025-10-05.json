@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-05",
+ "date": "10월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "10/05 22:00",
+   "kickoff_unix": 1759669200,
+   "date_uk": "05/10/2025",
+   "home": "Fiorentina",
+   "away": "Roma",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.72,
+   "fair_odds": 1.78,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

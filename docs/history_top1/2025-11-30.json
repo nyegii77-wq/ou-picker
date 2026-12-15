@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-30",
+ "date": "11월 30일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "11/30 00:00",
+   "kickoff_unix": 1764428400,
+   "date_uk": "29/11/2025",
+   "home": "Middlesbrough",
+   "away": "Derby",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.76,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

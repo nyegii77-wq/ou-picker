@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-09",
+ "date": "01월 09일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/09 05:00",
+   "kickoff_unix": 1673208000,
+   "date_uk": "08/01/2023",
+   "home": "Eibar",
+   "away": "Ibiza",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.62,
+   "fair_odds": 1.7,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

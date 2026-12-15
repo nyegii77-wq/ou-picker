@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-06",
+ "date": "02월 06일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/06 05:00",
+   "kickoff_unix": 1707163200,
+   "date_uk": "05/02/2024",
+   "home": "Vallecano",
+   "away": "Sevilla",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": -1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

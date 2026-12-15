@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-19",
+ "date": "04월 19일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "04/19 03:45",
+   "kickoff_unix": 1681843500,
+   "date_uk": "18/04/2023",
+   "home": "Rotherham",
+   "away": "Burnley",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

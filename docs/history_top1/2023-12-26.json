@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-26",
+ "date": "12월 26일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/26 23:00",
+   "kickoff_unix": 1703599200,
+   "date_uk": "26/12/2023",
+   "home": "Spezia",
+   "away": "Modena",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

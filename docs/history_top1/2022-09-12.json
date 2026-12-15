@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-12",
+ "date": "09월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/12 01:30",
+   "kickoff_unix": 1662913800,
+   "date_uk": "11/09/2022",
+   "home": "Ponferradina",
+   "away": "Zaragoza",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.73,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

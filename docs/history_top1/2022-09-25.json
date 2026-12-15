@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-25",
+ "date": "09월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/25 01:30",
+   "kickoff_unix": 1664037000,
+   "date_uk": "24/09/2022",
+   "home": "Ponferradina",
+   "away": "Tenerife",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

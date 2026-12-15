@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-31",
+ "date": "10월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/31 05:00",
+   "kickoff_unix": 1667160000,
+   "date_uk": "30/10/2022",
+   "home": "Albacete",
+   "away": "Villarreal B",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-28",
+ "date": "08월 28일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/28 04:00",
+   "kickoff_unix": 1756321200,
+   "date_uk": "27/08/2025",
+   "home": "Celta",
+   "away": "Betis",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.96,
+   "pin_odds": 1.95,
+   "fair_odds": 2.01,
+   "ev": -2.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.96,
+   "result": "적중"
+  }
+ ]
+}

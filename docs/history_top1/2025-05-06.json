@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-06",
+ "date": "05월 06일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "05/06 00:00",
+   "kickoff_unix": 1746457200,
+   "date_uk": "05/05/2025",
+   "home": "Panserraikos",
+   "away": "Volos NFC",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.6,
+   "fair_odds": 1.69,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

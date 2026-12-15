@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-13",
+ "date": "09월 13일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "09/13 23:00",
+   "kickoff_unix": 1757772000,
+   "date_uk": "13/09/2025",
+   "home": "Mansfield",
+   "away": "Stevenage",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

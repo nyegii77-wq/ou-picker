@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-08-31",
+ "date": "08월 31일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/31 01:30",
+   "kickoff_unix": 1788107400,
+   "date_uk": "30/08/2026",
+   "home": "St. Gilloise",
+   "away": "Anderlecht",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.81,
+   "ev": -5.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-20",
+ "date": "01월 20일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "01/20 05:30",
+   "kickoff_unix": 1642624200,
+   "date_uk": "19/01/2022",
+   "home": "Valencia",
+   "away": "Sevilla",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.6,
+   "fair_odds": 1.66,
+   "ev": 3.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

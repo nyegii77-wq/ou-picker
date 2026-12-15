@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-10",
+ "date": "04월 10일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/10 03:45",
+   "kickoff_unix": 1712688300,
+   "date_uk": "09/04/2024",
+   "home": "Ayr",
+   "away": "Morton",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.64,
+   "fair_odds": 1.72,
+   "ev": 2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

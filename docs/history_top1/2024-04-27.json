@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-27",
+ "date": "04월 27일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "04/27 03:45",
+   "kickoff_unix": 1714157100,
+   "date_uk": "26/04/2024",
+   "home": "Eupen",
+   "away": "Charleroi",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-04",
+ "date": "08월 04일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "08/04 00:30",
+   "kickoff_unix": 1754235000,
+   "date_uk": "03/08/2025",
+   "home": "Celtic",
+   "away": "St Mirren",
+   "mkt": "AH",
+   "pick": "홈 -2",
+   "key": "AHH",
+   "line": -2.0,
+   "best_odds": 1.85,
+   "pin_odds": 1.81,
+   "fair_odds": 1.89,
+   "ev": -2.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

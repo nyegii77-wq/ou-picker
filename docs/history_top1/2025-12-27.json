@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-27",
+ "date": "12월 27일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/27 00:00",
+   "kickoff_unix": 1766761200,
+   "date_uk": "26/12/2025",
+   "home": "Stoke",
+   "away": "Preston",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.7,
+   "fair_odds": 1.78,
+   "ev": -2.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

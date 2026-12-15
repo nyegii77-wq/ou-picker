@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-09",
+ "date": "12월 09일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/09 02:00",
+   "kickoff_unix": 1733677200,
+   "date_uk": "08/12/2024",
+   "home": "Asteras Tripolis",
+   "away": "Panathinaikos",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.75,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

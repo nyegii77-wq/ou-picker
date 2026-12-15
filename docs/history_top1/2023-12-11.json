@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-11",
+ "date": "12월 11일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/11 03:00",
+   "kickoff_unix": 1702231200,
+   "date_uk": "10/12/2023",
+   "home": "Arouca",
+   "away": "Rio Ave",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

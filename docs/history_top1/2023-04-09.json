@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-04-09",
+ "date": "04월 09일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "04/09 01:15",
+   "kickoff_unix": 1680970500,
+   "date_uk": "08/04/2023",
+   "home": "Charleroi",
+   "away": "Waregem",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

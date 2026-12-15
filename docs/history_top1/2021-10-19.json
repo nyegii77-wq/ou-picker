@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-19",
+ "date": "10월 19일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/19 04:00",
+   "kickoff_unix": 1634583600,
+   "date_uk": "18/10/2021",
+   "home": "Arsenal",
+   "away": "Crystal Palace",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.7,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-21",
+ "date": "01월 21일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/21 05:00",
+   "kickoff_unix": 1674244800,
+   "date_uk": "20/01/2023",
+   "home": "Las Palmas",
+   "away": "Mirandes",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

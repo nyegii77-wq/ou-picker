@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-10-03",
+ "date": "10월 03일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "10/03 20:30",
+   "kickoff_unix": 1791027000,
+   "date_uk": "03/10/2026",
+   "home": "Chesterfield",
+   "away": "Tranmere",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.67,
+   "fair_odds": 1.79,
+   "ev": -3.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

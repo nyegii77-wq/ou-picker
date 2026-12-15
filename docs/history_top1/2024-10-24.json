@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-24",
+ "date": "10월 24일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/24 04:00",
+   "kickoff_unix": 1729710000,
+   "date_uk": "23/10/2024",
+   "home": "Middlesbrough",
+   "away": "Sheffield United",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.78,
+   "fair_odds": 1.85,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

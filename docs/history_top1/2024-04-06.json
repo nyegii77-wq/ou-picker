@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-06",
+ "date": "04월 06일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "04/06 23:00",
+   "kickoff_unix": 1712412000,
+   "date_uk": "06/04/2024",
+   "home": "Atromitos",
+   "away": "Panserraikos",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.62,
+   "fair_odds": 1.7,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

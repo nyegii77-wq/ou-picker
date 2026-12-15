@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-13",
+ "date": "12월 13일 (일) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/13 00:30",
+   "kickoff_unix": 1797089400,
+   "date_uk": "12/12/2026",
+   "home": "Iraklis",
+   "away": "Aris",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.77,
+   "pin_odds": 1.595,
+   "fair_odds": 1.65,
+   "ev": 7.4,
+   "event_id": "401896803",
+   "sport_code": "soccer",
+   "league_code": "gre.1",
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

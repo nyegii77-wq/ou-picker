@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-03-12",
+ "date": "03월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "03/12 00:00",
+   "kickoff_unix": 1678546800,
+   "date_uk": "11/03/2023",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.68,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

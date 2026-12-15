@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-09",
+ "date": "11월 09일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "11/09 01:15",
+   "kickoff_unix": 1794154500,
+   "date_uk": "08/11/2026",
+   "home": "Le Mans",
+   "away": "Monaco",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.65,
+   "fair_odds": 1.78,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-01-11",
+ "date": "01월 11일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/11 05:00",
+   "kickoff_unix": 1768075200,
+   "date_uk": "10/01/2026",
+   "home": "Santander",
+   "away": "Zaragoza",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.69,
+   "fair_odds": 1.78,
+   "ev": -4.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

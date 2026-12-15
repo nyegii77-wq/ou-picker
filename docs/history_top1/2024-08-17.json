@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-17",
+ "date": "08월 17일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/17 02:00",
+   "kickoff_unix": 1723827600,
+   "date_uk": "16/08/2024",
+   "home": "Celta",
+   "away": "Alaves",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

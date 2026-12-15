@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-16",
+ "date": "09월 16일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/16 03:45",
+   "kickoff_unix": 1631731500,
+   "date_uk": "15/09/2021",
+   "home": "Stoke",
+   "away": "Barnsley",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

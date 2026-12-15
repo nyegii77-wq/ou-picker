@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-26",
+ "date": "12월 26일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "12/26 23:00",
+   "kickoff_unix": 1672063200,
+   "date_uk": "26/12/2022",
+   "home": "Spal",
+   "away": "Pisa",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-16",
+ "date": "03월 16일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "03/16 22:00",
+   "kickoff_unix": 1710594000,
+   "date_uk": "16/03/2024",
+   "home": "Ankaragucu",
+   "away": "Buyuksehyr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

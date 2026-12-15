@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-23",
+ "date": "09월 23일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "09/23 04:00",
+   "kickoff_unix": 1758567600,
+   "date_uk": "22/09/2025",
+   "home": "Millwall",
+   "away": "Watford",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.78,
+   "pin_odds": 1.76,
+   "fair_odds": 1.84,
+   "ev": -3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

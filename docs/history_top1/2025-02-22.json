@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-22",
+ "date": "02월 22일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/22 23:00",
+   "kickoff_unix": 1740232800,
+   "date_uk": "22/02/2025",
+   "home": "Venezia",
+   "away": "Lazio",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

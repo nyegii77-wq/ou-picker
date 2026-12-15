@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-14",
+ "date": "01월 14일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "01/14 22:00",
+   "kickoff_unix": 1673701200,
+   "date_uk": "14/01/2023",
+   "home": "Pisa",
+   "away": "Cittadella",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

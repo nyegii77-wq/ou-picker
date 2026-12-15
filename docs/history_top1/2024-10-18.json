@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-18",
+ "date": "10월 18일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "10/18 04:00",
+   "kickoff_unix": 1729191600,
+   "date_uk": "17/10/2024",
+   "home": "Shrewsbury",
+   "away": "Exeter",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.84,
+   "fair_odds": 1.9,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

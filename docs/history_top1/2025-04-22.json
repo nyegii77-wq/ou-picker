@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-22",
+ "date": "04월 22일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "04/22 02:00",
+   "kickoff_unix": 1745254800,
+   "date_uk": "21/04/2025",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.78,
+   "pin_odds": 1.77,
+   "fair_odds": 1.84,
+   "ev": -3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

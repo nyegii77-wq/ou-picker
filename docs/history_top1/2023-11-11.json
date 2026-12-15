@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-11",
+ "date": "11월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "11/11 02:30",
+   "kickoff_unix": 1699637400,
+   "date_uk": "10/11/2023",
+   "home": "St Pauli",
+   "away": "Hannover",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-27",
+ "date": "09월 27일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/27 02:00",
+   "kickoff_unix": 1727370000,
+   "date_uk": "26/09/2024",
+   "home": "Las Palmas",
+   "away": "Betis",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.73,
+   "fair_odds": 1.79,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

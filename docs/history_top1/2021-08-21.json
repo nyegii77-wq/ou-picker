@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-21",
+ "date": "08월 21일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "08/21 03:00",
+   "kickoff_unix": 1629482400,
+   "date_uk": "20/08/2021",
+   "home": "Arouca",
+   "away": "Famalicao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

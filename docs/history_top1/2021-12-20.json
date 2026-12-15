@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-20",
+ "date": "12월 20일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "12/20 01:30",
+   "kickoff_unix": 1639931400,
+   "date_uk": "19/12/2021",
+   "home": "FC Koln",
+   "away": "Stuttgart",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

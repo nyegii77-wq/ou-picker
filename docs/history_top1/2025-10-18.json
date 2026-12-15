@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-18",
+ "date": "10월 18일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/18 23:00",
+   "kickoff_unix": 1760796000,
+   "date_uk": "18/10/2025",
+   "home": "West Brom",
+   "away": "Preston",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

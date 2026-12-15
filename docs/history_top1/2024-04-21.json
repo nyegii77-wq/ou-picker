@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-21",
+ "date": "04월 21일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/21 03:45",
+   "kickoff_unix": 1713638700,
+   "date_uk": "20/04/2024",
+   "home": "Verona",
+   "away": "Udinese",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

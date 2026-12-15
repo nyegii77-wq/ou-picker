@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-08",
+ "date": "02월 08일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "02/08 03:00",
+   "kickoff_unix": 1738951200,
+   "date_uk": "07/02/2025",
+   "home": "Nantes",
+   "away": "Brest",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.69,
+   "fair_odds": 1.75,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

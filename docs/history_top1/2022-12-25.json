@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-25",
+ "date": "12월 25일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "12/25 19:30",
+   "kickoff_unix": 1671964200,
+   "date_uk": "25/12/2022",
+   "home": "Ad. Demirspor",
+   "away": "Karagumruk",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.75,
+   "fair_odds": 1.8,
+   "ev": -3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

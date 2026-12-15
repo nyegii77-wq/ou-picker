@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-11-01",
+ "date": "11월 01일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "11/01 23:30",
+   "kickoff_unix": 1762007400,
+   "date_uk": "01/11/2025",
+   "home": "Union Berlin",
+   "away": "Freiburg",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

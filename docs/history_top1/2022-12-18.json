@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-18",
+ "date": "12월 18일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/18 00:00",
+   "kickoff_unix": 1671289200,
+   "date_uk": "17/12/2022",
+   "home": "Preston",
+   "away": "QPR",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.7,
+   "fair_odds": 1.75,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

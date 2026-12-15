@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-07",
+ "date": "09월 07일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/07 04:00",
+   "kickoff_unix": 1630954800,
+   "date_uk": "06/09/2021",
+   "home": "Huesca",
+   "away": "Oviedo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.84,
+   "pin_odds": 1.81,
+   "fair_odds": 1.87,
+   "ev": -1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

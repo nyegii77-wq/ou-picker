@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-04",
+ "date": "03월 04일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/04 02:30",
+   "kickoff_unix": 1709487000,
+   "date_uk": "03/03/2024",
+   "home": "Zaragoza",
+   "away": "Amorebieta",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

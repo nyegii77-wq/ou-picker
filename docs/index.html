@@ -150,7 +150,7 @@
     <div id="acal"></div>
     <div id="astats"></div>
     <h2 id="atitle">가치픽</h2>
-    <div class="meta" style="margin:-6px 0 10px">기대값 +2% 이상 경기 중 적중확률 가장 높은 TOP1 한 개 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
+    <div class="meta" style="margin:-6px 0 10px">전체 경기 중 적중확률(피나클 공정확률) 가장 높은 1경기 · 승무패+오버언더+핸디(쿼터 0.25/0.75 제외)</div>
     <div id="apicks"></div>
   </section>
 
@@ -569,10 +569,10 @@ function showADay(key) {
     + (top.length ? top.map((p, i) => vcard(p, i, false, true)).join("") : `<div class="empty">이 날은 가치픽이 없어요.</div>`);
   setTimeout(fitNames, 50);
 }
-function loadAllGames() {
+function loadAllGames() {   // 가치픽 = 전체픽 중 적중확률 1위 1경기
   if (allLoaded) return; allLoaded = true;
-  Promise.all([fetch("value.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
-               fetch("history_value/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
+  Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
+               fetch("history_top1/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     ATODAY = v;
     AH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);
     AREADY = true;

@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-16",
+ "date": "02월 16일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "02/16 23:00",
+   "kickoff_unix": 1739714400,
+   "date_uk": "16/02/2025",
+   "home": "Montpellier",
+   "away": "Lyon",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

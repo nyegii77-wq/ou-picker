@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-13",
+ "date": "03월 13일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "03/13 00:30",
+   "kickoff_unix": 1647099000,
+   "date_uk": "12/03/2022",
+   "home": "Estoril",
+   "away": "Portimonense",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.62,
+   "fair_odds": 1.67,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

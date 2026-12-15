@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-08-19",
+ "date": "08월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "08/19 00:00",
+   "kickoff_unix": 1723993200,
+   "date_uk": "18/08/2024",
+   "home": "Angers",
+   "away": "Lens",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

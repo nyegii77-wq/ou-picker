@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-01",
+ "date": "03월 01일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "03/01 04:45",
+   "kickoff_unix": 1740771900,
+   "date_uk": "28/02/2025",
+   "home": "Fiorentina",
+   "away": "Lecce",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": 6.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

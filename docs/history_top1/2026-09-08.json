@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-09-08",
+ "date": "09월 08일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "09/08 03:30",
+   "kickoff_unix": 1788805800,
+   "date_uk": "07/09/2026",
+   "home": "Palermo",
+   "away": "Sampdoria",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.88,
+   "pin_odds": 1.7,
+   "fair_odds": 1.86,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": 0.88,
+   "result": "적중"
+  }
+ ]
+}

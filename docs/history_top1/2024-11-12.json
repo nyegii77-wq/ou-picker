@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-12",
+ "date": "11월 12일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "11/12 04:30",
+   "kickoff_unix": 1731353400,
+   "date_uk": "11/11/2024",
+   "home": "La Coruna",
+   "away": "Eibar",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.87,
+   "pin_odds": 1.82,
+   "fair_odds": 1.89,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

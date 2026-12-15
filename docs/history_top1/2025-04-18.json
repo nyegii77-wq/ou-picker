@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-18",
+ "date": "04월 18일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "04/18 23:00",
+   "kickoff_unix": 1744984800,
+   "date_uk": "18/04/2025",
+   "home": "Colchester",
+   "away": "Crewe",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.75,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

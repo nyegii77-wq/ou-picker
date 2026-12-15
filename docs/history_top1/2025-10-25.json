@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-10-25",
+ "date": "10월 25일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "10/25 22:00",
+   "kickoff_unix": 1761397200,
+   "date_uk": "25/10/2025",
+   "home": "Sudtirol",
+   "away": "Cesena",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.62,
+   "fair_odds": 1.7,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

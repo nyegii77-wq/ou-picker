@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-03-15",
+ "date": "03월 15일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "03/15 04:45",
+   "kickoff_unix": 1678823100,
+   "date_uk": "14/03/2023",
+   "home": "Millwall",
+   "away": "Swansea",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

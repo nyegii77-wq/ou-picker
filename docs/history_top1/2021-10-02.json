@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-02",
+ "date": "10월 02일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "10/02 23:30",
+   "kickoff_unix": 1633185000,
+   "date_uk": "02/10/2021",
+   "home": "Vizela",
+   "away": "Santa Clara",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

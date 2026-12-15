@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-20",
+ "date": "03월 20일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "03/20 23:00",
+   "kickoff_unix": 1647784800,
+   "date_uk": "20/03/2022",
+   "home": "Juventus",
+   "away": "Salernitana",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.62,
+   "fair_odds": 1.67,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

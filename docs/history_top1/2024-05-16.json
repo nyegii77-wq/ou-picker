@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-16",
+ "date": "05월 16일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/16 02:30",
+   "kickoff_unix": 1715794200,
+   "date_uk": "15/05/2024",
+   "home": "Vallecano",
+   "away": "Granada",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

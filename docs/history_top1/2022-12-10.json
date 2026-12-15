@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-12-10",
+ "date": "12월 10일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/10 21:00",
+   "kickoff_unix": 1670673600,
+   "date_uk": "10/12/2022",
+   "home": "Blackburn",
+   "away": "Preston",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.66,
+   "fair_odds": 1.71,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-4",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

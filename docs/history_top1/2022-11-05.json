@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-11-05",
+ "date": "11월 05일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "11/05 04:45",
+   "kickoff_unix": 1667591100,
+   "date_uk": "04/11/2022",
+   "home": "Udinese",
+   "away": "Lecce",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.7,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

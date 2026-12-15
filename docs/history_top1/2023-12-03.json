@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-03",
+ "date": "12월 03일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "12/03 20:30",
+   "kickoff_unix": 1701603000,
+   "date_uk": "03/12/2023",
+   "home": "Lecce",
+   "away": "Bologna",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

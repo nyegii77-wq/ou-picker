@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-12",
+ "date": "12월 12일 (토) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/12 05:00",
+   "kickoff_unix": 1797019200,
+   "date_uk": "11/12/2026",
+   "home": "Bolton",
+   "away": "Wrexham",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.671,
+   "fair_odds": 1.73,
+   "ev": -1.5,
+   "event_id": "401880099",
+   "sport_code": "soccer",
+   "league_code": "eng.2",
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

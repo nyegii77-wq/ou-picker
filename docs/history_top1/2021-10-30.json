@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-30",
+ "date": "10월 30일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/30 23:00",
+   "kickoff_unix": 1635602400,
+   "date_uk": "30/10/2021",
+   "home": "Swansea",
+   "away": "Peterboro",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

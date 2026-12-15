@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-11",
+ "date": "09월 11일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/11 23:15",
+   "kickoff_unix": 1631369700,
+   "date_uk": "11/09/2021",
+   "home": "Eupen",
+   "away": "Antwerp",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.61,
+   "fair_odds": 1.68,
+   "ev": 1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

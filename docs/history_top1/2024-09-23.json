@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-23",
+ "date": "09월 23일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "09/23 01:00",
+   "kickoff_unix": 1727020800,
+   "date_uk": "22/09/2024",
+   "home": "Roma",
+   "away": "Udinese",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

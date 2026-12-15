@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-15",
+ "date": "11월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "11/15 00:00",
+   "kickoff_unix": 1794668400,
+   "date_uk": "14/11/2026",
+   "home": "Rochdale",
+   "away": "York",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.78,
+   "pin_odds": 1.75,
+   "fair_odds": 1.85,
+   "ev": -4.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.78,
+   "result": "적중"
+  }
+ ]
+}

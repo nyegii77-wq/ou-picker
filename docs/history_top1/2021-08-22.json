@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-22",
+ "date": "08월 22일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "08/22 23:45",
+   "kickoff_unix": 1629643500,
+   "date_uk": "22/08/2021",
+   "home": "Vitesse",
+   "away": "Willem II",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

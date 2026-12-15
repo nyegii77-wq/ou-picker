@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-10-09",
+ "date": "10월 09일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "10/09 03:45",
+   "kickoff_unix": 1728413100,
+   "date_uk": "08/10/2024",
+   "home": "Falkirk",
+   "away": "Livingston",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.87,
+   "pin_odds": 1.87,
+   "fair_odds": 1.94,
+   "ev": -3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.87,
+   "result": "적중"
+  }
+ ]
+}

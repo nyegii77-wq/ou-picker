@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-27",
+ "date": "02월 27일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "02/27 04:45",
+   "kickoff_unix": 1708976700,
+   "date_uk": "26/02/2024",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

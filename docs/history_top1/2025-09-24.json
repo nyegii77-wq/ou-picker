@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-09-24",
+ "date": "09월 24일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "09/24 03:30",
+   "kickoff_unix": 1758652200,
+   "date_uk": "23/09/2025",
+   "home": "Anderlecht",
+   "away": "Gent",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.77,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.77,
+   "result": "적중"
+  }
+ ]
+}

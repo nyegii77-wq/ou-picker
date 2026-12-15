@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-30",
+ "date": "01월 30일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/30 04:45",
+   "kickoff_unix": 1706557500,
+   "date_uk": "29/01/2024",
+   "home": "Salernitana",
+   "away": "Roma",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

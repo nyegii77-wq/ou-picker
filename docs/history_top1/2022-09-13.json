@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-09-13",
+ "date": "09월 13일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "09/13 04:00",
+   "kickoff_unix": 1663009200,
+   "date_uk": "12/09/2022",
+   "home": "Almeria",
+   "away": "Osasuna",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

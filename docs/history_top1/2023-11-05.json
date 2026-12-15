@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-05",
+ "date": "11월 05일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "11/05 03:00",
+   "kickoff_unix": 1699120800,
+   "date_uk": "04/11/2023",
+   "home": "Dunkerque",
+   "away": "Amiens",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.69,
+   "ev": 1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

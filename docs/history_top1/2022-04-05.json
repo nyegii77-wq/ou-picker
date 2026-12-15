@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-05",
+ "date": "04월 05일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "04/05 04:00",
+   "kickoff_unix": 1649098800,
+   "date_uk": "04/04/2022",
+   "home": "Leganes",
+   "away": "Fuenlabrada",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.6,
+   "fair_odds": 1.67,
+   "ev": 2.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

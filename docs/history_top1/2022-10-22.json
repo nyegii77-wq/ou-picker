@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-22",
+ "date": "10월 22일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "10/22 23:00",
+   "kickoff_unix": 1666447200,
+   "date_uk": "22/10/2022",
+   "home": "Everton",
+   "away": "Crystal Palace",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 3.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

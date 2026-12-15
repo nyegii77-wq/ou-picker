@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-08",
+ "date": "11월 08일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "11/08 04:45",
+   "kickoff_unix": 1731008700,
+   "date_uk": "07/11/2024",
+   "home": "Genoa",
+   "away": "Como",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.74,
+   "fair_odds": 1.81,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

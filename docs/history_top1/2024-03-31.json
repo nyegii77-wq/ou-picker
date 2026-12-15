@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-03-31",
+ "date": "03월 31일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "03/31 00:15",
+   "kickoff_unix": 1711811700,
+   "date_uk": "30/03/2024",
+   "home": "Leganes",
+   "away": "Cartagena",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": -0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-09-25",
+ "date": "09월 25일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "09/25 03:45",
+   "kickoff_unix": 1695581100,
+   "date_uk": "24/09/2023",
+   "home": "Paris SG",
+   "away": "Marseille",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 1.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

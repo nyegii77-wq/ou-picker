@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-16",
+ "date": "02월 16일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "02/16 02:30",
+   "kickoff_unix": 1644946200,
+   "date_uk": "15/02/2022",
+   "home": "Pordenone",
+   "away": "Cittadella",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

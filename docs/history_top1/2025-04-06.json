@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-04-06",
+ "date": "04월 06일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "04/06 23:15",
+   "kickoff_unix": 1743948900,
+   "date_uk": "06/04/2025",
+   "home": "Sevilla",
+   "away": "Ath Madrid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

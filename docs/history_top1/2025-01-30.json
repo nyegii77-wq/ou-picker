@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-30",
+ "date": "01월 30일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/30 05:00",
+   "kickoff_unix": 1738180800,
+   "date_uk": "29/01/2025",
+   "home": "Tenerife",
+   "away": "La Coruna",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.92,
+   "pin_odds": 1.88,
+   "fair_odds": 1.94,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

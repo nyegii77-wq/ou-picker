@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-22",
+ "date": "10월 22일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/22 01:45",
+   "kickoff_unix": 1634834700,
+   "date_uk": "21/10/2021",
+   "home": "Almeria",
+   "away": "Sociedad B",
+   "mkt": "AH",
+   "pick": "원정 +1",
+   "key": "AHA",
+   "line": 1.0,
+   "best_odds": 1.98,
+   "pin_odds": 1.94,
+   "fair_odds": 2.01,
+   "ev": -1.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

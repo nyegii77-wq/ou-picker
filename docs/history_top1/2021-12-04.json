@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-04",
+ "date": "12월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "12/04 04:00",
+   "kickoff_unix": 1638558000,
+   "date_uk": "03/12/2021",
+   "home": "Groningen",
+   "away": "Zwolle",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

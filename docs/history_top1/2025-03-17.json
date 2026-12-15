@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-03-17",
+ "date": "03월 17일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "03/17 00:30",
+   "kickoff_unix": 1742139000,
+   "date_uk": "16/03/2025",
+   "home": "Nacional",
+   "away": "Casa Pia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.65,
+   "fair_odds": 1.73,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

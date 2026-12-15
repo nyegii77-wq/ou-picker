@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-08-30",
+ "date": "08월 30일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "08/30 05:00",
+   "kickoff_unix": 1661803200,
+   "date_uk": "29/08/2022",
+   "home": "Valencia",
+   "away": "Ath Madrid",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

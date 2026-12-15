@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-26",
+ "date": "02월 26일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/26 00:15",
+   "kickoff_unix": 1708874100,
+   "date_uk": "25/02/2024",
+   "home": "Betis",
+   "away": "Ath Bilbao",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.71,
+   "fair_odds": 1.77,
+   "ev": -0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

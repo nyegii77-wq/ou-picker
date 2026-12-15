@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-28",
+ "date": "09월 28일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "09/28 23:00",
+   "kickoff_unix": 1727532000,
+   "date_uk": "28/09/2024",
+   "home": "Brentford",
+   "away": "West Ham",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

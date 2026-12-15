@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-10-15",
+ "date": "10월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/15 23:15",
+   "kickoff_unix": 1697379300,
+   "date_uk": "15/10/2023",
+   "home": "Eldense",
+   "away": "Elche",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.74,
+   "fair_odds": 1.8,
+   "ev": -3.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

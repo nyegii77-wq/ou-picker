@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-02-13",
+ "date": "02월 13일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "02/13 05:00",
+   "kickoff_unix": 1644696000,
+   "date_uk": "12/02/2022",
+   "home": "Ath Madrid",
+   "away": "Getafe",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.63,
+   "fair_odds": 1.68,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-3",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

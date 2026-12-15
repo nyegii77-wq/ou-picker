@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-21",
+ "date": "10월 21일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "10/21 03:45",
+   "kickoff_unix": 1634755500,
+   "date_uk": "20/10/2021",
+   "home": "Huddersfield",
+   "away": "Birmingham",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

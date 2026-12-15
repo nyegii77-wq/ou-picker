@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-11",
+ "date": "04월 11일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "04/11 01:30",
+   "kickoff_unix": 1649608200,
+   "date_uk": "10/04/2022",
+   "home": "Elche",
+   "away": "Sociedad",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.71,
+   "fair_odds": 1.76,
+   "ev": -0.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

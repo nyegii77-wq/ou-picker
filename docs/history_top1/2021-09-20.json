@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-20",
+ "date": "09월 20일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "09/20 00:30",
+   "kickoff_unix": 1632065400,
+   "date_uk": "19/09/2021",
+   "home": "Tottenham",
+   "away": "Chelsea",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.81,
+   "pin_odds": 1.74,
+   "fair_odds": 1.78,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.81,
+   "result": "적중"
+  }
+ ]
+}

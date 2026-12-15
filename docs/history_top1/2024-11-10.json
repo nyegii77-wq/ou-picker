@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-10",
+ "date": "11월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "11/10 02:30",
+   "kickoff_unix": 1731173400,
+   "date_uk": "09/11/2024",
+   "home": "Aberdeen",
+   "away": "Dundee",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.61,
+   "fair_odds": 1.7,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-09",
+ "date": "04월 09일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "04/09 22:30",
+   "kickoff_unix": 1649511000,
+   "date_uk": "09/04/2022",
+   "home": "Wolfsburg",
+   "away": "Bielefeld",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.72,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

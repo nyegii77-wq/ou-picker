@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-14",
+ "date": "01월 14일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "01/14 05:00",
+   "kickoff_unix": 1705176000,
+   "date_uk": "13/01/2024",
+   "home": "Rennes",
+   "away": "Nice",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

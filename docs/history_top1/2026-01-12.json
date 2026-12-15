@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-01-12",
+ "date": "01월 12일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "01/12 03:00",
+   "kickoff_unix": 1768154400,
+   "date_uk": "11/01/2026",
+   "home": "Moreirense",
+   "away": "Tondela",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.72,
+   "fair_odds": 1.8,
+   "ev": -5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

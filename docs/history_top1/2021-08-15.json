@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-15",
+ "date": "08월 15일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "08/15 02:00",
+   "kickoff_unix": 1628960400,
+   "date_uk": "14/08/2021",
+   "home": "Guingamp",
+   "away": "Amiens",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.58,
+   "fair_odds": 1.65,
+   "ev": 3.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

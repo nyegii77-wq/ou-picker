@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-08-07",
+ "date": "08월 07일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "08/07 23:00",
+   "kickoff_unix": 1628344800,
+   "date_uk": "07/08/2021",
+   "home": "Ipswich",
+   "away": "Morecambe",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.66,
+   "fair_odds": 1.73,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

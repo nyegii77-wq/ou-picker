@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-21",
+ "date": "09월 21일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/21 04:00",
+   "kickoff_unix": 1632164400,
+   "date_uk": "20/09/2021",
+   "home": "Burgos",
+   "away": "Las Palmas",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.77,
+   "fair_odds": 1.83,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.0,
+   "result": "적특"
+  }
+ ]
+}

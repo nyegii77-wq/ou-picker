@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-06",
+ "date": "09월 06일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/06 01:15",
+   "kickoff_unix": 1630858500,
+   "date_uk": "05/09/2021",
+   "home": "Mirandes",
+   "away": "Las Palmas",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.83,
+   "pin_odds": 1.78,
+   "fair_odds": 1.83,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-2",
+   "pnl": 0.83,
+   "result": "적중"
+  }
+ ]
+}

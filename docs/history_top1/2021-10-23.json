@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-10-23",
+ "date": "10월 23일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "10/23 04:15",
+   "kickoff_unix": 1634930100,
+   "date_uk": "22/10/2021",
+   "home": "Guimaraes",
+   "away": "Maritimo",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.57,
+   "fair_odds": 1.62,
+   "ev": 5.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

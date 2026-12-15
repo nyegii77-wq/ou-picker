@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-20",
+ "date": "05월 20일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "05/20 23:15",
+   "kickoff_unix": 1684592100,
+   "date_uk": "20/05/2023",
+   "home": "Ibiza",
+   "away": "Zaragoza",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.7,
+   "ev": 1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

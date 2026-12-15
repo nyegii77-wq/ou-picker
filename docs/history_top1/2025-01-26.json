@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-26",
+ "date": "01월 26일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "01/26 21:30",
+   "kickoff_unix": 1737894600,
+   "date_uk": "26/01/2025",
+   "home": "Ulm",
+   "away": "Regensburg",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.67,
+   "fair_odds": 1.75,
+   "ev": 0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

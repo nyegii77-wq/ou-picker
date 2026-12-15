@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-05-19",
+ "date": "05월 19일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "05/19 03:45",
+   "kickoff_unix": 1747593900,
+   "date_uk": "18/05/2025",
+   "home": "Cagliari",
+   "away": "Venezia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": -0.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

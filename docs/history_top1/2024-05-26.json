@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-26",
+ "date": "05월 26일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/26 21:00",
+   "kickoff_unix": 1716724800,
+   "date_uk": "26/05/2024",
+   "home": "Getafe",
+   "away": "Mallorca",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.63,
+   "fair_odds": 1.7,
+   "ev": 0.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

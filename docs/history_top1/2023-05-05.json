@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-05-05",
+ "date": "05월 05일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "05/05 05:00",
+   "kickoff_unix": 1683230400,
+   "date_uk": "04/05/2023",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": 0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

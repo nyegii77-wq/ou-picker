@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-01-22",
+ "date": "01월 22일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "01/22 04:45",
+   "kickoff_unix": 1705866300,
+   "date_uk": "21/01/2024",
+   "home": "Lecce",
+   "away": "Juventus",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.65,
+   "fair_odds": 1.71,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

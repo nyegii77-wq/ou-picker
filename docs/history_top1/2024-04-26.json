@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-26",
+ "date": "04월 26일 (금) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "04/26 03:00",
+   "kickoff_unix": 1714068000,
+   "date_uk": "25/04/2024",
+   "home": "Udinese",
+   "away": "Roma",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.83,
+   "pin_odds": 1.78,
+   "fair_odds": 1.84,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

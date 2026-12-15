@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-02-27",
+ "date": "02월 27일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "02/27 04:30",
+   "kickoff_unix": 1740598200,
+   "date_uk": "26/02/2025",
+   "home": "Nott'm Forest",
+   "away": "Arsenal",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.7,
+   "fair_odds": 1.76,
+   "ev": -0.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

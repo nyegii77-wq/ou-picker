@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-06",
+ "date": "03월 06일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E3",
+   "league": "잉글랜드 리그2",
+   "kickoff": "03/06 00:00",
+   "kickoff_unix": 1646492400,
+   "date_uk": "05/03/2022",
+   "home": "Barrow",
+   "away": "Walsall",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.57,
+   "fair_odds": 1.65,
+   "ev": 4.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

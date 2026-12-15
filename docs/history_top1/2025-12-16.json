@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-16",
+ "date": "12월 16일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "P1",
+   "league": "포르투갈 1부",
+   "kickoff": "12/16 03:45",
+   "kickoff_unix": 1765824300,
+   "date_uk": "15/12/2025",
+   "home": "Sp Braga",
+   "away": "Santa Clara",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.71,
+   "ev": -0.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

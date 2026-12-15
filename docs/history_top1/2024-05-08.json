@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-05-08",
+ "date": "05월 08일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "05/08 01:30",
+   "kickoff_unix": 1715099400,
+   "date_uk": "07/05/2024",
+   "home": "Osnabruck",
+   "away": "Schalke 04",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.98,
+   "pin_odds": 1.95,
+   "fair_odds": 2.0,
+   "ev": -1.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-4",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

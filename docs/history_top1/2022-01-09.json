@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-01-09",
+ "date": "01월 09일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/09 22:00",
+   "kickoff_unix": 1641733200,
+   "date_uk": "09/01/2022",
+   "home": "Girona",
+   "away": "Fuenlabrada",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.67,
+   "fair_odds": 1.74,
+   "ev": 0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

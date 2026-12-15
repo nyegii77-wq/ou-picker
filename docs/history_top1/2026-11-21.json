@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-11-21",
+ "date": "11월 21일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "T1",
+   "league": "튀르키예 1부",
+   "kickoff": "11/21 22:00",
+   "kickoff_unix": 1795266000,
+   "date_uk": "21/11/2026",
+   "home": "Amedspor",
+   "away": "Rizespor",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.62,
+   "fair_odds": 1.79,
+   "ev": -3.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

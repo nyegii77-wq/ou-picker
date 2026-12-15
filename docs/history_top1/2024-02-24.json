@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-02-24",
+ "date": "02월 24일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D2",
+   "league": "독일 2부",
+   "kickoff": "02/24 02:30",
+   "kickoff_unix": 1708709400,
+   "date_uk": "23/02/2024",
+   "home": "Wehen",
+   "away": "Paderborn",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.68,
+   "fair_odds": 1.74,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-2",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

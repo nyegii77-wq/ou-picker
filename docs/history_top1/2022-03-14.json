@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-14",
+ "date": "03월 14일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "03/14 04:45",
+   "kickoff_unix": 1647200700,
+   "date_uk": "13/03/2022",
+   "home": "Torino",
+   "away": "Inter",
+   "mkt": "1X2",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.67,
+   "fair_odds": 1.71,
+   "ev": 2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

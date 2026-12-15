@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-12-23",
+ "date": "12월 23일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "12/23 05:00",
+   "kickoff_unix": 1640203200,
+   "date_uk": "22/12/2021",
+   "home": "Marseille",
+   "away": "Reims",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.68,
+   "fair_odds": 1.72,
+   "ev": 1.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

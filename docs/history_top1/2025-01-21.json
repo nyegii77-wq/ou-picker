@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-21",
+ "date": "01월 21일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "01/21 04:45",
+   "kickoff_unix": 1737402300,
+   "date_uk": "20/01/2025",
+   "home": "Troyes",
+   "away": "Annecy",
+   "mkt": "AH",
+   "pick": "원정 +0.5",
+   "key": "AHA",
+   "line": 0.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.75,
+   "fair_odds": 1.83,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.85,
+   "result": "적중"
+  }
+ ]
+}

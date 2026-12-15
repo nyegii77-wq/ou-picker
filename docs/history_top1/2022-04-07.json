@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-04-07",
+ "date": "04월 07일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "04/07 03:45",
+   "kickoff_unix": 1649270700,
+   "date_uk": "06/04/2022",
+   "home": "Dunfermline",
+   "away": "Raith Rvs",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.82,
+   "pin_odds": 1.7,
+   "fair_odds": 1.8,
+   "ev": 1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.82,
+   "result": "적중"
+  }
+ ]
+}

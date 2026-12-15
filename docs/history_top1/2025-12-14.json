@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-12-14",
+ "date": "12월 14일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/14 00:00",
+   "kickoff_unix": 1765638000,
+   "date_uk": "13/12/2025",
+   "home": "Chelsea",
+   "away": "Everton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

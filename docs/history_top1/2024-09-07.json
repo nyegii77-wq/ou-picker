@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-09-07",
+ "date": "09월 07일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "09/07 23:15",
+   "kickoff_unix": 1725718500,
+   "date_uk": "07/09/2024",
+   "home": "Granada",
+   "away": "La Coruna",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.65,
+   "fair_odds": 1.72,
+   "ev": 0.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-1",
+   "pnl": 0.74,
+   "result": "적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-11-05",
+ "date": "11월 05일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "11/05 00:30",
+   "kickoff_unix": 1730734200,
+   "date_uk": "04/11/2024",
+   "home": "Asteras Tripolis",
+   "away": "OFI Crete",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.81,
+   "pin_odds": 1.75,
+   "fair_odds": 1.84,
+   "ev": -1.7,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

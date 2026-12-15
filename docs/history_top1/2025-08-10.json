@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-08-10",
+ "date": "08월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F2",
+   "league": "프랑스 2부",
+   "kickoff": "08/10 03:00",
+   "kickoff_unix": 1754762400,
+   "date_uk": "09/08/2025",
+   "home": "Dunkerque",
+   "away": "Clermont",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.68,
+   "fair_odds": 1.77,
+   "ev": -3.8,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-08",
+ "date": "11월 08일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SC0",
+   "league": "스코틀랜드 1부",
+   "kickoff": "11/08 04:45",
+   "kickoff_unix": 1699386300,
+   "date_uk": "07/11/2023",
+   "home": "St Johnstone",
+   "away": "Motherwell",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.68,
+   "fair_odds": 1.73,
+   "ev": -0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

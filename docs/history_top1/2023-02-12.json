@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-02-12",
+ "date": "02월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "N1",
+   "league": "에레디비시",
+   "kickoff": "02/12 20:15",
+   "kickoff_unix": 1676200500,
+   "date_uk": "12/02/2023",
+   "home": "Sparta Rotterdam",
+   "away": "Go Ahead Eagles",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.67,
+   "fair_odds": 1.73,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

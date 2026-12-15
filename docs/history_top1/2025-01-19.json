@@ -1,0 +1,29 @@
+{
+ "date_key": "2025-01-19",
+ "date": "01월 19일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I2",
+   "league": "세리에B",
+   "kickoff": "01/19 01:15",
+   "kickoff_unix": 1737216900,
+   "date_uk": "18/01/2025",
+   "home": "Bari",
+   "away": "Brescia",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.7,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

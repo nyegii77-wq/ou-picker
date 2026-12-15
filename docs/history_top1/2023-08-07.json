@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-08-07",
+ "date": "08월 07일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "B1",
+   "league": "벨기에 1부",
+   "kickoff": "08/07 02:15",
+   "kickoff_unix": 1691342100,
+   "date_uk": "06/08/2023",
+   "home": "Kortrijk",
+   "away": "St Truiden",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.86,
+   "pin_odds": 1.82,
+   "fair_odds": 1.89,
+   "ev": -1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.86,
+   "result": "적중"
+  }
+ ]
+}

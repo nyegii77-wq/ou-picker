@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-11-12",
+ "date": "11월 12일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "11/12 05:00",
+   "kickoff_unix": 1699732800,
+   "date_uk": "11/11/2023",
+   "home": "Real Madrid",
+   "away": "Valencia",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": -0.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "5-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

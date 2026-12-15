@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-09-04",
+ "date": "09월 04일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "09/04 23:00",
+   "kickoff_unix": 1630764000,
+   "date_uk": "04/09/2021",
+   "home": "Accrington",
+   "away": "Shrewsbury",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.72,
+   "pin_odds": 1.69,
+   "fair_odds": 1.76,
+   "ev": -2.3,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.72,
+   "result": "적중"
+  }
+ ]
+}

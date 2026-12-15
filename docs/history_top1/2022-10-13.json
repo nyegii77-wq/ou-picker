@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-10-13",
+ "date": "10월 13일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "10/13 01:30",
+   "kickoff_unix": 1665592200,
+   "date_uk": "12/10/2022",
+   "home": "Tenerife",
+   "away": "Cartagena",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.66,
+   "fair_odds": 1.72,
+   "ev": 1.5,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

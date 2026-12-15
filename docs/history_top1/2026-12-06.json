@@ -1,0 +1,30 @@
+{
+ "date_key": "2026-12-06",
+ "date": "12월 06일 (일) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "12/06 00:00",
+   "kickoff_unix": 1796482800,
+   "date_uk": "05/12/2026",
+   "home": "Stenhousemuir",
+   "away": "Ayr",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.75,
+   "pin_odds": 1.637,
+   "fair_odds": 1.71,
+   "ev": 2.0,
+   "event_id": "401878512",
+   "sport_code": "soccer",
+   "league_code": "sco.2",
+   "score": "1-0",
+   "pnl": 0.75,
+   "result": "적중"
+  }
+ ]
+}

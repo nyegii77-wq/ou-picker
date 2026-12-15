@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-04-16",
+ "date": "04월 16일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "04/16 04:00",
+   "kickoff_unix": 1713207600,
+   "date_uk": "15/04/2024",
+   "home": "Chelsea",
+   "away": "Everton",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.76,
+   "pin_odds": 1.73,
+   "fair_odds": 1.79,
+   "ev": -1.9,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "6-0",
+   "pnl": 0.76,
+   "result": "적중"
+  }
+ ]
+}

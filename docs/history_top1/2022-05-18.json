@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-05-18",
+ "date": "05월 18일 (수) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "05/18 02:00",
+   "kickoff_unix": 1652806800,
+   "date_uk": "17/05/2022",
+   "home": "Giannina",
+   "away": "Aris",
+   "mkt": "AH",
+   "pick": "홈 +0.5",
+   "key": "AHH",
+   "line": 0.5,
+   "best_odds": 1.95,
+   "pin_odds": 1.88,
+   "fair_odds": 1.95,
+   "ev": 0.0,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-3",
+   "pnl": -1.0,
+   "result": "미적중"
+  }
+ ]
+}

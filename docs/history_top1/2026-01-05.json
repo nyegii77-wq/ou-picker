@@ -1,0 +1,29 @@
+{
+ "date_key": "2026-01-05",
+ "date": "01월 05일 (월) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "SP2",
+   "league": "스페인 2부",
+   "kickoff": "01/05 05:00",
+   "kickoff_unix": 1767556800,
+   "date_uk": "04/01/2026",
+   "home": "La Coruna",
+   "away": "Cadiz",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.74,
+   "pin_odds": 1.68,
+   "fair_odds": 1.77,
+   "ev": -1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

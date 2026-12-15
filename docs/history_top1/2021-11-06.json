@@ -1,0 +1,29 @@
+{
+ "date_key": "2021-11-06",
+ "date": "11월 06일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "I1",
+   "league": "세리에A",
+   "kickoff": "11/06 04:45",
+   "kickoff_unix": 1636141500,
+   "date_uk": "05/11/2021",
+   "home": "Empoli",
+   "away": "Genoa",
+   "mkt": "OU",
+   "pick": "오버 2.5",
+   "key": "O",
+   "line": null,
+   "best_odds": 1.71,
+   "pin_odds": 1.67,
+   "fair_odds": 1.72,
+   "ev": -0.4,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.71,
+   "result": "적중"
+  }
+ ]
+}

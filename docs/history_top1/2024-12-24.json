@@ -1,0 +1,29 @@
+{
+ "date_key": "2024-12-24",
+ "date": "12월 24일 (화) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/24 01:00",
+   "kickoff_unix": 1734969600,
+   "date_uk": "23/12/2024",
+   "home": "OFI Crete",
+   "away": "Volos NFC",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.79,
+   "pin_odds": 1.72,
+   "fair_odds": 1.81,
+   "ev": -1.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": -1,
+   "result": "미적중"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-12-10",
+ "date": "12월 10일 (일) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/10 00:00",
+   "kickoff_unix": 1702134000,
+   "date_uk": "09/12/2023",
+   "home": "Cardiff",
+   "away": "Millwall",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.64,
+   "fair_odds": 1.69,
+   "ev": 2.1,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "1-0",
+   "pnl": 0.73,
+   "result": "적중"
+  }
+ ]
+}

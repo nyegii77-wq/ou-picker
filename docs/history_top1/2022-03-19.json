@@ -1,0 +1,29 @@
+{
+ "date_key": "2022-03-19",
+ "date": "03월 19일 (토) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "D1",
+   "league": "분데스리가",
+   "kickoff": "03/19 23:30",
+   "kickoff_unix": 1647700200,
+   "date_uk": "19/03/2022",
+   "home": "Mainz",
+   "away": "Bielefeld",
+   "mkt": "1X2",
+   "pick": "홈승",
+   "key": "H",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.63,
+   "fair_odds": 1.67,
+   "ev": 1.6,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "4-0",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}

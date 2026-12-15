@@ -1,0 +1,29 @@
+{
+ "date_key": "2023-01-12",
+ "date": "01월 12일 (목) 경기",
+ "backtest": true,
+ "picks": [
+  {
+   "div": "F1",
+   "league": "리그1",
+   "kickoff": "01/12 03:00",
+   "kickoff_unix": 1673460000,
+   "date_uk": "11/01/2023",
+   "home": "Ajaccio",
+   "away": "Reims",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.65,
+   "fair_odds": 1.7,
+   "ev": 0.2,
+   "backtest": true,
+   "_espn_tried": true,
+   "score": "0-1",
+   "pnl": 0.7,
+   "result": "적중"
+  }
+ ]
+}
