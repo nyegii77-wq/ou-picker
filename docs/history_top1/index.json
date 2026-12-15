@@ -1,5 +1,33 @@
 [
  {
+  "date_key": "2026-12-16",
+  "date": "12월 16일 (수) 경기",
+  "backtest": false,
+  "picks": [
+   {
+    "sport": "하키",
+    "league": "NHL",
+    "kickoff": "12/16 10:00",
+    "kickoff_unix": 1797382800,
+    "home": "Minnesota Wild",
+    "away": "Toronto Maple Leafs",
+    "mkt": "OU",
+    "pick": "오버 5.5",
+    "key": "O",
+    "line": 5.5,
+    "best_odds": 1.74,
+    "pin_odds": 1.725,
+    "fair_odds": 1.8,
+    "ev": -3.2,
+    "book": "DraftKings",
+    "event_id": "401892939",
+    "sport_code": "hockey",
+    "league_code": "nhl",
+    "pin_id": 1641916541
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-15",
   "date": "12월 15일 (화) 경기",
   "backtest": false,
