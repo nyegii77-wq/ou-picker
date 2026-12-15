@@ -1,60 +1,13 @@
 {
- "date": "12월 15일 (화) 경기",
- "date_key": "2026-12-15",
- "generated_at": "2026-12-15 01:54 KST",
- "pinnacle_events": 858,
- "matched": 34,
+ "date": "12월 16일 (수) 경기",
+ "date_key": "2026-12-16",
+ "generated_at": "2026-12-15 22:07 KST",
+ "pinnacle_events": 1004,
+ "matched": 37,
  "edge": 2.0,
  "cap": 2.0,
- "picks": [
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/15 10:00",
-   "kickoff_unix": 1797296400,
-   "home": "Chicago Bulls",
-   "away": "Miami Heat",
-   "mkt": "OU",
-   "pick": "언더 233.5",
-   "key": "U",
-   "line": 233.5,
-   "best_odds": 1.91,
-   "pin_odds": 1.8,
-   "fair_odds": 1.87,
-   "ev": 2.1,
-   "book": "Draft Kings",
-   "event_id": "401910108",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1641423795,
-   "result": "미적중",
-   "score": "120-125",
-   "pnl": -1
-  }
- ],
+ "picks": [],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/15 10:00",
-   "kickoff_unix": 1797296400,
-   "home": "Chicago Bulls",
-   "away": "Miami Heat",
-   "mkt": "OU",
-   "pick": "언더 233.5",
-   "key": "U",
-   "line": 233.5,
-   "best_odds": 1.91,
-   "pin_odds": 1.8,
-   "fair_odds": 1.87,
-   "ev": 2.1,
-   "book": "Draft Kings",
-   "event_id": "401910108",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1641423795
-  }
- ]
+ "all": []
 }
