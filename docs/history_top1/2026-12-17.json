@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-17",
+ "date": "12월 17일 (목) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "G1",
+   "league": "그리스 1부",
+   "kickoff": "12/17 02:00",
+   "kickoff_unix": 1797440400,
+   "date_uk": "16/12/2026",
+   "home": "Atromitos",
+   "away": "AEK",
+   "mkt": "AH",
+   "pick": "원정 -1",
+   "key": "AHA",
+   "line": -1.0,
+   "best_odds": 1.8,
+   "pin_odds": 1.662,
+   "fair_odds": 1.72,
+   "ev": 4.7,
+   "event_id": "401896749",
+   "sport_code": "soccer",
+   "league_code": "gre.1"
+  }
+ ]
+}
