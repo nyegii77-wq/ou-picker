@@ -23,7 +23,10 @@
     "ev": -4.0,
     "gmTs": 260149,
     "matchSeq": 9281,
-    "sgl": false
+    "sgl": false,
+    "score": "113-102",
+    "pnl": 0.78,
+    "result": "적중"
    },
    {
     "sport": "농구",
@@ -45,7 +48,10 @@
     "ev": -4.8,
     "gmTs": 260149,
     "matchSeq": 9241,
-    "sgl": false
+    "sgl": false,
+    "score": "119-114",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "농구",
@@ -89,7 +95,10 @@
     "ev": -7.6,
     "gmTs": 260149,
     "matchSeq": 9261,
-    "sgl": false
+    "sgl": false,
+    "score": "118-124",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "농구",
@@ -155,7 +164,10 @@
     "ev": -11.0,
     "gmTs": 260149,
     "matchSeq": 9269,
-    "sgl": false
+    "sgl": false,
+    "score": "131-96",
+    "pnl": 0.74,
+    "result": "적중"
    }
   ]
  },
