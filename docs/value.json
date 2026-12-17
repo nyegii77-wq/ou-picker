@@ -1,9 +1,9 @@
 {
  "date": "12월 17일 (목) 경기",
  "date_key": "2026-12-17",
- "generated_at": "2026-12-17 12:29 KST",
- "pinnacle_events": 701,
- "matched": 1,
+ "generated_at": "2026-12-17 19:23 KST",
+ "pinnacle_events": 693,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -108,27 +108,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/17 12:30",
-   "kickoff_unix": 1797478200,
-   "home": "Oregon Ducks",
-   "away": "Southern Jaguars",
-   "mkt": "AH",
-   "pick": "홈 -26.5",
-   "key": "AHH",
-   "line": -26.5,
-   "best_odds": 1.89,
-   "pin_odds": 1.775,
-   "fair_odds": 1.85,
-   "ev": 2.1,
-   "book": "DraftKings",
-   "event_id": "401926075",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1642170356
-  }
- ]
+ "all": []
 }
