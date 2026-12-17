@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-18",
  "date": "12월 18일 (금) 경기",
- "generated_at": "2026-12-18 05:50 KST",
+ "generated_at": "2026-12-18 08:58 KST",
  "picks": [
   {
    "div": "E3",
@@ -22,9 +22,9 @@
    "event_id": "401881214",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "미적중",
    "score": "1-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
