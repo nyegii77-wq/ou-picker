@@ -365,9 +365,7 @@ function drawCal(md = "v") {
     const cls = r ? ` has${sc > 0 ? " up" : sc < 0 ? " dn" : ""}` : "";
     cells += `<div class="d${cls}${k === SEL ? " sel" : ""}" ${r ? `onclick="${showFn}('${k}');document.getElementById('${c.cal}').innerHTML='';document.getElementById('${c.title}').scrollIntoView({behavior:'smooth'})"` : ""}>${d}${r ? "<i></i>" : ""}</div>`;
   }
-  // 가치픽('a')은 과거 백테스트 첫 달까지, 나머지(전체픽·하키)는 12월부터
-  const floor = (md === "a") ? (H.length ? H[0].date_key.slice(0, 7) : SINCE.slice(0, 7)) : SINCE.slice(0, 7);
-  const prevOff = (md === "a" || md === "v" || md === "k" || md === "kv") && ym <= floor;
+  const prevOff = (md === "a" || md === "v" || md === "k" || md === "kv") && ym <= SINCE.slice(0, 7);   // 12월(라이브 시작) 이전으론 못 넘어감
   document.getElementById(c.cal).innerHTML = `<div class="cal"><div class="hd"><button ${prevOff ? "disabled style='opacity:.25'" : `onclick="${mv}=shiftM(${mv},-1);drawCal('${md}')"`}>‹</button>
     <span>${y}년 ${m}월</span><button onclick="${mv}=shiftM(${mv},1);drawCal('${md}')">›</button></div>
     <div class="grid7">${[..."일월화수목금토"].map(w => `<div class="wd">${w}</div>`).join("")}${cells}</div>
@@ -576,7 +574,7 @@ function loadAllGames() {   // 가치픽 = 전체픽 중 적중확률 1위 1경�
   Promise.all([fetch("allgames.json?t=" + Date.now()).then(r => r.json()).catch(() => null),
                fetch("history_top1/index.json?t=" + Date.now()).then(r => r.json()).catch(() => [])]).then(([v, list]) => {
     ATODAY = v;
-    AH = list.slice().sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 가치픽은 과거 백테스트(2021~)까지 전부
+    AH = list.filter(e => e.date_key >= SINCE).sort((a, b) => a.date_key < b.date_key ? -1 : 1);   // 실제로 나온 날(라이브 12/6~)만
     AREADY = true;
     showADay(latestKey(AH.concat(ATODAY ? [ATODAY] : [])));
   });
