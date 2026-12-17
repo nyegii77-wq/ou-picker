@@ -1,9 +1,9 @@
 {
  "date": "12월 17일 (목) 경기",
  "date_key": "2026-12-17",
- "generated_at": "2026-12-17 08:33 KST",
- "pinnacle_events": 1016,
- "matched": 52,
+ "generated_at": "2026-12-17 12:29 KST",
+ "pinnacle_events": 701,
+ "matched": 1,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -53,9 +53,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1641978776,
-   "result": "미적중",
    "score": "129-106",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -77,9 +77,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642095638,
-   "result": "적중",
    "score": "74-63",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -101,9 +101,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642170245,
-   "result": "적중",
    "score": "83-53",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   }
  ],
  "bets": [],
@@ -111,24 +111,24 @@
  "all": [
   {
    "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/17 10:00",
-   "kickoff_unix": 1797469200,
-   "home": "Memphis Grizzlies",
-   "away": "Miami Heat",
-   "mkt": "OU",
-   "pick": "언더 228.5",
-   "key": "U",
-   "line": 228.5,
-   "best_odds": 1.93,
-   "pin_odds": 1.82,
-   "fair_odds": 1.9,
-   "ev": 2.0,
-   "book": "Draft Kings",
-   "event_id": "401910125",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/17 12:30",
+   "kickoff_unix": 1797478200,
+   "home": "Oregon Ducks",
+   "away": "Southern Jaguars",
+   "mkt": "AH",
+   "pick": "홈 -26.5",
+   "key": "AHH",
+   "line": -26.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.775,
+   "fair_odds": 1.85,
+   "ev": 2.1,
+   "book": "DraftKings",
+   "event_id": "401926075",
    "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1641985789
+   "league_code": "mens-college-basketball",
+   "pin_id": 1642170356
   }
  ]
 }
