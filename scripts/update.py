@@ -741,8 +741,11 @@ def main():
         start = datetime.strptime(os.environ["TARGET_DATE"], "%Y-%m-%d").replace(tzinfo=KST)
     else:
         start = now.replace(hour=0, minute=0, second=0, microsecond=0)
-        if now.hour >= 18:
-            start += timedelta(days=1)
+        nxt = start + timedelta(days=1)
+        # value.py와 동일: '내일'은 23:30 KST 이후에만. 단 이미 생성된 날이면 유지
+        ha = os.path.join(os.path.dirname(__file__), "..", "docs", "history_all", nxt.strftime("%Y-%m-%d") + ".json")
+        if (now.hour, now.minute) >= (23, 30) or os.path.exists(ha):
+            start = nxt
     end = start + timedelta(days=1)
     utc_days = sorted({(start + timedelta(hours=h)).astimezone(timezone.utc).strftime("%Y%m%d")
                        for h in range(-12, 37, 6)})

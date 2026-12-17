@@ -38,7 +38,7 @@ jobs:
             # 예약 실행이 1~2시간씩 밀려서, 픽 뽑기도 이 루프가 제시간에 직접 시작함
             # KST=UTC+9 고정. 러너 tzdata/시간대에 의존하지 않고 직접 계산 (10#으로 8진수 오류 방지)
             kst=$((10#$(date -u -d '+9 hours' +%H%M))); ktmr=$(date -u -d '+9 hours +1 day' +%F)
-            if [ "$kst" -ge 2330 ] && ! grep -q "\"date_key\": \"$ktmr\"" docs/picks.json && [ "$daily_go" != "$ktmr" ]; then
+            if [ "$kst" -ge 2330 ] && [ ! -f "docs/history_all/$ktmr.json" ] && [ "$daily_go" != "$ktmr" ]; then
               gh workflow run daily.yml --ref main && daily_go=$ktmr || true
             fi
             git add -A docs
