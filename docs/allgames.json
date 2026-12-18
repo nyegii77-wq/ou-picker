@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-19",
  "date": "12월 19일 (토) 경기",
- "generated_at": "2026-12-19 01:30 KST",
+ "generated_at": "2026-12-19 05:47 KST",
  "picks": [
   {
    "div": "T1",
@@ -40,9 +40,9 @@
    "event_id": "401885012",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "result": "미적중",
    "score": "1-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "D2",
@@ -63,9 +63,9 @@
    "event_id": "401885015",
    "sport_code": "soccer",
    "league_code": "ger.2",
-   "result": "미적중",
    "score": "2-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "I1",
@@ -86,9 +86,9 @@
    "event_id": "401875016",
    "sport_code": "soccer",
    "league_code": "ita.1",
-   "result": "미적중",
    "score": "2-6",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "하키",
