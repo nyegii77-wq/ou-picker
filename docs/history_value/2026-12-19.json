@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-19",
+ "date": "12월 19일 (토) 경기",
+ "picks": [
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/19 09:30",
+   "kickoff_unix": 1797640200,
+   "home": "Wichita State Shockers",
+   "away": "South Carolina State Bulldogs",
+   "mkt": "AH",
+   "pick": "원정 +26.5",
+   "key": "AHA",
+   "line": 26.5,
+   "best_odds": 1.92,
+   "pin_odds": 1.758,
+   "fair_odds": 1.85,
+   "ev": 3.9,
+   "book": "Draft Kings",
+   "event_id": "401919037",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1642100910
+  }
+ ]
+}

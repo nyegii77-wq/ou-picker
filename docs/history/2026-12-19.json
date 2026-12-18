@@ -1,0 +1,43 @@
+{
+ "date_key": "2026-12-19",
+ "date": "12월 19일 (토) 경기",
+ "picks": [
+  {
+   "sport": "축구",
+   "league": "네덜란드 2부",
+   "progress": 50,
+   "kickoff": "12/19 04:00",
+   "kickoff_unix": 1797620400,
+   "home": "FC Volendam",
+   "away": "Emmen",
+   "home_n": 9,
+   "away_n": 9,
+   "home_scored": "3.11",
+   "home_conceded": "1.00",
+   "home_total": "4.78",
+   "away_scored": "1.67",
+   "away_conceded": "2.67",
+   "away_total": "3.67",
+   "home_diff": 1.28,
+   "away_diff": 0.17,
+   "goal_sum": "4.78",
+   "concede_sum": "3.67",
+   "goal_diff": 1.28,
+   "concede_diff": 0.17,
+   "line": 3.5,
+   "line_src": "book",
+   "side": "OVER",
+   "score": 0.9,
+   "odds_over": 1.77,
+   "odds_under": 1.95,
+   "pick_odds": 1.77,
+   "provider": "DraftKings",
+   "event_id": "401876073",
+   "sport_code": "soccer",
+   "league_code": "ned.2",
+   "favorite": true,
+   "rank": 1,
+   "p_hit": 0.567
+  }
+ ]
+}
