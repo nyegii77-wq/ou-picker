@@ -28,16 +28,16 @@
    "line_src": "book",
    "side": "OVER",
    "score": 0.9,
-   "odds_over": 1.77,
-   "odds_under": 1.95,
-   "pick_odds": 1.77,
+   "odds_over": 1.74,
+   "odds_under": 2.0,
+   "pick_odds": 1.74,
    "provider": "DraftKings",
    "event_id": "401876073",
    "sport_code": "soccer",
    "league_code": "ned.2",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.567
+   "p_hit": 0.572
   }
  ]
 }

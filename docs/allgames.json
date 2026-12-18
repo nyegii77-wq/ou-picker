@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-19",
  "date": "12월 19일 (토) 경기",
- "generated_at": "2026-12-18 23:34 KST",
+ "generated_at": "2026-12-19 01:30 KST",
  "picks": [
   {
    "div": "T1",
@@ -18,7 +18,8 @@
    "best_odds": 1.85,
    "pin_odds": 1.826,
    "fair_odds": 1.89,
-   "ev": -1.9
+   "ev": -1.9,
+   "_espn_tried": true
   },
   {
    "div": "D2",
@@ -1665,7 +1666,8 @@
    "best_odds": 1.88,
    "pin_odds": 1.877,
    "fair_odds": 1.92,
-   "ev": -2.1
+   "ev": -2.1,
+   "_espn_tried": true
   }
  ]
 }
