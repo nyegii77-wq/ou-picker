@@ -108,7 +108,10 @@
    "event_id": "401891810",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642070132
+   "pin_id": 1642070132,
+   "score": "1-5",
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "N1",
@@ -128,7 +131,10 @@
    "ev": -4.8,
    "event_id": "401875503",
    "sport_code": "soccer",
-   "league_code": "ned.1"
+   "league_code": "ned.1",
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "D1",
@@ -148,7 +154,10 @@
    "ev": -2.9,
    "event_id": "401884700",
    "sport_code": "soccer",
-   "league_code": "ger.1"
+   "league_code": "ger.1",
+   "score": "2-0",
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "I2",
@@ -168,7 +177,10 @@
    "ev": -3.0,
    "event_id": "401899484",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "2-2",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -188,7 +200,10 @@
    "ev": -5.2,
    "event_id": "401878503",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "score": "1-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
@@ -229,7 +244,10 @@
    "ev": -3.4,
    "event_id": "401878914",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -249,7 +267,10 @@
    "ev": -2.7,
    "event_id": "401880078",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "2-0",
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "sport": "농구",
