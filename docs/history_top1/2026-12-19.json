@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-19",
+ "date": "12월 19일 (토) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/19 05:00",
+   "kickoff_unix": 1797624000,
+   "date_uk": "18/12/2026",
+   "home": "West Brom",
+   "away": "Sheffield United",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.73,
+   "pin_odds": 1.719,
+   "fair_odds": 1.78,
+   "ev": -2.7,
+   "event_id": "401880078",
+   "sport_code": "soccer",
+   "league_code": "eng.2"
+  }
+ ]
+}
