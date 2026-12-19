@@ -232,7 +232,10 @@
     "book": "football-data",
     "event_id": "401885364",
     "sport_code": "soccer",
-    "league_code": "por.1"
+    "league_code": "por.1",
+    "score": "1-1",
+    "pnl": 0.98,
+    "result": "적중"
    },
    {
     "sport": "미식축구",
