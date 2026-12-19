@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-20",
+ "date": "12월 20일 (일) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "SC1",
+   "league": "스코틀랜드 2부",
+   "kickoff": "12/20 00:00",
+   "kickoff_unix": 1797692400,
+   "date_uk": "19/12/2026",
+   "home": "Morton",
+   "away": "Arbroath",
+   "mkt": "AH",
+   "pick": "홈 0",
+   "key": "AHH",
+   "line": 0.0,
+   "best_odds": 1.73,
+   "pin_odds": 1.549,
+   "fair_odds": 1.62,
+   "ev": 7.0,
+   "event_id": "401878506",
+   "sport_code": "soccer",
+   "league_code": "sco.2"
+  }
+ ]
+}
