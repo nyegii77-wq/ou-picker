@@ -1,9 +1,9 @@
 {
  "date": "12월 20일 (일) 경기",
  "date_key": "2026-12-20",
- "generated_at": "2026-12-20 00:12 KST",
- "pinnacle_events": 1377,
- "matched": 140,
+ "generated_at": "2026-12-20 04:09 KST",
+ "pinnacle_events": 1088,
+ "matched": 95,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -29,9 +29,9 @@
    "event_id": "401879201",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "result": "미적중",
    "score": "3-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "B1",
@@ -55,9 +55,9 @@
    "event_id": "401878915",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "result": "미적중",
    "score": "1-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -81,9 +81,9 @@
    "event_id": "401878506",
    "sport_code": "soccer",
    "league_code": "sco.2",
-   "result": "미적중",
    "score": "0-1",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E3",
@@ -107,9 +107,9 @@
    "event_id": "401881206",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "미적중",
    "score": "1-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E3",
@@ -133,9 +133,9 @@
    "event_id": "401881216",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적중",
    "score": "3-1",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "div": "SP2",
@@ -159,9 +159,9 @@
    "event_id": "401883083",
    "sport_code": "soccer",
    "league_code": "esp.2",
-   "result": "미적중",
    "score": "0-2",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "P1",
@@ -281,29 +281,6 @@
   {
    "div": "P1",
    "league": "포르투갈 1부",
-   "kickoff": "12/20 03:00",
-   "kickoff_unix": 1797703200,
-   "date_uk": "19/12/2026",
-   "home": "Alverca",
-   "away": "Gil Vicente",
-   "mkt": "AH",
-   "pick": "홈 0",
-   "key": "AHH",
-   "line": 0.0,
-   "best_odds": 1.85,
-   "avg_odds": 1.8,
-   "pin_odds": 1.667,
-   "fair_odds": 1.72,
-   "ev": 7.8,
-   "pin_id": 1642095574,
-   "book": "football-data",
-   "event_id": "401885366",
-   "sport_code": "soccer",
-   "league_code": "por.1"
-  },
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
    "kickoff": "12/20 05:30",
    "kickoff_unix": 1797712200,
    "date_uk": "19/12/2026",
@@ -325,48 +302,25 @@
    "league_code": "por.1"
   },
   {
-   "div": "SP2",
-   "league": "스페인 2부",
-   "kickoff": "12/20 00:15",
-   "kickoff_unix": 1797693300,
-   "date_uk": "19/12/2026",
-   "home": "Ceuta",
-   "away": "Eibar",
-   "mkt": "AH",
-   "pick": "홈 +0.5",
-   "key": "AHH",
-   "line": 0.5,
-   "best_odds": 1.78,
-   "avg_odds": 1.73,
-   "pin_odds": 1.629,
-   "fair_odds": 1.68,
-   "ev": 6.2,
-   "pin_id": 1642148904,
-   "book": "football-data",
-   "event_id": "401883083",
-   "sport_code": "soccer",
-   "league_code": "esp.2"
-  },
-  {
    "sport": "농구",
    "league": "NCAA 남자농구",
-   "kickoff": "12/20 07:30",
-   "kickoff_unix": 1797719400,
-   "home": "UT Rio Grande Valley Vaqueros",
-   "away": "Stephen F. Austin Lumberjacks",
+   "kickoff": "12/20 10:30",
+   "kickoff_unix": 1797730200,
+   "home": "Tulsa Golden Hurricane",
+   "away": "Utah State Aggies",
    "mkt": "OU",
-   "pick": "오버 141.5",
+   "pick": "오버 152.5",
    "key": "O",
-   "line": 141.5,
-   "best_odds": 1.87,
-   "pin_odds": 1.69,
-   "fair_odds": 1.78,
-   "ev": 5.1,
-   "book": "Draft Kings",
-   "event_id": "401925092",
+   "line": 152.5,
+   "best_odds": 1.89,
+   "pin_odds": 1.719,
+   "fair_odds": 1.81,
+   "ev": 4.5,
+   "book": "DraftKings",
+   "event_id": "401925870",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642170249
+   "pin_id": 1642170386
   },
   {
    "div": "I1",
@@ -384,12 +338,33 @@
    "avg_odds": 1.86,
    "pin_odds": 1.8,
    "fair_odds": 1.85,
-   "ev": 4.6,
+   "ev": 4.4,
    "pin_id": 1641795254,
    "book": "football-data",
    "event_id": "401874813",
    "sport_code": "soccer",
    "league_code": "ita.1"
+  },
+  {
+   "sport": "미식축구",
+   "league": "NFL",
+   "kickoff": "12/20 10:20",
+   "kickoff_unix": 1797729600,
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
+   "mkt": "AH",
+   "pick": "홈 -3",
+   "key": "AHH",
+   "line": -3.0,
+   "best_odds": 1.86,
+   "pin_odds": 1.769,
+   "fair_odds": 1.82,
+   "ev": 2.4,
+   "book": "DraftKings",
+   "event_id": "401873126",
+   "sport_code": "football",
+   "league_code": "nfl",
+   "pin_id": 1641619055
   }
  ]
 }
