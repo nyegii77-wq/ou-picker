@@ -3,10 +3,10 @@
   "date_key": "2026-12-20",
   "date": "12월 20일 (일) 경기",
   "picks": {
-   "hit": 1,
+   "hit": 2,
    "miss": 0,
    "push": 0,
-   "wait": 1,
+   "wait": 0,
    "list": [
     {
      "sport": "축구",
@@ -83,7 +83,10 @@
      "league_code": "ned.2",
      "favorite": true,
      "rank": 2,
-     "p_hit": 0.541
+     "p_hit": 0.541,
+     "final_total": 5,
+     "final_score": "2-3",
+     "result": "적중"
     }
    ]
   }

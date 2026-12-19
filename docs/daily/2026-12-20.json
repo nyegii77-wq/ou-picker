@@ -79,7 +79,10 @@
    "favorite": true,
    "rank": 2,
    "p_hit": 0.541,
-   "top": true
+   "top": true,
+   "final_total": 5,
+   "final_score": "2-3",
+   "result": "적중"
   }
  ]
 }

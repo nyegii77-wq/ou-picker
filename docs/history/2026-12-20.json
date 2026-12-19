@@ -77,7 +77,10 @@
    "league_code": "ned.2",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.541
+   "p_hit": 0.541,
+   "final_total": 5,
+   "final_score": "2-3",
+   "result": "적중"
   }
  ]
 }
