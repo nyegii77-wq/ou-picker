@@ -202,7 +202,10 @@
    "ev": -6.4,
    "event_id": "401880058",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "E2",
@@ -268,7 +271,10 @@
    "ev": -8.6,
    "event_id": "401880050",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "E3",
@@ -288,7 +294,10 @@
    "ev": 4.0,
    "event_id": "401881216",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "3-1",
+   "pnl": 0.98
   },
   {
    "div": "E3",
@@ -400,7 +409,10 @@
    "ev": 6.4,
    "event_id": "401881206",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "미적중",
+   "score": "1-2",
+   "pnl": -1
   },
   {
    "div": "SC0",
