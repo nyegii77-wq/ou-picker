@@ -1206,7 +1206,10 @@
    "event_id": "401874295",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641839327
+   "pin_id": 1641839327,
+   "score": "31-21",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
