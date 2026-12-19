@@ -1656,7 +1656,10 @@
    "ev": -6.1,
    "event_id": "401878912",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "2-3",
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "div": "B1",
@@ -1676,7 +1679,10 @@
    "ev": -3.1,
    "event_id": "401878911",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "3-3",
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "I1",
@@ -1696,7 +1702,10 @@
    "ev": 4.8,
    "event_id": "401874813",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "score": "0-3",
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "div": "SP2",
