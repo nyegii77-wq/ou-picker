@@ -154,7 +154,10 @@
     "book": "football-data",
     "event_id": "401883083",
     "sport_code": "soccer",
-    "league_code": "esp.2"
+    "league_code": "esp.2",
+    "score": "0-2",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "div": "P1",
