@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-20",
  "date": "12월 20일 (일) 경기",
- "generated_at": "2026-12-19 23:34 KST",
+ "generated_at": "2026-12-20 00:12 KST",
  "picks": [
   {
    "div": "B1",
@@ -41,10 +41,7 @@
    "ev": 10.5,
    "event_id": "401879201",
    "sport_code": "soccer",
-   "league_code": "eng.1",
-   "result": "미적중",
-   "score": "1-4",
-   "pnl": -1.0
+   "league_code": "eng.1"
   },
   {
    "div": "E1",
