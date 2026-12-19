@@ -501,7 +501,10 @@
    "event_id": "401929388",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100894
+   "pin_id": 1642100894,
+   "score": "62-69",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -543,7 +546,10 @@
    "event_id": "401925777",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642352253
+   "pin_id": 1642352253,
+   "score": "56-45",
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -672,7 +678,10 @@
    "event_id": "401909714",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100897
+   "pin_id": 1642100897,
+   "score": "77-70",
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "sport": "하키",
