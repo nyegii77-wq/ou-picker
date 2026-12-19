@@ -496,7 +496,10 @@
    "sgl": true,
    "event_id": "401882758",
    "sport_code": "soccer",
-   "league_code": "esp.1"
+   "league_code": "esp.1",
+   "score": "4-0",
+   "pnl": 0.97,
+   "result": "적중"
   }
  ]
 }
