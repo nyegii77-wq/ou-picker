@@ -487,7 +487,10 @@
    "event_id": "401910139",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100571
+   "pin_id": 1642100571,
+   "result": "미적중",
+   "score": "115-112",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
@@ -796,7 +799,10 @@
    "event_id": "401910136",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642095613
+   "pin_id": 1642095613,
+   "result": "적중",
+   "score": "144-129",
+   "pnl": 0.93
   },
   {
    "sport": "농구",
@@ -817,7 +823,10 @@
    "event_id": "401910137",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100573
+   "pin_id": 1642100573,
+   "result": "적중",
+   "score": "97-101",
+   "pnl": 0.88
   },
   {
    "sport": "농구",
@@ -886,7 +895,10 @@
    "event_id": "401892954",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642100909
+   "pin_id": 1642100909,
+   "result": "미적중",
+   "score": "4-3",
+   "pnl": -1
   },
   {
    "sport": "농구",
@@ -907,7 +919,10 @@
    "event_id": "401910134",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100530
+   "pin_id": 1642100530,
+   "result": "적중",
+   "score": "117-106",
+   "pnl": 0.88
   },
   {
    "sport": "농구",
@@ -928,7 +943,10 @@
    "event_id": "401910140",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642095607
+   "pin_id": 1642095607,
+   "result": "적중",
+   "score": "104-131",
+   "pnl": 0.93
   },
   {
    "sport": "농구",
@@ -949,7 +967,10 @@
    "event_id": "401910141",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100906
+   "pin_id": 1642100906,
+   "result": "미적중",
+   "score": "113-119",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
@@ -970,7 +991,10 @@
    "event_id": "401910142",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100905
+   "pin_id": 1642100905,
+   "result": "적중",
+   "score": "116-131",
+   "pnl": 0.93
   },
   {
    "sport": "농구",
@@ -991,7 +1015,10 @@
    "event_id": "401910143",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100907
+   "pin_id": 1642100907,
+   "result": "미적중",
+   "score": "112-123",
+   "pnl": -1
   },
   {
    "sport": "농구",
@@ -1012,7 +1039,10 @@
    "event_id": "401910144",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642100572
+   "pin_id": 1642100572,
+   "result": "미적중",
+   "score": "107-111",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
@@ -1033,7 +1063,10 @@
    "event_id": "401920419",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100915
+   "pin_id": 1642100915,
+   "result": "적중",
+   "score": "113-74",
+   "pnl": 0.93
   },
   {
    "sport": "농구",
@@ -1054,7 +1087,10 @@
    "event_id": "401925946",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100916
+   "pin_id": 1642100916,
+   "result": "미적중",
+   "score": "93-97",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
@@ -1075,7 +1111,10 @@
    "event_id": "401922515",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642095625
+   "pin_id": 1642095625,
+   "result": "적중",
+   "score": "66-63",
+   "pnl": 0.87
   },
   {
    "sport": "농구",
@@ -1096,7 +1135,10 @@
    "event_id": "401922514",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100582
+   "pin_id": 1642100582,
+   "result": "미적중",
+   "score": "68-75",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
@@ -1117,7 +1159,10 @@
    "event_id": "401909804",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642100917
+   "pin_id": 1642100917,
+   "result": "적중",
+   "score": "88-76",
+   "pnl": 0.9
   },
   {
    "sport": "하키",
