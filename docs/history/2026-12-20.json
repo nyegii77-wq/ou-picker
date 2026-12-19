@@ -37,7 +37,10 @@
    "league_code": "sco.2",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.634
+   "p_hit": 0.634,
+   "final_total": 2,
+   "final_score": "0-2",
+   "result": "적중"
   },
   {
    "sport": "축구",
