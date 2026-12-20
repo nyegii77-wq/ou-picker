@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-20",
  "date": "12월 20일 (일) 경기",
- "generated_at": "2026-12-20 14:45 KST",
+ "generated_at": "2026-12-20 20:14 KST",
  "picks": [
   {
    "div": "B1",
@@ -3241,9 +3241,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642174830,
-   "result": "미적중",
    "score": "1-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "T1",
