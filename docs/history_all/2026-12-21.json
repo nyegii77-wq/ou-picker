@@ -107,7 +107,10 @@
    "ev": 4.3,
    "event_id": "401885361",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "score": "1-1",
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "div": "N1",
