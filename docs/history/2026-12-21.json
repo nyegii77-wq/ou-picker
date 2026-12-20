@@ -74,7 +74,10 @@
    "league_code": "gre.1",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.584
+   "p_hit": 0.584,
+   "final_total": 4,
+   "final_score": "4-0",
+   "result": "미적중"
   }
  ]
 }

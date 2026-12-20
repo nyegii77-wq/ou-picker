@@ -20,7 +20,10 @@
    "ev": -7.4,
    "event_id": "401878909",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "5-1",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "G1",
@@ -40,7 +43,10 @@
    "ev": 2.0,
    "event_id": "401896704",
    "sport_code": "soccer",
-   "league_code": "gre.1"
+   "league_code": "gre.1",
+   "score": "4-0",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "SP1",

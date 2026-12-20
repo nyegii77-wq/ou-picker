@@ -76,7 +76,10 @@
    "favorite": true,
    "rank": 2,
    "p_hit": 0.584,
-   "top": true
+   "top": true,
+   "final_total": 4,
+   "final_score": "4-0",
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
