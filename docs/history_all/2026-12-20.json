@@ -3607,7 +3607,10 @@
    "ev": 0.1,
    "event_id": "401884697",
    "sport_code": "soccer",
-   "league_code": "ger.1"
+   "league_code": "ger.1",
+   "score": "2-1",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SC0",
