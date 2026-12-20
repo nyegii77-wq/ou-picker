@@ -1,9 +1,9 @@
 {
  "date": "12월 20일 (일) 경기",
  "date_key": "2026-12-20",
- "generated_at": "2026-12-20 09:49 KST",
- "pinnacle_events": 1010,
- "matched": 35,
+ "generated_at": "2026-12-20 14:45 KST",
+ "pinnacle_events": 842,
+ "matched": 22,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -261,9 +261,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1641619055,
-   "result": "미적중",
    "score": "34-28",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -285,34 +285,59 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642174831,
-   "result": "미적중",
    "score": "70-69",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "bets": [],
  "plan": {},
  "all": [
   {
-   "sport": "미식축구",
-   "league": "NFL",
-   "kickoff": "12/20 10:20",
-   "kickoff_unix": 1797729600,
-   "home": "Buffalo Bills",
-   "away": "Chicago Bears",
+   "div": "SP1",
+   "league": "라리가",
+   "kickoff": "12/20 22:00",
+   "kickoff_unix": 1797771600,
+   "date_uk": "20/12/2026",
+   "home": "Vallecano",
+   "away": "Malaga",
+   "mkt": "AH",
+   "pick": "홈 -1",
+   "key": "AHH",
+   "line": -1.0,
+   "best_odds": 1.98,
+   "avg_odds": 1.95,
+   "pin_odds": 1.862,
+   "fair_odds": 1.91,
+   "ev": 3.8,
+   "pin_id": 1641819735,
+   "book": "football-data",
+   "event_id": "401882759",
+   "sport_code": "soccer",
+   "league_code": "esp.1"
+  },
+  {
+   "div": "E0",
+   "league": "EPL",
+   "kickoff": "12/20 23:00",
+   "kickoff_unix": 1797775200,
+   "date_uk": "20/12/2026",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
    "mkt": "OU",
-   "pick": "언더 56.5",
+   "pick": "언더 2.5",
    "key": "U",
-   "line": 56.5,
+   "line": null,
    "best_odds": 1.88,
-   "pin_odds": 1.752,
-   "fair_odds": 1.81,
-   "ev": 3.6,
-   "book": "DraftKings",
-   "event_id": "401873126",
-   "sport_code": "football",
-   "league_code": "nfl",
-   "pin_id": 1641619055
+   "avg_odds": 1.81,
+   "pin_odds": 1.787,
+   "fair_odds": 1.84,
+   "ev": 2.2,
+   "pin_id": 1641791271,
+   "book": "football-data",
+   "event_id": "401878738",
+   "sport_code": "soccer",
+   "league_code": "eng.1"
   }
  ]
 }
