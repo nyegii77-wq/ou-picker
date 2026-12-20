@@ -37,7 +37,10 @@
    "league_code": "nfl",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.59
+   "p_hit": 0.59,
+   "final_total": 26,
+   "final_score": "13-13",
+   "result": "미적중"
   },
   {
    "sport": "축구",
