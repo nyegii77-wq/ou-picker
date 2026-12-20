@@ -336,7 +336,10 @@
    "ev": -3.2,
    "event_id": "401882766",
    "sport_code": "soccer",
-   "league_code": "esp.1"
+   "league_code": "esp.1",
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SP2",
@@ -356,7 +359,10 @@
    "ev": 4.7,
    "event_id": "401883085",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SP2",
