@@ -2015,7 +2015,10 @@
    "event_id": "401874297",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641836184
+   "pin_id": 1641836184,
+   "score": "44-18",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -2393,7 +2396,10 @@
    "event_id": "401920714",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642170242
+   "pin_id": 1642170242,
+   "score": "81-84",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "sport": "농구",
