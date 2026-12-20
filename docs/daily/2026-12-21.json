@@ -1,5 +1,47 @@
 {
  "date_key": "2026-12-21",
  "date": "12월 21일 (월) 경기",
- "picks": []
+ "picks": [
+  {
+   "sport": "축구",
+   "league": "벨기에 1부",
+   "progress": 50,
+   "kickoff": "12/21 03:15",
+   "kickoff_unix": 1797790500,
+   "home": "Westerlo",
+   "away": "KAA Gent",
+   "home_n": 8,
+   "away_n": 8,
+   "home_scored": "2.50",
+   "home_conceded": "2.88",
+   "home_total": "3.88",
+   "away_scored": "1.38",
+   "away_conceded": "1.38",
+   "away_total": "4.25",
+   "home_diff": 1.38,
+   "away_diff": 1.75,
+   "goal_sum": "3.88",
+   "concede_sum": "4.25",
+   "goal_diff": 1.38,
+   "concede_diff": 1.75,
+   "line": 2.5,
+   "line_src": "est",
+   "side": "OVER",
+   "score": 1.95,
+   "odds_over": 1.72,
+   "odds_under": 2.18,
+   "pick_odds": 1.72,
+   "provider": "football-data 2.5배당 추정",
+   "event_id": "401878907",
+   "sport_code": "soccer",
+   "league_code": "bel.1",
+   "favorite": true,
+   "rank": 1,
+   "p_hit": 0.665,
+   "top": true,
+   "final_total": 5,
+   "final_score": "3-2",
+   "result": "적중"
+  }
+ ]
 }
