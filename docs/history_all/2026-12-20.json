@@ -3627,7 +3627,10 @@
    "ev": -2.6,
    "event_id": "401878304",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "score": "4-1",
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ]
 }
