@@ -123,7 +123,10 @@
    "book": "football-data",
    "event_id": "401883081",
    "sport_code": "soccer",
-   "league_code": "esp.2"
+   "league_code": "esp.2",
+   "result": "적중",
+   "score": "3-0",
+   "pnl": 0.98
   },
   {
    "div": "P1",
