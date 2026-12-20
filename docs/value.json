@@ -1,9 +1,9 @@
 {
  "date": "12월 20일 (일) 경기",
  "date_key": "2026-12-20",
- "generated_at": "2026-12-20 07:04 KST",
- "pinnacle_events": 976,
- "matched": 57,
+ "generated_at": "2026-12-20 09:49 KST",
+ "pinnacle_events": 1010,
+ "matched": 35,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -237,9 +237,9 @@
    "event_id": "401885364",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -288,25 +288,25 @@
  "plan": {},
  "all": [
   {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/20 08:00",
-   "kickoff_unix": 1797721200,
-   "home": "George Washington Revolutionaries",
-   "away": "San Francisco Dons",
+   "sport": "미식축구",
+   "league": "NFL",
+   "kickoff": "12/20 10:20",
+   "kickoff_unix": 1797729600,
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
    "mkt": "OU",
-   "pick": "오버 140.5",
-   "key": "O",
-   "line": 140.5,
-   "best_odds": 1.95,
-   "pin_odds": 1.8,
-   "fair_odds": 1.9,
-   "ev": 3.0,
-   "book": "Draft Kings",
-   "event_id": "401911215",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1642170348
+   "pick": "언더 56.5",
+   "key": "U",
+   "line": 56.5,
+   "best_odds": 1.88,
+   "pin_odds": 1.752,
+   "fair_odds": 1.81,
+   "ev": 3.6,
+   "book": "DraftKings",
+   "event_id": "401873126",
+   "sport_code": "football",
+   "league_code": "nfl",
+   "pin_id": 1641619055
   }
  ]
 }
