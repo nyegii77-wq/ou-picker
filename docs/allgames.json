@@ -3132,7 +3132,10 @@
    "event_id": "401918081",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642177281
+   "pin_id": 1642177281,
+   "result": "미적중",
+   "score": "63-50",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
