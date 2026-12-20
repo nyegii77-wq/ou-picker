@@ -129,7 +129,10 @@
     "ev": -7.9,
     "gmTs": 260150,
     "matchSeq": 9742,
-    "sgl": false
+    "sgl": false,
+    "score": "99-91",
+    "pnl": 0.76,
+    "result": "적중"
    },
    {
     "sport": "축구",
@@ -201,7 +204,10 @@
     "ev": -11.1,
     "gmTs": 260150,
     "matchSeq": 9746,
-    "sgl": true
+    "sgl": true,
+    "score": "128-107",
+    "pnl": 0.74,
+    "result": "적중"
    },
    {
     "sport": "축구",
