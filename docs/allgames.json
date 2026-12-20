@@ -317,7 +317,10 @@
    "ev": 0.6,
    "event_id": "401896707",
    "sport_code": "soccer",
-   "league_code": "gre.1"
+   "league_code": "gre.1",
+   "result": "미적중",
+   "score": "0-0",
+   "pnl": -1.0
   },
   {
    "div": "SP1",
