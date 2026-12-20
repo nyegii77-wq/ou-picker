@@ -82,7 +82,10 @@
     "sgl": false,
     "event_id": "401910145",
     "sport_code": "basketball",
-    "league_code": "nba"
+    "league_code": "nba",
+    "score": "108-119",
+    "pnl": 0.77,
+    "result": "적중"
    },
    {
     "sport": "농구",
