@@ -1116,7 +1116,10 @@
    "ev": -0.6,
    "event_id": "401885359",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "result": "적중",
+   "score": "1-1",
+   "pnl": 0.7
   },
   {
    "sport": "농구",
