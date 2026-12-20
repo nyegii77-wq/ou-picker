@@ -3263,7 +3263,10 @@
    "ev": -2.1,
    "event_id": "401888362",
    "sport_code": "soccer",
-   "league_code": "tur.1"
+   "league_code": "tur.1",
+   "result": "적중",
+   "score": "2-1",
+   "pnl": 0.95
   },
   {
    "div": "I1",
