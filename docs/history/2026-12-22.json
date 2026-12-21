@@ -1,5 +1,43 @@
 {
  "date_key": "2026-12-22",
  "date": "12월 22일 (화) 경기",
- "picks": []
+ "picks": [
+  {
+   "sport": "미식축구",
+   "league": "NFL",
+   "progress": 82,
+   "kickoff": "12/22 10:15",
+   "kickoff_unix": 1797902100,
+   "home": "Chiefs",
+   "away": "Patriots",
+   "home_n": 5,
+   "away_n": 7,
+   "home_scored": "31.0",
+   "home_conceded": "13.00",
+   "home_total": "50.7",
+   "away_scored": "19.71",
+   "away_conceded": "24.0",
+   "away_total": "37.0",
+   "home_diff": 14.21,
+   "away_diff": 0.5,
+   "goal_sum": "50.7",
+   "concede_sum": "37.0",
+   "goal_diff": 14.21,
+   "concede_diff": 0.5,
+   "line": 36.5,
+   "line_src": "book",
+   "side": "OVER",
+   "score": 1.09,
+   "odds_over": 1.88,
+   "odds_under": 1.94,
+   "pick_odds": 1.88,
+   "provider": "DraftKings",
+   "event_id": "401873139",
+   "sport_code": "football",
+   "league_code": "nfl",
+   "favorite": true,
+   "rank": 1,
+   "p_hit": 0.607
+  }
+ ]
 }

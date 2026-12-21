@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-22",
  "date": "12월 22일 (화) 경기",
- "generated_at": "2026-12-21 23:32 KST",
+ "generated_at": "2026-12-22 04:13 KST",
  "picks": [
   {
    "sport": "농구",
@@ -23,9 +23,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642215949,
-   "result": "적중",
    "score": "68-62",
-   "pnl": 0.74
+   "pnl": 0.74,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -208,7 +208,8 @@
    "best_odds": 1.7,
    "pin_odds": 1.621,
    "fair_odds": 1.67,
-   "ev": 1.6
+   "ev": 1.6,
+   "_espn_tried": true
   },
   {
    "sport": "농구",
