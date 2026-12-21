@@ -1695,7 +1695,10 @@
    "event_id": "401910156",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642197601
+   "pin_id": 1642197601,
+   "result": "미적중",
+   "score": "118-115",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
