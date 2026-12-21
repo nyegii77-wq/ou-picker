@@ -125,7 +125,10 @@
    "sgl": false,
    "event_id": "401910152",
    "sport_code": "basketball",
-   "league_code": "nba"
+   "league_code": "nba",
+   "score": "119-115",
+   "pnl": 0.76,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -328,7 +331,10 @@
    "sgl": false,
    "event_id": "401910153",
    "sport_code": "basketball",
-   "league_code": "nba"
+   "league_code": "nba",
+   "score": "119-107",
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "sport": "축구",
