@@ -18,7 +18,10 @@
    "pin_odds": 1.826,
    "fair_odds": 1.89,
    "ev": -1.9,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "3-0",
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "div": "D2",
@@ -1903,7 +1906,10 @@
    "pin_odds": 1.877,
    "fair_odds": 1.92,
    "ev": -2.1,
-   "_espn_tried": true
+   "_espn_tried": true,
+   "score": "2-2",
+   "pnl": 0.88,
+   "result": "적중"
   }
  ]
 }
