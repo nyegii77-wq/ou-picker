@@ -1,9 +1,9 @@
 {
  "date": "12월 22일 (화) 경기",
  "date_key": "2026-12-22",
- "generated_at": "2026-12-22 04:13 KST",
- "pinnacle_events": 771,
- "matched": 55,
+ "generated_at": "2026-12-22 10:27 KST",
+ "pinnacle_events": 684,
+ "matched": 7,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -29,9 +29,9 @@
    "event_id": "401885360",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "적중",
    "score": "2-5",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -53,9 +53,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642220347,
-   "result": "적중",
    "score": "56-72",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -77,9 +77,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642228368,
-   "result": "적중",
    "score": "108-70",
-   "pnl": 0.85
+   "pnl": 0.85,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -126,49 +126,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "div": "P1",
-   "league": "포르투갈 1부",
-   "kickoff": "12/22 05:45",
-   "kickoff_unix": 1797885900,
-   "date_uk": "21/12/2026",
-   "home": "Famalicao",
-   "away": "Porto",
-   "mkt": "OU",
-   "pick": "오버 2.5",
-   "key": "O",
-   "line": null,
-   "best_odds": 1.8,
-   "avg_odds": 1.77,
-   "pin_odds": 1.694,
-   "fair_odds": 1.75,
-   "ev": 2.7,
-   "pin_id": 1642197699,
-   "book": "football-data",
-   "event_id": "401885362",
-   "sport_code": "soccer",
-   "league_code": "por.1"
-  },
-  {
-   "div": "SP1",
-   "league": "라리가",
-   "kickoff": "12/22 05:00",
-   "kickoff_unix": 1797883200,
-   "date_uk": "21/12/2026",
-   "home": "Ath Bilbao",
-   "away": "Betis",
-   "mkt": "OU",
-   "pick": "오버 2.5",
-   "key": "O",
-   "line": null,
-   "best_odds": 1.7,
-   "avg_odds": 1.67,
-   "pin_odds": 1.602,
-   "fair_odds": 1.66,
-   "ev": 2.1,
-   "pin_id": 1641836167,
-   "book": "football-data"
-  }
- ]
+ "all": []
 }
