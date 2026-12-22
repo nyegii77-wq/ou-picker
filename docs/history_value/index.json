@@ -1,5 +1,32 @@
 [
  {
+  "date_key": "2026-12-23",
+  "date": "12월 23일 (수) 경기",
+  "picks": [
+   {
+    "sport": "농구",
+    "league": "NCAA 남자농구",
+    "kickoff": "12/23 04:00",
+    "kickoff_unix": 1797966000,
+    "home": "Rice Owls",
+    "away": "Texas Southern Tigers",
+    "mkt": "AH",
+    "pick": "원정 +14.5",
+    "key": "AHA",
+    "line": 14.5,
+    "best_odds": 1.89,
+    "pin_odds": 1.69,
+    "fair_odds": 1.77,
+    "ev": 6.8,
+    "book": "DraftKings",
+    "event_id": "401921103",
+    "sport_code": "basketball",
+    "league_code": "mens-college-basketball",
+    "pin_id": 1642269500
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-22",
   "date": "12월 22일 (화) 경기",
   "picks": [
