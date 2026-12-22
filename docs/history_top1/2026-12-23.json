@@ -1,0 +1,28 @@
+{
+ "date_key": "2026-12-23",
+ "date": "12월 23일 (수) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "sport": "미식축구",
+   "league": "NCAA 풋볼",
+   "kickoff": "12/23 03:30",
+   "kickoff_unix": 1797964200,
+   "home": "Miami (OH) RedHawks",
+   "away": "Delaware Blue Hens",
+   "mkt": "ML",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.699,
+   "fair_odds": 1.74,
+   "ev": -2.2,
+   "book": "DraftKings",
+   "event_id": "401874409",
+   "sport_code": "football",
+   "league_code": "college-football",
+   "pin_id": 1641857837
+  }
+ ]
+}
