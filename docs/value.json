@@ -1,8 +1,8 @@
 {
  "date": "12월 23일 (수) 경기",
  "date_key": "2026-12-23",
- "generated_at": "2026-12-22 23:31 KST",
- "pinnacle_events": 852,
+ "generated_at": "2026-12-23 00:21 KST",
+ "pinnacle_events": 841,
  "matched": 87,
  "edge": 2.0,
  "cap": 2.0,
@@ -35,23 +35,23 @@
   {
    "sport": "농구",
    "league": "NCAA 남자농구",
-   "kickoff": "12/23 04:00",
-   "kickoff_unix": 1797966000,
-   "home": "Rice Owls",
-   "away": "Texas Southern Tigers",
+   "kickoff": "12/23 10:00",
+   "kickoff_unix": 1797987600,
+   "home": "TCU Horned Frogs",
+   "away": "Houston Christian Huskies",
    "mkt": "AH",
-   "pick": "원정 +14.5",
+   "pick": "원정 +24.5",
    "key": "AHA",
-   "line": 14.5,
-   "best_odds": 1.89,
-   "pin_odds": 1.69,
-   "fair_odds": 1.77,
-   "ev": 6.8,
-   "book": "DraftKings",
-   "event_id": "401921103",
+   "line": 24.5,
+   "best_odds": 1.91,
+   "pin_odds": 1.758,
+   "fair_odds": 1.83,
+   "ev": 4.1,
+   "book": "Draft Kings",
+   "event_id": "401919054",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642269500
+   "pin_id": 1642277555
   }
  ]
 }
