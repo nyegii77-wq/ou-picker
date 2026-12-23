@@ -20,7 +20,10 @@
    "ev": 2.5,
    "event_id": "401896717",
    "sport_code": "soccer",
-   "league_code": "gre.1"
+   "league_code": "gre.1",
+   "score": "1-1",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -41,7 +44,10 @@
    "event_id": "401920874",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642306927
+   "pin_id": 1642306927,
+   "score": "71-69",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
