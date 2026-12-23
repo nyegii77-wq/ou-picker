@@ -114,7 +114,10 @@
    "ev": -10.0,
    "event_id": "401878500",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "score": "1-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
