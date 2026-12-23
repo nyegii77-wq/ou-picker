@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-24",
  "date": "12월 24일 (목) 경기",
- "generated_at": "2026-12-23 23:31 KST",
+ "generated_at": "2026-12-24 05:07 KST",
  "picks": [
   {
    "div": "G1",
@@ -22,9 +22,9 @@
    "event_id": "401896717",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "result": "미적중",
    "score": "1-1",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -46,9 +46,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642306927,
-   "result": "미적중",
    "score": "71-69",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",

@@ -1,9 +1,9 @@
 {
  "date": "12월 24일 (목) 경기",
  "date_key": "2026-12-24",
- "generated_at": "2026-12-23 23:31 KST",
- "pinnacle_events": 663,
- "matched": 28,
+ "generated_at": "2026-12-24 05:07 KST",
+ "pinnacle_events": 541,
+ "matched": 23,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -29,9 +29,9 @@
    "event_id": "401896717",
    "sport_code": "soccer",
    "league_code": "gre.1",
-   "result": "미적중",
    "score": "1-1",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -57,50 +57,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "div": "G1",
-   "league": "그리스 1부",
-   "kickoff": "12/24 03:00",
-   "kickoff_unix": 1798048800,
-   "date_uk": "23/12/2026",
-   "home": "Olympiakos",
-   "away": "AEK",
-   "mkt": "AH",
-   "pick": "홈 -0.5",
-   "key": "AHH",
-   "line": -0.5,
-   "best_odds": 1.88,
-   "avg_odds": 1.81,
-   "pin_odds": 1.775,
-   "fair_odds": 1.83,
-   "ev": 2.5,
-   "pin_id": 1641837534,
-   "book": "football-data",
-   "event_id": "401896717",
-   "sport_code": "soccer",
-   "league_code": "gre.1"
-  },
-  {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/24 10:00",
-   "kickoff_unix": 1798074000,
-   "home": "Arizona State Sun Devils",
-   "away": "Idaho Vandals",
-   "mkt": "AH",
-   "pick": "홈 -20.5",
-   "key": "AHH",
-   "line": -20.5,
-   "best_odds": 1.85,
-   "pin_odds": 1.741,
-   "fair_odds": 1.82,
-   "ev": 2.1,
-   "book": "DraftKings",
-   "event_id": "401921738",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1642371480
-  }
- ]
+ "all": []
 }
