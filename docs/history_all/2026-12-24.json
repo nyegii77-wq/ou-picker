@@ -91,7 +91,10 @@
    "ev": -5.1,
    "event_id": "401878501",
    "sport_code": "soccer",
-   "league_code": "sco.2"
+   "league_code": "sco.2",
+   "score": "0-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SC1",
