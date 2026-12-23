@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-23",
  "date": "12월 23일 (수) 경기",
- "generated_at": "2026-12-23 15:52 KST",
+ "generated_at": "2026-12-23 23:28 KST",
  "picks": [
   {
    "sport": "농구",
@@ -2062,9 +2062,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642277591,
-   "result": "미적중",
    "score": "79-67",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ]
 }
