@@ -1,0 +1,28 @@
+{
+ "date_key": "2026-12-24",
+ "date": "12월 24일 (목) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "sport": "농구",
+   "league": "NCAA 남자농구",
+   "kickoff": "12/24 10:00",
+   "kickoff_unix": 1798074000,
+   "home": "Arizona State Sun Devils",
+   "away": "Idaho Vandals",
+   "mkt": "AH",
+   "pick": "홈 -20.5",
+   "key": "AHH",
+   "line": -20.5,
+   "best_odds": 1.85,
+   "pin_odds": 1.741,
+   "fair_odds": 1.82,
+   "ev": 2.1,
+   "book": "DraftKings",
+   "event_id": "401921738",
+   "sport_code": "basketball",
+   "league_code": "mens-college-basketball",
+   "pin_id": 1642371480
+  }
+ ]
+}
