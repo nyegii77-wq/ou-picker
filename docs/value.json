@@ -1,9 +1,9 @@
 {
  "date": "12월 23일 (수) 경기",
  "date_key": "2026-12-23",
- "generated_at": "2026-12-23 05:55 KST",
- "pinnacle_events": 696,
- "matched": 73,
+ "generated_at": "2026-12-23 09:56 KST",
+ "pinnacle_events": 666,
+ "matched": 26,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -27,9 +27,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642269500,
-   "result": "적중",
    "score": "79-83",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   }
  ],
  "bets": [],
