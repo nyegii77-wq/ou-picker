@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-24",
  "date": "12월 24일 (목) 경기",
- "generated_at": "2026-12-24 15:10 KST",
+ "generated_at": "2026-12-24 22:46 KST",
  "picks": [
   {
    "div": "G1",
@@ -668,9 +668,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642324211,
-   "result": "적중",
    "score": "114-109",
-   "pnl": 0.96
+   "pnl": 0.96,
+   "result": "적중"
   }
  ]
 }
