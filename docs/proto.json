@@ -22,7 +22,10 @@
    "ev": -5.9,
    "gmTs": 260152,
    "matchSeq": 83,
-   "sgl": false
+   "sgl": false,
+   "score": "90-94",
+   "pnl": 0.79,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -44,7 +47,10 @@
    "ev": -7.3,
    "gmTs": 260152,
    "matchSeq": 111,
-   "sgl": false
+   "sgl": false,
+   "score": "82-111",
+   "pnl": 0.79,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -66,7 +72,10 @@
    "ev": -8.6,
    "gmTs": 260152,
    "matchSeq": 71,
-   "sgl": false
+   "sgl": false,
+   "score": "114-129",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -88,7 +97,10 @@
    "ev": -7.5,
    "gmTs": 260152,
    "matchSeq": 115,
-   "sgl": false
+   "sgl": false,
+   "score": "110-132",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -110,7 +122,10 @@
    "ev": -9.6,
    "gmTs": 260152,
    "matchSeq": 103,
-   "sgl": false
+   "sgl": false,
+   "score": "96-104",
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -132,7 +147,10 @@
    "ev": -12.1,
    "gmTs": 260152,
    "matchSeq": 95,
-   "sgl": false
+   "sgl": false,
+   "score": "97-124",
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "generated_at": "2026-12-23 18:24 KST",
