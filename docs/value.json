@@ -1,9 +1,9 @@
 {
  "date": "12월 24일 (목) 경기",
  "date_key": "2026-12-24",
- "generated_at": "2026-12-24 09:14 KST",
- "pinnacle_events": 548,
- "matched": 16,
+ "generated_at": "2026-12-24 15:10 KST",
+ "pinnacle_events": 438,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -53,55 +53,12 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642371480,
-   "result": "미적중",
    "score": "72-60",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NCAA 남자농구",
-   "kickoff": "12/24 10:00",
-   "kickoff_unix": 1798074000,
-   "home": "Arizona State Sun Devils",
-   "away": "Idaho Vandals",
-   "mkt": "OU",
-   "pick": "언더 145.5",
-   "key": "U",
-   "line": 145.5,
-   "best_odds": 1.89,
-   "pin_odds": 1.735,
-   "fair_odds": 1.83,
-   "ev": 3.7,
-   "book": "Draft Kings",
-   "event_id": "401921738",
-   "sport_code": "basketball",
-   "league_code": "mens-college-basketball",
-   "pin_id": 1642371480
-  },
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/24 09:30",
-   "kickoff_unix": 1798072200,
-   "home": "Philadelphia 76ers",
-   "away": "Houston Rockets",
-   "mkt": "OU",
-   "pick": "오버 223.5",
-   "key": "O",
-   "line": 223.5,
-   "best_odds": 1.87,
-   "pin_odds": 1.758,
-   "fair_odds": 1.82,
-   "ev": 2.9,
-   "book": "Draft Kings",
-   "event_id": "401910179",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1642322572
-  }
- ]
+ "all": []
 }
