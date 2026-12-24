@@ -594,7 +594,10 @@
    "event_id": "401874414",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641855777
+   "pin_id": 1641855777,
+   "score": "34-20",
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -639,7 +642,10 @@
    "event_id": "401910185",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642318239
+   "pin_id": 1642318239,
+   "score": "111-117",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
