@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-24",
  "date": "12월 24일 (목) 경기",
- "generated_at": "2026-12-24 05:07 KST",
+ "generated_at": "2026-12-24 09:14 KST",
  "picks": [
   {
    "div": "G1",
@@ -70,9 +70,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642306946,
-   "result": "미적중",
    "score": "74-92",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -93,9 +93,9 @@
    "event_id": "401878501",
    "sport_code": "soccer",
    "league_code": "sco.2",
-   "result": "미적중",
    "score": "0-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "SC1",
@@ -116,9 +116,9 @@
    "event_id": "401878500",
    "sport_code": "soccer",
    "league_code": "sco.2",
-   "result": "미적중",
    "score": "1-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -140,9 +140,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642515899,
-   "result": "미적중",
    "score": "61-73",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
