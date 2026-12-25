@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-25",
  "date": "12월 25일 (금) 경기",
- "generated_at": "2026-12-25 08:47 KST",
+ "generated_at": "2026-12-25 12:27 KST",
  "picks": [
   {
    "sport": "미식축구",
@@ -46,7 +46,10 @@
    "event_id": "401874416",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641855775
+   "pin_id": 1641855775,
+   "result": "적중",
+   "score": "47-25",
+   "pnl": 0.85
   },
   {
    "sport": "미식축구",
