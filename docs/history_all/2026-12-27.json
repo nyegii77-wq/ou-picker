@@ -848,7 +848,10 @@
    "ev": -1.2,
    "event_id": "401899478",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "score": "6-0",
+   "pnl": 0.9,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
