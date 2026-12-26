@@ -892,7 +892,10 @@
    "ev": -4.7,
    "event_id": "401878902",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "score": "0-0",
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "div": "E0",
