@@ -5,7 +5,7 @@
   {
    "sport": "축구",
    "league": "스코틀랜드 1부",
-   "progress": 50,
+   "progress": 53,
    "kickoff": "12/27 00:00",
    "kickoff_unix": 1798297200,
    "home": "St Johnstone",
@@ -46,7 +46,7 @@
   {
    "sport": "축구",
    "league": "스코틀랜드 1부",
-   "progress": 50,
+   "progress": 53,
    "kickoff": "12/27 00:00",
    "kickoff_unix": 1798297200,
    "home": "Dundee",
@@ -80,9 +80,9 @@
    "rank": 2,
    "p_hit": 0.594,
    "top": true,
+   "result": "적중",
    "final_total": 5,
-   "final_score": "3-2",
-   "result": "적중"
+   "final_score": "3-2"
   },
   {
    "sport": "축구",
@@ -121,9 +121,9 @@
    "rank": 3,
    "p_hit": 0.601,
    "top": false,
+   "result": "적중",
    "final_total": 4,
-   "final_score": "2-2",
-   "result": "적중"
+   "final_score": "2-2"
   },
   {
    "sport": "축구",
@@ -162,9 +162,9 @@
    "rank": 4,
    "p_hit": 0.555,
    "top": false,
+   "result": "적중",
    "final_total": 3,
-   "final_score": "3-0",
-   "result": "적중"
+   "final_score": "3-0"
   },
   {
    "sport": "축구",
@@ -203,9 +203,9 @@
    "rank": 5,
    "p_hit": 0.565,
    "top": false,
+   "result": "적중",
    "final_total": 4,
-   "final_score": "0-4",
-   "result": "적중"
+   "final_score": "0-4"
   },
   {
    "sport": "축구",
@@ -244,9 +244,9 @@
    "rank": 6,
    "p_hit": 0.554,
    "top": false,
+   "result": "적중",
    "final_total": 5,
-   "final_score": "3-2",
-   "result": "적중"
+   "final_score": "3-2"
   },
   {
    "sport": "축구",
@@ -285,9 +285,9 @@
    "rank": 7,
    "p_hit": 0.538,
    "top": false,
+   "result": "미적중",
    "final_total": 2,
-   "final_score": "1-1",
-   "result": "미적중"
+   "final_score": "1-1"
   },
   {
    "sport": "미식축구",
@@ -315,16 +315,16 @@
    "line_src": "book",
    "side": "OVER",
    "score": 0.27,
-   "odds_over": 1.87,
-   "odds_under": 1.96,
-   "pick_odds": 1.87,
-   "provider": "Draft Kings",
+   "odds_over": 1.9,
+   "odds_under": 1.93,
+   "pick_odds": 1.9,
+   "provider": "DraftKings",
    "event_id": "401873147",
    "sport_code": "football",
    "league_code": "nfl",
    "favorite": true,
    "rank": 8,
-   "p_hit": 0.532,
+   "p_hit": 0.528,
    "top": false
   }
  ]
