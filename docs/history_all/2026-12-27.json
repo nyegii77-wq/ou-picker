@@ -319,7 +319,10 @@
    "ev": -5.4,
    "event_id": "401880047",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "score": "2-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E2",
