@@ -1010,7 +1010,10 @@
    "ev": -1.5,
    "event_id": "401878899",
    "sport_code": "soccer",
-   "league_code": "bel.1"
+   "league_code": "bel.1",
+   "result": "미적중",
+   "score": "0-1",
+   "pnl": -1
   },
   {
    "div": "B1",
