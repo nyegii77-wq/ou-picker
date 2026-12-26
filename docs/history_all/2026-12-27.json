@@ -989,7 +989,10 @@
    "event_id": "401874418",
    "sport_code": "football",
    "league_code": "college-football",
-   "pin_id": 1641857842
+   "pin_id": 1641857842,
+   "score": "17-31",
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "div": "B1",
