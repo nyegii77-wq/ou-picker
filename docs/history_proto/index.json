@@ -98,7 +98,10 @@
     "ev": -10.0,
     "gmTs": 260153,
     "matchSeq": 189,
-    "sgl": true
+    "sgl": true,
+    "score": "108-116",
+    "pnl": -1.0,
+    "result": "미적중"
    },
    {
     "sport": "축구",
