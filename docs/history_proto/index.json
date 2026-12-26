@@ -26,7 +26,10 @@
     "sgl": true,
     "event_id": "401892116",
     "sport_code": "soccer",
-    "league_code": "aus.1"
+    "league_code": "aus.1",
+    "score": "4-2",
+    "pnl": 0.7,
+    "result": "적중"
    },
    {
     "sport": "농구",
