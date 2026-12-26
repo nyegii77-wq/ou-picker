@@ -78,7 +78,10 @@
    "sgl": true,
    "event_id": "401878737",
    "sport_code": "soccer",
-   "league_code": "eng.1"
+   "league_code": "eng.1",
+   "score": "2-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -128,7 +131,10 @@
    "sgl": true,
    "event_id": "401879681",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "1-0",
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ],
  "generated_at": "2026-12-26 00:39 KST",
