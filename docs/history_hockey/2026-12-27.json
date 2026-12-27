@@ -46,7 +46,10 @@
    "event_id": "401892995",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642460941
+   "pin_id": 1642460941,
+   "score": "5-2",
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -136,7 +139,10 @@
    "event_id": "401893000",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642460940
+   "pin_id": 1642460940,
+   "score": "3-1",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
