@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-27",
  "date": "12월 27일 (일) 경기",
- "generated_at": "2026-12-27 11:21 KST",
+ "generated_at": "2026-12-27 18:03 KST",
  "picks": [
   {
    "div": "B1",
@@ -1228,9 +1228,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642455981,
-   "result": "적중",
    "score": "94-84",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -1252,9 +1252,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642460941,
-   "result": "적중",
    "score": "5-2",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -1276,9 +1276,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642460939,
-   "result": "미적중",
    "score": "5-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1300,9 +1300,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642466371,
-   "result": "적중",
    "score": "3-2",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -1324,9 +1324,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642466372,
-   "result": "적중",
    "score": "8-2",
-   "pnl": 0.87
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -1348,9 +1348,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642460940,
-   "result": "미적중",
    "score": "3-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1372,9 +1372,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642465680,
-   "result": "적중",
    "score": "2-3",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1396,9 +1396,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642460947,
-   "result": "미적중",
    "score": "106-115",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1420,9 +1420,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642460948,
-   "result": "미적중",
    "score": "117-109",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1444,9 +1444,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642465684,
-   "result": "미적중",
    "score": "6-4",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
@@ -1468,9 +1468,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642070131,
-   "result": "미적중",
    "score": "10-17",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1492,9 +1492,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642466392,
-   "result": "미적중",
    "score": "2-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1516,9 +1516,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642472407,
-   "result": "미적중",
    "score": "4-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
@@ -1540,9 +1540,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642465693,
-   "result": "적중",
    "score": "4-3",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1564,9 +1564,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642466378,
-   "result": "적중",
    "score": "100-122",
-   "pnl": 0.89
+   "pnl": 0.89,
+   "result": "적중"
   },
   {
    "div": "I2",
