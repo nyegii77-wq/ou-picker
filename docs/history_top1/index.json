@@ -1,5 +1,32 @@
 [
  {
+  "date_key": "2026-12-28",
+  "date": "12월 28일 (월) 경기",
+  "backtest": false,
+  "picks": [
+   {
+    "div": "B1",
+    "league": "벨기에 1부",
+    "kickoff": "12/28 02:30",
+    "kickoff_unix": 1798392600,
+    "date_uk": "27/12/2026",
+    "home": "Gent",
+    "away": "Antwerp",
+    "mkt": "1X2",
+    "pick": "홈승",
+    "key": "H",
+    "line": null,
+    "best_odds": 1.73,
+    "pin_odds": 1.662,
+    "fair_odds": 1.72,
+    "ev": 0.7,
+    "event_id": "401878904",
+    "sport_code": "soccer",
+    "league_code": "bel.1"
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-27",
   "date": "12월 27일 (일) 경기",
   "backtest": false,
