@@ -1,11 +1,10 @@
 {
  "date": "12월 27일 (일) 경기",
- "generated_at": "2026-12-27 07:58 KST",
+ "generated_at": "2026-12-27 11:20 KST",
  "total_matches": 102,
- "analysed": 92,
+ "analysed": 79,
  "sports": [
   "농구",
-  "미식축구",
   "축구",
   "하키"
  ],
@@ -346,43 +345,6 @@
    "favorite": true,
    "rank": 7,
    "p_hit": 0.538
-  },
-  {
-   "sport": "미식축구",
-   "league": "NFL",
-   "progress": 82,
-   "kickoff": "12/27 10:00",
-   "kickoff_unix": 1798333200,
-   "home": "Vikings",
-   "away": "Commanders",
-   "home_n": 7,
-   "away_n": 6,
-   "home_scored": "22.6",
-   "home_conceded": "17.57",
-   "home_total": "44.2",
-   "away_scored": "21.7",
-   "away_conceded": "24.8",
-   "away_total": "42.4",
-   "home_diff": 2.74,
-   "away_diff": 0.9,
-   "goal_sum": "44.2",
-   "concede_sum": "42.4",
-   "goal_diff": 2.74,
-   "concede_diff": 0.9,
-   "line": 41.5,
-   "line_src": "book",
-   "side": "OVER",
-   "score": 0.27,
-   "odds_over": 1.9,
-   "odds_under": 1.93,
-   "pick_odds": 1.9,
-   "provider": "DraftKings",
-   "event_id": "401873147",
-   "sport_code": "football",
-   "league_code": "nfl",
-   "favorite": true,
-   "rank": 8,
-   "p_hit": 0.528
   }
  ]
 }
