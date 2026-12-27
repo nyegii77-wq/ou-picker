@@ -22,7 +22,10 @@
    "ev": -2.6,
    "gmTs": 260153,
    "matchSeq": 332,
-   "sgl": false
+   "sgl": false,
+   "score": "106-115",
+   "pnl": 0.79,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -66,7 +69,10 @@
    "ev": -7.3,
    "gmTs": 260153,
    "matchSeq": 328,
-   "sgl": false
+   "sgl": false,
+   "score": "94-84",
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "sport": "축구",
