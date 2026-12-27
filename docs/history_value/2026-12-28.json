@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-28",
+ "date": "12월 28일 (월) 경기",
+ "picks": [
+  {
+   "sport": "농구",
+   "league": "NBA",
+   "kickoff": "12/28 10:30",
+   "kickoff_unix": 1798421400,
+   "home": "Golden State Warriors",
+   "away": "Minnesota Timberwolves",
+   "mkt": "OU",
+   "pick": "오버 225.5",
+   "key": "O",
+   "line": 225.5,
+   "best_odds": 1.87,
+   "pin_odds": 1.758,
+   "fair_odds": 1.83,
+   "ev": 2.4,
+   "book": "DraftKings",
+   "event_id": "401910204",
+   "sport_code": "basketball",
+   "league_code": "nba",
+   "pin_id": 1642480258
+  }
+ ]
+}
