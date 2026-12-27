@@ -285,7 +285,10 @@
    "ev": -3.8,
    "event_id": "401899472",
    "sport_code": "soccer",
-   "league_code": "ita.2"
+   "league_code": "ita.2",
+   "result": "미적중",
+   "score": "2-3",
+   "pnl": -1
   },
   {
    "sport": "하키",
