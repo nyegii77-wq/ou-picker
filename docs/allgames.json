@@ -137,7 +137,10 @@
    "event_id": "401873146",
    "sport_code": "football",
    "league_code": "nfl",
-   "pin_id": 1642077234
+   "pin_id": 1642077234,
+   "result": "적중",
+   "score": "9-26",
+   "pnl": 0.98
   },
   {
    "sport": "미식축구",
@@ -158,7 +161,10 @@
    "event_id": "401873150",
    "sport_code": "football",
    "league_code": "nfl",
-   "pin_id": 1642065200
+   "pin_id": 1642065200,
+   "result": "미적중",
+   "score": "20-22",
+   "pnl": -1
   },
   {
    "sport": "미식축구",
@@ -179,7 +185,10 @@
    "event_id": "401873148",
    "sport_code": "football",
    "league_code": "nfl",
-   "pin_id": 1642077237
+   "pin_id": 1642077237,
+   "result": "적중",
+   "score": "41-16",
+   "pnl": 0.93
   },
   {
    "sport": "미식축구",
