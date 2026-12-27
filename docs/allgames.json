@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-28",
  "date": "12월 28일 (월) 경기",
- "generated_at": "2026-12-28 01:00 KST",
+ "generated_at": "2026-12-28 05:32 KST",
  "picks": [
   {
    "div": "B1",
@@ -22,9 +22,9 @@
    "event_id": "401878905",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "result": "적중",
    "score": "0-1",
-   "pnl": 0.87
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "div": "P1",
@@ -45,9 +45,9 @@
    "event_id": "401885351",
    "sport_code": "soccer",
    "league_code": "por.1",
-   "result": "미적중",
    "score": "4-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "I2",
@@ -68,9 +68,9 @@
    "event_id": "401899476",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "미적중",
    "score": "2-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E0",
@@ -91,9 +91,9 @@
    "event_id": "401879195",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "result": "미적중",
    "score": "2-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "B1",
@@ -114,9 +114,9 @@
    "event_id": "401878904",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "result": "적중",
    "score": "3-0",
-   "pnl": 0.73
+   "pnl": 0.73,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -263,9 +263,9 @@
    "event_id": "401878900",
    "sport_code": "soccer",
    "league_code": "bel.1",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "I2",
@@ -286,9 +286,9 @@
    "event_id": "401899472",
    "sport_code": "soccer",
    "league_code": "ita.2",
-   "result": "미적중",
    "score": "2-3",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "하키",
