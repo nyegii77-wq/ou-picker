@@ -100,7 +100,10 @@
    "sgl": true,
    "event_id": "401892115",
    "sport_code": "soccer",
-   "league_code": "aus.1"
+   "league_code": "aus.1",
+   "score": "3-0",
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "sport": "축구",
@@ -125,7 +128,10 @@
    "sgl": true,
    "event_id": "401892114",
    "sport_code": "soccer",
-   "league_code": "aus.1"
+   "league_code": "aus.1",
+   "score": "3-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "축구",
