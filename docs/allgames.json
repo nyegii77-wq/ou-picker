@@ -1467,7 +1467,10 @@
    "event_id": "401873147",
    "sport_code": "football",
    "league_code": "nfl",
-   "pin_id": 1642070131
+   "pin_id": 1642070131,
+   "result": "미적중",
+   "score": "10-17",
+   "pnl": -1.0
   },
   {
    "sport": "하키",
