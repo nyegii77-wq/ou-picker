@@ -37,7 +37,7 @@
      "odds_over": 1.85,
      "odds_under": 1.98,
      "pick_odds": 1.85,
-     "provider": "DraftKings",
+     "provider": "Draft Kings",
      "event_id": "401873146",
      "sport_code": "football",
      "league_code": "nfl",
@@ -71,16 +71,16 @@
      "line_src": "book",
      "side": "OVER",
      "score": 0.68,
-     "odds_over": 1.88,
-     "odds_under": 1.94,
-     "pick_odds": 1.88,
-     "provider": "DraftKings",
+     "odds_over": 1.86,
+     "odds_under": 1.97,
+     "pick_odds": 1.86,
+     "provider": "Draft Kings",
      "event_id": "401873151",
      "sport_code": "football",
      "league_code": "nfl",
      "favorite": true,
      "rank": 2,
-     "p_hit": 0.57
+     "p_hit": 0.573
     }
    ]
   }

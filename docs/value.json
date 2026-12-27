@@ -1,9 +1,9 @@
 {
  "date": "12월 28일 (월) 경기",
  "date_key": "2026-12-28",
- "generated_at": "2026-12-27 23:33 KST",
- "pinnacle_events": 837,
- "matched": 36,
+ "generated_at": "2026-12-28 01:00 KST",
+ "pinnacle_events": 778,
+ "matched": 34,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -31,27 +31,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/28 10:30",
-   "kickoff_unix": 1798421400,
-   "home": "Golden State Warriors",
-   "away": "Minnesota Timberwolves",
-   "mkt": "OU",
-   "pick": "오버 225.5",
-   "key": "O",
-   "line": 225.5,
-   "best_odds": 1.87,
-   "pin_odds": 1.758,
-   "fair_odds": 1.83,
-   "ev": 2.4,
-   "book": "DraftKings",
-   "event_id": "401910204",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1642480258
-  }
- ]
+ "all": []
 }
