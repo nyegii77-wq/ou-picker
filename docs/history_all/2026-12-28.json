@@ -43,7 +43,10 @@
    "ev": -1.8,
    "event_id": "401885351",
    "sport_code": "soccer",
-   "league_code": "por.1"
+   "league_code": "por.1",
+   "score": "4-0",
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "I2",
