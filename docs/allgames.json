@@ -1,7 +1,7 @@
 {
  "date_key": "2026-12-28",
  "date": "12월 28일 (월) 경기",
- "generated_at": "2026-12-28 05:32 KST",
+ "generated_at": "2026-12-28 09:11 KST",
  "picks": [
   {
    "div": "B1",
@@ -138,9 +138,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642077234,
-   "result": "적중",
    "score": "9-26",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -162,9 +162,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642065200,
-   "result": "미적중",
    "score": "20-22",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
@@ -186,9 +186,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642077237,
-   "result": "적중",
    "score": "41-16",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -210,9 +210,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642065199,
-   "result": "미적중",
    "score": "34-0",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
@@ -234,9 +234,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642077235,
-   "result": "미적중",
    "score": "6-16",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "미식축구",
@@ -258,9 +258,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642070130,
-   "result": "적특",
    "score": "23-20",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "div": "B1",
@@ -328,9 +328,9 @@
    "sport_code": "hockey",
    "league_code": "nhl",
    "pin_id": 1642480863,
-   "result": "미적중",
    "score": "3-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -352,9 +352,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642465683,
-   "result": "적중",
    "score": "102-119",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -376,9 +376,9 @@
    "sport_code": "football",
    "league_code": "nfl",
    "pin_id": 1642100863,
-   "result": "적중",
    "score": "16-10",
-   "pnl": 0.98
+   "pnl": 0.98,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
