@@ -779,7 +779,10 @@
    "event_id": "401910205",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642480257
+   "pin_id": 1642480257,
+   "score": "117-119",
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -800,7 +803,10 @@
    "event_id": "401910206",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642486168
+   "pin_id": 1642486168,
+   "score": "110-98",
+   "pnl": 0.76,
+   "result": "적중"
   }
  ]
 }
