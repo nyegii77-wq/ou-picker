@@ -1,5 +1,33 @@
 [
  {
+  "date_key": "2026-12-29",
+  "date": "12월 29일 (화) 경기",
+  "backtest": false,
+  "picks": [
+   {
+    "sport": "하키",
+    "league": "NHL",
+    "kickoff": "12/29 04:00",
+    "kickoff_unix": 1798484400,
+    "home": "Minnesota Wild",
+    "away": "Vegas Golden Knights",
+    "mkt": "OU",
+    "pick": "언더 6.5",
+    "key": "U",
+    "line": 6.5,
+    "best_odds": 1.8,
+    "pin_odds": 1.769,
+    "fair_odds": 1.83,
+    "ev": -1.9,
+    "book": "DraftKings",
+    "event_id": "401893012",
+    "sport_code": "hockey",
+    "league_code": "nhl",
+    "pin_id": 1642509040
+   }
+  ]
+ },
+ {
   "date_key": "2026-12-28",
   "date": "12월 28일 (월) 경기",
   "backtest": false,
