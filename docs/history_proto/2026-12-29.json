@@ -22,7 +22,10 @@
    "ev": -4.4,
    "gmTs": 260154,
    "matchSeq": 505,
-   "sgl": false
+   "sgl": false,
+   "score": "92-96",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -119,7 +122,10 @@
    "ev": -9.0,
    "gmTs": 260154,
    "matchSeq": 493,
-   "sgl": true
+   "sgl": true,
+   "score": "76-74",
+   "pnl": 0.79,
+   "result": "적중"
   },
   {
    "sport": "축구",
@@ -144,7 +150,10 @@
    "sgl": true,
    "event_id": "401892112",
    "sport_code": "soccer",
-   "league_code": "aus.1"
+   "league_code": "aus.1",
+   "score": "1-2",
+   "pnl": -1.0,
+   "result": "미적중"
   }
  ]
 }
