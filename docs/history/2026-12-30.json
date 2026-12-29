@@ -37,7 +37,10 @@
    "league_code": "eng.2",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.587
+   "p_hit": 0.587,
+   "final_total": 6,
+   "final_score": "4-2",
+   "result": "미적중"
   },
   {
    "sport": "축구",
