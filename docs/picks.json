@@ -1,13 +1,10 @@
 {
  "date": "12월 29일 (화) 경기",
- "generated_at": "2026-12-29 10:03 KST",
+ "generated_at": "2026-12-29 17:09 KST",
  "total_matches": 72,
- "analysed": 20,
+ "analysed": 13,
  "sports": [
-  "농구",
-  "미식축구",
-  "축구",
-  "하키"
+  "축구"
  ],
  "date_key": "2026-12-29",
  "min_progress": 50,
