@@ -74,7 +74,10 @@
    "league_code": "eng.2",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.516
+   "p_hit": 0.516,
+   "final_total": 6,
+   "final_score": "0-6",
+   "result": "적중"
   }
  ]
 }
