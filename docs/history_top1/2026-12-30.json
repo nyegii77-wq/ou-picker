@@ -1,0 +1,27 @@
+{
+ "date_key": "2026-12-30",
+ "date": "12월 30일 (수) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E1",
+   "league": "잉글랜드 챔피언십",
+   "kickoff": "12/30 03:00",
+   "kickoff_unix": 1798567200,
+   "date_uk": "29/12/2026",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "mkt": "OU",
+   "pick": "언더 2.5",
+   "key": "U",
+   "line": null,
+   "best_odds": 1.8,
+   "pin_odds": 1.629,
+   "fair_odds": 1.68,
+   "ev": 6.9,
+   "event_id": "401879666",
+   "sport_code": "soccer",
+   "league_code": "eng.2"
+  }
+ ]
+}
