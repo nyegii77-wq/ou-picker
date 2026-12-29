@@ -828,7 +828,10 @@
    "ev": -2.6,
    "event_id": "401879192",
    "sport_code": "soccer",
-   "league_code": "eng.1"
+   "league_code": "eng.1",
+   "result": "적중",
+   "score": "0-0",
+   "pnl": 0.85
   },
   {
    "div": "E1",
@@ -848,7 +851,10 @@
    "ev": -1.3,
    "event_id": "401879670",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "미적중",
+   "score": "0-3",
+   "pnl": -1.0
   },
   {
    "sport": "농구",
