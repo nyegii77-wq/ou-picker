@@ -2005,7 +2005,10 @@
    "event_id": "401929183",
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
-   "pin_id": 1642528384
+   "pin_id": 1642528384,
+   "score": "94-48",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
