@@ -1,0 +1,28 @@
+{
+ "date_key": "2026-12-31",
+ "date": "12월 31일 (목) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "sport": "하키",
+   "league": "NHL",
+   "kickoff": "12/31 06:00",
+   "kickoff_unix": 1798664400,
+   "home": "New York Islanders",
+   "away": "Washington Capitals",
+   "mkt": "ML",
+   "pick": "원정승",
+   "key": "A",
+   "line": null,
+   "best_odds": 1.7,
+   "pin_odds": 1.699,
+   "fair_odds": 1.74,
+   "ev": -2.2,
+   "book": "Draft Kings",
+   "event_id": "401893030",
+   "sport_code": "hockey",
+   "league_code": "nhl",
+   "pin_id": 1642560679
+  }
+ ]
+}
