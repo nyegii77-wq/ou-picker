@@ -1094,7 +1094,10 @@
    "event_id": "401910211",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642528352
+   "pin_id": 1642528352,
+   "result": "미적중",
+   "score": "112-111",
+   "pnl": -1
   },
   {
    "sport": "농구",
@@ -1139,7 +1142,10 @@
    "event_id": "401910213",
    "sport_code": "basketball",
    "league_code": "nba",
-   "pin_id": 1642528351
+   "pin_id": 1642528351,
+   "result": "적중",
+   "score": "120-118",
+   "pnl": 0.87
   },
   {
    "sport": "농구",
@@ -1418,7 +1424,10 @@
    "event_id": "401893020",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642530023
+   "pin_id": 1642530023,
+   "result": "미적중",
+   "score": "5-2",
+   "pnl": -1
   },
   {
    "sport": "하키",
