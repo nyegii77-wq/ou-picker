@@ -1,9 +1,9 @@
 {
  "date": "12월 31일 (목) 경기",
  "date_key": "2026-12-31",
- "generated_at": "2026-12-31 02:32 KST",
- "pinnacle_events": 763,
- "matched": 67,
+ "generated_at": "2026-12-31 07:56 KST",
+ "pinnacle_events": 701,
+ "matched": 40,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -29,9 +29,9 @@
    "event_id": "401879189",
    "sport_code": "soccer",
    "league_code": "eng.1",
-   "result": "미적중",
    "score": "0-4",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -78,50 +78,5 @@
  ],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "div": "E0",
-   "league": "EPL",
-   "kickoff": "12/31 05:15",
-   "kickoff_unix": 1798661700,
-   "date_uk": "30/12/2026",
-   "home": "Ipswich",
-   "away": "Chelsea",
-   "mkt": "AH",
-   "pick": "홈 +1",
-   "key": "AHH",
-   "line": 1.0,
-   "best_odds": 1.8,
-   "avg_odds": 1.78,
-   "pin_odds": 1.709,
-   "fair_odds": 1.76,
-   "ev": 2.5,
-   "pin_id": 1642271845,
-   "book": "football-data",
-   "event_id": "401879189",
-   "sport_code": "soccer",
-   "league_code": "eng.1"
-  },
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "12/31 09:00",
-   "kickoff_unix": 1798675200,
-   "home": "Detroit Pistons",
-   "away": "New Orleans Pelicans",
-   "mkt": "OU",
-   "pick": "언더 219.5",
-   "key": "U",
-   "line": 219.5,
-   "best_odds": 1.91,
-   "pin_odds": 1.794,
-   "fair_odds": 1.86,
-   "ev": 2.5,
-   "book": "Draft Kings",
-   "event_id": "401910220",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1642561437
-  }
- ]
+ "all": []
 }
