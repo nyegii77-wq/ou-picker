@@ -304,7 +304,10 @@
    "ev": -6.8,
    "event_id": "401878296",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "미적중",
+   "score": "1-1",
+   "pnl": -1
   },
   {
    "div": "SC0",
@@ -347,7 +350,10 @@
    "ev": -4.7,
    "event_id": "401878291",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "result": "적중",
+   "score": "0-0",
+   "pnl": 0.85
   },
   {
    "sport": "미식축구",
