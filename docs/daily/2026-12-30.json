@@ -39,9 +39,9 @@
    "rank": 1,
    "p_hit": 0.601,
    "top": true,
+   "result": "미적중",
    "final_total": 2,
-   "final_score": "1-1",
-   "result": "미적중"
+   "final_score": "1-1"
   },
   {
    "sport": "축구",
