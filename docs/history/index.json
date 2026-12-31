@@ -6,8 +6,46 @@
    "hit": 0,
    "miss": 0,
    "push": 0,
-   "wait": 0,
-   "list": []
+   "wait": 1,
+   "list": [
+    {
+     "sport": "하키",
+     "league": "NHL",
+     "progress": 50,
+     "kickoff": "01/01 11:00",
+     "kickoff_unix": 1798768800,
+     "home": "Stars",
+     "away": "Rangers",
+     "home_n": 20,
+     "away_n": 19,
+     "home_scored": "3.10",
+     "home_conceded": "2.65",
+     "home_total": "5.42",
+     "away_scored": "2.32",
+     "away_conceded": "3.32",
+     "away_total": "5.97",
+     "home_diff": -1.08,
+     "away_diff": -0.53,
+     "goal_sum": "5.42",
+     "concede_sum": "5.97",
+     "goal_diff": -1.08,
+     "concede_diff": -0.53,
+     "line": 6.5,
+     "line_src": "book",
+     "side": "UNDER",
+     "score": 0.7,
+     "odds_over": 2.14,
+     "odds_under": 1.74,
+     "pick_odds": 1.74,
+     "provider": "Draft Kings",
+     "event_id": "401893041",
+     "sport_code": "hockey",
+     "league_code": "nhl",
+     "favorite": true,
+     "rank": 1,
+     "p_hit": 0.603
+    }
+   ]
   }
  },
  {
