@@ -1,9 +1,9 @@
 {
  "date": "12월 31일 (목) 경기",
  "date_key": "2026-12-31",
- "generated_at": "2026-12-31 07:56 KST",
- "pinnacle_events": 701,
- "matched": 40,
+ "generated_at": "2026-12-31 12:20 KST",
+ "pinnacle_events": 413,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [
@@ -53,9 +53,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642560683,
-   "result": "미적중",
    "score": "68-78",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -77,9 +77,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642563219,
-   "result": "적중",
    "score": "78-64",
-   "pnl": 0.9
+   "pnl": 0.9,
+   "result": "적중"
   }
  ],
  "bets": [],

@@ -39,9 +39,9 @@
    "rank": 1,
    "p_hit": 0.605,
    "top": true,
+   "result": "적중",
    "final_total": 3,
-   "final_score": "2-1",
-   "result": "적중"
+   "final_score": "2-1"
   }
  ]
 }
