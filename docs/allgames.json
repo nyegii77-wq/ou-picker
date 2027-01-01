@@ -1198,7 +1198,10 @@
    "event_id": "401893041",
    "sport_code": "hockey",
    "league_code": "nhl",
-   "pin_id": 1642675845
+   "pin_id": 1642675845,
+   "result": "적중",
+   "score": "4-5",
+   "pnl": 0.82
   }
  ]
 }

@@ -37,7 +37,10 @@
    "league_code": "nhl",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.603
+   "p_hit": 0.603,
+   "final_total": 9,
+   "final_score": "4-5",
+   "result": "미적중"
   }
  ]
 }
