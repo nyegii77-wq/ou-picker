@@ -1,35 +1,13 @@
 {
  "date": "01월 01일 (금) 경기",
  "date_key": "2027-01-01",
- "generated_at": "2027-01-01 08:57 KST",
- "pinnacle_events": 854,
- "matched": 12,
+ "generated_at": "2027-01-01 14:27 KST",
+ "pinnacle_events": 518,
+ "matched": 0,
  "edge": 2.0,
  "cap": 2.0,
  "picks": [],
  "bets": [],
  "plan": {},
- "all": [
-  {
-   "sport": "농구",
-   "league": "NBA",
-   "kickoff": "01/01 11:00",
-   "kickoff_unix": 1798768800,
-   "home": "Phoenix Suns",
-   "away": "New York Knicks",
-   "mkt": "OU",
-   "pick": "오버 212.5",
-   "key": "O",
-   "line": 212.5,
-   "best_odds": 1.91,
-   "pin_odds": 1.769,
-   "fair_odds": 1.85,
-   "ev": 3.4,
-   "book": "Draft Kings",
-   "event_id": "401910234",
-   "sport_code": "basketball",
-   "league_code": "nba",
-   "pin_id": 1642566470
-  }
- ]
+ "all": []
 }
