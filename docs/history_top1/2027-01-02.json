@@ -1,0 +1,27 @@
+{
+ "date_key": "2027-01-02",
+ "date": "01월 02일 (토) 경기",
+ "backtest": false,
+ "picks": [
+  {
+   "div": "E2",
+   "league": "잉글랜드 리그1",
+   "kickoff": "01/02 00:00",
+   "kickoff_unix": 1798815600,
+   "date_uk": "01/01/2027",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "mkt": "AH",
+   "pick": "원정 0",
+   "key": "AHA",
+   "line": -0.0,
+   "best_odds": 1.88,
+   "pin_odds": 1.595,
+   "fair_odds": 1.65,
+   "ev": 14.1,
+   "event_id": "401880024",
+   "sport_code": "soccer",
+   "league_code": "eng.3"
+  }
+ ]
+}
