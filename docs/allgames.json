@@ -1,7 +1,7 @@
 {
  "date_key": "2027-01-02",
  "date": "01월 02일 (토) 경기",
- "generated_at": "2027-01-01 23:33 KST",
+ "generated_at": "2027-01-02 06:05 KST",
  "picks": [
   {
    "div": "E1",
@@ -22,9 +22,9 @@
    "event_id": "401879665",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -45,9 +45,9 @@
    "event_id": "401879664",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-2",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -68,9 +68,9 @@
    "event_id": "401879662",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -91,9 +91,9 @@
    "event_id": "401879661",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "7-1",
-   "pnl": 0.83
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -114,9 +114,9 @@
    "event_id": "401879659",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "3-0",
-   "pnl": 0.75
+   "pnl": 0.75,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -137,9 +137,9 @@
    "event_id": "401879658",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "2-1",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -160,9 +160,9 @@
    "event_id": "401879657",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "미적중",
    "score": "3-1",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -183,9 +183,9 @@
    "event_id": "401880563",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-0",
-   "pnl": 0.77
+   "pnl": 0.77,
+   "result": "적중"
   },
   {
    "div": "E1",
@@ -206,9 +206,9 @@
    "event_id": "401880564",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "1-2",
-   "pnl": 0.9
+   "pnl": 0.9,
+   "result": "적중"
   },
   {
    "div": "E2",
@@ -229,9 +229,9 @@
    "event_id": "401880025",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "적중",
    "score": "0-3",
-   "pnl": 0.7
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "div": "E2",
@@ -252,9 +252,9 @@
    "event_id": "401880024",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "적중",
    "score": "1-2",
-   "pnl": 0.88
+   "pnl": 0.88,
+   "result": "적중"
   },
   {
    "div": "E2",
@@ -275,9 +275,9 @@
    "event_id": "401880023",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "적중",
    "score": "2-2",
-   "pnl": 0.7
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "div": "E2",
@@ -298,9 +298,9 @@
    "event_id": "401880022",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "미적중",
    "score": "1-2",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E2",
@@ -321,9 +321,9 @@
    "event_id": "401880020",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "미적중",
    "score": "1-0",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E2",
@@ -344,9 +344,9 @@
    "event_id": "401880017",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "미적중",
    "score": "1-1",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "div": "E2",
@@ -367,9 +367,9 @@
    "event_id": "401880015",
    "sport_code": "soccer",
    "league_code": "eng.3",
-   "result": "적중",
    "score": "1-1",
-   "pnl": 0.7
+   "pnl": 0.7,
+   "result": "적중"
   },
   {
    "div": "E3",
@@ -390,9 +390,9 @@
    "event_id": "401880676",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적중",
    "score": "1-0",
-   "pnl": 0.83
+   "pnl": 0.83,
+   "result": "적중"
   },
   {
    "div": "E3",
@@ -413,9 +413,9 @@
    "event_id": "401880674",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "미적중",
    "score": "1-2",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E3",
@@ -436,9 +436,9 @@
    "event_id": "401880672",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적중",
    "score": "3-2",
-   "pnl": 0.75
+   "pnl": 0.75,
+   "result": "적중"
   },
   {
    "div": "E3",
@@ -459,9 +459,9 @@
    "event_id": "401880671",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적중",
    "score": "2-0",
-   "pnl": 0.95
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "E3",
@@ -482,9 +482,9 @@
    "event_id": "401880669",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적중",
    "score": "0-1",
-   "pnl": 0.8
+   "pnl": 0.8,
+   "result": "적중"
   },
   {
    "div": "E3",
@@ -505,9 +505,9 @@
    "event_id": "401880668",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "미적중",
    "score": "0-2",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E3",
@@ -528,9 +528,9 @@
    "event_id": "401880666",
    "sport_code": "soccer",
    "league_code": "eng.4",
-   "result": "적특",
    "score": "3-2",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "result": "적특"
   },
   {
    "sport": "미식축구",
@@ -552,9 +552,9 @@
    "sport_code": "football",
    "league_code": "college-football",
    "pin_id": 1642466381,
-   "result": "미적중",
    "score": "34-21",
-   "pnl": -1.0
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "E1",
@@ -575,9 +575,9 @@
    "event_id": "401879663",
    "sport_code": "soccer",
    "league_code": "eng.2",
-   "result": "적중",
    "score": "4-2",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -644,9 +644,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642575020,
-   "result": "적중",
    "score": "68-72",
-   "pnl": 0.9
+   "pnl": 0.9,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -668,9 +668,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642575511,
-   "result": "적중",
    "score": "76-68",
-   "pnl": 0.92
+   "pnl": 0.92,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1146,7 +1146,8 @@
    "best_odds": 1.7,
    "pin_odds": 1.699,
    "fair_odds": 1.75,
-   "ev": -3.1
+   "ev": -3.1,
+   "_espn_tried": true
   },
   {
    "div": "SP2",
@@ -1163,7 +1164,8 @@
    "best_odds": 1.75,
    "pin_odds": 1.704,
    "fair_odds": 1.77,
-   "ev": -1.2
+   "ev": -1.2,
+   "_espn_tried": true
   },
   {
    "div": "I1",
