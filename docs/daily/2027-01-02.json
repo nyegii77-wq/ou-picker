@@ -76,7 +76,10 @@
    "favorite": true,
    "rank": 2,
    "p_hit": 0.541,
-   "top": true
+   "top": true,
+   "final_total": 3,
+   "final_score": "1-2",
+   "result": "적중"
   },
   {
    "sport": "하키",
@@ -304,7 +307,10 @@
    "favorite": true,
    "rank": 8,
    "p_hit": 0.525,
-   "top": false
+   "top": false,
+   "final_total": 3,
+   "final_score": "3-0",
+   "result": "적중"
   }
  ]
 }

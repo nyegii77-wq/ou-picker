@@ -41,7 +41,10 @@
    "ev": -8.8,
    "event_id": "401879664",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "적중",
+   "score": "1-2",
+   "pnl": 0.8
   },
   {
    "div": "E1",
@@ -81,7 +84,10 @@
    "ev": -9.3,
    "event_id": "401879661",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "적중",
+   "score": "7-1",
+   "pnl": 0.83
   },
   {
    "div": "E1",
@@ -101,7 +107,10 @@
    "ev": -6.3,
    "event_id": "401879659",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "적중",
+   "score": "3-0",
+   "pnl": 0.75
   },
   {
    "div": "E1",
@@ -121,7 +130,10 @@
    "ev": 3.2,
    "event_id": "401879658",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "적중",
+   "score": "2-1",
+   "pnl": 0.95
   },
   {
    "div": "E1",
@@ -141,7 +153,10 @@
    "ev": 7.7,
    "event_id": "401879657",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "미적중",
+   "score": "3-1",
+   "pnl": -1.0
   },
   {
    "div": "E1",
@@ -161,7 +176,10 @@
    "ev": -0.6,
    "event_id": "401880563",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "result": "적중",
+   "score": "1-0",
+   "pnl": 0.77
   },
   {
    "div": "E1",
@@ -201,7 +219,10 @@
    "ev": -4.1,
    "event_id": "401880025",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "적중",
+   "score": "0-3",
+   "pnl": 0.7
   },
   {
    "div": "E2",
@@ -221,7 +242,10 @@
    "ev": 14.1,
    "event_id": "401880024",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "적중",
+   "score": "1-2",
+   "pnl": 0.88
   },
   {
    "div": "E2",
@@ -281,7 +305,10 @@
    "ev": 3.3,
    "event_id": "401880020",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "미적중",
+   "score": "1-0",
+   "pnl": -1.0
   },
   {
    "div": "E2",
@@ -301,7 +328,10 @@
    "ev": -5.7,
    "event_id": "401880017",
    "sport_code": "soccer",
-   "league_code": "eng.3"
+   "league_code": "eng.3",
+   "result": "미적중",
+   "score": "1-1",
+   "pnl": -1
   },
   {
    "div": "E2",
@@ -341,7 +371,10 @@
    "ev": -2.6,
    "event_id": "401880676",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "1-0",
+   "pnl": 0.83
   },
   {
    "div": "E3",
@@ -361,7 +394,10 @@
    "ev": -6.8,
    "event_id": "401880674",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "미적중",
+   "score": "1-2",
+   "pnl": -1.0
   },
   {
    "div": "E3",
@@ -381,7 +417,10 @@
    "ev": -3.1,
    "event_id": "401880672",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "3-2",
+   "pnl": 0.75
   },
   {
    "div": "E3",
@@ -401,7 +440,10 @@
    "ev": -2.9,
    "event_id": "401880671",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "2-0",
+   "pnl": 0.95
   },
   {
    "div": "E3",
@@ -421,7 +463,10 @@
    "ev": -3.0,
    "event_id": "401880669",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적중",
+   "score": "0-1",
+   "pnl": 0.8
   },
   {
    "div": "E3",
@@ -464,7 +509,10 @@
    "ev": 11.5,
    "event_id": "401880666",
    "sport_code": "soccer",
-   "league_code": "eng.4"
+   "league_code": "eng.4",
+   "result": "적특",
+   "score": "3-2",
+   "pnl": 0.0
   },
   {
    "sport": "미식축구",
