@@ -570,7 +570,10 @@
    "ev": -2.3,
    "event_id": "401879663",
    "sport_code": "soccer",
-   "league_code": "eng.2"
+   "league_code": "eng.2",
+   "score": "4-2",
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "농구",

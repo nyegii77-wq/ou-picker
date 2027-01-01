@@ -234,7 +234,10 @@
    "favorite": true,
    "rank": 6,
    "p_hit": 0.532,
-   "top": false
+   "top": false,
+   "final_total": 6,
+   "final_score": "4-2",
+   "result": "적중"
   },
   {
    "sport": "하키",
