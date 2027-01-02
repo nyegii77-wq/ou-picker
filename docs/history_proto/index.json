@@ -23,7 +23,10 @@
     "ev": -5.6,
     "gmTs": 270002,
     "matchSeq": 863,
-    "sgl": true
+    "sgl": true,
+    "score": "107-121",
+    "pnl": 0.75,
+    "result": "적중"
    },
    {
     "sport": "축구",
