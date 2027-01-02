@@ -1,8 +1,8 @@
 {
  "date": "01월 03일 (일) 경기",
- "generated_at": "2027-01-02 23:31 KST",
+ "generated_at": "2027-01-03 00:53 KST",
  "total_matches": 267,
- "analysed": 218,
+ "analysed": 217,
  "sports": [
   "농구",
   "미식축구",
@@ -39,7 +39,7 @@
    "side": "OVER",
    "score": 1.31,
    "odds_over": 1.71,
-   "odds_under": 2.0,
+   "odds_under": 2.05,
    "pick_odds": 1.71,
    "provider": "DraftKings",
    "event_id": "401878285",
@@ -47,7 +47,7 @@
    "league_code": "sco.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.614
+   "p_hit": 0.617
   },
   {
    "sport": "축구",
@@ -75,16 +75,16 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.27,
-   "odds_over": 1.95,
-   "odds_under": 1.77,
-   "pick_odds": 1.77,
+   "odds_over": 1.91,
+   "odds_under": 1.83,
+   "pick_odds": 1.83,
    "provider": "DraftKings",
    "event_id": "401878495",
    "sport_code": "soccer",
    "league_code": "sco.2",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.669
+   "p_hit": 0.662
   }
  ],
  "all": [
@@ -115,7 +115,7 @@
    "side": "OVER",
    "score": 1.31,
    "odds_over": 1.71,
-   "odds_under": 2.0,
+   "odds_under": 2.05,
    "pick_odds": 1.71,
    "provider": "DraftKings",
    "event_id": "401878285",
@@ -123,7 +123,7 @@
    "league_code": "sco.1",
    "favorite": true,
    "rank": 1,
-   "p_hit": 0.614
+   "p_hit": 0.617
   },
   {
    "sport": "축구",
@@ -151,16 +151,16 @@
    "line_src": "book",
    "side": "UNDER",
    "score": 1.27,
-   "odds_over": 1.95,
-   "odds_under": 1.77,
-   "pick_odds": 1.77,
+   "odds_over": 1.91,
+   "odds_under": 1.83,
+   "pick_odds": 1.83,
    "provider": "DraftKings",
    "event_id": "401878495",
    "sport_code": "soccer",
    "league_code": "sco.2",
    "favorite": true,
    "rank": 2,
-   "p_hit": 0.669
+   "p_hit": 0.662
   },
   {
    "sport": "하키",
@@ -225,16 +225,16 @@
    "line_src": "book",
    "side": "OVER",
    "score": 0.63,
-   "odds_over": 1.8,
-   "odds_under": 2.05,
-   "pick_odds": 1.8,
+   "odds_over": 1.83,
+   "odds_under": 2.0,
+   "pick_odds": 1.83,
    "provider": "Draft Kings",
    "event_id": "401893056",
    "sport_code": "hockey",
    "league_code": "nhl",
    "favorite": true,
    "rank": 4,
-   "p_hit": 0.561
+   "p_hit": 0.556
   },
   {
    "sport": "축구",

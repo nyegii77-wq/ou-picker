@@ -35,7 +35,7 @@
      "side": "OVER",
      "score": 1.31,
      "odds_over": 1.71,
-     "odds_under": 2.0,
+     "odds_under": 2.05,
      "pick_odds": 1.71,
      "provider": "DraftKings",
      "event_id": "401878285",
@@ -43,7 +43,7 @@
      "league_code": "sco.1",
      "favorite": true,
      "rank": 1,
-     "p_hit": 0.614
+     "p_hit": 0.617
     },
     {
      "sport": "축구",
@@ -71,16 +71,16 @@
      "line_src": "book",
      "side": "UNDER",
      "score": 1.27,
-     "odds_over": 1.95,
-     "odds_under": 1.77,
-     "pick_odds": 1.77,
+     "odds_over": 1.91,
+     "odds_under": 1.83,
+     "pick_odds": 1.83,
      "provider": "DraftKings",
      "event_id": "401878495",
      "sport_code": "soccer",
      "league_code": "sco.2",
      "favorite": true,
      "rank": 2,
-     "p_hit": 0.669
+     "p_hit": 0.662
     }
    ]
   }

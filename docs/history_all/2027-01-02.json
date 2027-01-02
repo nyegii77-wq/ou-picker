@@ -1250,7 +1250,10 @@
    "ev": 4.5,
    "event_id": "401875014",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "score": "5-2",
+   "pnl": 0.95,
+   "result": "적중"
   },
   {
    "div": "I1",
@@ -1270,7 +1273,10 @@
    "ev": -4.9,
    "event_id": "401875042",
    "sport_code": "soccer",
-   "league_code": "ita.1"
+   "league_code": "ita.1",
+   "score": "2-1",
+   "pnl": -1,
+   "result": "미적중"
   }
  ]
 }
