@@ -24,7 +24,10 @@
     "book": "football-data",
     "event_id": "401879179",
     "sport_code": "soccer",
-    "league_code": "eng.1"
+    "league_code": "eng.1",
+    "score": "1-0",
+    "pnl": 0.85,
+    "result": "적중"
    },
    {
     "div": "SC1",
@@ -47,7 +50,10 @@
     "book": "football-data",
     "event_id": "401878493",
     "sport_code": "soccer",
-    "league_code": "sco.2"
+    "league_code": "sco.2",
+    "score": "4-0",
+    "pnl": -1,
+    "result": "미적중"
    },
    {
     "div": "E2",
@@ -70,7 +76,10 @@
     "book": "football-data",
     "event_id": "401880021",
     "sport_code": "soccer",
-    "league_code": "eng.3"
+    "league_code": "eng.3",
+    "score": "1-0",
+    "pnl": 0.95,
+    "result": "적중"
    },
    {
     "div": "SC0",
@@ -119,7 +128,10 @@
     "book": "football-data",
     "event_id": "401878288",
     "sport_code": "soccer",
-    "league_code": "sco.1"
+    "league_code": "sco.1",
+    "score": "1-2",
+    "pnl": 0.95,
+    "result": "적중"
    },
    {
     "div": "E0",
