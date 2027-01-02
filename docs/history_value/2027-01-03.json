@@ -92,7 +92,10 @@
    "book": "football-data",
    "event_id": "401878287",
    "sport_code": "soccer",
-   "league_code": "sco.1"
+   "league_code": "sco.1",
+   "score": "3-0",
+   "pnl": -1.0,
+   "result": "미적중"
   },
   {
    "div": "SC0",
