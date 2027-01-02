@@ -342,7 +342,8 @@
    "favorite": true,
    "rank": 9,
    "p_hit": 0.509,
-   "top": false
+   "top": false,
+   "result": "취소"
   },
   {
    "sport": "축구",
@@ -380,7 +381,8 @@
    "favorite": true,
    "rank": 10,
    "p_hit": 0.517,
-   "top": false
+   "top": false,
+   "result": "취소"
   },
   {
    "sport": "하키",
