@@ -1,7 +1,7 @@
 {
  "date_key": "2027-01-02",
  "date": "01월 02일 (토) 경기",
- "generated_at": "2027-01-02 10:56 KST",
+ "generated_at": "2027-01-02 17:49 KST",
  "picks": [
   {
    "div": "E1",
@@ -1006,9 +1006,9 @@
    "sport_code": "basketball",
    "league_code": "mens-college-basketball",
    "pin_id": 1642575537,
-   "result": "미적중",
    "score": "67-87",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1030,9 +1030,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642575042,
-   "result": "미적중",
    "score": "119-104",
-   "pnl": -1
+   "pnl": -1,
+   "result": "미적중"
   },
   {
    "sport": "농구",
@@ -1054,9 +1054,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642575043,
-   "result": "적중",
    "score": "130-95",
-   "pnl": 0.87
+   "pnl": 0.87,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1078,9 +1078,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642575041,
-   "result": "적중",
    "score": "101-113",
-   "pnl": 0.91
+   "pnl": 0.91,
+   "result": "적중"
   },
   {
    "sport": "미식축구",
@@ -1123,9 +1123,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642575604,
-   "result": "적중",
    "score": "104-114",
-   "pnl": 0.94
+   "pnl": 0.94,
+   "result": "적중"
   },
   {
    "sport": "농구",
@@ -1147,9 +1147,9 @@
    "sport_code": "basketball",
    "league_code": "nba",
    "pin_id": 1642575540,
-   "result": "적중",
    "score": "107-121",
-   "pnl": 0.93
+   "pnl": 0.93,
+   "result": "적중"
   },
   {
    "div": "I1",
